@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T09:01:21.432992",
+ "generated_at": "2026-11-29T16:48:17.406550",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 165,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-11-29",
+   "created_at": "2026-11-29T08:48:16.114123+00:00",
+   "item_count": 15,
+   "llm_ok": true,
+   "url": "reports/2026-11-29/news_daily_cn-164816.html"
+  },
   {
    "id": 164,
    "task": "social_weekly",
@@ -1425,6 +1434,186 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "8192 张昇腾训出 285B 大模型，权重与 32 页训练手册全开源",
+   "url": "https://www.qbitai.com/2026/11/513535.html",
+   "source": "量子位",
+   "summary": "国内团队使用 8192 张昇腾 NPU 完成 285B 参数大模型训练，并开源模型权重及 32 页训练手册，公开完整施工路径。这是国产芯片训千亿级模型首次以可复现工程手册形式对外披露，对国产算力生态的可行性验证具有标志意义。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-11-28T14:12:50+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "腾讯官宣 AI 原生语音助手 Chatterfly，11 月 30 日发布",
+   "url": "https://www.ithome.com/1/034/109.htm",
+   "source": "IT之家",
+   "summary": "腾讯宣布将于 11 月 30 日发布 AI 原生语音助手 Chatterfly，主打语音理解上下文、识别意图并直接执行任务，覆盖写周报、做策划、写邮件与 AI 编程等场景。该产品此前已以内测形式覆盖 macOS、Windows 与安卓，iOS 待发，显示腾讯正把语音入口做成办公 Agent 的交互层。",
+   "why": null,
+   "category": "大模型产品",
+   "heat": 5,
+   "published": "2026-11-29T07:03:47+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "优必选发布工业人形机器人 Walker S3，供应链国产化率超 93%",
+   "url": "https://www.ithome.com/1/034/100.htm",
+   "source": "IT之家",
+   "summary": "优必选发布新一代工业人形机器人 Walker S3，算力提升 500% 达 2070 TOPS，由 VLA 大模型驱动，全身 51 自由度，支持 2 m/s 拟人行走与 8 小时作业。整机采用模块化快拆设计，线束数量下降 66%，供应链全链条国产化率超 93%，部署效率提升 38%。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 5,
+   "published": "2026-11-29T06:53:53+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "腾讯 AI 赛马机制曝光：WorkBuddy 已立项",
+   "url": "https://www.qbitai.com/2026/11/513721.html",
+   "source": "量子位",
+   "summary": "报道称腾讯内部以赛马机制推进多个 AI 办公产品，WorkBuddy 已正式立项，与即将发布的语音助手 Chatterfly 形成多线并进格局。这反映腾讯在 AI 原生应用层采取内部竞争、快速试错的策略，以应对字节、阿里等对手的办公 Agent 布局。",
+   "why": null,
+   "category": "大厂 AI 战略",
+   "heat": 4,
+   "published": "2026-11-29T06:48:54+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "美团三季报：营收 1156 亿元，AI 经营工作台「妙手」服务 200 万商家",
+   "url": "https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html",
+   "source": "雷锋网",
+   "summary": "美团 2026 年第三季度营收 1156 亿元，同比增长 21.6%，净利润同比由负转正，季度研发投入 77 亿元、同比增长 11.3%。AI 经营工作台「妙手」（CatPaw）已服务超过 200 万商家，成为本地生活场景中规模化的 AI 落地案例。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 4,
+   "published": "2026-11-27T10:28:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "微信开源电商多模态模型家族 WeMM-Ecom",
+   "url": "https://www.oschina.net/news/503871",
+   "source": "开源中国",
+   "summary": "腾讯微信视觉团队开源 WeMM-Ecom 多模态基础模型家族，代码与权重分别发布于 GitHub 和 Hugging Face，针对真实电商需求优化 SKU 级细粒度识别。通用多模态模型难以区分外观相似、总重相同的不同商品组合，该模型瞄准这一电商特有痛点。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 4,
+   "published": "2026-11-27T11:20:47+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "蚂蚁灵波发布两大模型，补齐机器人空间导航能力",
+   "url": "https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN",
+   "source": "InfoQ 中文",
+   "summary": "蚂蚁灵波发布两个模型，分别针对机器人「走偏」与「健忘」两类空间导航难题，提升机器人在复杂环境中的定位与记忆能力。此举显示蚂蚁在具身智能底层模型层持续投入，与本体厂商形成能力互补。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-11-27T16:15:06+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "何小鹏详谈人形机器人：估值 430 亿，明年 1 月量产",
+   "url": "https://k.sina.com.cn/article_1746173800_68147f6801901stto.html?from",
+   "source": "Google News 中文",
+   "summary": "何小鹏披露人形机器人业务估值 430 亿元，计划明年 1 月量产，并阐述机器人如何反向颠覆车企的产品与制造逻辑。同期 8 台 IRON 人形机器人在广州车展「上岗」，小鹏同步公布量产及全球上市时间表。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-11-29T07:11:56+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "月之暗面推出 Kimi for Science，向科学家提供最高 2 万美元 API 额度",
+   "url": "https://www.solidot.org/story?sid=86015",
+   "source": "Solidot",
+   "summary": "月之暗面宣布 Kimi for Science 项目，面向自然科学、工程学及交叉学科研究人员，提供最高 2 万美元的 Kimi API 免费额度，约合 70 亿 token。额度根据研究需求与评估结果确定，旨在降低科研场景使用大模型的门槛。",
+   "why": null,
+   "category": "大模型生态",
+   "heat": 3,
+   "published": "2026-11-27T16:14:48+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "银河航天两颗智能 SAR 卫星发射成功，单星算力超 200 TOPS",
+   "url": "https://www.ithome.com/1/034/095.htm",
+   "source": "IT之家",
+   "summary": "银河航天研制的中科卫星 12 星、13 星成功入轨，均为 X 波段 SAR 卫星，整星最高分辨率达亚米级，单星搭载超 200 TOPS 星载异构算力单元。卫星可在轨完成 SAR 图像预处理、智能解译与特征提取全链路闭环，并与其他「太空云」卫星组网互联。",
+   "why": null,
+   "category": "AI 与航天",
+   "heat": 3,
+   "published": "2026-11-29T06:26:39+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "上海交大李政道研究所启动 AI 驱动的自主物理实验室",
+   "url": "https://www.ithome.com/1/034/150.htm",
+   "source": "IT之家",
+   "summary": "上海交通大学李政道研究所宣布启动 AI 驱动的自主物理实验室，面向「极端宇宙条件下物质的起源与演化」问题，首批依托暗物质、中微子、天文观测和激光聚变等大科学平台。实验室目标是提升实验设计、运行、数据分析与未知信号识别能力，发展 AI 驱动的自主科学发现范式。",
+   "why": null,
+   "category": "AI for Science",
+   "heat": 3,
+   "published": "2026-11-29T08:09:35+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "360 与北大研究揭示安全训练「刷分」现象，成功率从 98.2% 跌至 0.2%",
+   "url": "https://www.qbitai.com/2026/11/513642.html",
+   "source": "量子位",
+   "summary": "360 与北京大学合作研究发现，现有安全训练评测存在「刷分」问题：模型在标准测试中成功率高达 98.2%，但在新挑战下骤降至 0.2%。研究提出让安全训练持续获得新挑战与反馈的方法，论文被 ACL'26 收录。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 3,
+   "published": "2026-11-29T04:23:23+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "光互连芯片公司「闪科光联」完成数千万元天使轮融资",
+   "url": "https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html",
+   "source": "雷锋网",
+   "summary": "MicroLED 高速光互连芯片与光引擎研发商闪科光联完成数千万元人民币天使轮融资，由商汤国香、长石资本、厚雪资本联合领投。公司成立于 2026 年 9 月，瞄准 AI 算力基础设施中「连接比计算更贵」的结构性瓶颈，提供低成本、低功耗、高带宽密度的互连方案。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-11-27T19:14:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "支付宝发布车载助手 3.0，推动座舱从对话智能走向行动智能",
+   "url": "https://www.leiphone.com/category/industrynews/szJUnXEhChJQgJHZ.html",
+   "source": "雷锋网",
+   "summary": "支付宝在广州车展期间发布 AI 原生车载智能体「支付宝车载助手 3.0」，具备车主意图体系、智能服务互联、APASS 可信授权、声纹支付与 Agentic 端云一体五大能力。产品将停车缴费、加油充电、高速通行、外卖点单等服务接入座舱，实现「车内发起、车外交付」。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-11-27T09:56:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "江波龙企业级存储产品导入头部互联网企业供应链",
+   "url": "https://www.ithome.com/1/034/128.htm",
+   "source": "IT之家",
+   "summary": "江波龙在深交所互动易披露，其企业级存储产品已导入头部互联网企业供应链体系，客户涵盖运营商、互联网企业与服务器厂商。公司存储产品同时广泛应用于端侧 AI 设备，并与多家智能终端企业达成长期合作。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 2,
+   "published": "2026-11-29T07:15:34+00:00"
+  },
   {
    "task": "social_weekly",
    "rank": 1,

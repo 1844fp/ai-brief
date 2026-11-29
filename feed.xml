@@ -3,7 +3,127 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Fri, 27 Nov 2026 09:01:21 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 16:48:17 +0000</lastBuildDate>
+  <item>
+    <title>8192 张昇腾训出 285B 大模型，权重与 32 页训练手册全开源</title>
+    <link>https://www.qbitai.com/2026/11/513535.html</link>
+    <guid isPermaLink="false">165-1</guid>
+    <pubDate>Sat, 28 Nov 2026 14:12:50 +0000</pubDate>
+    <source>量子位</source>
+    <description>国内团队使用 8192 张昇腾 NPU 完成 285B 参数大模型训练，并开源模型权重及 32 页训练手册，公开完整施工路径。这是国产芯片训千亿级模型首次以可复现工程手册形式对外披露，对国产算力生态的可行性验证具有标志意义。</description>
+  </item>
+  <item>
+    <title>腾讯官宣 AI 原生语音助手 Chatterfly，11 月 30 日发布</title>
+    <link>https://www.ithome.com/1/034/109.htm</link>
+    <guid isPermaLink="false">165-2</guid>
+    <pubDate>Sun, 29 Nov 2026 07:03:47 +0000</pubDate>
+    <source>IT之家</source>
+    <description>腾讯宣布将于 11 月 30 日发布 AI 原生语音助手 Chatterfly，主打语音理解上下文、识别意图并直接执行任务，覆盖写周报、做策划、写邮件与 AI 编程等场景。该产品此前已以内测形式覆盖 macOS、Windows 与安卓，iOS 待发，显示腾讯正把语音入口做成办公 Agent 的交互层。</description>
+  </item>
+  <item>
+    <title>优必选发布工业人形机器人 Walker S3，供应链国产化率超 93%</title>
+    <link>https://www.ithome.com/1/034/100.htm</link>
+    <guid isPermaLink="false">165-3</guid>
+    <pubDate>Sun, 29 Nov 2026 06:53:53 +0000</pubDate>
+    <source>IT之家</source>
+    <description>优必选发布新一代工业人形机器人 Walker S3，算力提升 500% 达 2070 TOPS，由 VLA 大模型驱动，全身 51 自由度，支持 2 m/s 拟人行走与 8 小时作业。整机采用模块化快拆设计，线束数量下降 66%，供应链全链条国产化率超 93%，部署效率提升 38%。</description>
+  </item>
+  <item>
+    <title>腾讯 AI 赛马机制曝光：WorkBuddy 已立项</title>
+    <link>https://www.qbitai.com/2026/11/513721.html</link>
+    <guid isPermaLink="false">165-4</guid>
+    <pubDate>Sun, 29 Nov 2026 06:48:54 +0000</pubDate>
+    <source>量子位</source>
+    <description>报道称腾讯内部以赛马机制推进多个 AI 办公产品，WorkBuddy 已正式立项，与即将发布的语音助手 Chatterfly 形成多线并进格局。这反映腾讯在 AI 原生应用层采取内部竞争、快速试错的策略，以应对字节、阿里等对手的办公 Agent 布局。</description>
+  </item>
+  <item>
+    <title>美团三季报：营收 1156 亿元，AI 经营工作台「妙手」服务 200 万商家</title>
+    <link>https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html</link>
+    <guid isPermaLink="false">165-5</guid>
+    <pubDate>Fri, 27 Nov 2026 10:28:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>美团 2026 年第三季度营收 1156 亿元，同比增长 21.6%，净利润同比由负转正，季度研发投入 77 亿元、同比增长 11.3%。AI 经营工作台「妙手」（CatPaw）已服务超过 200 万商家，成为本地生活场景中规模化的 AI 落地案例。</description>
+  </item>
+  <item>
+    <title>微信开源电商多模态模型家族 WeMM-Ecom</title>
+    <link>https://www.oschina.net/news/503871</link>
+    <guid isPermaLink="false">165-6</guid>
+    <pubDate>Fri, 27 Nov 2026 11:20:47 +0000</pubDate>
+    <source>开源中国</source>
+    <description>腾讯微信视觉团队开源 WeMM-Ecom 多模态基础模型家族，代码与权重分别发布于 GitHub 和 Hugging Face，针对真实电商需求优化 SKU 级细粒度识别。通用多模态模型难以区分外观相似、总重相同的不同商品组合，该模型瞄准这一电商特有痛点。</description>
+  </item>
+  <item>
+    <title>蚂蚁灵波发布两大模型，补齐机器人空间导航能力</title>
+    <link>https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN</link>
+    <guid isPermaLink="false">165-7</guid>
+    <pubDate>Fri, 27 Nov 2026 16:15:06 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>蚂蚁灵波发布两个模型，分别针对机器人「走偏」与「健忘」两类空间导航难题，提升机器人在复杂环境中的定位与记忆能力。此举显示蚂蚁在具身智能底层模型层持续投入，与本体厂商形成能力互补。</description>
+  </item>
+  <item>
+    <title>何小鹏详谈人形机器人：估值 430 亿，明年 1 月量产</title>
+    <link>https://k.sina.com.cn/article_1746173800_68147f6801901stto.html?from</link>
+    <guid isPermaLink="false">165-8</guid>
+    <pubDate>Sun, 29 Nov 2026 07:11:56 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>何小鹏披露人形机器人业务估值 430 亿元，计划明年 1 月量产，并阐述机器人如何反向颠覆车企的产品与制造逻辑。同期 8 台 IRON 人形机器人在广州车展「上岗」，小鹏同步公布量产及全球上市时间表。</description>
+  </item>
+  <item>
+    <title>月之暗面推出 Kimi for Science，向科学家提供最高 2 万美元 API 额度</title>
+    <link>https://www.solidot.org/story?sid=86015</link>
+    <guid isPermaLink="false">165-9</guid>
+    <pubDate>Fri, 27 Nov 2026 16:14:48 +0000</pubDate>
+    <source>Solidot</source>
+    <description>月之暗面宣布 Kimi for Science 项目，面向自然科学、工程学及交叉学科研究人员，提供最高 2 万美元的 Kimi API 免费额度，约合 70 亿 token。额度根据研究需求与评估结果确定，旨在降低科研场景使用大模型的门槛。</description>
+  </item>
+  <item>
+    <title>银河航天两颗智能 SAR 卫星发射成功，单星算力超 200 TOPS</title>
+    <link>https://www.ithome.com/1/034/095.htm</link>
+    <guid isPermaLink="false">165-10</guid>
+    <pubDate>Sun, 29 Nov 2026 06:26:39 +0000</pubDate>
+    <source>IT之家</source>
+    <description>银河航天研制的中科卫星 12 星、13 星成功入轨，均为 X 波段 SAR 卫星，整星最高分辨率达亚米级，单星搭载超 200 TOPS 星载异构算力单元。卫星可在轨完成 SAR 图像预处理、智能解译与特征提取全链路闭环，并与其他「太空云」卫星组网互联。</description>
+  </item>
+  <item>
+    <title>上海交大李政道研究所启动 AI 驱动的自主物理实验室</title>
+    <link>https://www.ithome.com/1/034/150.htm</link>
+    <guid isPermaLink="false">165-11</guid>
+    <pubDate>Sun, 29 Nov 2026 08:09:35 +0000</pubDate>
+    <source>IT之家</source>
+    <description>上海交通大学李政道研究所宣布启动 AI 驱动的自主物理实验室，面向「极端宇宙条件下物质的起源与演化」问题，首批依托暗物质、中微子、天文观测和激光聚变等大科学平台。实验室目标是提升实验设计、运行、数据分析与未知信号识别能力，发展 AI 驱动的自主科学发现范式。</description>
+  </item>
+  <item>
+    <title>360 与北大研究揭示安全训练「刷分」现象，成功率从 98.2% 跌至 0.2%</title>
+    <link>https://www.qbitai.com/2026/11/513642.html</link>
+    <guid isPermaLink="false">165-12</guid>
+    <pubDate>Sun, 29 Nov 2026 04:23:23 +0000</pubDate>
+    <source>量子位</source>
+    <description>360 与北京大学合作研究发现，现有安全训练评测存在「刷分」问题：模型在标准测试中成功率高达 98.2%，但在新挑战下骤降至 0.2%。研究提出让安全训练持续获得新挑战与反馈的方法，论文被 ACL'26 收录。</description>
+  </item>
+  <item>
+    <title>光互连芯片公司「闪科光联」完成数千万元天使轮融资</title>
+    <link>https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html</link>
+    <guid isPermaLink="false">165-13</guid>
+    <pubDate>Fri, 27 Nov 2026 19:14:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>MicroLED 高速光互连芯片与光引擎研发商闪科光联完成数千万元人民币天使轮融资，由商汤国香、长石资本、厚雪资本联合领投。公司成立于 2026 年 9 月，瞄准 AI 算力基础设施中「连接比计算更贵」的结构性瓶颈，提供低成本、低功耗、高带宽密度的互连方案。</description>
+  </item>
+  <item>
+    <title>支付宝发布车载助手 3.0，推动座舱从对话智能走向行动智能</title>
+    <link>https://www.leiphone.com/category/industrynews/szJUnXEhChJQgJHZ.html</link>
+    <guid isPermaLink="false">165-14</guid>
+    <pubDate>Fri, 27 Nov 2026 09:56:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>支付宝在广州车展期间发布 AI 原生车载智能体「支付宝车载助手 3.0」，具备车主意图体系、智能服务互联、APASS 可信授权、声纹支付与 Agentic 端云一体五大能力。产品将停车缴费、加油充电、高速通行、外卖点单等服务接入座舱，实现「车内发起、车外交付」。</description>
+  </item>
+  <item>
+    <title>江波龙企业级存储产品导入头部互联网企业供应链</title>
+    <link>https://www.ithome.com/1/034/128.htm</link>
+    <guid isPermaLink="false">165-15</guid>
+    <pubDate>Sun, 29 Nov 2026 07:15:34 +0000</pubDate>
+    <source>IT之家</source>
+    <description>江波龙在深交所互动易披露，其企业级存储产品已导入头部互联网企业供应链体系，客户涵盖运营商、互联网企业与服务器厂商。公司存储产品同时广泛应用于端侧 AI 设备，并与多家智能终端企业达成长期合作。</description>
+  </item>
   <item>
     <title>如果 AI 真的解决了黎曼猜想？3Blue1Brown 深度解读</title>
     <link>https://www.youtube.com/watch?v=zqzk43bSdDI</link>
@@ -363,125 +483,5 @@
     <pubDate>Wed, 25 Nov 2026 01:00:02 +0000</pubDate>
     <source>YouTube 热门</source>
     <description>Bloomberg Television 用 5 分半梳理黄仁勋在特朗普与董事会推动下回归 CEO 的经过，并分析其对 Nvidia 战略与 AI 供应链的影响。短小精悍，适合快速补课。</description>
-  </item>
-  <item>
-    <title>会自我构建的 AI：黄金时代还是该恐慌</title>
-    <link>https://www.youtube.com/watch?v=YKS34sswxbg</link>
-    <guid isPermaLink="false">163-11</guid>
-    <pubDate>Sun, 22 Nov 2026 01:00:02 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>BBC News 用 15 分钟讨论 AI 开始「教自己」的现象，梳理自我改进系统的能力边界与风险争论。视频采访研究者，区分「自动调参」与真正意义上的递归自我改进。播放量超过 34 万。</description>
-  </item>
-  <item>
-    <title>是的，你应该为 AI 感到恐慌</title>
-    <link>https://www.youtube.com/watch?v=VCg2RlsPxBU</link>
-    <guid isPermaLink="false">163-12</guid>
-    <pubDate>Tue, 24 Nov 2026 01:00:02 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Rutger Bregman 用 12 分钟回顾十年来一小群专家对 AI 的「疯狂」预言如何一次次被验证，论证当下担忧的合理性。视频以历史对照方式呈现风险论据。播放量超过 33 万，讨论度很高。</description>
-  </item>
-  <item>
-    <title>AI 网络攻击达到可怕的新水平</title>
-    <link>https://www.youtube.com/watch?v=Xh__vpPjBbM</link>
-    <guid isPermaLink="false">163-13</guid>
-    <pubDate>Thu, 26 Nov 2026 01:00:02 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>The Young Turks 用 18 分钟报道攻击者利用 AI 针对政府机构、并伴随多起技术故障的事件。视频讨论现有防御体系为何难以应对自动化攻击。播放量超过 40 万。</description>
-  </item>
-  <item>
-    <title>我们的网络防御不是为 AI 攻击机器人设计的，现在怎么办</title>
-    <link>https://www.youtube.com/watch?v=mSf7CErrdU8</link>
-    <guid isPermaLink="false">163-14</guid>
-    <pubDate>Tue, 24 Nov 2026 01:00:02 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>CNN 的 Fareed Zakaria 用 10 分钟分析美国网络安全体系在 AI 自动化攻击面前的脆弱性，结合近期大规模技术故障展开。节目提出防御侧需要结构性升级。播放量接近 27 万。</description>
-  </item>
-  <item>
-    <title>Anthropic 发布 Claude 应用：重大更新</title>
-    <link>https://www.youtube.com/watch?v=jjGMGqf63ww</link>
-    <guid isPermaLink="false">163-15</guid>
-    <pubDate>Thu, 26 Nov 2026 01:00:05 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Brock Mesarich 演示 Claude 现在可以把为你构建的东西直接安装为 Mac 或 Windows 上的真实应用。12 分钟视频展示从对话到本地应用的完整流程。这标志着 Claude 从聊天工具向应用平台延伸。</description>
-  </item>
-  <item>
-    <title>Claude 杀死了 1000 家创业公司：你需要知道的一切</title>
-    <link>https://www.youtube.com/watch?v=0A3OMo4radM</link>
-    <guid isPermaLink="false">163-16</guid>
-    <pubDate>Thu, 26 Nov 2026 04:00:05 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Christian Peverelli 用 6 分钟讨论 Claude 等模型能力提升对初创公司生态的冲击，列举被替代的产品类别与创业者的应对方式。视频节奏快、观点鲜明。播放量超过 32 万。</description>
-  </item>
-  <item>
-    <title>17 分钟学会 Google Antigravity 的 95%（配合 Gemini 4 Neon）</title>
-    <link>https://www.youtube.com/watch?v=7I8B7CQky0Y</link>
-    <guid isPermaLink="false">163-17</guid>
-    <pubDate>Wed, 25 Nov 2026 01:00:06 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Peter Yang 用 17 分钟系统讲解 Google Antigravity 的核心功能与工作流，并演示与 Gemini 4 Neon 的配合。视频由 Google 赞助，但内容以实操为主。适合想快速上手这一新开发环境的工程师。</description>
-  </item>
-  <item>
-    <title>Google AI 现在值得付费吗</title>
-    <link>https://www.youtube.com/watch?v=YU7mLyjdegM</link>
-    <guid isPermaLink="false">163-18</guid>
-    <pubDate>Wed, 25 Nov 2026 01:00:06 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>lustoykov 用 19 分钟拆解 Google AI Pro 与 Ultra 两档订阅的实际内容，包括 Gemini 4 Neon、Antigravity、GPU 额度等。视频按使用场景给出性价比判断。适合在订阅前做决策参考。</description>
-  </item>
-  <item>
-    <title>Gemini 全部模型与套餐解析：黑五新优惠</title>
-    <link>https://www.youtube.com/watch?v=7OVjG3eDY7c</link>
-    <guid isPermaLink="false">163-19</guid>
-    <pubDate>Thu, 26 Nov 2026 01:00:06 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Evan Burger 用 8 分半梳理 Google 现有四款 Gemini 4 模型与各档套餐的差异，并提示黑五期间的优惠变化。视频以对比表形式呈现，便于快速选择。</description>
-  </item>
-  <item>
-    <title>Google Gemini 免费个人智能体：如何设置</title>
-    <link>https://www.youtube.com/watch?v=YktjG7JMYI8</link>
-    <guid isPermaLink="false">163-20</guid>
-    <pubDate>Thu, 26 Nov 2026 01:00:06 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>The Tech Girl 用 9 分半演示如何配置 Gemini 的免费个人智能体，覆盖权限、触发条件与常见用例。视频面向非技术用户，步骤清晰。适合想低成本体验智能体的观众。</description>
-  </item>
-  <item>
-    <title>忘掉 Grok Bot：这个新 AI 智能体把你变成一人公司</title>
-    <link>https://www.youtube.com/watch?v=mPZS1cn--bs</link>
-    <guid isPermaLink="false">163-21</guid>
-    <pubDate>Thu, 26 Nov 2026 01:00:08 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Vaibhav Sisinty 用 17 分钟介绍 n8n 新推出的开源 AI 智能体 Nod，它自带计算机与浏览器，可执行类似 OpenAI Dots、Meta Muse 的工作。视频演示三类任务与 24/7 部署方案。适合想自建智能体的开发者。</description>
-  </item>
-  <item>
-    <title>开源 AI 已逼近 Claude，且便宜 30 倍</title>
-    <link>https://www.youtube.com/watch?v=K2UEMxBTu9M</link>
-    <guid isPermaLink="false">163-22</guid>
-    <pubDate>Sun, 22 Nov 2026 01:00:07 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Riley Brown 与 Mixpanel 联合创始人、现做开源模型的 Suhail Doshi 进行 1 小时对话，讨论开源模型与 Claude 的能力差距及成本结构。嘉宾以自己一个月烧掉 1.2 万美元 API 费用的经历切入。适合关注模型经济学的听众。</description>
-  </item>
-  <item>
-    <title>DeepSeek 刚刚击溃了 AI 竞争</title>
-    <link>https://www.youtube.com/watch?v=l2Hz_G-QKOY</link>
-    <guid isPermaLink="false">163-23</guid>
-    <pubDate>Thu, 26 Nov 2026 01:00:10 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Tech Meets East 用 28 分钟分析 DeepSeek 新价格表对硅谷成本叙事的冲击，梳理其定价策略与模型能力。视频以凌晨发布的价目表为切入点，讨论对开发者选择的影响。</description>
-  </item>
-  <item>
-    <title>终于有了免费的 DeepSeek V4.1 Flash API（无需信用卡）</title>
-    <link>https://www.youtube.com/watch?v=gkaAREctzow</link>
-    <guid isPermaLink="false">163-24</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:10 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Code With Yousaf 用 9 分钟演示如何通过 TokenRouter 获取 DeepSeek V4.1 Flash 的免费 API，输入输出均为零成本。视频覆盖注册、调用与注意事项。适合想低成本试验的开发者。</description>
-  </item>
-  <item>
-    <title>AMD 新芯片 17000 tokens，Nvidia H200 只有 230</title>
-    <link>https://www.youtube.com/watch?v=rfN1jQ1GTgw</link>
-    <guid isPermaLink="false">163-25</guid>
-    <pubDate>Mon, 23 Nov 2026 01:00:09 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Evolving AI 用 14 分钟介绍一家小型 AI 芯片初创公司的设计，声称在特定推理指标上远超 Nvidia H200。视频解释数字背后的口径差异与适用场景。播放量超过 13 万。</description>
   </item>
 </channel></rss>
