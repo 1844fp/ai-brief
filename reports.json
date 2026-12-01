@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:15:29.582317",
+ "generated_at": "2026-12-01T11:52:34.930593",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 167,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-01",
+   "created_at": "2026-12-01T03:52:33.953671+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-01/news_daily_cn-115233.html"
+  },
   {
    "id": 166,
    "task": "news_daily",
@@ -1443,6 +1452,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "阶跃星辰发布旗舰模型 Step 5：智能指数升至 40 分，API 成本降 36%",
+   "url": "https://www.ithome.com/1/034/836.htm",
+   "source": "IT之家",
+   "summary": "阶跃星辰正式发布新一代旗舰基座模型 Step 5，面向 AI 编程、软件工程与专业知识工作等智能体场景。在 Artificial Analysis 评测中综合智能指数从 Step 5 Preview 的 29 分提升至 40 分，完成整套评测的输出 Token 总量减少约 38%，单任务加权平均 API 成本降低 36%。该模型进入高智能、低 Token 消耗的最优象限，显示国产模型在效率与成本维度上的竞争进入新阶段。",
+   "why": null,
+   "category": "国产大模型",
+   "heat": 5,
+   "published": "2026-12-01T02:44:42+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "智谱 GLM-5.4 实测：750B 级基座首次落地 Loop Transformer 架构",
+   "url": "http://www.geekpark.net/news/374703",
+   "source": "极客公园",
+   "summary": "智谱发布新一代旗舰模型 GLM-5.4，首次在 750B 级旗舰基座上落地 Loop Transformer 架构，通过重复利用网络层提升计算深度，在不堆参数的情况下提升模型表现。实测显示其在长任务拆解上表现突出，短交互场景仍有打磨空间。这标志着国产大模型开始从参数竞赛转向底层架构与推理效率的优化。",
+   "why": null,
+   "category": "国产大模型",
+   "heat": 5,
+   "published": "2026-11-30T14:10:44+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "摩根大通预计中国 AI 芯片两年内自供比例达八成",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa0Y1SXdnMXFVeXI1eTJxWnZ5ZTlCTUI3OVFlWEptbWV6SmxpVXdITXA3Z3ZWLVhHREtpZk9PV3RxLURxS01iY280V3NsbWFoeUtFclpCaVF1bnBZNmpycDJ4N3BEYWc1dDVRYjI5RVg5NGNJWkc0ajlkZFNDYUpVa3pXNFFoc01m?oc=5",
+   "source": "Google News 中文",
+   "summary": "摩根大通发布预测称，中国 AI 芯片国产化进程加速，未来两年内自供比例有望达到八成。这一判断基于国内晶圆制造与芯片设计能力的持续提升，以及算力基础设施建设对自主供应链的强劲需求。若预测成真，将重塑全球 AI 芯片市场格局。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-01T02:12:01+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "后摩智能论文入选 ISSCC 2027，系大陆企业级存算一体芯片首篇",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51S3haajRsQWtqb0ZXNDBuT0ZtbUNYd1FqVjFmUGlIN3JSRUVfZ3RxSGt5ZDhsWHd3WGVYdUs2TTdiRkxvNHpaMDI0TnA5NzMtMXJYTGpsTFFHd3k3R0NBa3NKYldobVVGclhhaV9tVTdkMmxIdTI4?oc=5",
+   "source": "Google News 中文",
+   "summary": "后摩智能宣布其论文入选芯片界「奥林匹克」ISSCC 2027，成为中国大陆企业级存算一体芯片方向的首篇入选论文。存算一体架构被视为突破传统冯·诺依曼瓶颈、提升 AI 推理能效比的关键技术路线。此次入选表明国产存算一体芯片研究获得国际顶级学术会议认可。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-01T03:15:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实算力底座",
+   "url": "https://www.qbitai.com/2026/11/513872.html",
+   "source": "量子位",
+   "summary": "中国电信天翼云与无问芯穹合资公司正式揭牌，双方将围绕国产推理引擎加速布局国产化推理服务赛道。合资公司旨在以国产推理引擎打通多元国产芯片与上层模型之间的适配瓶颈，夯实国产 AI 算力底座。这是运营商与 AI 基础设施创业公司协同推进算力国产化的代表性案例。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-11-30T07:03:30+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "腾讯发布 AI 原生语音助手 Chatterfly：说完即成稿",
+   "url": "https://www.oschina.net/news/503925",
+   "source": "开源中国",
+   "summary": "腾讯上线 AI 原生语音助手 Chatterfly，主打「说完就给你成稿」而非单纯语音转写。产品通过按键唤起，先理解用户表达意图与目标，再输出成稿或直接执行任务。这是腾讯在 AI 原生交互形态上的新尝试，与豆包等个人智能体形成差异化竞争。",
+   "why": null,
+   "category": "AI 产品",
+   "heat": 4,
+   "published": "2026-11-30T08:33:39+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "豆包个人智能体「小豆」公测一周：国内最好的 PA 仍不够好用",
+   "url": "http://www.geekpark.net/news/374701",
+   "source": "极客公园",
+   "summary": "豆包旗下个人智能体「小豆」于 11 月 24 日开启邀请制公测，提供免费额度。实测显示其在任务执行与上下文理解上有亮点，但整体体验仍未达到「好用」标准。Personal AI 赛道海外由 Meta Muse 点燃，国内大厂正密集跟进，但用户留存与长期习惯养成仍是行业未解难题。",
+   "why": null,
+   "category": "AI 产品",
+   "heat": 4,
+   "published": "2026-11-30T14:05:53+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "腾讯以元宝搜索另辟战场：豆包月活 4.19 亿，元宝仅 3733 万",
+   "url": "http://www.geekpark.net/news/374702",
+   "source": "极客公园",
+   "summary": "QuestMobile 数据显示豆包独立 App 月活达 4.19 亿，是第二名千问的 2.65 倍，腾讯元宝月活仅 3733 万。腾讯转而将突破口放在元宝搜索上，通过腾讯云开放 API、上线网页版、嵌入微信生态等方式密集布局。这是腾讯在 AI 入口正面战场落后后的一次侧翼突围。",
+   "why": null,
+   "category": "大厂 AI 战略",
+   "heat": 4,
+   "published": "2026-11-30T14:14:42+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "鸿蒙终端设备数突破一亿，华为生态进入商业闭环临界点",
+   "url": "https://www.leiphone.com/category/industrynews/kkxY7HaT0SLMVMqJ.html",
+   "source": "雷锋网",
+   "summary": "华为宣布搭载 HarmonyOS 5/6/7 的手机、平板、电脑等终端设备数突破一亿，可获取应用和服务超 46 万，注册开发者超 1200 万。从 2025 年 7 月突破 1000 万到如今破亿，鸿蒙用约一年多时间将终端规模扩大近十倍。华为轮值董事长徐直军曾表示，1 亿用户意味着开发者可在生态中实现商业闭环。",
+   "why": null,
+   "category": "大厂 AI 战略",
+   "heat": 4,
+   "published": "2026-11-30T04:05:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "中国发布智能机器人伦理指引，对部分腿式机器人实施出口管制",
+   "url": "https://www.tmtpost.com/8223572.html",
+   "source": "钛媒体",
+   "summary": "中国发布伦理指引规范智能机器人研发，同时决定对部分腿式机器人相关物项实施出口管制。这是国内在具身智能快速发展的背景下，首次从伦理规范与出口管制两个维度同步出手。政策信号表明监管层在鼓励创新的同时，开始关注机器人技术的安全边界与地缘技术竞争。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 4,
+   "published": "2026-11-30T23:20:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "加拿大政府数字网络遭入侵，AI 驱动网络攻击激增引发「黑色十月」担忧",
+   "url": "https://www.ithome.com/1/034/839.htm",
+   "source": "IT之家",
+   "summary": "加拿大政府首席信息官办公室披露，近几周政府数字网络遭黑客未经授权访问，有关行为或借助 AI 工具。此前黑客从币安窃取 60 亿美元，研究人员利用 AI 发现 PHP 语言长期未发现的漏洞，导致欧洲多国政府紧急关闭部分网站。AI 驱动的网络攻击激增正引发全球网络安全界对「黑色十月」的担忧。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 4,
+   "published": "2026-12-01T02:51:31+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "比尔·盖茨警告：AI 编程能力已超越任何人类，关键系统漏洞风险上升",
+   "url": "https://www.ithome.com/1/034/823.htm",
+   "source": "IT之家",
+   "summary": "比尔·盖茨在《金融时报》AI 未来峰会上表示，自 2025 年底开始，以 Claude Code 为代表的编程 AI 能力已超越任何人类。他警告这项技术是双刃剑，攻击者可借助开放权重模型发现银行、医院和电网等关键系统的软件漏洞，修复这些脆弱软件约需五年。他预计未来几年针对关键系统的网络攻击可能显著增加。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 4,
+   "published": "2026-12-01T02:04:25+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "英伟达要求海外 AI 云服务商部署 Fleet Intelligence 实现芯片位置验证",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZT2VEV214NjJpVl83RUJ5aTZtV3ZRcEVwOGszYmNjRGd0VlRDRzN2cnc1VE5pTml3UmhvVHFRMnB0dll3Z1YtaE1OdnRmLWtIdElTV1FBMFJjWmdO?oc=5",
+   "source": "Google News 中文",
+   "summary": "英伟达要求海外 AI 云服务商部署 Fleet Intelligence 工具，实现对芯片位置的验证。此举旨在监控其 AI 芯片的部署去向，防止通过云服务渠道流向受出口管制的地区。这是英伟达在出口合规压力下，将芯片追踪能力嵌入云服务供应链的最新动作。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-01T03:11:59+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "黄仁勋首次接受美国国会质询，GTC 主题演讲被迫改由副总裁代讲",
+   "url": "https://www.ithome.com/1/034/872.htm",
+   "source": "IT之家",
+   "summary": "英伟达 CEO 黄仁勋于 12 月 1 日接受美国众议院三个委员会闭门质询，12 月 3 日将作为唯一证人出席参议院银行委员会公开听证会，主题为「保护美国的人工智能优势」。因与华盛顿 GTC 大会撞期，其主题演讲已改由副总裁 Ian Buck 代讲。特朗普公开表态支持黄仁勋。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 4,
+   "published": "2026-12-01T03:39:09+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "勒索组织公开拍卖英伟达绝密数据，覆盖三代 AI 芯片平台",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUHdLNXJiWGdNMnZTV1ZvbVNsVjlnMWZEdlBUT0RpMkF6NWlVOHBDb3lLeXdsMUh0dVVpRzhIRmZxcEdmMFNQV0wzYXJvamlCdVkySTZjb2FRbXJZYnZrZTdHMGs0WTkxc252VFRZRXZEZzVSX2YtSzZZeUk3Wjh1cjVQRW1CUWY0LURF?oc=5",
+   "source": "Google News 中文",
+   "summary": "有勒索组织公开拍卖英伟达绝密数据，据称覆盖三代 AI 芯片平台。这是继此前多起针对科技巨头的网络攻击后，AI 芯片领域又一重大数据安全事件。事件与近期 AI 驱动网络攻击激增的背景相互印证，凸显芯片厂商供应链数据的敏感性。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 3,
+   "published": "2026-12-01T02:51:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "Anthropic 宣布推迟下一代模型训练，CEO 呼吁必要时叫停 AI 开发",
+   "url": "https://www.ifanr.com/1696778",
+   "source": "爱范儿",
+   "summary": "Anthropic 宣布将下一代模型的预训练推迟至少六周，CEO 达里奥·阿莫迪呼吁对前沿 AI 的推出设置「速度限制」，并表示「宁愿永远不构建超级智能，也不愿以牺牲人类对自身未来的控制权为代价构建它」。与此同时，ChatGPT 方面也开始公开讨论放缓竞争节奏。多家媒体报道了这一动向。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 4,
+   "published": "2026-11-30T22:16:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "百川智能携手国家超算济南中心，省级医疗 AI 公共服务平台迎来核心循证底座模型",
+   "url": "https://www.qbitai.com/2026/11/513915.html",
+   "source": "量子位",
+   "summary": "百川智能与国家超算济南中心合作，为覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台提供核心循证底座模型。该平台面向全省医疗健康数智化升级，强调循证能力。这是国产大模型在省级公共服务场景落地的代表性案例。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-11-30T08:37:57+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "OceanBase 抢滩 AI 数据底座：模型溢出之年，瓶颈转向数据基础设施",
+   "url": "https://www.tmtpost.com/8223834.html",
+   "source": "钛媒体",
+   "summary": "钛媒体分析指出，在模型能力快速溢出的背景下，AI 应用的瓶颈已不再是模型是否聪明，而是底层数据底座能否跟上。OceanBase 正加速布局 AI 数据底座，试图在向量检索、多模数据处理等环节抢占先发身位。数据库厂商向 AI 基础设施延伸的趋势愈发明显。",
+   "why": null,
+   "category": "AI 基础设施",
+   "heat": 3,
+   "published": "2026-12-01T02:10:44+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 19,
+   "title": "格力、美的、海尔集体切入 AI 机房液冷，千亿市场争夺战开启",
+   "url": "https://www.leiphone.com/category/weiwu/FVNc10tdKoJ2UYZc.html",
+   "source": "雷锋网",
+   "summary": "格力系企业牵手光环新网成立合资公司切入液冷与算力基础设施，美的在顺德投资超 10 亿元建设液冷智造基地规划 12 条产线，海尔在泰国布局数据中心温控设备制造。中金公司预测 2026 年全球智算中心液冷市场规模有望达 1147 亿元，同比增长 273%。空调巨头正将增长希望寄托于 AI 算力散热。",
+   "why": null,
+   "category": "AI 基础设施",
+   "heat": 3,
+   "published": "2026-11-30T09:32:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 20,
+   "title": "物原科技发布物理世界模拟器 TensorOrbit，10 秒生成 AI 自主进化训练场",
+   "url": "https://www.qbitai.com/2026/11/513865.html",
+   "source": "量子位",
+   "summary": "物原科技发布物理世界模拟器 TensorOrbit，可在 10 秒内生成 AI 自主进化训练场，无须传统仿真器或真机即可完成训练并直接部署。该产品瞄准物理智能的 Scaling 需求，试图解决具身智能训练中仿真环境构建成本高、迁移难的痛点。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 3,
+   "published": "2026-11-30T06:34:16+00:00"
+  },
   {
    "task": "news_daily",
    "rank": 1,
