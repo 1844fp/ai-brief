@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T11:52:34.930593",
+ "generated_at": "2026-12-03T09:27:22.550015",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 168,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-03",
+   "created_at": "2026-12-03T01:27:21.458152+00:00",
+   "item_count": 18,
+   "llm_ok": true,
+   "url": "reports/2026-12-03/news_daily_cn-092721.html"
+  },
   {
    "id": 167,
    "task": "news_daily_cn",
@@ -1452,6 +1461,222 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "DeepSeek 开源昇腾生产级推理代码，线上实测首字延迟 277 毫秒",
+   "url": "https://www.oschina.net/news/503972",
+   "source": "开源中国",
+   "summary": "DeepSeek 开源 DeepInfer 在华为昇腾平台上的生产级推理代码，覆盖算子优化、通信与内存管理、任务调度等环节，并已承接 DeepSeek V4.1 Flash 的大规模真实用户流量。官方数据显示，在平均输入约 9.84 万 Token 条件下，首字响应中位数 277 毫秒，单路输出约 138 Token/s。这是国产算力在头部大模型生产环境中少见的公开实测数据，为其他团队部署昇腾提供了可复用的工程范本。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-02T02:47:20+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "腾讯、阿里、字节集体加码国产 AI 芯片",
+   "url": "https://m.sohu.com/a/1109649398_128469?scm",
+   "source": "Google News 中文",
+   "summary": "多家媒体报道，腾讯、阿里、字节跳动近期集体加大对国产 AI 芯片的采购与适配投入，以应对高端算力供应不确定性。此举与 DeepSeek 开源昇腾推理代码形成呼应，表明头部互联网公司正在把国产芯片从测试环境推向核心业务。国产算力产业链的产能瓶颈仍是决定放量节奏的关键变量。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-03T01:01:09+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "腾讯混元 Hy4 单日 Token 调用量突破 100 万亿",
+   "url": "https://www.tmtpost.com/8226664.html",
+   "source": "钛媒体",
+   "summary": "据钛媒体晨报，腾讯混元 Hy4 模型单日 Token 调用量突破 100 万亿，创下国内大模型调用规模的新高。这一数字反映出混元在腾讯内部业务及外部 API 调用中的渗透速度，也说明国产模型的高频推理需求正在快速膨胀。调用量级跃升对推理算力成本和调度效率提出更高要求。",
+   "why": null,
+   "category": "大模型",
+   "heat": 5,
+   "published": "2026-12-02T23:20:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "阶跃星辰发布旗舰模型 Step 5，称 1T 以下参数全球第一",
+   "url": "https://www.qbitai.com/2026/12/514193.html",
+   "source": "量子位",
+   "summary": "阶跃星辰发布全新旗舰模型 Step 5，官方称其在 1T 参数以下模型中性能全球第一，并演示了以约 5 元成本直出《饥饿游戏》风格宣传片。模型强调用更少 Token 兑现更强智能，主打多模态生成与推理效率。这是国内创业公司在旗舰模型迭代上的又一次高调卡位。",
+   "why": null,
+   "category": "大模型",
+   "heat": 4,
+   "published": "2026-12-01T09:39:13+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "百度开源 0.5B 参数模型 Unlimited SVG，可将任意图片重绘为可编辑矢量图",
+   "url": "https://www.oschina.net/news/504000",
+   "source": "开源中国",
+   "summary": "百度文心多模态团队开源 Unlimited SVG，仅 0.5B 参数，能把任意图片像人类画师临摹一样逐笔重绘为结构化、可逐层编辑的 SVG 矢量代码，而非传统轮廓描点。该模型是 Unlimited OCR 之后 Unlimited 家族的新成员，主打轻量部署与高精度矢量重建。小参数模型在特定多模态任务上逼近大模型效果，为端侧和低成本场景提供了新选择。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 4,
+   "published": "2026-12-02T08:59:25+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "字节发布「豆包版 Vision Pro」MR 设备，接入 Seedance 短剧内容",
+   "url": "https://www.ifanr.com/1697756",
+   "source": "爱范儿",
+   "summary": "字节跳动发布一款被外界称为「豆包版 Vision Pro」的 MR 头显设备，主打与豆包大模型及 Seedance 视频生成能力的联动，可观看 AI 生成的短剧内容。该产品将空间计算与生成式视频结合，试图在内容消费场景中建立差异化。国内 MR 硬件赛道在 PICO 之外再添大厂玩家。",
+   "why": null,
+   "category": "智能硬件",
+   "heat": 4,
+   "published": "2026-12-03T01:00:50+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "PICO 发布分体式 MR 头显 Space Pro，头显仅重 264 克",
+   "url": "https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html",
+   "source": "雷锋网",
+   "summary": "PICO 正式发布分体式 MR 设备 Space Pro，采用双芯分体架构，将芯片、存储、电池等计算单元从头显剥离，头显重量降至 264 克，同时保留旗舰算力与全链路 AI 能力。PICO 称十年间推出十代产品，累计服务 200 万用户和 1.3 万家企业客户。该产品定位从「尝鲜设备」向日常智能终端进化。",
+   "why": null,
+   "category": "智能硬件",
+   "heat": 4,
+   "published": "2026-12-02T18:08:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "千诀科技 PoliAct 登顶 LADDER-Lite 长程任务榜单，得分 75.7%",
+   "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+   "source": "雷锋网",
+   "summary": "清华系具身大脑公司千诀科技凭借 PoliAct 在 LADDER-Lite 长程任务榜单上取得 75.7% 的最高公开成绩，跑通「大模型编排＋技能库调用」的具身第三条路。该架构对应 System 0/1/2 分层，由上层推理模型负责任务规划、下层技能库执行。在 CoRL 2026 上，Agentic Robotics 已被单独列为展示单元，巨头与开源社区正同步向该架构收敛。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-02T10:23:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "生数科技开源 Motubrain 2.0 全家桶，连训练经验一并公开",
+   "url": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF",
+   "source": "InfoQ 中文",
+   "summary": "生数科技开源 Motubrain 2.0 全套资源，除模型与真机数据外，还公开了训练经验与方法细节。这种「连经验都开源」的做法在国内具身智能领域较为少见，降低了后续团队复现和二次开发的门槛。开源范围覆盖模型、数据与训练流程，有助于形成围绕该技术路线的社区生态。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-02T19:27:38+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "安谋科技与清华 AIR 达成战略合作，聚焦视觉感知与 AI Agent",
+   "url": "https://www.leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html",
+   "source": "雷锋网",
+   "summary": "安谋科技宣布与清华大学智能产业研究院（AIR）达成战略合作，围绕视觉感知模型、AI 计算、AI Agent 等方向展开产学研协同，推动技术向具身智能等物理世界场景延伸。安谋科技在「AI Arm China」战略下构建从芯片 IP、计算子系统到设计服务的产品矩阵，并牵头开源 AIOS 联盟。此次合作是其产业生态布局的深化。",
+   "why": null,
+   "category": "产学研合作",
+   "heat": 3,
+   "published": "2026-12-02T03:53:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "我国首艘全自主巡航 AI 探鱼无人艇发布，续航 48 小时",
+   "url": "https://www.ithome.com/1/036/103.htm",
+   "source": "IT之家",
+   "summary": "上海海洋大学与中水渔业联合攻关的我国首艘全自主巡航 AI 探鱼无人艇正式发布，艇长 5.7 米，续航 48 小时，最大航速 25 节，可在 4 级海况下安全航行。该艇集成高精定位、多传感器融合导航、AI 声呐探鱼、边缘计算与卫星通信，将「广撒网式」捕捞转为精准定位、靶向作业。应用后可替代母船大量无效巡航，降低燃油消耗与碳排放。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-03T01:17:50+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "瑞芯微回应 AI 座舱：主芯片加协处理器方案支持舱内端侧大模型",
+   "url": "https://stock.stockstar.com/RB2026120300006763.shtml",
+   "source": "Google News 中文",
+   "summary": "瑞芯微 12 月 2 日就 AI 座舱话题回应称，其座舱主芯片加协处理器的方案可支持舱内端侧大模型运行。该方案瞄准智能汽车座舱的本地推理需求，在不上云的前提下实现语音交互、场景理解等能力。端侧大模型上车正成为车载芯片厂商竞争的新焦点。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-02T23:05:26+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "「人工智能+」能源试点项目发布，河南多家单位入选",
+   "url": "https://henan.sina.cn/news/m/2026-12-03/detail-inkavcqp2327934.d.html?pos",
+   "source": "Google News 中文",
+   "summary": "「人工智能+」能源试点项目名单发布，河南多家单位参与其中。这是「人工智能+」行动在能源垂直领域的落地举措，旨在推动 AI 技术在发电、电网、能源管理等环节的试点应用。试点项目通常承担探索可复制模式的功能，后续有望向更多省份和能源场景扩展。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 3,
+   "published": "2026-12-03T00:49:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "NeurIPS 2026 首次跨三洲办会，刘铁岩成国内高校院所特邀演讲第一人",
+   "url": "https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html",
+   "source": "雷锋网",
+   "summary": "第 40 届 NeurIPS 将于 12 月 6 日至 12 日首次在澳大利亚、法国、美国三地办会，主会场设于悉尼。北京中关村学院创院院长刘铁岩入选特邀演讲嘉宾，成为首位以国内高校或科研院所在职学者身份在 NeurIPS 主会场演讲的学者。此前受邀主会场环节的中国学者多任职于海外或跨国机构。",
+   "why": null,
+   "category": "学术前沿",
+   "heat": 3,
+   "published": "2026-12-02T09:32:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "ACM MM 2026 最佳论文 DesignAsCode：用 HTML/CSS 实现可编辑 AI 海报设计",
+   "url": "https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html",
+   "source": "雷锋网",
+   "summary": "北京大学团队论文 DesignAsCode 获评 ACM MM 2026 最佳论文，该方法将设计需求拆解为版式、文字和素材规划，再以可编辑的 HTML/CSS 代码实现设计，并根据渲染效果迭代修正。相比文生图模型输出不可编辑的整图，该方案保留了文字、图片和布局的独立编辑结构，同时兼顾渐变、阴影等视觉效果。论文尝试弥合结构可编辑性与视觉保真度之间的鸿沟。",
+   "why": null,
+   "category": "学术前沿",
+   "heat": 3,
+   "published": "2026-12-02T09:37:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "飞轮科技发布企业数据分析 Agent Cappy，准确率超 90%",
+   "url": "https://www.oschina.net/news/503998",
+   "source": "开源中国",
+   "summary": "飞轮科技正式发布企业数据分析 Agent Cappy，支持用自然语言沉淀和复用业务规则，提供 Web、IM、MCP 多种访问入口，可进行对话式智能数据分析和报表生成，官方称准确率达到 90% 以上。该产品基于 Apache Doris 和 SelectDB 数仓构建，面向数据团队统一部署。企业级数据分析 Agent 正成为大模型落地 B 端的热门切口。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-02T08:06:05+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "语音大模型调用量增长，企业语音需求从转写转向交互",
+   "url": "https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx",
+   "source": "InfoQ 中文",
+   "summary": "据 InfoQ 报道，语音大模型调用量持续增长，背后是企业对语音的需求从单纯转写转向实时交互与业务嵌入。客服、质检、会议等场景对低延迟、多轮对话和情绪理解的要求提升，推动语音模型从工具型 API 向业务组件演进。这一变化对语音模型的推理成本和端到端能力提出更高要求。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-02T14:03:13+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "影视飓风给大模型出调色题，11 个顶尖模型集体翻车",
+   "url": "https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro",
+   "source": "InfoQ 中文",
+   "summary": "影视飓风团队设计了一道专业调色测试题，对 11 个顶尖多模态大模型进行评测，结果所有模型均未能正确完成。测试暴露出当前模型在专业色彩理解与影视工业级审美判断上的明显短板。该评测以真实专业工作流为基准，比通用基准更能反映模型在垂直领域的实际能力边界。",
+   "why": null,
+   "category": "模型评测",
+   "heat": 2,
+   "published": "2026-12-02T15:43:45+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,

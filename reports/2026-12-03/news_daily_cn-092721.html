@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>国内 AI 每日要闻 · 2026-12-03</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1a1d24;--muted:#6b7280;--line:#e5e7eb;--accent:#2563eb;--warn:#b45309}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:28px 20px 80px}
+header.top{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;border-radius:14px;
+ padding:26px 28px;margin-bottom:22px}
+header.top h1{margin:0 0 6px;font-size:26px;line-height:1.3}
+header.top .sub{opacity:.9;font-size:14px}
+.overview{background:#eef4ff;border-left:4px solid var(--accent);border-radius:8px;
+ padding:16px 18px;margin:0 0 22px;white-space:pre-wrap}
+h2.group{font-size:19px;margin:30px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;
+ padding:18px 20px;margin-bottom:14px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+article h3{margin:0 0 8px;font-size:18px;line-height:1.45}
+article h3 .idx{color:var(--accent);font-weight:700;margin-right:6px}
+.meta{color:var(--muted);font-size:13px;margin-bottom:10px}
+.summary{margin:0 0 10px}
+.why{color:#334155;background:#f8fafc;border-radius:8px;padding:8px 12px;font-size:14px;margin:0 0 10px}
+.why b{color:var(--accent)}
+.link{font-size:14px;word-break:break-all}
+.link a{color:var(--accent);text-decoration:none}
+.link a:hover{text-decoration:underline}
+.orig{color:var(--muted);font-size:12px;margin-top:6px}
+.badge{display:inline-block;background:#fee2e2;color:#b91c1c;border-radius:6px;
+ padding:0 6px;font-size:12px;margin-left:6px}
+footer{color:var(--muted);font-size:13px;margin-top:34px}
+details.health{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-top:26px}
+details.health summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;margin-top:12px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f3f4f6}
+.notes{background:#fffbeb;border-left:4px solid var(--warn);border-radius:8px;padding:12px 16px;margin-top:22px;font-size:14px}
+nav a{color:var(--accent);margin-right:14px;text-decoration:none;font-size:14px}
+</style></head><body><div class="wrap">
+<header class="top">
+  <h1>国内 AI 每日要闻 · 2026-12-03</h1>
+  <div class="sub">统计区间：最近 48 小时国内主流科技媒体与微信公众号 ｜ 生成于 2026-12-03 09:27</div>
+  <div class="sub">生成时间 2026-12-03 09:27（北京时间） ｜
+    抓取 238 条 ｜ 入选 18 条 ｜ 大模型摘要 ｜ 网络：境外源经代理 http://127.0.0.1:7897</div>
+  <nav style="margin-top:10px"><a href="../../index.html">首页</a><a href="../../index.html">← 返回看板首页</a></nav>
+</header>
+<div class="overview">本期国内 AI 要闻聚焦国产算力与开源生态：DeepSeek 开源昇腾生产级推理代码，以真实流量验证国产芯片可用性；腾讯、阿里、字节集体加码国产 AI 芯片，算力自主化趋势明显。模型层面，百度开源 0.5B 参数 Unlimited SVG，阶跃发布 Step 5 旗舰模型，开源与轻量化并行。政策端，「人工智能+城市治理」「智赋万企」等行动落地，AI 与实体经济融合加速。</div><article>
+<h3><span class="idx">1.</span>DeepSeek 开源昇腾生产级推理代码，线上实测首字延迟 277 毫秒<span class="badge">★★★★★</span></h3>
+<div class="meta">开源中国 · 2026-12-02 10:47</div>
+<p class="summary">DeepSeek 开源 DeepInfer 在华为昇腾平台上的生产级推理代码，覆盖算子优化、通信与内存管理、任务调度等环节，并已承接 DeepSeek V4.1 Flash 的大规模真实用户流量。官方数据显示，在平均输入约 9.84 万 Token 条件下，首字响应中位数 277 毫秒，单路输出约 138 Token/s。这是国产算力在头部大模型生产环境中少见的公开实测数据，为其他团队部署昇腾提供了可复用的工程范本。</p>
+<p class="why"><b>为什么重要</b>：国产芯片能否承载大模型真实流量，此前缺少公开的生产级证据，此次开源给出了可验证的答案。</p>
+<div class="link">原文链接：<a href="https://www.oschina.net/news/503972" target="_blank" rel="noopener">https://www.oschina.net/news/503972</a></div>
+<div class="orig">原标题：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队的低延迟和经济性</div>
+</article><article>
+<h3><span class="idx">2.</span>腾讯、阿里、字节集体加码国产 AI 芯片<span class="badge">★★★★★</span></h3>
+<div class="meta">Google News 中文 · 2026-12-03 09:01</div>
+<p class="summary">多家媒体报道，腾讯、阿里、字节跳动近期集体加大对国产 AI 芯片的采购与适配投入，以应对高端算力供应不确定性。此举与 DeepSeek 开源昇腾推理代码形成呼应，表明头部互联网公司正在把国产芯片从测试环境推向核心业务。国产算力产业链的产能瓶颈仍是决定放量节奏的关键变量。</p>
+<p class="why"><b>为什么重要</b>：大厂集体转向国产芯片，是算力自主化从政策倡导走向商业采购的标志性信号。</p>
+<div class="link">原文链接：<a href="https://m.sohu.com/a/1109649398_128469?scm" target="_blank" rel="noopener">https://m.sohu.com/a/1109649398_128469?scm</a></div>
+<div class="orig">原标题：腾讯、阿里、字节，集体加码国产AI芯片！</div>
+</article><article>
+<h3><span class="idx">3.</span>腾讯混元 Hy4 单日 Token 调用量突破 100 万亿<span class="badge">★★★★★</span></h3>
+<div class="meta">钛媒体 · 2026-12-03 07:20</div>
+<p class="summary">据钛媒体晨报，腾讯混元 Hy4 模型单日 Token 调用量突破 100 万亿，创下国内大模型调用规模的新高。这一数字反映出混元在腾讯内部业务及外部 API 调用中的渗透速度，也说明国产模型的高频推理需求正在快速膨胀。调用量级跃升对推理算力成本和调度效率提出更高要求。</p>
+<p class="why"><b>为什么重要</b>：单日百万亿级 Token 调用是国产模型商业化规模的重要里程碑，直接牵动算力投入决策。</p>
+<div class="link">原文链接：<a href="https://www.tmtpost.com/8226664.html" target="_blank" rel="noopener">https://www.tmtpost.com/8226664.html</a></div>
+<div class="orig">原标题：【钛晨报】事关基础教育，中办、国办部署5方面17项重点任务；国务院国资委：经国务院批准，组建中国特种化工集团有限公司；沃伦·巴菲特逝世，享年96岁</div>
+</article><article>
+<h3><span class="idx">4.</span>阶跃星辰发布旗舰模型 Step 5，称 1T 以下参数全球第一<span class="badge">★★★★</span></h3>
+<div class="meta">量子位 · 2026-12-01 17:39</div>
+<p class="summary">阶跃星辰发布全新旗舰模型 Step 5，官方称其在 1T 参数以下模型中性能全球第一，并演示了以约 5 元成本直出《饥饿游戏》风格宣传片。模型强调用更少 Token 兑现更强智能，主打多模态生成与推理效率。这是国内创业公司在旗舰模型迭代上的又一次高调卡位。</p>
+<p class="why"><b>为什么重要</b>：在参数规模竞赛之外，Step 5 以效率和多模态生成能力切入，代表国产模型差异化竞争的新方向。</p>
+<div class="link">原文链接：<a href="https://www.qbitai.com/2026/12/514193.html" target="_blank" rel="noopener">https://www.qbitai.com/2026/12/514193.html</a></div>
+<div class="orig">原标题：阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片</div>
+</article><article>
+<h3><span class="idx">5.</span>百度开源 0.5B 参数模型 Unlimited SVG，可将任意图片重绘为可编辑矢量图<span class="badge">★★★★</span></h3>
+<div class="meta">开源中国 · 2026-12-02 16:59</div>
+<p class="summary">百度文心多模态团队开源 Unlimited SVG，仅 0.5B 参数，能把任意图片像人类画师临摹一样逐笔重绘为结构化、可逐层编辑的 SVG 矢量代码，而非传统轮廓描点。该模型是 Unlimited OCR 之后 Unlimited 家族的新成员，主打轻量部署与高精度矢量重建。小参数模型在特定多模态任务上逼近大模型效果，为端侧和低成本场景提供了新选择。</p>
+<p class="why"><b>为什么重要</b>：0.5B 参数即可完成高保真矢量重绘，展示了小模型在垂直多模态任务上的实用化潜力。</p>
+<div class="link">原文链接：<a href="https://www.oschina.net/news/504000" target="_blank" rel="noopener">https://www.oschina.net/news/504000</a></div>
+<div class="orig">原标题：百度开源 0.5B 参数的小模型，能把任何图片重画成可编辑的 SVG 矢量图</div>
+</article><article>
+<h3><span class="idx">6.</span>字节发布「豆包版 Vision Pro」MR 设备，接入 Seedance 短剧内容<span class="badge">★★★★</span></h3>
+<div class="meta">爱范儿 · 2026-12-03 09:00</div>
+<p class="summary">字节跳动发布一款被外界称为「豆包版 Vision Pro」的 MR 头显设备，主打与豆包大模型及 Seedance 视频生成能力的联动，可观看 AI 生成的短剧内容。该产品将空间计算与生成式视频结合，试图在内容消费场景中建立差异化。国内 MR 硬件赛道在 PICO 之外再添大厂玩家。</p>
+<p class="why"><b>为什么重要</b>：字节以内容生态切入 MR 硬件，可能改变国内空间计算设备的竞争格局。</p>
+<div class="link">原文链接：<a href="https://www.ifanr.com/1697756" target="_blank" rel="noopener">https://www.ifanr.com/1697756</a></div>
+<div class="orig">原标题：「豆包版 Vision Pro」发布，能超越苹果吗？</div>
+</article><article>
+<h3><span class="idx">7.</span>PICO 发布分体式 MR 头显 Space Pro，头显仅重 264 克<span class="badge">★★★★</span></h3>
+<div class="meta">雷锋网 · 2026-12-03 02:08</div>
+<p class="summary">PICO 正式发布分体式 MR 设备 Space Pro，采用双芯分体架构，将芯片、存储、电池等计算单元从头显剥离，头显重量降至 264 克，同时保留旗舰算力与全链路 AI 能力。PICO 称十年间推出十代产品，累计服务 200 万用户和 1.3 万家企业客户。该产品定位从「尝鲜设备」向日常智能终端进化。</p>
+<p class="why"><b>为什么重要</b>：分体式架构是 MR 设备减重与算力兼得的关键路径，PICO 的旗舰迭代代表国内 XR 头部水平。</p>
+<div class="link">原文链接：<a href="https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html" target="_blank" rel="noopener">https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html</a></div>
+<div class="orig">原标题：PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验</div>
+</article><article>
+<h3><span class="idx">8.</span>千诀科技 PoliAct 登顶 LADDER-Lite 长程任务榜单，得分 75.7%<span class="badge">★★★★</span></h3>
+<div class="meta">雷锋网 · 2026-12-02 18:23</div>
+<p class="summary">清华系具身大脑公司千诀科技凭借 PoliAct 在 LADDER-Lite 长程任务榜单上取得 75.7% 的最高公开成绩，跑通「大模型编排＋技能库调用」的具身第三条路。该架构对应 System 0/1/2 分层，由上层推理模型负责任务规划、下层技能库执行。在 CoRL 2026 上，Agentic Robotics 已被单独列为展示单元，巨头与开源社区正同步向该架构收敛。</p>
+<p class="why"><b>为什么重要</b>：长程任务榜单登顶说明国产具身智能在「推理+技能调度」路线上具备国际竞争力。</p>
+<div class="link">原文链接：<a href="https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html" target="_blank" rel="noopener">https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html</a></div>
+<div class="orig">原标题：75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩</div>
+</article><article>
+<h3><span class="idx">9.</span>生数科技开源 Motubrain 2.0 全家桶，连训练经验一并公开<span class="badge">★★★</span></h3>
+<div class="meta">InfoQ 中文 · 2026-12-03 03:27</div>
+<p class="summary">生数科技开源 Motubrain 2.0 全套资源，除模型与真机数据外，还公开了训练经验与方法细节。这种「连经验都开源」的做法在国内具身智能领域较为少见，降低了后续团队复现和二次开发的门槛。开源范围覆盖模型、数据与训练流程，有助于形成围绕该技术路线的社区生态。</p>
+<p class="why"><b>为什么重要</b>：训练经验的开源比单纯开放权重更具工程价值，可能加速具身模型的可复现研究。</p>
+<div class="link">原文链接：<a href="https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF" target="_blank" rel="noopener">https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF</a></div>
+<div class="orig">原标题：Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了</div>
+</article><article>
+<h3><span class="idx">10.</span>安谋科技与清华 AIR 达成战略合作，聚焦视觉感知与 AI Agent<span class="badge">★★★</span></h3>
+<div class="meta">雷锋网 · 2026-12-02 11:53</div>
+<p class="summary">安谋科技宣布与清华大学智能产业研究院（AIR）达成战略合作，围绕视觉感知模型、AI 计算、AI Agent 等方向展开产学研协同，推动技术向具身智能等物理世界场景延伸。安谋科技在「AI Arm China」战略下构建从芯片 IP、计算子系统到设计服务的产品矩阵，并牵头开源 AIOS 联盟。此次合作是其产业生态布局的深化。</p>
+<p class="why"><b>为什么重要</b>：芯片 IP 龙头与顶尖高校联手，瞄准的是具身智能底层算力与感知能力的结合点。</p>
+<div class="link">原文链接：<a href="https://www.leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html" target="_blank" rel="noopener">https://www.leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html</a></div>
+<div class="orig">原标题：刚刚，安谋科技与清华AIR战略合作启航，聚焦视觉感知前沿技术</div>
+</article><article>
+<h3><span class="idx">11.</span>我国首艘全自主巡航 AI 探鱼无人艇发布，续航 48 小时<span class="badge">★★★</span></h3>
+<div class="meta">IT之家 · 2026-12-03 09:17</div>
+<p class="summary">上海海洋大学与中水渔业联合攻关的我国首艘全自主巡航 AI 探鱼无人艇正式发布，艇长 5.7 米，续航 48 小时，最大航速 25 节，可在 4 级海况下安全航行。该艇集成高精定位、多传感器融合导航、AI 声呐探鱼、边缘计算与卫星通信，将「广撒网式」捕捞转为精准定位、靶向作业。应用后可替代母船大量无效巡航，降低燃油消耗与碳排放。</p>
+<p class="why"><b>为什么重要</b>：AI 落地远洋渔业的典型案例，展示了边缘计算与多传感器融合在复杂海况下的工程化能力。</p>
+<div class="link">原文链接：<a href="https://www.ithome.com/1/036/103.htm" target="_blank" rel="noopener">https://www.ithome.com/1/036/103.htm</a></div>
+<div class="orig">原标题：我国首艘全自主巡航 AI 探鱼无人艇发布：捕捞将实现精准定位、靶向作业</div>
+</article><article>
+<h3><span class="idx">12.</span>瑞芯微回应 AI 座舱：主芯片加协处理器方案支持舱内端侧大模型<span class="badge">★★★</span></h3>
+<div class="meta">Google News 中文 · 2026-12-03 07:05</div>
+<p class="summary">瑞芯微 12 月 2 日就 AI 座舱话题回应称，其座舱主芯片加协处理器的方案可支持舱内端侧大模型运行。该方案瞄准智能汽车座舱的本地推理需求，在不上云的前提下实现语音交互、场景理解等能力。端侧大模型上车正成为车载芯片厂商竞争的新焦点。</p>
+<p class="why"><b>为什么重要</b>：座舱端侧大模型对芯片算力与功耗提出新要求，瑞芯微的表态反映国产车载芯片的跟进节奏。</p>
+<div class="link">原文链接：<a href="https://stock.stockstar.com/RB2026120300006763.shtml" target="_blank" rel="noopener">https://stock.stockstar.com/RB2026120300006763.shtml</a></div>
+<div class="orig">原标题：瑞芯微12月2日回应AI座舱话题：座舱主芯片加协处理器方案支持舱内端侧大模型_公司新闻</div>
+</article><article>
+<h3><span class="idx">13.</span>「人工智能+」能源试点项目发布，河南多家单位入选<span class="badge">★★★</span></h3>
+<div class="meta">Google News 中文 · 2026-12-03 08:49</div>
+<p class="summary">「人工智能+」能源试点项目名单发布，河南多家单位参与其中。这是「人工智能+」行动在能源垂直领域的落地举措，旨在推动 AI 技术在发电、电网、能源管理等环节的试点应用。试点项目通常承担探索可复制模式的功能，后续有望向更多省份和能源场景扩展。</p>
+<p class="why"><b>为什么重要</b>：能源是 AI 落地的重点行业之一，试点名单的发布意味着政策推动进入项目执行阶段。</p>
+<div class="link">原文链接：<a href="https://henan.sina.cn/news/m/2026-12-03/detail-inkavcqp2327934.d.html?pos" target="_blank" rel="noopener">https://henan.sina.cn/news/m/2026-12-03/detail-inkavcqp2327934.d.html?pos</a></div>
+<div class="orig">原标题：“人工智能+”能源试点项目发布！涉及河南多家单位</div>
+</article><article>
+<h3><span class="idx">14.</span>NeurIPS 2026 首次跨三洲办会，刘铁岩成国内高校院所特邀演讲第一人<span class="badge">★★★</span></h3>
+<div class="meta">雷锋网 · 2026-12-02 17:32</div>
+<p class="summary">第 40 届 NeurIPS 将于 12 月 6 日至 12 日首次在澳大利亚、法国、美国三地办会，主会场设于悉尼。北京中关村学院创院院长刘铁岩入选特邀演讲嘉宾，成为首位以国内高校或科研院所在职学者身份在 NeurIPS 主会场演讲的学者。此前受邀主会场环节的中国学者多任职于海外或跨国机构。</p>
+<p class="why"><b>为什么重要</b>：国内在职学者首次登上 NeurIPS 主会场特邀演讲，是中国 AI 学术影响力提升的一个注脚。</p>
+<div class="link">原文链接：<a href="https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html" target="_blank" rel="noopener">https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html</a></div>
+<div class="orig">原标题：NeurIPS 2026 首度跨三洲办会！刘铁岩成国内高校院所特邀演讲第一人</div>
+</article><article>
+<h3><span class="idx">15.</span>ACM MM 2026 最佳论文 DesignAsCode：用 HTML/CSS 实现可编辑 AI 海报设计<span class="badge">★★★</span></h3>
+<div class="meta">雷锋网 · 2026-12-02 17:37</div>
+<p class="summary">北京大学团队论文 DesignAsCode 获评 ACM MM 2026 最佳论文，该方法将设计需求拆解为版式、文字和素材规划，再以可编辑的 HTML/CSS 代码实现设计，并根据渲染效果迭代修正。相比文生图模型输出不可编辑的整图，该方案保留了文字、图片和布局的独立编辑结构，同时兼顾渐变、阴影等视觉效果。论文尝试弥合结构可编辑性与视觉保真度之间的鸿沟。</p>
+<p class="why"><b>为什么重要</b>：用代码作为设计表示，为 AI 生成内容的「可修改性」难题提供了新思路，具备产品化想象空间。</p>
+<div class="link">原文链接：<a href="https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html" target="_blank" rel="noopener">https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html</a></div>
+<div class="orig">原标题：ACM MM 2026最佳论文DesignAsCode：重新定义 AI 海报设计 | GAIR Paper 153</div>
+</article><article>
+<h3><span class="idx">16.</span>飞轮科技发布企业数据分析 Agent Cappy，准确率超 90%<span class="badge">★★★</span></h3>
+<div class="meta">开源中国 · 2026-12-02 16:06</div>
+<p class="summary">飞轮科技正式发布企业数据分析 Agent Cappy，支持用自然语言沉淀和复用业务规则，提供 Web、IM、MCP 多种访问入口，可进行对话式智能数据分析和报表生成，官方称准确率达到 90% 以上。该产品基于 Apache Doris 和 SelectDB 数仓构建，面向数据团队统一部署。企业级数据分析 Agent 正成为大模型落地 B 端的热门切口。</p>
+<p class="why"><b>为什么重要</b>：90% 以上的分析准确率若可复现，将显著降低企业使用自然语言查询数据的门槛。</p>
+<div class="link">原文链接：<a href="https://www.oschina.net/news/503998" target="_blank" rel="noopener">https://www.oschina.net/news/503998</a></div>
+<div class="orig">原标题：Cappy Agent 正式发布：让企业数据分析更简单、更智能</div>
+</article><article>
+<h3><span class="idx">17.</span>语音大模型调用量增长，企业语音需求从转写转向交互<span class="badge">★★★</span></h3>
+<div class="meta">InfoQ 中文 · 2026-12-02 22:03</div>
+<p class="summary">据 InfoQ 报道，语音大模型调用量持续增长，背后是企业对语音的需求从单纯转写转向实时交互与业务嵌入。客服、质检、会议等场景对低延迟、多轮对话和情绪理解的要求提升，推动语音模型从工具型 API 向业务组件演进。这一变化对语音模型的推理成本和端到端能力提出更高要求。</p>
+<p class="why"><b>为什么重要</b>：语音交互正从「能听清」走向「能办事」，反映企业 AI 落地进入更深水区。</p>
+<div class="link">原文链接：<a href="https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx" target="_blank" rel="noopener">https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx</a></div>
+<div class="orig">原标题：语音大模型调用量增长背后，企业的语音需求变了</div>
+</article><article>
+<h3><span class="idx">18.</span>影视飓风给大模型出调色题，11 个顶尖模型集体翻车<span class="badge">★★</span></h3>
+<div class="meta">InfoQ 中文 · 2026-12-02 23:43</div>
+<p class="summary">影视飓风团队设计了一道专业调色测试题，对 11 个顶尖多模态大模型进行评测，结果所有模型均未能正确完成。测试暴露出当前模型在专业色彩理解与影视工业级审美判断上的明显短板。该评测以真实专业工作流为基准，比通用基准更能反映模型在垂直领域的实际能力边界。</p>
+<p class="why"><b>为什么重要</b>：专业调色场景的集体失败，提醒业界多模态能力在影视等专业领域仍有较大差距。</p>
+<div class="link">原文链接：<a href="https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro" target="_blank" rel="noopener">https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro</a></div>
+<div class="orig">原标题：影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车</div>
+</article><div class="notes"><b>运行备注</b><ul><li>已将 3 条 Google News 跳转链接还原为发布方原文地址</li></ul></div>
+<details class="health"><summary>数据源健康（12 个源）</summary>
+<table><tr><th>来源</th><th>类型</th><th>抓取</th><th>保留</th><th>耗时</th><th>状态</th></tr>
+<tr><td>Google News 中文</td><td>gnews</td><td>139</td><td>133</td><td>4.7s</td><td>正常</td></tr><tr><td>IT之家</td><td>rss</td><td>30</td><td>16</td><td>0.9s</td><td>正常</td></tr><tr><td>InfoQ 中文</td><td>rss</td><td>20</td><td>14</td><td>0.9s</td><td>正常</td></tr><tr><td>Solidot</td><td>rss</td><td>15</td><td>6</td><td>0.8s</td><td>正常</td></tr><tr><td>少数派</td><td>rss</td><td>8</td><td>1</td><td>0.6s</td><td>正常</td></tr><tr><td>开源中国</td><td>rss</td><td>25</td><td>18</td><td>0.9s</td><td>正常</td></tr><tr><td>微信公众号</td><td>wechat</td><td>0</td><td>0</td><td>1.1s</td><td>失败：触发搜狗反爬限制</td></tr><tr><td>极客公园</td><td>rss</td><td>8</td><td>6</td><td>4.9s</td><td>正常</td></tr><tr><td>爱范儿</td><td>rss</td><td>17</td><td>8</td><td>0.6s</td><td>正常</td></tr><tr><td>量子位</td><td>rss</td><td>10</td><td>10</td><td>0.9s</td><td>正常</td></tr><tr><td>钛媒体</td><td>rss</td><td>18</td><td>6</td><td>1.4s</td><td>正常</td></tr><tr><td>雷锋网</td><td>rss</td><td>20</td><td>20</td><td>4.6s</td><td>正常</td></tr></table></details>
+<footer>由 AI 情报助手生成 · 2026-12-03 09:27:21</footer>
+</div></body></html>

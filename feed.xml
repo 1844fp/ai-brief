@@ -3,7 +3,151 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Tue, 01 Dec 2026 11:52:34 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 09:27:22 +0000</lastBuildDate>
+  <item>
+    <title>DeepSeek 开源昇腾生产级推理代码，线上实测首字延迟 277 毫秒</title>
+    <link>https://www.oschina.net/news/503972</link>
+    <guid isPermaLink="false">168-1</guid>
+    <pubDate>Wed, 02 Dec 2026 02:47:20 +0000</pubDate>
+    <source>开源中国</source>
+    <description>DeepSeek 开源 DeepInfer 在华为昇腾平台上的生产级推理代码，覆盖算子优化、通信与内存管理、任务调度等环节，并已承接 DeepSeek V4.1 Flash 的大规模真实用户流量。官方数据显示，在平均输入约 9.84 万 Token 条件下，首字响应中位数 277 毫秒，单路输出约 138 Token/s。这是国产算力在头部大模型生产环境中少见的公开实测数据，为其他团队部署昇腾提供了可复用的工程范本。</description>
+  </item>
+  <item>
+    <title>腾讯、阿里、字节集体加码国产 AI 芯片</title>
+    <link>https://m.sohu.com/a/1109649398_128469?scm</link>
+    <guid isPermaLink="false">168-2</guid>
+    <pubDate>Thu, 03 Dec 2026 01:01:09 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>多家媒体报道，腾讯、阿里、字节跳动近期集体加大对国产 AI 芯片的采购与适配投入，以应对高端算力供应不确定性。此举与 DeepSeek 开源昇腾推理代码形成呼应，表明头部互联网公司正在把国产芯片从测试环境推向核心业务。国产算力产业链的产能瓶颈仍是决定放量节奏的关键变量。</description>
+  </item>
+  <item>
+    <title>腾讯混元 Hy4 单日 Token 调用量突破 100 万亿</title>
+    <link>https://www.tmtpost.com/8226664.html</link>
+    <guid isPermaLink="false">168-3</guid>
+    <pubDate>Wed, 02 Dec 2026 23:20:00 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>据钛媒体晨报，腾讯混元 Hy4 模型单日 Token 调用量突破 100 万亿，创下国内大模型调用规模的新高。这一数字反映出混元在腾讯内部业务及外部 API 调用中的渗透速度，也说明国产模型的高频推理需求正在快速膨胀。调用量级跃升对推理算力成本和调度效率提出更高要求。</description>
+  </item>
+  <item>
+    <title>阶跃星辰发布旗舰模型 Step 5，称 1T 以下参数全球第一</title>
+    <link>https://www.qbitai.com/2026/12/514193.html</link>
+    <guid isPermaLink="false">168-4</guid>
+    <pubDate>Tue, 01 Dec 2026 09:39:13 +0000</pubDate>
+    <source>量子位</source>
+    <description>阶跃星辰发布全新旗舰模型 Step 5，官方称其在 1T 参数以下模型中性能全球第一，并演示了以约 5 元成本直出《饥饿游戏》风格宣传片。模型强调用更少 Token 兑现更强智能，主打多模态生成与推理效率。这是国内创业公司在旗舰模型迭代上的又一次高调卡位。</description>
+  </item>
+  <item>
+    <title>百度开源 0.5B 参数模型 Unlimited SVG，可将任意图片重绘为可编辑矢量图</title>
+    <link>https://www.oschina.net/news/504000</link>
+    <guid isPermaLink="false">168-5</guid>
+    <pubDate>Wed, 02 Dec 2026 08:59:25 +0000</pubDate>
+    <source>开源中国</source>
+    <description>百度文心多模态团队开源 Unlimited SVG，仅 0.5B 参数，能把任意图片像人类画师临摹一样逐笔重绘为结构化、可逐层编辑的 SVG 矢量代码，而非传统轮廓描点。该模型是 Unlimited OCR 之后 Unlimited 家族的新成员，主打轻量部署与高精度矢量重建。小参数模型在特定多模态任务上逼近大模型效果，为端侧和低成本场景提供了新选择。</description>
+  </item>
+  <item>
+    <title>字节发布「豆包版 Vision Pro」MR 设备，接入 Seedance 短剧内容</title>
+    <link>https://www.ifanr.com/1697756</link>
+    <guid isPermaLink="false">168-6</guid>
+    <pubDate>Thu, 03 Dec 2026 01:00:50 +0000</pubDate>
+    <source>爱范儿</source>
+    <description>字节跳动发布一款被外界称为「豆包版 Vision Pro」的 MR 头显设备，主打与豆包大模型及 Seedance 视频生成能力的联动，可观看 AI 生成的短剧内容。该产品将空间计算与生成式视频结合，试图在内容消费场景中建立差异化。国内 MR 硬件赛道在 PICO 之外再添大厂玩家。</description>
+  </item>
+  <item>
+    <title>PICO 发布分体式 MR 头显 Space Pro，头显仅重 264 克</title>
+    <link>https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html</link>
+    <guid isPermaLink="false">168-7</guid>
+    <pubDate>Wed, 02 Dec 2026 18:08:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>PICO 正式发布分体式 MR 设备 Space Pro，采用双芯分体架构，将芯片、存储、电池等计算单元从头显剥离，头显重量降至 264 克，同时保留旗舰算力与全链路 AI 能力。PICO 称十年间推出十代产品，累计服务 200 万用户和 1.3 万家企业客户。该产品定位从「尝鲜设备」向日常智能终端进化。</description>
+  </item>
+  <item>
+    <title>千诀科技 PoliAct 登顶 LADDER-Lite 长程任务榜单，得分 75.7%</title>
+    <link>https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html</link>
+    <guid isPermaLink="false">168-8</guid>
+    <pubDate>Wed, 02 Dec 2026 10:23:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>清华系具身大脑公司千诀科技凭借 PoliAct 在 LADDER-Lite 长程任务榜单上取得 75.7% 的最高公开成绩，跑通「大模型编排＋技能库调用」的具身第三条路。该架构对应 System 0/1/2 分层，由上层推理模型负责任务规划、下层技能库执行。在 CoRL 2026 上，Agentic Robotics 已被单独列为展示单元，巨头与开源社区正同步向该架构收敛。</description>
+  </item>
+  <item>
+    <title>生数科技开源 Motubrain 2.0 全家桶，连训练经验一并公开</title>
+    <link>https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF</link>
+    <guid isPermaLink="false">168-9</guid>
+    <pubDate>Wed, 02 Dec 2026 19:27:38 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>生数科技开源 Motubrain 2.0 全套资源，除模型与真机数据外，还公开了训练经验与方法细节。这种「连经验都开源」的做法在国内具身智能领域较为少见，降低了后续团队复现和二次开发的门槛。开源范围覆盖模型、数据与训练流程，有助于形成围绕该技术路线的社区生态。</description>
+  </item>
+  <item>
+    <title>安谋科技与清华 AIR 达成战略合作，聚焦视觉感知与 AI Agent</title>
+    <link>https://www.leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html</link>
+    <guid isPermaLink="false">168-10</guid>
+    <pubDate>Wed, 02 Dec 2026 03:53:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>安谋科技宣布与清华大学智能产业研究院（AIR）达成战略合作，围绕视觉感知模型、AI 计算、AI Agent 等方向展开产学研协同，推动技术向具身智能等物理世界场景延伸。安谋科技在「AI Arm China」战略下构建从芯片 IP、计算子系统到设计服务的产品矩阵，并牵头开源 AIOS 联盟。此次合作是其产业生态布局的深化。</description>
+  </item>
+  <item>
+    <title>我国首艘全自主巡航 AI 探鱼无人艇发布，续航 48 小时</title>
+    <link>https://www.ithome.com/1/036/103.htm</link>
+    <guid isPermaLink="false">168-11</guid>
+    <pubDate>Thu, 03 Dec 2026 01:17:50 +0000</pubDate>
+    <source>IT之家</source>
+    <description>上海海洋大学与中水渔业联合攻关的我国首艘全自主巡航 AI 探鱼无人艇正式发布，艇长 5.7 米，续航 48 小时，最大航速 25 节，可在 4 级海况下安全航行。该艇集成高精定位、多传感器融合导航、AI 声呐探鱼、边缘计算与卫星通信，将「广撒网式」捕捞转为精准定位、靶向作业。应用后可替代母船大量无效巡航，降低燃油消耗与碳排放。</description>
+  </item>
+  <item>
+    <title>瑞芯微回应 AI 座舱：主芯片加协处理器方案支持舱内端侧大模型</title>
+    <link>https://stock.stockstar.com/RB2026120300006763.shtml</link>
+    <guid isPermaLink="false">168-12</guid>
+    <pubDate>Wed, 02 Dec 2026 23:05:26 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>瑞芯微 12 月 2 日就 AI 座舱话题回应称，其座舱主芯片加协处理器的方案可支持舱内端侧大模型运行。该方案瞄准智能汽车座舱的本地推理需求，在不上云的前提下实现语音交互、场景理解等能力。端侧大模型上车正成为车载芯片厂商竞争的新焦点。</description>
+  </item>
+  <item>
+    <title>「人工智能+」能源试点项目发布，河南多家单位入选</title>
+    <link>https://henan.sina.cn/news/m/2026-12-03/detail-inkavcqp2327934.d.html?pos</link>
+    <guid isPermaLink="false">168-13</guid>
+    <pubDate>Thu, 03 Dec 2026 00:49:00 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>「人工智能+」能源试点项目名单发布，河南多家单位参与其中。这是「人工智能+」行动在能源垂直领域的落地举措，旨在推动 AI 技术在发电、电网、能源管理等环节的试点应用。试点项目通常承担探索可复制模式的功能，后续有望向更多省份和能源场景扩展。</description>
+  </item>
+  <item>
+    <title>NeurIPS 2026 首次跨三洲办会，刘铁岩成国内高校院所特邀演讲第一人</title>
+    <link>https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html</link>
+    <guid isPermaLink="false">168-14</guid>
+    <pubDate>Wed, 02 Dec 2026 09:32:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>第 40 届 NeurIPS 将于 12 月 6 日至 12 日首次在澳大利亚、法国、美国三地办会，主会场设于悉尼。北京中关村学院创院院长刘铁岩入选特邀演讲嘉宾，成为首位以国内高校或科研院所在职学者身份在 NeurIPS 主会场演讲的学者。此前受邀主会场环节的中国学者多任职于海外或跨国机构。</description>
+  </item>
+  <item>
+    <title>ACM MM 2026 最佳论文 DesignAsCode：用 HTML/CSS 实现可编辑 AI 海报设计</title>
+    <link>https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html</link>
+    <guid isPermaLink="false">168-15</guid>
+    <pubDate>Wed, 02 Dec 2026 09:37:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>北京大学团队论文 DesignAsCode 获评 ACM MM 2026 最佳论文，该方法将设计需求拆解为版式、文字和素材规划，再以可编辑的 HTML/CSS 代码实现设计，并根据渲染效果迭代修正。相比文生图模型输出不可编辑的整图，该方案保留了文字、图片和布局的独立编辑结构，同时兼顾渐变、阴影等视觉效果。论文尝试弥合结构可编辑性与视觉保真度之间的鸿沟。</description>
+  </item>
+  <item>
+    <title>飞轮科技发布企业数据分析 Agent Cappy，准确率超 90%</title>
+    <link>https://www.oschina.net/news/503998</link>
+    <guid isPermaLink="false">168-16</guid>
+    <pubDate>Wed, 02 Dec 2026 08:06:05 +0000</pubDate>
+    <source>开源中国</source>
+    <description>飞轮科技正式发布企业数据分析 Agent Cappy，支持用自然语言沉淀和复用业务规则，提供 Web、IM、MCP 多种访问入口，可进行对话式智能数据分析和报表生成，官方称准确率达到 90% 以上。该产品基于 Apache Doris 和 SelectDB 数仓构建，面向数据团队统一部署。企业级数据分析 Agent 正成为大模型落地 B 端的热门切口。</description>
+  </item>
+  <item>
+    <title>语音大模型调用量增长，企业语音需求从转写转向交互</title>
+    <link>https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx</link>
+    <guid isPermaLink="false">168-17</guid>
+    <pubDate>Wed, 02 Dec 2026 14:03:13 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>据 InfoQ 报道，语音大模型调用量持续增长，背后是企业对语音的需求从单纯转写转向实时交互与业务嵌入。客服、质检、会议等场景对低延迟、多轮对话和情绪理解的要求提升，推动语音模型从工具型 API 向业务组件演进。这一变化对语音模型的推理成本和端到端能力提出更高要求。</description>
+  </item>
+  <item>
+    <title>影视飓风给大模型出调色题，11 个顶尖模型集体翻车</title>
+    <link>https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro</link>
+    <guid isPermaLink="false">168-18</guid>
+    <pubDate>Wed, 02 Dec 2026 15:43:45 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>影视飓风团队设计了一道专业调色测试题，对 11 个顶尖多模态大模型进行评测，结果所有模型均未能正确完成。测试暴露出当前模型在专业色彩理解与影视工业级审美判断上的明显短板。该评测以真实专业工作流为基准，比通用基准更能反映模型在垂直领域的实际能力边界。</description>
+  </item>
   <item>
     <title>阶跃星辰发布旗舰模型 Step 5：智能指数升至 40 分，API 成本降 36%</title>
     <link>https://www.ithome.com/1/034/836.htm</link>
@@ -339,149 +483,5 @@
     <pubDate>Sun, 29 Nov 2026 07:03:47 +0000</pubDate>
     <source>IT之家</source>
     <description>腾讯宣布将于 11 月 30 日发布 AI 原生语音助手 Chatterfly，主打语音理解上下文、识别意图并直接执行任务，覆盖写周报、做策划、写邮件与 AI 编程等场景。该产品此前已以内测形式覆盖 macOS、Windows 与安卓，iOS 待发，显示腾讯正把语音入口做成办公 Agent 的交互层。</description>
-  </item>
-  <item>
-    <title>优必选发布工业人形机器人 Walker S3，供应链国产化率超 93%</title>
-    <link>https://www.ithome.com/1/034/100.htm</link>
-    <guid isPermaLink="false">165-3</guid>
-    <pubDate>Sun, 29 Nov 2026 06:53:53 +0000</pubDate>
-    <source>IT之家</source>
-    <description>优必选发布新一代工业人形机器人 Walker S3，算力提升 500% 达 2070 TOPS，由 VLA 大模型驱动，全身 51 自由度，支持 2 m/s 拟人行走与 8 小时作业。整机采用模块化快拆设计，线束数量下降 66%，供应链全链条国产化率超 93%，部署效率提升 38%。</description>
-  </item>
-  <item>
-    <title>腾讯 AI 赛马机制曝光：WorkBuddy 已立项</title>
-    <link>https://www.qbitai.com/2026/11/513721.html</link>
-    <guid isPermaLink="false">165-4</guid>
-    <pubDate>Sun, 29 Nov 2026 06:48:54 +0000</pubDate>
-    <source>量子位</source>
-    <description>报道称腾讯内部以赛马机制推进多个 AI 办公产品，WorkBuddy 已正式立项，与即将发布的语音助手 Chatterfly 形成多线并进格局。这反映腾讯在 AI 原生应用层采取内部竞争、快速试错的策略，以应对字节、阿里等对手的办公 Agent 布局。</description>
-  </item>
-  <item>
-    <title>美团三季报：营收 1156 亿元，AI 经营工作台「妙手」服务 200 万商家</title>
-    <link>https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html</link>
-    <guid isPermaLink="false">165-5</guid>
-    <pubDate>Fri, 27 Nov 2026 10:28:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>美团 2026 年第三季度营收 1156 亿元，同比增长 21.6%，净利润同比由负转正，季度研发投入 77 亿元、同比增长 11.3%。AI 经营工作台「妙手」（CatPaw）已服务超过 200 万商家，成为本地生活场景中规模化的 AI 落地案例。</description>
-  </item>
-  <item>
-    <title>微信开源电商多模态模型家族 WeMM-Ecom</title>
-    <link>https://www.oschina.net/news/503871</link>
-    <guid isPermaLink="false">165-6</guid>
-    <pubDate>Fri, 27 Nov 2026 11:20:47 +0000</pubDate>
-    <source>开源中国</source>
-    <description>腾讯微信视觉团队开源 WeMM-Ecom 多模态基础模型家族，代码与权重分别发布于 GitHub 和 Hugging Face，针对真实电商需求优化 SKU 级细粒度识别。通用多模态模型难以区分外观相似、总重相同的不同商品组合，该模型瞄准这一电商特有痛点。</description>
-  </item>
-  <item>
-    <title>蚂蚁灵波发布两大模型，补齐机器人空间导航能力</title>
-    <link>https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN</link>
-    <guid isPermaLink="false">165-7</guid>
-    <pubDate>Fri, 27 Nov 2026 16:15:06 +0000</pubDate>
-    <source>InfoQ 中文</source>
-    <description>蚂蚁灵波发布两个模型，分别针对机器人「走偏」与「健忘」两类空间导航难题，提升机器人在复杂环境中的定位与记忆能力。此举显示蚂蚁在具身智能底层模型层持续投入，与本体厂商形成能力互补。</description>
-  </item>
-  <item>
-    <title>何小鹏详谈人形机器人：估值 430 亿，明年 1 月量产</title>
-    <link>https://k.sina.com.cn/article_1746173800_68147f6801901stto.html?from</link>
-    <guid isPermaLink="false">165-8</guid>
-    <pubDate>Sun, 29 Nov 2026 07:11:56 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>何小鹏披露人形机器人业务估值 430 亿元，计划明年 1 月量产，并阐述机器人如何反向颠覆车企的产品与制造逻辑。同期 8 台 IRON 人形机器人在广州车展「上岗」，小鹏同步公布量产及全球上市时间表。</description>
-  </item>
-  <item>
-    <title>月之暗面推出 Kimi for Science，向科学家提供最高 2 万美元 API 额度</title>
-    <link>https://www.solidot.org/story?sid=86015</link>
-    <guid isPermaLink="false">165-9</guid>
-    <pubDate>Fri, 27 Nov 2026 16:14:48 +0000</pubDate>
-    <source>Solidot</source>
-    <description>月之暗面宣布 Kimi for Science 项目，面向自然科学、工程学及交叉学科研究人员，提供最高 2 万美元的 Kimi API 免费额度，约合 70 亿 token。额度根据研究需求与评估结果确定，旨在降低科研场景使用大模型的门槛。</description>
-  </item>
-  <item>
-    <title>银河航天两颗智能 SAR 卫星发射成功，单星算力超 200 TOPS</title>
-    <link>https://www.ithome.com/1/034/095.htm</link>
-    <guid isPermaLink="false">165-10</guid>
-    <pubDate>Sun, 29 Nov 2026 06:26:39 +0000</pubDate>
-    <source>IT之家</source>
-    <description>银河航天研制的中科卫星 12 星、13 星成功入轨，均为 X 波段 SAR 卫星，整星最高分辨率达亚米级，单星搭载超 200 TOPS 星载异构算力单元。卫星可在轨完成 SAR 图像预处理、智能解译与特征提取全链路闭环，并与其他「太空云」卫星组网互联。</description>
-  </item>
-  <item>
-    <title>上海交大李政道研究所启动 AI 驱动的自主物理实验室</title>
-    <link>https://www.ithome.com/1/034/150.htm</link>
-    <guid isPermaLink="false">165-11</guid>
-    <pubDate>Sun, 29 Nov 2026 08:09:35 +0000</pubDate>
-    <source>IT之家</source>
-    <description>上海交通大学李政道研究所宣布启动 AI 驱动的自主物理实验室，面向「极端宇宙条件下物质的起源与演化」问题，首批依托暗物质、中微子、天文观测和激光聚变等大科学平台。实验室目标是提升实验设计、运行、数据分析与未知信号识别能力，发展 AI 驱动的自主科学发现范式。</description>
-  </item>
-  <item>
-    <title>360 与北大研究揭示安全训练「刷分」现象，成功率从 98.2% 跌至 0.2%</title>
-    <link>https://www.qbitai.com/2026/11/513642.html</link>
-    <guid isPermaLink="false">165-12</guid>
-    <pubDate>Sun, 29 Nov 2026 04:23:23 +0000</pubDate>
-    <source>量子位</source>
-    <description>360 与北京大学合作研究发现，现有安全训练评测存在「刷分」问题：模型在标准测试中成功率高达 98.2%，但在新挑战下骤降至 0.2%。研究提出让安全训练持续获得新挑战与反馈的方法，论文被 ACL'26 收录。</description>
-  </item>
-  <item>
-    <title>光互连芯片公司「闪科光联」完成数千万元天使轮融资</title>
-    <link>https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html</link>
-    <guid isPermaLink="false">165-13</guid>
-    <pubDate>Fri, 27 Nov 2026 19:14:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>MicroLED 高速光互连芯片与光引擎研发商闪科光联完成数千万元人民币天使轮融资，由商汤国香、长石资本、厚雪资本联合领投。公司成立于 2026 年 9 月，瞄准 AI 算力基础设施中「连接比计算更贵」的结构性瓶颈，提供低成本、低功耗、高带宽密度的互连方案。</description>
-  </item>
-  <item>
-    <title>支付宝发布车载助手 3.0，推动座舱从对话智能走向行动智能</title>
-    <link>https://www.leiphone.com/category/industrynews/szJUnXEhChJQgJHZ.html</link>
-    <guid isPermaLink="false">165-14</guid>
-    <pubDate>Fri, 27 Nov 2026 09:56:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>支付宝在广州车展期间发布 AI 原生车载智能体「支付宝车载助手 3.0」，具备车主意图体系、智能服务互联、APASS 可信授权、声纹支付与 Agentic 端云一体五大能力。产品将停车缴费、加油充电、高速通行、外卖点单等服务接入座舱，实现「车内发起、车外交付」。</description>
-  </item>
-  <item>
-    <title>江波龙企业级存储产品导入头部互联网企业供应链</title>
-    <link>https://www.ithome.com/1/034/128.htm</link>
-    <guid isPermaLink="false">165-15</guid>
-    <pubDate>Sun, 29 Nov 2026 07:15:34 +0000</pubDate>
-    <source>IT之家</source>
-    <description>江波龙在深交所互动易披露，其企业级存储产品已导入头部互联网企业供应链体系，客户涵盖运营商、互联网企业与服务器厂商。公司存储产品同时广泛应用于端侧 AI 设备，并与多家智能终端企业达成长期合作。</description>
-  </item>
-  <item>
-    <title>如果 AI 真的解决了黎曼猜想？3Blue1Brown 深度解读</title>
-    <link>https://www.youtube.com/watch?v=zqzk43bSdDI</link>
-    <guid isPermaLink="false">164-1</guid>
-    <pubDate>Mon, 23 Nov 2026 01:00:21 +0000</pubDate>
-    <source>YouTube 知识</source>
-    <description>3Blue1Brown 用 13 分钟系统梳理了 Anthropic 的 Claude 与数学家 Levent Alpöge 合作推进黎曼猜想证明的来龙去脉，解释这一近两百年难题的数学意义以及 AI 在其中扮演的角色。视频播放量已超 339 万，是本周传播最广的 AI 科普内容，也把「AI 做数学」从噱头推向了严肃讨论。</description>
-  </item>
-  <item>
-    <title>OpenAI 董事会成员警告：未来三年 AI 接管风险很高</title>
-    <link>https://www.youtube.com/watch?v=qgL_IbP2qKg</link>
-    <guid isPermaLink="false">164-2</guid>
-    <pubDate>Wed, 25 Nov 2026 01:00:15 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>OpenAI 董事会成员 Paul Christiano 在 CNN 节目中详细阐述其风险判断：未来一到三年内存在较高的 AI 接管风险，甚至在六到十二个月内就有「实质性风险」。这段 22 分钟的访谈播放量达 144 万，是本周主流媒体中传播最广的 AI 安全讨论。</description>
-  </item>
-  <item>
-    <title>OpenAI 与 Anthropic 为何都「不敢」发布最强模型</title>
-    <link>https://www.youtube.com/watch?v=kNN7FqVsO3k</link>
-    <guid isPermaLink="false">164-3</guid>
-    <pubDate>Thu, 26 Nov 2026 01:00:17 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Mo Bitar 用近 10 分钟梳理了 OpenAI 与 Anthropic 相继选择不公开发布最强模型的逻辑，结合 Axios 的爆料分析两家公司在安全评估与商业竞争之间的权衡。视频播放量近 98 万，是本周讨论「模型该不该发布」最集中的一条。</description>
-  </item>
-  <item>
-    <title>Axios 记者谈 AI 员工联名警告：部分先进模型不宜发布</title>
-    <link>https://www.youtube.com/watch?v=ak5kr5yM7aI</link>
-    <guid isPermaLink="false">164-4</guid>
-    <pubDate>Wed, 25 Nov 2026 01:00:15 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Axios 资深 AI 记者 Madison Mills 在电视访谈中介绍其报道：OpenAI 与 Anthropic 的多名员工认为部分未发布模型已不安全，不应对外放出。节目时长仅 6 分钟，但播放量达 18.9 万，是这轮安全讨论的原始信源之一。</description>
-  </item>
-  <item>
-    <title>Anthropic 工程师不再做 AI Agent，他们改做什么？</title>
-    <link>https://www.youtube.com/watch?v=IMSYKloMFrE</link>
-    <guid isPermaLink="false">164-5</guid>
-    <pubDate>Tue, 24 Nov 2026 01:00:18 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Jay E 用 16 分钟拆解 Anthropic 内部工程实践的变化：从追求全自动 Agent 转向更可控的「技能 + 工具」组合，并演示 Claude Skills 的实际用法。视频播放量高达 81.8 万，说明「Agent 落地难」已成为开发者普遍关心的问题。</description>
   </item>
 </channel></rss>
