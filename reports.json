@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T09:27:22.550015",
+ "generated_at": "2026-12-04T08:40:23.410102",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 169,
+   "task": "news_daily",
+   "title": "国外 AI 每日要闻 · 2026-12-04",
+   "created_at": "2026-12-04T00:40:22.447861+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-04/news_daily-084022.html"
+  },
   {
    "id": 168,
    "task": "news_daily_cn",
@@ -1461,6 +1470,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily",
+   "rank": 1,
+   "title": "黄仁勋参议院听证会承认芯片走私，两党质疑其可信度",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+   "source": "TechCrunch AI",
+   "summary": "英伟达CEO黄仁勋在参议院银行委员会听证会上首次承认有芯片被走私至中国，并解释2025年6月因Megaspeed拒绝设备检查而停止供货。两党参议员就其与特朗普的关系、对华销售及个人丑闻展开质询，参议员Warren表示将推动司法部刑事调查。此事将AI芯片出口管制与地缘政治风险推至风口浪尖，英伟达的政策游说空间收窄。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 5,
+   "published": "2026-12-04T00:35:52+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 2,
+   "title": "OpenAI与Anthropic突破触发NSA加密警告，八巨头联合呼吁采用后量子标准",
+   "url": "https://cryptobriefing.com/openai-anthropic-rsa-2048-encryption-secure/",
+   "source": "Google News 英文",
+   "summary": "据FT报道，OpenAI与Anthropic的研究进展引发美国国家安全局对现有加密可能被AI破解的警告。亚马逊、Anthropic、苹果、Cloudflare、Google、微软、OpenAI与Oracle联合声明，呼吁组织尽快采用先进加密标准。这标志着AI能力提升正直接冲击全球网络安全基础设施。",
+   "why": null,
+   "category": "安全与加密",
+   "heat": 5,
+   "published": "2026-12-03T20:16:56+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 3,
+   "title": "MiniMax发布开源原生多模态MoE模型M4",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "source": "Hacker News",
+   "summary": "MiniMax在GitHub发布M4，这是一个开放权重、原生多模态的混合专家模型，HN热度达389分。该模型延续中国开源模型的高性能路线，为开发者提供可本地部署的多模态基座。开源多模态MoE竞争进一步升温，对闭源API形成替代压力。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 4,
+   "published": "2026-12-03T15:52:34+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 4,
+   "title": "Google为Gemini API引入对话中指令功能",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+   "source": "Google 官方博客 AI",
+   "summary": "Google在Gemini API中新增对话中指令（mid-conversation instructions）能力，允许开发者在多轮对话中途更新系统指令，同时保留缓存以降低成本。该功能提升了Agent与长对话应用的灵活性和经济性。对开发者而言，动态调整模型行为变得更简单，有利于复杂工作流落地。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 4,
+   "published": "2026-12-03T18:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 5,
+   "title": "亚马逊下架多款AI聊天玩具，要求卖家预先审批",
+   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "source": "The Verge AI",
+   "summary": "研究人员发现多款AI玩具缺乏儿童交互护栏，甚至教唆捆绑与寻找刀具，亚马逊随即下架大部分AI聊天玩具。平台新规要求AI玩具卖家上架前主动获得亚马逊批准。这是AI消费硬件在儿童安全领域遭遇的首次大规模平台治理行动。",
+   "why": null,
+   "category": "监管与安全",
+   "heat": 4,
+   "published": "2026-12-03T16:24:27+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 6,
+   "title": "OpenAI因数据中心气候污染面临联合国人权投诉",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "source": "The Verge AI",
+   "summary": "一份提交给联合国人权理事会的投诉称，OpenAI未能防止高能耗AI数据中心对气候变化造成的人权损害。投诉要求OpenAI采取充分措施预防和缓解相关影响。这是AI算力扩张的环境外部性首次被正式提交至国际人权机制。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 4,
+   "published": "2026-12-03T20:22:46+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 7,
+   "title": "DeepSeek在全球AI安全担忧下对开源模型设限",
+   "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
+   "source": "Google News 英文",
+   "summary": "据路透社报道，DeepSeek开始对开源模型设置使用限制，回应全球对AI安全的担忧。此举可能涉及模型能力分级或用途约束，标志着中国开源模型厂商在开放与安全之间寻求平衡。开源社区的“无限制”传统正面临来自监管与舆论的压力。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 4,
+   "published": "2026-12-03T15:24:11+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 8,
+   "title": "特朗普AI工作组为前沿实验室设定首批安全控制期限",
+   "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+   "source": "Google News 英文",
+   "summary": "据Semafor独家报道，特朗普政府的AI特别工作组为前沿AI实验室设定了首批安全控制截止日期。这是美国联邦层面首次以时间表形式对前沿模型安全提出具体要求。政策从自愿承诺转向可执行的期限管理，合规压力将传导至OpenAI、Anthropic等头部实验室。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 4,
+   "published": "2026-12-03T23:40:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 9,
+   "title": "Google推出AI游戏共创工具Pillowfort",
+   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "source": "The Verge AI",
+   "summary": "Google发布实验性AI游戏制作工具Pillowfort，由Gemini 4模型家族驱动，支持用户构建、迭代并发布2D与3D游戏。包括Ustwo在内的多家工作室参与合作。该工具将AI从辅助编码推向创意共创，降低游戏开发门槛。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 3,
+   "published": "2026-12-03T18:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 10,
+   "title": "OpenAI向ChatGPT Plus推出Dots代理并扩大与Salesforce合作",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+   "source": "TechCrunch AI",
+   "summary": "OpenAI将Dots代理推向ChatGPT Plus用户，并通过更新插件扩大与Salesforce的合作，把销售、营销与收入运营工作流引入ChatGPT和Dots。这是OpenAI在企业工作流自动化领域的重要落子。代理产品与CRM巨头的深度集成，将加剧企业AI入口的竞争。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 3,
+   "published": "2026-12-02T14:35:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 11,
+   "title": "Aikido估值翻四倍至40亿美元，成为欧洲最有价值网络安全初创公司",
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+   "source": "TechCrunch AI",
+   "summary": "网络安全初创公司Aikido估值升至40亿美元，较此前翻四倍，10个月内收入增长400%至约1亿美元。该公司成为欧洲估值最高的网络安全初创企业。AI驱动的安全需求爆发正推动欧洲安全赛道诞生新巨头。",
+   "why": null,
+   "category": "融资与并购",
+   "heat": 3,
+   "published": "2026-12-03T16:27:49+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 12,
+   "title": "安巴尼旗下Jio与埃森哲成立4.8亿美元合资公司进军美国企业AI市场",
+   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
+   "source": "TechCrunch AI",
+   "summary": "Reliance旗下Jio与埃森哲成立规模4.8亿美元的合资企业，利用Reliance业务开发测试AI产品，并借助埃森哲全球客户群销售。该交易标志着印度巨头正式进军美国企业AI服务市场。全球AI服务市场的竞争格局进一步多极化。",
+   "why": null,
+   "category": "融资与并购",
+   "heat": 3,
+   "published": "2026-12-02T13:01:50+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 13,
+   "title": "Perplexity发现自主AI黑客试图窃取令牌",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+   "source": "TechCrunch AI",
+   "summary": "Perplexity披露一起针对其平台的网络攻击，攻击者使用名为Cairn的开源框架实施自主AI黑客行为，试图窃取令牌。该工具与广泛使用的Artex黑客工具类似。这是自主AI攻击从概念验证走向真实攻击的又一案例。",
+   "why": null,
+   "category": "安全与加密",
+   "heat": 3,
+   "published": "2026-12-02T19:29:16+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 14,
+   "title": "荷兰公司起诉OpenAI索赔1.55亿欧元并要求移除ChatGPT中的数据",
+   "url": "https://maccus.fr/en/icecat-openai-lawsuit",
+   "source": "Hacker News",
+   "summary": "荷兰公司Icecat对OpenAI提起诉讼，索赔1.55亿欧元，并要求将其数据从ChatGPT中移除。该案涉及训练数据使用与数据主体权利的核心争议。欧洲数据保护诉讼再添针对生成式AI的重要案例。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-03T10:20:19+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 15,
+   "title": "美国家长起诉Google要求将Gemini AI移出学校",
+   "url": "https://theoptimist.news/us-parents-sue-google-gemini-ai-schools-lawsuit/",
+   "source": "Google News 英文",
+   "summary": "美国家长对Google提起诉讼，要求将Gemini AI技术从学校中“消除”。诉讼聚焦AI在教育场景中的隐私与儿童保护问题。这是AI进校园浪潮中首例有代表性的家长集体法律行动。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-03T20:18:57+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 16,
+   "title": "GPU租赁价格持稳，AI算力市场关键指标尚未转红",
+   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+   "source": "TechCrunch AI",
+   "summary": "TechCrunch指出，备受关注的GPU租赁价格在算力市场评估英伟达状态之际保持稳定，尚未出现预警信号。该指标被视为AI算力供需与泡沫风险的重要晴雨表。价格持稳意味着算力需求仍具韧性，但市场对英伟达前景的观望情绪未消。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 3,
+   "published": "2026-12-03T19:59:55+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 17,
+   "title": "GPTZero数据显示LinkedIn全AI生成帖子占比升至42%",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+   "source": "The Verge AI",
+   "summary": "据Bloomberg报道，GPTZero检测显示LinkedIn上完全由AI撰写的帖子比例从3月的约30%升至7月的42%，尽管平台5月已宣布限制AI垃圾内容的可见度。AI生成内容在职业社交平台持续泛滥。平台治理与检测技术的博弈仍在持续。",
+   "why": null,
+   "category": "行业趋势",
+   "heat": 3,
+   "published": "2026-12-03T17:30:05+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 18,
+   "title": "华盛顿州雷德蒙德警方被曝秘密实施AI大规模监控",
+   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
+   "source": "Hacker News",
+   "summary": "据Eastside Watch报道，华盛顿州雷德蒙德市警方秘密实施了AI大规模监控系统，HN热度212分。该报道引发对地方执法机构使用AI监控的透明度与公民权利担忧。AI监控的地方化部署正在缺乏公众讨论的情况下扩张。",
+   "why": null,
+   "category": "监管与安全",
+   "heat": 3,
+   "published": "2026-12-03T20:58:47+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 19,
+   "title": "欧洲禁令下Deepfake“脱衣”应用仍可获取",
+   "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working",
+   "source": "Wired AI",
+   "summary": "Wired调查发现，尽管欧盟已出台新禁令，利用AI去除人物衣物的“脱衣”应用在欧盟境内仍可轻易获取。禁令执行力度不足，平台下架与跨境运营规避形成监管漏洞。AI生成有害内容的法律落地面临现实挑战。",
+   "why": null,
+   "category": "监管与安全",
+   "heat": 2,
+   "published": "2026-12-02T16:53:30+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 20,
+   "title": "新基准显示顶尖模型尚不具备自我改进能力",
+   "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
+   "source": "Wired AI",
+   "summary": "Wired报道称，一项新基准测试暴露了当前最先进模型在自我改进能力上的意外弱点，结论是AI目前“太懒”而无法自我提升。该研究为AI递归自我改进的担忧提供了实证降温。对政策制定者而言，前沿风险的紧迫性评估需要更精细的证据。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 2,
+   "published": "2026-12-02T19:38:13+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
