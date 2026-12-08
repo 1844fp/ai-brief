@@ -3,7 +3,167 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Mon, 07 Dec 2026 18:39:11 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 12:26:39 +0000</lastBuildDate>
+  <item>
+    <title>MiniMax M4 发布：2.74 万亿参数开源模型，摆脱高性能 HBM 依赖</title>
+    <link>http://www.geekpark.net/news/375030</link>
+    <guid isPermaLink="false">174-1</guid>
+    <pubDate>Mon, 07 Dec 2026 17:43:52 +0000</pubDate>
+    <source>极客公园</source>
+    <description>MiniMax 推出总参数 2.74 万亿的旗舰开源模型 M4，是目前唯一可大规模强化学习训练的 3T 量级开源模型。该模型在训练算法、长上下文架构与算力调度上做了大量优化，并能在国产昇腾 950DT 加速器上高效运行。这意味着国产开源模型在受限算力条件下找到了提升智能上限的新路径。</description>
+  </item>
+  <item>
+    <title>MiniMax 开源 MFlashKV：全国产 SSD 方案降低约 99.4% 的 KV Cache 成本</title>
+    <link>https://www.oschina.net/news/504123/minimax-mflashkv</link>
+    <guid isPermaLink="false">174-2</guid>
+    <pubDate>Tue, 08 Dec 2026 02:55:47 +0000</pubDate>
+    <source>开源中国</source>
+    <description>MiniMax 开源 MFlashKV，将推理时最占显存的 KV Cache 部分迁移到 NVMe SSD，让加速器直接读写。官方数据显示，全国产 SSD 方案可降低约 99.4% 的成本，并已适配华为昇腾 950DT。这为长上下文推理提供了一条绕开昂贵 HBM 的工程路径。</description>
+  </item>
+  <item>
+    <title>中国模型的大规模强化学习跑通：MiniMax M4 技术报告解读</title>
+    <link>https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html</link>
+    <guid isPermaLink="false">174-3</guid>
+    <pubDate>Mon, 07 Dec 2026 01:59:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>雷锋网解读 MiniMax M4 技术报告《Scaling Model Intelligence Under Compute Constraints》，指出 M4 将 3T 级基模与大规模强化学习结合，并在国产昇腾 950DT 上实现单芯片 1589 Token/s 解码吞吐、单用户 100 Token/s 生成速度。报告回应了高端算力受限下如何持续提升模型智能的核心问题。</description>
+  </item>
+  <item>
+    <title>阿里巴巴发布视频生成大模型 HappyWan：45 秒视频一次性直出，最低 0.3 元/秒</title>
+    <link>https://finance.sina.cn/2026-12-08/detail-inkckpft3106674.d.html?vt</link>
+    <guid isPermaLink="false">174-4</guid>
+    <pubDate>Tue, 08 Dec 2026 02:57:59 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>阿里巴巴发布新一代视频生成大模型 HappyWan，支持一次性生成 45 秒长视频，最低价格 0.3 元/秒。多家媒体报道该模型在材质、皮肤、方言等细节上做了针对性优化，标准版与不同档位定价同步公布。这标志着国产视频生成模型在时长与成本两个维度同时推进。</description>
+  </item>
+  <item>
+    <title>字节 Seed 放弃知识蒸馏，押注 Scaling 并把国产芯片推上预训练牌桌</title>
+    <link>https://www.tmtpost.com/8231962.html</link>
+    <guid isPermaLink="false">174-5</guid>
+    <pubDate>Tue, 08 Dec 2026 02:40:18 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>钛媒体报道，字节跳动 Seed 团队放弃知识蒸馏路线，转向以 Scaling 为核心的预训练策略，并开始在国产芯片上开展预训练工作。报道称这一调整意味着国产芯片首次被推上大模型预训练的主战场。这反映出头部厂商在算力约束下对训练范式的重新选择。</description>
+  </item>
+  <item>
+    <title>腾讯混元 Hy4 用开放权重模型解决 65 道数学开放问题并公开思维链</title>
+    <link>https://www.solidot.org/story?sid=86095</link>
+    <guid isPermaLink="false">174-6</guid>
+    <pubDate>Mon, 07 Dec 2026 07:05:16 +0000</pubDate>
+    <source>Solidot</source>
+    <description>腾讯使用开放权重模型混元 Hy4 解决了 65 道数学开放问题，并公布原始思维链轨迹。腾讯从论文与专家意见中整理出 140 道尚未解决的开放问题，涵盖几何、分析、代数、数论、组合、图论与理论计算机等方向，用于评估模型数学研究能力。这是开源模型首次系统性地公开数学开放问题的求解过程。</description>
+  </item>
+  <item>
+    <title>讯飞医疗影像大模型登顶哈佛 ReXrank，1 万例未公开病例盲测第一</title>
+    <link>https://www.qbitai.com/2026/12/515891.html</link>
+    <guid isPermaLink="false">174-7</guid>
+    <pubDate>Tue, 08 Dec 2026 01:01:02 +0000</pubDate>
+    <source>量子位</source>
+    <description>讯飞医疗影像大模型在哈佛 ReXrank 评测中以 1 万例未公开病例盲测取得第一，并探索“影像云平台+大模型”的长期运营模式。该评测使用未公开病例，对模型的泛化能力提出了更高要求。这表明国产医疗影像模型在国际权威盲测中具备竞争力。</description>
+  </item>
+  <item>
+    <title>中国电信 285B 大模型正式发布，实测覆盖 7 个场景</title>
+    <link>https://www.qbitai.com/2026/12/515753.html</link>
+    <guid isPermaLink="false">174-8</guid>
+    <pubDate>Mon, 07 Dec 2026 07:21:56 +0000</pubDate>
+    <source>量子位</source>
+    <description>中国电信正式发布 285B 参数大模型，量子位对其在 7 个场景中进行了实测。作为运营商自研大模型，其发布意味着央企在基础模型层面的投入进一步加大。该模型预计将与中国电信的云网与算力资源协同落地。</description>
+  </item>
+  <item>
+    <title>商汤大装置携手昆明呈贡区，共建万 P 国产智算集群</title>
+    <link>https://www.leiphone.com/category/ai/crXC0fIjlcPkjxkk.html</link>
+    <guid isPermaLink="false">174-9</guid>
+    <pubDate>Mon, 07 Dec 2026 08:09:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>商汤大装置与昆明市呈贡区签约，落地云南智算集群项目，预计年内完成一期 4100P 国产算力建设，后续分期扩容至 10000P 规模。双方还将探索 Token 工厂运营模式，目标建成面向西南、服务南亚及东南亚的区域算力枢纽。这是国产算力在西南地区的又一大型布局。</description>
+  </item>
+  <item>
+    <title>蚂蚁链开源零知识证明虚拟机 zkDTVM，一张显卡即可实现实时证明</title>
+    <link>https://www.qbitai.com/2026/12/515845.html</link>
+    <guid isPermaLink="false">174-10</guid>
+    <pubDate>Mon, 07 Dec 2026 09:22:45 +0000</pubDate>
+    <source>量子位</source>
+    <description>蚂蚁数科旗下蚂蚁链宣布开源自主研发的零知识证明虚拟机 zkDTVM，单张显卡即可实现实时证明。在 AI 冲击传统密码算法的背景下，该开源项目旨在降低零知识证明的使用门槛。多家媒体对此进行了报道。</description>
+  </item>
+  <item>
+    <title>中国信通院人工智能所联合发布《人工智能高质量数据集建设指南（2026年）》</title>
+    <link>http://stock.stockstar.com/IG2026120800014358.shtml</link>
+    <guid isPermaLink="false">174-11</guid>
+    <pubDate>Tue, 08 Dec 2026 03:03:01 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>中国信通院人工智能所联合相关机构发布《人工智能高质量数据集建设指南（2026年）》，面向高质量数据集的建设和评估提出规范。该指南发布正值大模型训练数据质量成为行业瓶颈之际。这为数据要素市场与模型训练数据治理提供了参考框架。</description>
+  </item>
+  <item>
+    <title>国产大模型与自主算力基座加速适配</title>
+    <link>https://www.36kr.com/newsflashes/4102815867291142</link>
+    <guid isPermaLink="false">174-12</guid>
+    <pubDate>Tue, 08 Dec 2026 01:53:45 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>36Kr 报道，国产大模型与自主算力基座正在加速适配，模型厂商与芯片、云平台之间的协同明显加强。在高端算力获取受限的背景下，适配效率成为影响模型迭代速度的关键变量。这一趋势与近期 MiniMax、字节等厂商在国产芯片上的动作相互印证。</description>
+  </item>
+  <item>
+    <title>扣子品牌升级为“TRAE 轻量版”，12 月 11 日起更名并打通积分权益</title>
+    <link>https://www.leiphone.com/category/industrynews/SvzlaT6BA8VWxRWU.html</link>
+    <guid isPermaLink="false">174-13</guid>
+    <pubDate>Mon, 07 Dec 2026 10:22:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>扣子官方公告称，12 月 11 日起品牌升级为“TRAE 轻量版”，网页、客户端和 App 同步启用新名称，官网迁至 lite.trae.cn。更名后扣子纳入 TRAE 产品体系，原有功能、权益和工作区数据保持不变，两端积分与会员权益打通。这是字节 AI 编程产品线的一次体系化整合。</description>
+  </item>
+  <item>
+    <title>评测正成为端侧 AI 的“最后一公里”</title>
+    <link>https://www.qbitai.com/2026/12/515814.html</link>
+    <guid isPermaLink="false">174-14</guid>
+    <pubDate>Mon, 07 Dec 2026 08:03:39 +0000</pubDate>
+    <source>量子位</source>
+    <description>量子位报道指出，评测已从研发流程末端的一道工序，变成与算力、模型并列的第三种产能。随着端侧 AI 部署规模扩大，评测能力直接影响模型选型与落地效率。这一判断反映出端侧 AI 竞争正从模型能力转向工程化与标准化。</description>
+  </item>
+  <item>
+    <title>开源工具 Strata 带火本地跑大模型：GitHub 趋势榜第二，星标约 5.6 万</title>
+    <link>https://tech.ifeng.com/c/8ygDvi1VRM5</link>
+    <guid isPermaLink="false">174-15</guid>
+    <pubDate>Mon, 07 Dec 2026 23:31:23 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>开源工具 Strata 因支持本地运行大模型而走红，登上 GitHub 趋势榜第二，星标约 5.6 万。该工具降低了在本地环境部署和运行大模型的门槛。这显示开发者对本地化、隐私可控的模型运行方案需求旺盛。</description>
+  </item>
+  <item>
+    <title>微软开源 Freehand：把智能体运行框架精简到只剩一个 bash</title>
+    <link>https://www.oschina.net/news/504114</link>
+    <guid isPermaLink="false">174-16</guid>
+    <pubDate>Mon, 07 Dec 2026 08:59:04 +0000</pubDate>
+    <source>开源中国</source>
+    <description>微软开源智能体运行框架 Freehand，只提供一段纯描述性的运行环境说明和一个 bash，把策略决定权全部交给模型，不再使用长系统提示词和几十个预制工具。该框架与常规 harness 的对照表在 README 中列出。这代表了对智能体框架设计哲学的一种激进简化。</description>
+  </item>
+  <item>
+    <title>无问芯穹：算力基础设施的下一站是自进化</title>
+    <link>https://www.qbitai.com/2026/12/515803.html</link>
+    <guid isPermaLink="false">174-17</guid>
+    <pubDate>Mon, 07 Dec 2026 07:47:59 +0000</pubDate>
+    <source>量子位</source>
+    <description>无问芯穹在 2026 腾冲科学家论坛上提出，算力基础设施发展将迎来基于 RSI 的第三次跃迁，下一站是自进化。该判断将算力基础设施的演进与模型自我进化能力联系起来。这为智算中心的长期形态提供了新的讨论框架。</description>
+  </item>
+  <item>
+    <title>五一视界发布具身智能全系列采集产品及云边端一体化平台</title>
+    <link>http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261208_3323406.shtml</link>
+    <guid isPermaLink="false">174-18</guid>
+    <pubDate>Tue, 08 Dec 2026 02:17:00 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>五一视界集中发布具身智能全系列数据采集产品及云边端一体化平台，切入物理 AI 数据基础设施赛道。随着具身智能模型对真实世界数据需求上升，数据采集设备与平台正成为新的竞争焦点。这标志着物理 AI 数据基础设施竞赛进一步升温。</description>
+  </item>
+  <item>
+    <title>“成都造”全尺寸人形机器人发布：身高 2.05 米，负载超 50kg</title>
+    <link>https://m.gasgoo.com/news/70480396.html</link>
+    <guid isPermaLink="false">174-19</guid>
+    <pubDate>Tue, 08 Dec 2026 02:15:20 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>一款“成都造”全尺寸人形机器人发布，身高 2.05 米，负载超过 50kg。该机型定位全尺寸、大负载，面向工业与特种场景。这显示国内人形机器人产品在尺寸与负载能力上持续向上突破。</description>
+  </item>
+  <item>
+    <title>Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证，瞄准智能体算力底座</title>
+    <link>https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE</link>
+    <guid isPermaLink="false">174-20</guid>
+    <pubDate>Mon, 07 Dec 2026 19:00:32 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>Arm AGI CPU 与国产操作系统 OpenCloudOS 9 完成兼容认证，双方瞄准智能体算力底座场景。该认证意味着 Arm 架构 CPU 在国产操作系统上的适配进一步成熟。这为智能体部署提供了更多元的算力底座选择。</description>
+  </item>
   <item>
     <title>OpenAI 与 Anthropic 联合声明：发现互联网密码学底层弱点</title>
     <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
@@ -323,165 +483,5 @@
     <pubDate>Thu, 03 Dec 2026 19:39:59 +0000</pubDate>
     <source>YouTube 热门</source>
     <description>盖茨在经济学人访谈中警告，AI 驱动的生物恐怖主义可能造成数万人死亡，针对医院、电力与水务系统的网络攻击也将常态化。他呼吁在 AI 能力扩散前建立全球性防御与监测机制。</description>
-  </item>
-  <item>
-    <title>NSA 刚刚警告：AI 正在攻破加密体系</title>
-    <link>https://www.youtube.com/watch?v=fStySMllPKg</link>
-    <guid isPermaLink="false">171-5</guid>
-    <pubDate>Thu, 03 Dec 2026 20:39:59 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>视频梳理 12 月 2 日 NSA、CISA 与白宫国家网络主管办公室的联合表态：美国 AI 公司披露的发现已影响部分在用密码学，Amazon、Anthropic、Apple、Cloudflare 等参与其中。作者分析这对后量子迁移时间表的冲击。</description>
-  </item>
-  <item>
-    <title>前员工称 Anthropic 的安全举措「还不够」</title>
-    <link>https://www.youtube.com/watch?v=JLozlmDbZaw</link>
-    <guid isPermaLink="false">171-6</guid>
-    <pubDate>Wed, 02 Dec 2026 04:39:59 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>CNN 采访 Anthropic 前员工，讨论公司暂停新一代先进模型全面发布的安全决策是否足够。节目将 Anthropic 的自我监管与行业竞争压力并置，追问「自愿暂停」能否形成约束。</description>
-  </item>
-  <item>
-    <title>12 分钟讲透 Transformer</title>
-    <link>https://www.youtube.com/watch?v=Pj70LdIwEpo</link>
-    <guid isPermaLink="false">171-7</guid>
-    <pubDate>Mon, 30 Nov 2026 04:40:00 +0000</pubDate>
-    <source>YouTube 知识</source>
-    <description>视频用 12 分钟从注意力机制讲到多头结构与位置编码，说明 ChatGPT、Claude、Gemini、DeepSeek、Llama 底层共享同一套引擎。适合作为非科班读者建立大模型直觉的入门材料，播放量近 19 万。</description>
-  </item>
-  <item>
-    <title>Ollama 已不再是运行本地 AI 的最快方式</title>
-    <link>https://www.youtube.com/watch?v=6B0rdCDR7E8</link>
-    <guid isPermaLink="false">171-8</guid>
-    <pubDate>Tue, 01 Dec 2026 04:40:04 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Tech With Tim 实测多种本地推理方案，对比 Ollama 与新兴工具在吞吐、显存占用与易用性上的差异，并给出按硬件条件选型的建议。视频 20 分钟，播放 14 万，是本周最实用的工程向内容之一。</description>
-  </item>
-  <item>
-    <title>史上最被炒作的 AI 数学突破，其实是一个精妙的谎言</title>
-    <link>https://www.youtube.com/watch?v=b214h6jh6JA</link>
-    <guid isPermaLink="false">171-9</guid>
-    <pubDate>Wed, 02 Dec 2026 04:40:00 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Brendan Dell 用 27 分钟复盘近期「AI 攻克黎曼猜想」类传闻的传播链条，逐条拆解论文与演示中的夸大之处，说明模型在数学基准上的真实能力边界。播放量 18 万，是本周最重要的辟谣类内容。</description>
-  </item>
-  <item>
-    <title>CellGemma：模拟细胞对药物的反应</title>
-    <link>https://www.youtube.com/watch?v=OMJP67YRNXc</link>
-    <guid isPermaLink="false">171-10</guid>
-    <pubDate>Tue, 01 Dec 2026 17:05:42 +0000</pubDate>
-    <source>YouTube 频道</source>
-    <description>Google DeepMind 发布开放模型 CellGemma，将细胞的 RNA 基因表达转为文本格式并按表达量排序，从而在单张 GPU 上以小时级完成原本数月的体外试错。官方称新药从概念到获批通常需 10 至 15 年、耗资超十亿美元。</description>
-  </item>
-  <item>
-    <title>Anthropic 刚刚「杀死」了 AI Agent：你需要知道的一切</title>
-    <link>https://www.youtube.com/watch?v=fBSI3HLoxWc</link>
-    <guid isPermaLink="false">171-11</guid>
-    <pubDate>Sat, 28 Nov 2026 04:40:02 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>视频基于 Anthropic 的工程研究，讲解 Claude Code 工作流中常见的 token 浪费模式，并给出压缩上下文、拆分任务的具体改法。播放量 54 万，是本周最热门的 Agent 实践教程。</description>
-  </item>
-  <item>
-    <title>新的 AI 突破改变一切（柏拉图之钥）</title>
-    <link>https://www.youtube.com/watch?v=aeN8TrR-kdw</link>
-    <guid isPermaLink="false">171-12</guid>
-    <pubDate>Wed, 02 Dec 2026 04:40:00 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>AI Search 用 17 分钟讲解「柏拉图表示假说」：不同模型在训练中可能收敛到相似的表征空间，并介绍 Plato's Key 相关工作如何检验这一现象。视频播放 27 万，把一篇偏理论的论文讲得相当清楚。</description>
-  </item>
-  <item>
-    <title>AI 真的解出量子引力了吗？</title>
-    <link>https://www.youtube.com/watch?v=YrnFimwe84I</link>
-    <guid isPermaLink="false">171-13</guid>
-    <pubDate>Mon, 30 Nov 2026 04:40:06 +0000</pubDate>
-    <source>YouTube 知识</source>
-    <description>Sabine Hossenfelder 用 6 分钟审视近期「AI 解决量子引力」的说法，指出相关结果更接近符号回归在特定方程上的拟合，而非物理理论的突破。播放量近 98 万，是本周热度最高的科学解读。</description>
-  </item>
-  <item>
-    <title>4 小时从零到 AI Agent 高手 | 免费公开课</title>
-    <link>https://www.youtube.com/watch?v=7ElUERiYR08</link>
-    <guid isPermaLink="false">171-14</guid>
-    <pubDate>Wed, 02 Dec 2026 04:40:03 +0000</pubDate>
-    <source>YouTube 知识</source>
-    <description>Abhishek Veeramalla 将 10 集系列合并为 3 小时 36 分的完整课程，从本地运行的最小 Agent（模型、提示词、循环）一路讲到基于 Google Cloud Gemini 平台、用 ADK 与 Agents CLI 构建的 Kubernetes 调查 Agent。</description>
-  </item>
-  <item>
-    <title>AI、就业与经济的未来</title>
-    <link>https://www.youtube.com/watch?v=XIuZWuY_MB0</link>
-    <guid isPermaLink="false">171-15</guid>
-    <pubDate>Thu, 03 Dec 2026 18:09:58 +0000</pubDate>
-    <source>YouTube 频道</source>
-    <description>Google DeepMind 播客中，Hannah Fry 与 AGI 经济学总监 Alex Imas 讨论生产率提升为何扩散缓慢、入门级岗位正在发生什么，以及 AGI 影响工作与收入的三种情景。</description>
-  </item>
-  <item>
-    <title>贝索斯回归：美国最强开放 AI 模型</title>
-    <link>https://www.youtube.com/watch?v=GtCCv2s5TD4</link>
-    <guid isPermaLink="false">171-16</guid>
-    <pubDate>Thu, 03 Dec 2026 04:39:59 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>The AI Daily Brief 解析 Amazon 发布的开放权重模型 Ergo，由 Jeff Bezos 亲自站台，号称美国最强开放权重模型。节目讨论其参数规模、许可条款与对开源阵营格局的影响。</description>
-  </item>
-  <item>
-    <title>Google Gemini 4 Live 已能先于提问开口（实测）</title>
-    <link>https://www.youtube.com/watch?v=J9ATZajHujo</link>
-    <guid isPermaLink="false">171-17</guid>
-    <pubDate>Thu, 03 Dec 2026 04:40:03 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>作者对 Gemini 4 Live 与 Gemini 4 Live Translate 两款实时语音模型做了 7 项实测，覆盖打断、多语种切换与噪声环境，展示「先开口」的主动交互模式及其失误场景。</description>
-  </item>
-  <item>
-    <title>前 OpenAI 工程负责人：打造 Sora、Instagram 算法、职业成长与晋升</title>
-    <link>https://www.youtube.com/watch?v=zpWpkD8PCSs</link>
-    <guid isPermaLink="false">171-18</guid>
-    <pubDate>Tue, 01 Dec 2026 04:40:01 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Thomas Dimson 回顾在 OpenAI 负责 Sora 工程、以及早年将 Instagram 信息流从时间序改为算法排序的经历，并讨论大型消费级 AI 产品的工程取舍与职业发展路径。全长 2 小时 15 分。</description>
-  </item>
-  <item>
-    <title>OpenAI 一年烧掉 450 亿美元，融资遇阻 | a16z 瞄准 200 亿美元新基金</title>
-    <link>https://www.youtube.com/watch?v=fhVLtBTbe9A</link>
-    <guid isPermaLink="false">171-19</guid>
-    <pubDate>Thu, 03 Dec 2026 15:40:01 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>20VC 中 Harry Stebbings 与 Jason Lemkin 讨论 OpenAI 的现金消耗速度、私募市场融资受阻的传闻，以及 a16z 筹备 200 亿美元新基金所反映的一级市场资金流向。</description>
-  </item>
-  <item>
-    <title>Google 新 AI 在癌症研究中取得突破</title>
-    <link>https://www.youtube.com/watch?v=m4tNmPxzuiU</link>
-    <guid isPermaLink="false">171-20</guid>
-    <pubDate>Thu, 03 Dec 2026 04:40:00 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>视频解读 DeepMind 的 CellGemma 模型如何预测细胞对药物与基因扰动的反应，并讨论这类「虚拟细胞」模型在靶点发现与耐药性研究中的潜在应用与验证缺口。</description>
-  </item>
-  <item>
-    <title>人工智能完全讲解</title>
-    <link>https://www.youtube.com/watch?v=hv_dY2ZMjZk</link>
-    <guid isPermaLink="false">171-21</guid>
-    <pubDate>Sun, 29 Nov 2026 04:40:06 +0000</pubDate>
-    <source>YouTube 知识</source>
-    <description>1 小时 46 分的入门纪录片，从机器学习基本概念讲到神经网络、训练流程与生成式模型，面向零基础观众构建完整知识框架。播放量 15.8 万。</description>
-  </item>
-  <item>
-    <title>Agentic AI 完整课程 2027：从零构建 AI Agent | RAG、MCP、监控与护栏</title>
-    <link>https://www.youtube.com/watch?v=rSD2smHw_R8</link>
-    <guid isPermaLink="false">171-22</guid>
-    <pubDate>Thu, 03 Dec 2026 13:40:03 +0000</pubDate>
-    <source>YouTube 知识</source>
-    <description>近 12 小时的系统课程，覆盖 RAG 检索、MCP 工具调用、可观测性与安全护栏等生产级 Agent 必备模块，按项目推进而非概念罗列。</description>
-  </item>
-  <item>
-    <title>DeepSeek V4.1 Flash（552B）循环改造：0.006% 适配器带来 +23.1 编码提升</title>
-    <link>https://www.youtube.com/watch?v=v5piNLnWDiU</link>
-    <guid isPermaLink="false">171-23</guid>
-    <pubDate>Thu, 03 Dec 2026 12:40:07 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>视频介绍 Jason Titus 的实验：在单卡、不到 50 美元算力下，对冻结的 552B DeepSeek-V4.1 中间 12 层解码器做循环改造，仅训练 0.006% 参数即获得编码能力提升，并以 1.75 比特量化逼近云端表现。</description>
-  </item>
-  <item>
-    <title>写给初学者的 AI Agent 指南（附构建方法）</title>
-    <link>https://www.youtube.com/watch?v=YwST-4bQzGk</link>
-    <guid isPermaLink="false">171-24</guid>
-    <pubDate>Sun, 29 Nov 2026 04:40:03 +0000</pubDate>
-    <source>YouTube 知识</source>
-    <description>10 分钟教程演示用 Hermes 与 Hostinger 搭建个人 Agent，接入 OpenRouter 与 Telegram，并完成提示词与工具的自定义配置。</description>
   </item>
 </channel></rss>

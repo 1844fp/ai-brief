@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:39:11.053987",
+ "generated_at": "2026-12-08T12:26:39.355595",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 174,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-08",
+   "created_at": "2026-12-08T04:26:37.753216+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-08/news_daily_cn-122637.html"
+  },
   {
    "id": 173,
    "task": "news_daily",
@@ -1506,6 +1515,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "MiniMax M4 发布：2.74 万亿参数开源模型，摆脱高性能 HBM 依赖",
+   "url": "http://www.geekpark.net/news/375030",
+   "source": "极客公园",
+   "summary": "MiniMax 推出总参数 2.74 万亿的旗舰开源模型 M4，是目前唯一可大规模强化学习训练的 3T 量级开源模型。该模型在训练算法、长上下文架构与算力调度上做了大量优化，并能在国产昇腾 950DT 加速器上高效运行。这意味着国产开源模型在受限算力条件下找到了提升智能上限的新路径。",
+   "why": null,
+   "category": "大模型",
+   "heat": 5,
+   "published": "2026-12-07T17:43:52+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "MiniMax 开源 MFlashKV：全国产 SSD 方案降低约 99.4% 的 KV Cache 成本",
+   "url": "https://www.oschina.net/news/504123/minimax-mflashkv",
+   "source": "开源中国",
+   "summary": "MiniMax 开源 MFlashKV，将推理时最占显存的 KV Cache 部分迁移到 NVMe SSD，让加速器直接读写。官方数据显示，全国产 SSD 方案可降低约 99.4% 的成本，并已适配华为昇腾 950DT。这为长上下文推理提供了一条绕开昂贵 HBM 的工程路径。",
+   "why": null,
+   "category": "推理优化",
+   "heat": 5,
+   "published": "2026-12-08T02:55:47+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "中国模型的大规模强化学习跑通：MiniMax M4 技术报告解读",
+   "url": "https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html",
+   "source": "雷锋网",
+   "summary": "雷锋网解读 MiniMax M4 技术报告《Scaling Model Intelligence Under Compute Constraints》，指出 M4 将 3T 级基模与大规模强化学习结合，并在国产昇腾 950DT 上实现单芯片 1589 Token/s 解码吞吐、单用户 100 Token/s 生成速度。报告回应了高端算力受限下如何持续提升模型智能的核心问题。",
+   "why": null,
+   "category": "大模型",
+   "heat": 5,
+   "published": "2026-12-07T01:59:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "阿里巴巴发布视频生成大模型 HappyWan：45 秒视频一次性直出，最低 0.3 元/秒",
+   "url": "https://finance.sina.cn/2026-12-08/detail-inkckpft3106674.d.html?vt",
+   "source": "Google News 中文",
+   "summary": "阿里巴巴发布新一代视频生成大模型 HappyWan，支持一次性生成 45 秒长视频，最低价格 0.3 元/秒。多家媒体报道该模型在材质、皮肤、方言等细节上做了针对性优化，标准版与不同档位定价同步公布。这标志着国产视频生成模型在时长与成本两个维度同时推进。",
+   "why": null,
+   "category": "视频生成",
+   "heat": 5,
+   "published": "2026-12-08T02:57:59+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "字节 Seed 放弃知识蒸馏，押注 Scaling 并把国产芯片推上预训练牌桌",
+   "url": "https://www.tmtpost.com/8231962.html",
+   "source": "钛媒体",
+   "summary": "钛媒体报道，字节跳动 Seed 团队放弃知识蒸馏路线，转向以 Scaling 为核心的预训练策略，并开始在国产芯片上开展预训练工作。报道称这一调整意味着国产芯片首次被推上大模型预训练的主战场。这反映出头部厂商在算力约束下对训练范式的重新选择。",
+   "why": null,
+   "category": "算力与训练",
+   "heat": 4,
+   "published": "2026-12-08T02:40:18+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "腾讯混元 Hy4 用开放权重模型解决 65 道数学开放问题并公开思维链",
+   "url": "https://www.solidot.org/story?sid=86095",
+   "source": "Solidot",
+   "summary": "腾讯使用开放权重模型混元 Hy4 解决了 65 道数学开放问题，并公布原始思维链轨迹。腾讯从论文与专家意见中整理出 140 道尚未解决的开放问题，涵盖几何、分析、代数、数论、组合、图论与理论计算机等方向，用于评估模型数学研究能力。这是开源模型首次系统性地公开数学开放问题的求解过程。",
+   "why": null,
+   "category": "大模型",
+   "heat": 4,
+   "published": "2026-12-07T07:05:16+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "讯飞医疗影像大模型登顶哈佛 ReXrank，1 万例未公开病例盲测第一",
+   "url": "https://www.qbitai.com/2026/12/515891.html",
+   "source": "量子位",
+   "summary": "讯飞医疗影像大模型在哈佛 ReXrank 评测中以 1 万例未公开病例盲测取得第一，并探索“影像云平台+大模型”的长期运营模式。该评测使用未公开病例，对模型的泛化能力提出了更高要求。这表明国产医疗影像模型在国际权威盲测中具备竞争力。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 4,
+   "published": "2026-12-08T01:01:02+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "中国电信 285B 大模型正式发布，实测覆盖 7 个场景",
+   "url": "https://www.qbitai.com/2026/12/515753.html",
+   "source": "量子位",
+   "summary": "中国电信正式发布 285B 参数大模型，量子位对其在 7 个场景中进行了实测。作为运营商自研大模型，其发布意味着央企在基础模型层面的投入进一步加大。该模型预计将与中国电信的云网与算力资源协同落地。",
+   "why": null,
+   "category": "大模型",
+   "heat": 4,
+   "published": "2026-12-07T07:21:56+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "商汤大装置携手昆明呈贡区，共建万 P 国产智算集群",
+   "url": "https://www.leiphone.com/category/ai/crXC0fIjlcPkjxkk.html",
+   "source": "雷锋网",
+   "summary": "商汤大装置与昆明市呈贡区签约，落地云南智算集群项目，预计年内完成一期 4100P 国产算力建设，后续分期扩容至 10000P 规模。双方还将探索 Token 工厂运营模式，目标建成面向西南、服务南亚及东南亚的区域算力枢纽。这是国产算力在西南地区的又一大型布局。",
+   "why": null,
+   "category": "算力基础设施",
+   "heat": 4,
+   "published": "2026-12-07T08:09:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "蚂蚁链开源零知识证明虚拟机 zkDTVM，一张显卡即可实现实时证明",
+   "url": "https://www.qbitai.com/2026/12/515845.html",
+   "source": "量子位",
+   "summary": "蚂蚁数科旗下蚂蚁链宣布开源自主研发的零知识证明虚拟机 zkDTVM，单张显卡即可实现实时证明。在 AI 冲击传统密码算法的背景下，该开源项目旨在降低零知识证明的使用门槛。多家媒体对此进行了报道。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-07T09:22:45+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "中国信通院人工智能所联合发布《人工智能高质量数据集建设指南（2026年）》",
+   "url": "http://stock.stockstar.com/IG2026120800014358.shtml",
+   "source": "Google News 中文",
+   "summary": "中国信通院人工智能所联合相关机构发布《人工智能高质量数据集建设指南（2026年）》，面向高质量数据集的建设和评估提出规范。该指南发布正值大模型训练数据质量成为行业瓶颈之际。这为数据要素市场与模型训练数据治理提供了参考框架。",
+   "why": null,
+   "category": "政策与标准",
+   "heat": 3,
+   "published": "2026-12-08T03:03:01+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "国产大模型与自主算力基座加速适配",
+   "url": "https://www.36kr.com/newsflashes/4102815867291142",
+   "source": "Google News 中文",
+   "summary": "36Kr 报道，国产大模型与自主算力基座正在加速适配，模型厂商与芯片、云平台之间的协同明显加强。在高端算力获取受限的背景下，适配效率成为影响模型迭代速度的关键变量。这一趋势与近期 MiniMax、字节等厂商在国产芯片上的动作相互印证。",
+   "why": null,
+   "category": "算力与生态",
+   "heat": 3,
+   "published": "2026-12-08T01:53:45+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "扣子品牌升级为“TRAE 轻量版”，12 月 11 日起更名并打通积分权益",
+   "url": "https://www.leiphone.com/category/industrynews/SvzlaT6BA8VWxRWU.html",
+   "source": "雷锋网",
+   "summary": "扣子官方公告称，12 月 11 日起品牌升级为“TRAE 轻量版”，网页、客户端和 App 同步启用新名称，官网迁至 lite.trae.cn。更名后扣子纳入 TRAE 产品体系，原有功能、权益和工作区数据保持不变，两端积分与会员权益打通。这是字节 AI 编程产品线的一次体系化整合。",
+   "why": null,
+   "category": "AI 编程",
+   "heat": 3,
+   "published": "2026-12-07T10:22:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "评测正成为端侧 AI 的“最后一公里”",
+   "url": "https://www.qbitai.com/2026/12/515814.html",
+   "source": "量子位",
+   "summary": "量子位报道指出，评测已从研发流程末端的一道工序，变成与算力、模型并列的第三种产能。随着端侧 AI 部署规模扩大，评测能力直接影响模型选型与落地效率。这一判断反映出端侧 AI 竞争正从模型能力转向工程化与标准化。",
+   "why": null,
+   "category": "端侧 AI",
+   "heat": 3,
+   "published": "2026-12-07T08:03:39+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "开源工具 Strata 带火本地跑大模型：GitHub 趋势榜第二，星标约 5.6 万",
+   "url": "https://tech.ifeng.com/c/8ygDvi1VRM5",
+   "source": "Google News 中文",
+   "summary": "开源工具 Strata 因支持本地运行大模型而走红，登上 GitHub 趋势榜第二，星标约 5.6 万。该工具降低了在本地环境部署和运行大模型的门槛。这显示开发者对本地化、隐私可控的模型运行方案需求旺盛。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-07T23:31:23+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "微软开源 Freehand：把智能体运行框架精简到只剩一个 bash",
+   "url": "https://www.oschina.net/news/504114",
+   "source": "开源中国",
+   "summary": "微软开源智能体运行框架 Freehand，只提供一段纯描述性的运行环境说明和一个 bash，把策略决定权全部交给模型，不再使用长系统提示词和几十个预制工具。该框架与常规 harness 的对照表在 README 中列出。这代表了对智能体框架设计哲学的一种激进简化。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-07T08:59:04+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "无问芯穹：算力基础设施的下一站是自进化",
+   "url": "https://www.qbitai.com/2026/12/515803.html",
+   "source": "量子位",
+   "summary": "无问芯穹在 2026 腾冲科学家论坛上提出，算力基础设施发展将迎来基于 RSI 的第三次跃迁，下一站是自进化。该判断将算力基础设施的演进与模型自我进化能力联系起来。这为智算中心的长期形态提供了新的讨论框架。",
+   "why": null,
+   "category": "算力基础设施",
+   "heat": 3,
+   "published": "2026-12-07T07:47:59+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "五一视界发布具身智能全系列采集产品及云边端一体化平台",
+   "url": "http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261208_3323406.shtml",
+   "source": "Google News 中文",
+   "summary": "五一视界集中发布具身智能全系列数据采集产品及云边端一体化平台，切入物理 AI 数据基础设施赛道。随着具身智能模型对真实世界数据需求上升，数据采集设备与平台正成为新的竞争焦点。这标志着物理 AI 数据基础设施竞赛进一步升温。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 3,
+   "published": "2026-12-08T02:17:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 19,
+   "title": "“成都造”全尺寸人形机器人发布：身高 2.05 米，负载超 50kg",
+   "url": "https://m.gasgoo.com/news/70480396.html",
+   "source": "Google News 中文",
+   "summary": "一款“成都造”全尺寸人形机器人发布，身高 2.05 米，负载超过 50kg。该机型定位全尺寸、大负载，面向工业与特种场景。这显示国内人形机器人产品在尺寸与负载能力上持续向上突破。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 3,
+   "published": "2026-12-08T02:15:20+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 20,
+   "title": "Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证，瞄准智能体算力底座",
+   "url": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE",
+   "source": "InfoQ 中文",
+   "summary": "Arm AGI CPU 与国产操作系统 OpenCloudOS 9 完成兼容认证，双方瞄准智能体算力底座场景。该认证意味着 Arm 架构 CPU 在国产操作系统上的适配进一步成熟。这为智能体部署提供了更多元的算力底座选择。",
+   "why": null,
+   "category": "算力与生态",
+   "heat": 2,
+   "published": "2026-12-07T19:00:32+00:00"
+  },
   {
    "task": "news_daily",
    "rank": 1,
