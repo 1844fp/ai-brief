@@ -3,7 +3,151 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Tue, 08 Dec 2026 12:26:39 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 17:38:36 +0000</lastBuildDate>
+  <item>
+    <title>字节跳动组织调整：CEO 梁汝波兼任大模型负责人</title>
+    <link>http://www.geekpark.net/news/375087</link>
+    <guid isPermaLink="false">175-1</guid>
+    <pubDate>Tue, 08 Dec 2026 23:48:38 +0000</pubDate>
+    <source>极客公园</source>
+    <description>字节跳动宣布新一轮组织架构调整，CEO 梁汝波兼任大模型部门负责人，「创造力服务平台」负责人谭待向其汇报。信息平台业务方面，抖音、TikTok、今日头条、番茄小说和红果短剧的产品战略、研发及算法团队完成整合。此举意在强化产品与技术驱动，适应 AI 技术快速发展的挑战。</description>
+  </item>
+  <item>
+    <title>阿里巴巴成立企业 AI 事业部，陈宇森领衔</title>
+    <link>https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html</link>
+    <guid isPermaLink="false">175-2</guid>
+    <pubDate>Wed, 09 Dec 2026 04:14:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>阿里巴巴在 ATH 成立企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊团队及企业级软件产品，由陈宇森整体统筹。阿里认为大模型在 Coding 和 Agent 能力上的突破正根本性变革传统软件形态，企业级工作流将被多智能体协同重构。</description>
+  </item>
+  <item>
+    <title>华为回应余承东不再直接负责 AI 大模型业务传闻：相关说法不实</title>
+    <link>https://www.ithome.com/1/039/232.htm</link>
+    <guid isPermaLink="false">175-3</guid>
+    <pubDate>Wed, 09 Dec 2026 07:57:55 +0000</pubDate>
+    <source>IT之家</source>
+    <description>针对自媒体称余承东将不再直接负责华为 AI 大模型业务、盘古大模型重新划归 2012 实验室的传闻，华为方面回应称「相关说法不实」。余承东自 2025 年国庆前夕接手大模型业务，2026 年 6 月曾在 HDC 上复盘盘古表现并发布开源 openPangu 2.0。</description>
+  </item>
+  <item>
+    <title>昆仑万维发布全球首个全音频一体化模型 SkyAudio</title>
+    <link>https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html</link>
+    <guid isPermaLink="false">175-4</guid>
+    <pubDate>Wed, 09 Dec 2026 02:49:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>昆仑万维发布 SkyAudio，将语音、音乐、音效与环境声纳入同一模型，支持从文字生成完整声景及按指令修改音频，覆盖 74 种音频编辑功能、400 多种语言和 26 种中文方言。在 Seed-TTS 标准评测中，英文词错误率 0.66%、中文字符错误率 0.46%，双语平均 0.56%，低于所列商业 API 与开放权重基线。</description>
+  </item>
+  <item>
+    <title>面壁智能开源原生端侧智能体基座 MiniCPM5-15B-A2.5B</title>
+    <link>https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html</link>
+    <guid isPermaLink="false">175-5</guid>
+    <pubDate>Tue, 08 Dec 2026 06:29:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>面壁智能发布并开源新一代原生端侧智能体基座 MiniCPM5-15B-A2.5B，兼具高阶推理与通用智能体能力，在 AA-Index 榜单中位列 20B 以下模型第一。模型面向手机与个人电脑等终端，可就近读取本地上下文、调用本地工具，并确保数据留在设备内。</description>
+  </item>
+  <item>
+    <title>蚂蚁数科发布 LingDT-Decision-Fast-1.0 决策与信息抽取模型</title>
+    <link>https://www.oschina.net/news/504162</link>
+    <guid isPermaLink="false">175-6</guid>
+    <pubDate>Wed, 09 Dec 2026 08:13:32 +0000</pubDate>
+    <source>开源中国</source>
+    <description>蚂蚁数科发布 LingDT-Decision-Fast-1.0，针对智能体任务中高频、低难度的判断动作，采用不逐 token 生成的方式提升决策与信息抽取效率。该模型基于百灵 Ling 系列，旨在减少 agent 在选工具、走分支、抠字段等环节的等待时间。</description>
+  </item>
+  <item>
+    <title>龙芯 3C6000 通过国家商密二级密码模块认证</title>
+    <link>https://www.ithome.com/1/039/331.htm</link>
+    <guid isPermaLink="false">175-7</guid>
+    <pubDate>Wed, 09 Dec 2026 09:26:59 +0000</pubDate>
+    <source>IT之家</source>
+    <description>龙芯中科宣布，集成安全密码模块的龙芯 3C6000 获商用密码检测认证中心颁发的《商用密码产品认证证书》，符合 GM/T 0028 第二级要求。该芯片采用龙芯第四代微处理器架构，内部独立集成 SE 安全密码模块，原生支持 SM2/3/4 等国密算法，从硅片底层构建可信根。</description>
+  </item>
+  <item>
+    <title>东山精密拟投资约 51 亿元布局光电集群，光模块与光芯片项目合计 20 亿元</title>
+    <link>https://www.ithome.com/1/039/319.htm</link>
+    <guid isPermaLink="false">175-8</guid>
+    <pubDate>Wed, 09 Dec 2026 08:53:02 +0000</pubDate>
+    <source>IT之家</source>
+    <description>东山精密与苏州市吴中区政府签署框架协议，拟规划建设集团总部及光电集群项目，预计总投资约 51 亿元。其中新建光模块项目约 10 亿元、光芯片项目约 10 亿元，另拟通过利润再投资建设维信电子扩产项目约 2 亿美元，并参与设立总规模约 10 亿元的 CVC 产业投资基金。</description>
+  </item>
+  <item>
+    <title>文远知行发布新一代世界模型 WeRide GENESIS 2.0</title>
+    <link>https://www.ithome.com/1/039/312.htm</link>
+    <guid isPermaLink="false">175-9</guid>
+    <pubDate>Wed, 09 Dec 2026 08:28:04 +0000</pubDate>
+    <source>IT之家</source>
+    <description>文远知行将自研世界模型 WeRide GENESIS 升级至 2.0，首次把世界变量精准控制、多分支可交互平行世界推演、超长时序闭环仿真和极限对抗分级演练融入统一框架。研发人员输入文字或参考图片即可生成场景资产，并从单一样本扩展至万级场景，海外特种车辆场景生成可从数周缩短至一天。</description>
+  </item>
+  <item>
+    <title>复旦调研 632 位老人：蚂蚁阿福等 AI 工具显著提升健康认知</title>
+    <link>https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html</link>
+    <guid isPermaLink="false">175-10</guid>
+    <pubDate>Wed, 09 Dec 2026 03:35:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>复旦大学老龄研究院发布报告，基于全国 6 省 12 区县 632 位老人、为期 6 个月的追踪调研与随机对照实验，发现以蚂蚁阿福为代表的健康 AI 正在释放老年人被隐匿的健康需求。在 AI 辅助与反思提示结合的情况下，老年人健康知识判断正确率较初始水平提升超过 22 个百分点。</description>
+  </item>
+  <item>
+    <title>中国信通院全球大模型测试结果公布：代码能力前十中国产模型仅 MiniMax M4</title>
+    <link>https://www.qbitai.com/2026/12/516144.html</link>
+    <guid isPermaLink="false">175-11</guid>
+    <pubDate>Wed, 09 Dec 2026 08:49:09 +0000</pubDate>
+    <source>量子位</source>
+    <description>中国信通院公布全球大模型测试结果，在代码能力专项前十榜单中，MiniMax M4 成为唯一入围的国产模型。该结果反映出国产模型在代码生成这一高价值场景中与海外头部模型仍存在差距。</description>
+  </item>
+  <item>
+    <title>OpenRouter 报告：智能体占词元 79%，中国开源模型占 83%</title>
+    <link>https://www.ifanr.com/1699870</link>
+    <guid isPermaLink="false">175-12</guid>
+    <pubDate>Wed, 09 Dec 2026 05:53:55 +0000</pubDate>
+    <source>爱范儿</source>
+    <description>OpenRouter 报告显示，智能体已占平台词元消耗的 79%，人类直接使用退居少数；中国开源模型在相关统计中占比达 83%。多家媒体报道称，3130 万亿 Token 的消耗结构揭示 AI 市场正从人机对话转向智能体自动调用。</description>
+  </item>
+  <item>
+    <title>DeepSeek 限流背后：从模型提供方转向底座提供方</title>
+    <link>https://www.tmtpost.com/8233829.html</link>
+    <guid isPermaLink="false">175-13</guid>
+    <pubDate>Wed, 09 Dec 2026 08:28:43 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>钛媒体分析认为，DeepSeek 近期限流是在把公司从「模型提供方」往「底座提供方」推，限流本质是保护底座的算力。文章指出，这一策略调整反映 DeepSeek 在算力约束下重新界定自身在生态中的角色。</description>
+  </item>
+  <item>
+    <title>剪映官方插件独家上线豆包工作一周，使用次数超 1000 万</title>
+    <link>https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html</link>
+    <guid isPermaLink="false">175-14</guid>
+    <pubDate>Tue, 08 Dec 2026 07:44:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>豆包官方数据显示，剪映官方插件独家上线豆包工作一周内使用次数超过 1000 万，位居插件前列。该插件支持一句话调用剪映完成视频剪辑与多轨编辑，口播场景下可一句话完成去重、口误与卡顿调整、字幕添加。豆包工作此前已接入 Kimi、GLM、DeepSeek 等第三方模型。</description>
+  </item>
+  <item>
+    <title>睦灵科技开源机器人操控智能体 Neso</title>
+    <link>https://www.ncsti.gov.cn/kjdt/kjrd/202612/t20261209_268425.html</link>
+    <guid isPermaLink="false">175-15</guid>
+    <pubDate>Wed, 09 Dec 2026 06:59:51 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>睦灵科技开源机器人操控智能体 Neso，大模型用约千 GPU 小时学会操控机器人。该工作将大模型训练与真实机器人操控结合，并以开源方式释放模型与训练方法。</description>
+  </item>
+  <item>
+    <title>莱斯信息发布首个低空行业大模型</title>
+    <link>http://stock.stockstar.com/RB2026120900024181.shtml</link>
+    <guid isPermaLink="false">175-16</guid>
+    <pubDate>Wed, 09 Dec 2026 08:00:24 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>莱斯信息发布首个低空行业大模型，面向低空经济场景提供专用模型能力。低空经济作为政策重点方向，正吸引空管与信息化厂商布局行业模型。</description>
+  </item>
+  <item>
+    <title>国内公司跑通芯片级抗量子安全底座底层固件</title>
+    <link>https://www.qbitai.com/2026/12/515980.html</link>
+    <guid isPermaLink="false">175-17</guid>
+    <pubDate>Tue, 08 Dec 2026 08:12:21 +0000</pubDate>
+    <source>量子位</source>
+    <description>量子位报道，在科技巨头呼吁密码升级的背景下，国内已有公司跑通芯片级抗量子安全底座的底层固件，覆盖从终端到边缘的核心数据资产保护。该方案将抗量子密码能力下沉至芯片与固件层。</description>
+  </item>
+  <item>
+    <title>《中国企业家》2026 年「25 位影响力企业家」揭晓：雷军、刘强东、梁文锋入选</title>
+    <link>https://www.ithome.com/1/039/318.htm</link>
+    <guid isPermaLink="false">175-18</guid>
+    <pubDate>Wed, 09 Dec 2026 08:40:33 +0000</pubDate>
+    <source>IT之家</source>
+    <description>《中国企业家》公布 2026 年度「25 位影响力企业家」名单，雷军、刘强东、梁文锋、吴泳铭、陈天石、王兴兴等入选，覆盖汽车、AI、芯片、消费零售、机器人等领域。榜单介绍提到小米未来五年研发投入将达 2000 亿元，梁文锋带领 DeepSeek 推进模型适配国产算力。</description>
+  </item>
   <item>
     <title>MiniMax M4 发布：2.74 万亿参数开源模型，摆脱高性能 HBM 依赖</title>
     <link>http://www.geekpark.net/news/375030</link>
@@ -339,149 +483,5 @@
     <pubDate>Fri, 04 Dec 2026 16:41:00 +0000</pubDate>
     <source>Google News 中文</source>
     <description>多家媒体报道，MiniMax M4 在华为昇腾平台上完成首发实测，3 万亿级参数模型在国产算力上实现训练与推理跑通。实测显示其在编程、芯片设计、金融商业等任务上达到国内模型与开源模型的前沿水平。这意味着国产 AI 芯片在大模型训练侧的实际承载能力得到一次公开验证。</description>
-  </item>
-  <item>
-    <title>MiniMax M4 上架百度词元所模型市场</title>
-    <link>https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html</link>
-    <guid isPermaLink="false">172-3</guid>
-    <pubDate>Fri, 04 Dec 2026 07:57:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>MiniMax 新模型 M4 正式上线百度词元所模型市场，开发者可通过词元所接入原厂供应资源。M4 为 2.74 万亿参数、单 Token 激活 660 亿的原生多模态模型，支持百万 Token 上下文。百度正借此把模型分发做成带信用与供应保障的交易平台。</description>
-  </item>
-  <item>
-    <title>百度盯上 AI 模型交易：不只比价格，还要给供应商算信用账</title>
-    <link>https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw</link>
-    <guid isPermaLink="false">172-4</guid>
-    <pubDate>Fri, 04 Dec 2026 16:16:12 +0000</pubDate>
-    <source>InfoQ 中文</source>
-    <description>百度词元所推进 AI 模型交易平台，目标超越 OpenRouter，除价格竞争外还引入供应商信用评估体系。平台试图解决模型供应稳定性与服务质量难以核验的问题。这反映出国内模型调用市场正从单纯比价走向履约与信任机制建设。</description>
-  </item>
-  <item>
-    <title>阿里通义开源 Qwen4-35B-A3B：百万上下文、可自托管部署</title>
-    <link>https://www.oschina.net/news/504062</link>
-    <guid isPermaLink="false">172-5</guid>
-    <pubDate>Fri, 04 Dec 2026 06:23:02 +0000</pubDate>
-    <source>开源中国</source>
-    <description>阿里通义千问团队开源发布 Qwen4-35B-A3B，总参数 35B、每次推理仅激活 3B，原生多模态并支持百万上下文。官方定位为面向真实世界的生产力，强调可在普通硬件上自托管运行。稀疏激活设计让开源模型在消费级硬件上的部署门槛进一步降低。</description>
-  </item>
-  <item>
-    <title>抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体</title>
-    <link>http://www.geekpark.net/news/374930</link>
-    <guid isPermaLink="false">172-6</guid>
-    <pubDate>Sat, 05 Dec 2026 00:10:10 +0000</pubDate>
-    <source>极客公园</source>
-    <description>抖音开放平台推出官方命令行工具 Douyin CLI，开放抖音 CLI、AI 分身 CLI 和兴趣卡 CLI 三项能力，用户可用自然语言指令完成作品分析、视频投稿与评论互动。AI 分身 CLI 支持创建和管理抖音 AI 分身。这是内容平台首次把账号操作能力系统性开放给 AI 智能体。</description>
-  </item>
-  <item>
-    <title>DeepSeek 发布开源 AI 系统性风险管理政策</title>
-    <link>https://www.oschina.net/news/504061</link>
-    <guid isPermaLink="false">172-7</guid>
-    <pubDate>Fri, 04 Dec 2026 06:11:38 +0000</pubDate>
-    <source>开源中国</source>
-    <description>DeepSeek 在官网发布《DeepSeek AI 系统性风险管理政策摘要》，明确当模型能力达到或超过全球前沿水平时，除非能证明剩余风险与安全红线之间有充分安全裕度，否则不得公开模型权重。DeepSeek 此前以 MIT 协议、全套权重开放著称，此次政策为其开源策略设定了能力门槛。</description>
-  </item>
-  <item>
-    <title>工信部起草人形机器人伦理标准：需定期提醒并非人类</title>
-    <link>https://www.solidot.org/story?sid=86074</link>
-    <guid isPermaLink="false">172-8</guid>
-    <pubDate>Fri, 04 Dec 2026 07:33:24 +0000</pubDate>
-    <source>Solidot</source>
-    <description>工信部就《人形机器人 电气安全要求》等 9 项强制性国家标准公开征求意见，其中包含人形机器人伦理设计要求。标准拟要求机器人定期提醒用户其并非人类、身体接触前征得同意，并设置一键关闭情感模式功能，基本安全与陪伴功能不得设付费门槛。中国预计今年人形机器人产量将超过 10 万台，起草单位包括宇树科技等企业。</description>
-  </item>
-  <item>
-    <title>AI 算力供需困局之下，腾讯披露三大应对策略</title>
-    <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT1J0V0NiZjdycGpGSEliUHFGSUdDcXRlTDR2bmxwZFRZWmthZ1FMTlJqd1E3c0ZET2t1UXoxQ0djSkw2TE1tS0w4UHBkb0s3Q21uNjdvb3VUZEt5QWd6TmRUVGY5Rk5ySjZUZm5KV1c3Q1pTYXRON05Bb1l2RnJtbS11R3hySDdp?oc=5</link>
-    <guid isPermaLink="false">172-9</guid>
-    <pubDate>Sat, 05 Dec 2026 02:20:48 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>面对 AI 算力供需紧张，腾讯提出三大应对策略，涉及算力资源调度、供应链保障与成本优化等方向。报道未披露具体投入数字，但显示大厂正把算力获取与利用效率列为战略优先级。在高端芯片供应受限背景下，算力调度能力成为云厂商的关键差异化。</description>
-  </item>
-  <item>
-    <title>阶跃星辰推出 StepThesis 科研助力计划</title>
-    <link>https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html</link>
-    <guid isPermaLink="false">172-10</guid>
-    <pubDate>Fri, 04 Dec 2026 09:35:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>阶跃星辰发起阶跃科研助力计划 StepThesis，面向高校、科研院所及企业研究机构开放申请，入选者可获得专属模型 API 额度、生态合作资源与前沿能力优先内测。计划覆盖科研数据分析系统构建、异构数据清洗建模等场景。这是国产模型厂商争夺科研场景入口的最新动作。</description>
-  </item>
-  <item>
-    <title>高通酝酿手机专用 AI 协处理器，目标 2028 年本地运行千亿参数模型</title>
-    <link>https://www.ithome.com/1/037/356.htm</link>
-    <guid isPermaLink="false">172-11</guid>
-    <pubDate>Sat, 05 Dec 2026 01:10:45 +0000</pubDate>
-    <source>IT之家</source>
-    <description>高通 CEO 阿蒙在瑞银全球科技与人工智能大会上表示，公司目标到 2028 年让手机在本地运行 1000 亿参数规模 AI 模型并实现全天候续航，为此正研发专用 AI 协处理器，预计在 MWC 2027 前后推出。该协处理器采用高带宽计算技术，处理核心更靠近内存以降低延迟与功耗。端侧 AI 算力竞赛正从 NPU 走向专用协处理器。</description>
-  </item>
-  <item>
-    <title>阿里云刘伟光谈 AI Coding：真正进入企业生产力仍有三道坎</title>
-    <link>https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html</link>
-    <guid isPermaLink="false">172-12</guid>
-    <pubDate>Fri, 04 Dec 2026 10:43:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>在阿里云码上 2027 大会上，资深副总裁刘伟光表示 AI Coding 已可突破人力 7×24 小时上限、快速生成高复杂度代码，但尚未 100% 渗透企业生产场景。他认为瓶颈不在模型能力，而在哪些复杂任务可交给 AI、AI 如何进入企业内部、系统级 Agent 如何落地三个问题。企业研发体系、环境与安全能力能否跟上 AI Coding 速度，是系统性难题。</description>
-  </item>
-  <item>
-    <title>开源中国完成 D 轮融资</title>
-    <link>https://www.qbitai.com/2026/12/514932.html</link>
-    <guid isPermaLink="false">172-13</guid>
-    <pubDate>Fri, 04 Dec 2026 06:17:48 +0000</pubDate>
-    <source>量子位</source>
-    <description>国内头部科技创新基础设施服务商开源中国宣布完成 D 轮融资，具体金额未披露。公司定位为开发者底座，业务覆盖开源社区、代码托管与研发工具链。在 AI 编程工具冲击传统开发者生态的背景下，开源基础设施的融资动向值得关注。</description>
-  </item>
-  <item>
-    <title>破壳机器人 Poke-Aurora 登顶 Robocurve 具身模型实测榜</title>
-    <link>https://www.qbitai.com/2026/12/514914.html</link>
-    <guid isPermaLink="false">172-14</guid>
-    <pubDate>Fri, 04 Dec 2026 03:23:36 +0000</pubDate>
-    <source>量子位</source>
-    <description>许华哲创业公司破壳机器人发布具身模型 Poke-Aurora，在 Robocurve 具身模型实测榜登顶。该榜单以真实机器人任务评测模型能力，而非仅看仿真指标。具身智能模型的评测标准正逐步从实验室走向真实场景。</description>
-  </item>
-  <item>
-    <title>DeepSeek 发布 AI 风险管理政策；特斯拉叫停车载 AI 芯片项目</title>
-    <link>https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html</link>
-    <guid isPermaLink="false">172-15</guid>
-    <pubDate>Fri, 04 Dec 2026 02:12:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>综合报道显示，DeepSeek 发布 AI 系统性风险管理政策，对前沿模型权重开放设定安全裕度前提；特斯拉已叫停车载 AI 芯片项目，开发过程遇阻，马斯克放弃 AI4.5 芯片。此外 MiniMax、月之暗面开始招聘具身智能人才。多条消息共同反映国内 AI 公司在安全治理与人才布局上的同步调整。</description>
-  </item>
-  <item>
-    <title>OPPO 与阿里巴巴深化 AI 合作，探索个人智能体跨应用协作</title>
-    <link>https://www.ifanr.com/1698418</link>
-    <guid isPermaLink="false">172-16</guid>
-    <pubDate>Fri, 04 Dec 2026 00:24:25 +0000</pubDate>
-    <source>爱范儿</source>
-    <description>OPPO 与阿里巴巴宣布深化 AI 合作，将探索个人智能体跨应用协作能力。同期报道还提及 MiniMax M4 跑通国产算力训推、八家巨头呼吁升级后量子密码标准等消息。手机厂商与云厂商联手做跨应用智能体，是端侧 AI 落地的重要路径。</description>
-  </item>
-  <item>
-    <title>他拒绝 2 亿美元只为警告你：被藏起来的 60 页 AI 报告</title>
-    <link>https://www.youtube.com/watch?v=RYn8d5hmKgw</link>
-    <guid isPermaLink="false">171-1</guid>
-    <pubDate>Tue, 01 Dec 2026 04:40:00 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>AI Futures Project 执行主任、AI 2027 主笔 Nate Soares 在 Diary of a CEO 长访谈中，系统阐述其对超级智能失控风险的判断，并称有人曾以巨额资金换取其沉默。视频以 2 小时篇幅梳理从实验室内部争论到政策失灵的全链条，播放量已超 660 万。</description>
-  </item>
-  <item>
-    <title>超级智能 AI 的危险与人类文明的未来 | Lex Fridman 播客第 506 期</title>
-    <link>https://www.youtube.com/watch?v=69lmLakvDdE</link>
-    <guid isPermaLink="false">171-2</guid>
-    <pubDate>Wed, 02 Dec 2026 04:39:59 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Lex Fridman 与 Daniel Kokotajlo 进行近 4 小时对谈，围绕 AI 2027 情景推演、OpenAI 内部决策、时间线预测与治理路径展开。Kokotajlo 详述其离开 OpenAI 的动机与对递归自我改进的判断，是本周信息密度最高的长对话之一。</description>
-  </item>
-  <item>
-    <title>突发：Nvidia 律师称特朗普或涉非法对华 AI 芯片交易</title>
-    <link>https://www.youtube.com/watch?v=1H6-64NpaIk</link>
-    <guid isPermaLink="false">171-3</guid>
-    <pubDate>Thu, 03 Dec 2026 04:40:06 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Nvidia 首席律师在国会山接受质询，此前黄仁勋已进行数小时闭门作证。视频披露围绕对华 AI 芯片出口的指控细节，播放量达 120 万，是本周传播最广的芯片管制报道。</description>
-  </item>
-  <item>
-    <title>比尔·盖茨：大规模 AI 网络攻击不可避免 | 经济学人</title>
-    <link>https://www.youtube.com/watch?v=6Qyp2vygWo4</link>
-    <guid isPermaLink="false">171-4</guid>
-    <pubDate>Thu, 03 Dec 2026 19:39:59 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>盖茨在经济学人访谈中警告，AI 驱动的生物恐怖主义可能造成数万人死亡，针对医院、电力与水务系统的网络攻击也将常态化。他呼吁在 AI 能力扩散前建立全球性防御与监测机制。</description>
   </item>
 </channel></rss>

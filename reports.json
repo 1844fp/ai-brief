@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:26:39.355595",
+ "generated_at": "2026-12-09T17:38:36.687548",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 175,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-09",
+   "created_at": "2026-12-09T09:38:35.137663+00:00",
+   "item_count": 18,
+   "llm_ok": true,
+   "url": "reports/2026-12-09/news_daily_cn-173835.html"
+  },
   {
    "id": 174,
    "task": "news_daily_cn",
@@ -1515,6 +1524,222 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "字节跳动组织调整：CEO 梁汝波兼任大模型负责人",
+   "url": "http://www.geekpark.net/news/375087",
+   "source": "极客公园",
+   "summary": "字节跳动宣布新一轮组织架构调整，CEO 梁汝波兼任大模型部门负责人，「创造力服务平台」负责人谭待向其汇报。信息平台业务方面，抖音、TikTok、今日头条、番茄小说和红果短剧的产品战略、研发及算法团队完成整合。此举意在强化产品与技术驱动，适应 AI 技术快速发展的挑战。",
+   "why": null,
+   "category": "大厂 AI 战略",
+   "heat": 5,
+   "published": "2026-12-08T23:48:38+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "阿里巴巴成立企业 AI 事业部，陈宇森领衔",
+   "url": "https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html",
+   "source": "雷锋网",
+   "summary": "阿里巴巴在 ATH 成立企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊团队及企业级软件产品，由陈宇森整体统筹。阿里认为大模型在 Coding 和 Agent 能力上的突破正根本性变革传统软件形态，企业级工作流将被多智能体协同重构。",
+   "why": null,
+   "category": "大厂 AI 战略",
+   "heat": 5,
+   "published": "2026-12-09T04:14:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "华为回应余承东不再直接负责 AI 大模型业务传闻：相关说法不实",
+   "url": "https://www.ithome.com/1/039/232.htm",
+   "source": "IT之家",
+   "summary": "针对自媒体称余承东将不再直接负责华为 AI 大模型业务、盘古大模型重新划归 2012 实验室的传闻，华为方面回应称「相关说法不实」。余承东自 2025 年国庆前夕接手大模型业务，2026 年 6 月曾在 HDC 上复盘盘古表现并发布开源 openPangu 2.0。",
+   "why": null,
+   "category": "大厂 AI 战略",
+   "heat": 4,
+   "published": "2026-12-09T07:57:55+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "昆仑万维发布全球首个全音频一体化模型 SkyAudio",
+   "url": "https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html",
+   "source": "雷锋网",
+   "summary": "昆仑万维发布 SkyAudio，将语音、音乐、音效与环境声纳入同一模型，支持从文字生成完整声景及按指令修改音频，覆盖 74 种音频编辑功能、400 多种语言和 26 种中文方言。在 Seed-TTS 标准评测中，英文词错误率 0.66%、中文字符错误率 0.46%，双语平均 0.56%，低于所列商业 API 与开放权重基线。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 4,
+   "published": "2026-12-09T02:49:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "面壁智能开源原生端侧智能体基座 MiniCPM5-15B-A2.5B",
+   "url": "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html",
+   "source": "雷锋网",
+   "summary": "面壁智能发布并开源新一代原生端侧智能体基座 MiniCPM5-15B-A2.5B，兼具高阶推理与通用智能体能力，在 AA-Index 榜单中位列 20B 以下模型第一。模型面向手机与个人电脑等终端，可就近读取本地上下文、调用本地工具，并确保数据留在设备内。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 4,
+   "published": "2026-12-08T06:29:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "蚂蚁数科发布 LingDT-Decision-Fast-1.0 决策与信息抽取模型",
+   "url": "https://www.oschina.net/news/504162",
+   "source": "开源中国",
+   "summary": "蚂蚁数科发布 LingDT-Decision-Fast-1.0，针对智能体任务中高频、低难度的判断动作，采用不逐 token 生成的方式提升决策与信息抽取效率。该模型基于百灵 Ling 系列，旨在减少 agent 在选工具、走分支、抠字段等环节的等待时间。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 3,
+   "published": "2026-12-09T08:13:32+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "龙芯 3C6000 通过国家商密二级密码模块认证",
+   "url": "https://www.ithome.com/1/039/331.htm",
+   "source": "IT之家",
+   "summary": "龙芯中科宣布，集成安全密码模块的龙芯 3C6000 获商用密码检测认证中心颁发的《商用密码产品认证证书》，符合 GM/T 0028 第二级要求。该芯片采用龙芯第四代微处理器架构，内部独立集成 SE 安全密码模块，原生支持 SM2/3/4 等国密算法，从硅片底层构建可信根。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-09T09:26:59+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "东山精密拟投资约 51 亿元布局光电集群，光模块与光芯片项目合计 20 亿元",
+   "url": "https://www.ithome.com/1/039/319.htm",
+   "source": "IT之家",
+   "summary": "东山精密与苏州市吴中区政府签署框架协议，拟规划建设集团总部及光电集群项目，预计总投资约 51 亿元。其中新建光模块项目约 10 亿元、光芯片项目约 10 亿元，另拟通过利润再投资建设维信电子扩产项目约 2 亿美元，并参与设立总规模约 10 亿元的 CVC 产业投资基金。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-09T08:53:02+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "文远知行发布新一代世界模型 WeRide GENESIS 2.0",
+   "url": "https://www.ithome.com/1/039/312.htm",
+   "source": "IT之家",
+   "summary": "文远知行将自研世界模型 WeRide GENESIS 升级至 2.0，首次把世界变量精准控制、多分支可交互平行世界推演、超长时序闭环仿真和极限对抗分级演练融入统一框架。研发人员输入文字或参考图片即可生成场景资产，并从单一样本扩展至万级场景，海外特种车辆场景生成可从数周缩短至一天。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-09T08:28:04+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "复旦调研 632 位老人：蚂蚁阿福等 AI 工具显著提升健康认知",
+   "url": "https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html",
+   "source": "雷锋网",
+   "summary": "复旦大学老龄研究院发布报告，基于全国 6 省 12 区县 632 位老人、为期 6 个月的追踪调研与随机对照实验，发现以蚂蚁阿福为代表的健康 AI 正在释放老年人被隐匿的健康需求。在 AI 辅助与反思提示结合的情况下，老年人健康知识判断正确率较初始水平提升超过 22 个百分点。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-09T03:35:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "中国信通院全球大模型测试结果公布：代码能力前十中国产模型仅 MiniMax M4",
+   "url": "https://www.qbitai.com/2026/12/516144.html",
+   "source": "量子位",
+   "summary": "中国信通院公布全球大模型测试结果，在代码能力专项前十榜单中，MiniMax M4 成为唯一入围的国产模型。该结果反映出国产模型在代码生成这一高价值场景中与海外头部模型仍存在差距。",
+   "why": null,
+   "category": "模型评测",
+   "heat": 3,
+   "published": "2026-12-09T08:49:09+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "OpenRouter 报告：智能体占词元 79%，中国开源模型占 83%",
+   "url": "https://www.ifanr.com/1699870",
+   "source": "爱范儿",
+   "summary": "OpenRouter 报告显示，智能体已占平台词元消耗的 79%，人类直接使用退居少数；中国开源模型在相关统计中占比达 83%。多家媒体报道称，3130 万亿 Token 的消耗结构揭示 AI 市场正从人机对话转向智能体自动调用。",
+   "why": null,
+   "category": "行业趋势",
+   "heat": 3,
+   "published": "2026-12-09T05:53:55+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "DeepSeek 限流背后：从模型提供方转向底座提供方",
+   "url": "https://www.tmtpost.com/8233829.html",
+   "source": "钛媒体",
+   "summary": "钛媒体分析认为，DeepSeek 近期限流是在把公司从「模型提供方」往「底座提供方」推，限流本质是保护底座的算力。文章指出，这一策略调整反映 DeepSeek 在算力约束下重新界定自身在生态中的角色。",
+   "why": null,
+   "category": "大厂 AI 战略",
+   "heat": 3,
+   "published": "2026-12-09T08:28:43+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "剪映官方插件独家上线豆包工作一周，使用次数超 1000 万",
+   "url": "https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html",
+   "source": "雷锋网",
+   "summary": "豆包官方数据显示，剪映官方插件独家上线豆包工作一周内使用次数超过 1000 万，位居插件前列。该插件支持一句话调用剪映完成视频剪辑与多轨编辑，口播场景下可一句话完成去重、口误与卡顿调整、字幕添加。豆包工作此前已接入 Kimi、GLM、DeepSeek 等第三方模型。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-08T07:44:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "睦灵科技开源机器人操控智能体 Neso",
+   "url": "https://www.ncsti.gov.cn/kjdt/kjrd/202612/t20261209_268425.html",
+   "source": "Google News 中文",
+   "summary": "睦灵科技开源机器人操控智能体 Neso，大模型用约千 GPU 小时学会操控机器人。该工作将大模型训练与真实机器人操控结合，并以开源方式释放模型与训练方法。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 2,
+   "published": "2026-12-09T06:59:51+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "莱斯信息发布首个低空行业大模型",
+   "url": "http://stock.stockstar.com/RB2026120900024181.shtml",
+   "source": "Google News 中文",
+   "summary": "莱斯信息发布首个低空行业大模型，面向低空经济场景提供专用模型能力。低空经济作为政策重点方向，正吸引空管与信息化厂商布局行业模型。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 2,
+   "published": "2026-12-09T08:00:24+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "国内公司跑通芯片级抗量子安全底座底层固件",
+   "url": "https://www.qbitai.com/2026/12/515980.html",
+   "source": "量子位",
+   "summary": "量子位报道，在科技巨头呼吁密码升级的背景下，国内已有公司跑通芯片级抗量子安全底座的底层固件，覆盖从终端到边缘的核心数据资产保护。该方案将抗量子密码能力下沉至芯片与固件层。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 2,
+   "published": "2026-12-08T08:12:21+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "《中国企业家》2026 年「25 位影响力企业家」揭晓：雷军、刘强东、梁文锋入选",
+   "url": "https://www.ithome.com/1/039/318.htm",
+   "source": "IT之家",
+   "summary": "《中国企业家》公布 2026 年度「25 位影响力企业家」名单，雷军、刘强东、梁文锋、吴泳铭、陈天石、王兴兴等入选，覆盖汽车、AI、芯片、消费零售、机器人等领域。榜单介绍提到小米未来五年研发投入将达 2000 亿元，梁文锋带领 DeepSeek 推进模型适配国产算力。",
+   "why": null,
+   "category": "行业人物",
+   "heat": 2,
+   "published": "2026-12-09T08:40:33+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
