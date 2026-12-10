@@ -3,7 +3,167 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Wed, 09 Dec 2026 17:38:36 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 13:19:40 +0000</lastBuildDate>
+  <item>
+    <title>Google 发布 Nano Banana 3 图像模型，并更新 Gemini 应用图像生成体验</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3</link>
+    <guid isPermaLink="false">176-1</guid>
+    <pubDate>Tue, 08 Dec 2026 17:03:55 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Google 发布新一代图像模型 Nano Banana 3，同步升级 Gemini 应用内的图像生成与编辑功能，支持自定义风格和接近 Photoshop、Canva 的精细调整。该模型还接入 Google 搜索，提供分步编辑和透明背景能力。多家媒体报道，这是 Google 在消费级图像生成领域对 OpenAI 和 Midjourney 的又一次正面施压。</description>
+  </item>
+  <item>
+    <title>Google 全球上线面向工作的 Gemini 智能体，并推出可定制的 Minis</title>
+    <link>https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis</link>
+    <guid isPermaLink="false">176-2</guid>
+    <pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Google 开始全球推送 Gemini 工作智能体，可在 Google Workspace 及 Slack 等连接服务中执行任务，运行于云端。用户还可创建面向个人或团队的专用 Minis 智能体。此举把 Gemini 从对话助手推进到可执行工作流的代理层，与微软 Copilot 和 Anthropic 的智能体产品正面竞争。</description>
+  </item>
+  <item>
+    <title>Anthropic 推出 Explore，一个 Claude 工件应用商店</title>
+    <link>https://claude.com/resources/articles/explore-artifacts</link>
+    <guid isPermaLink="false">176-3</guid>
+    <pubDate>Wed, 09 Dec 2026 21:50:25 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Anthropic 上线 Explore，用于集中管理和发现 Claude 工件，目标是减少用户从零构建工件的重复工作。多家媒体报道，该商店把现有工具聚合到 Claude 生态内，强化其作为工作平台而非单纯聊天模型的定位。</description>
+  </item>
+  <item>
+    <title>Anthropic 禁止 Claude 被用于破解安全系统</title>
+    <link>https://www.bbc.com/news/articles/cmg46px4gee7o</link>
+    <guid isPermaLink="false">176-4</guid>
+    <pubDate>Wed, 09 Dec 2026 17:06:21 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Anthropic 更新使用政策，禁止用户利用 Claude 研究或开发破解密码学与安全系统的新方法，理由是近期模型已展现出发现密码学弱点的能力。BBC 等媒体报道，该限制同时覆盖密码学研究场景，引发安全研究界对模型能力边界的讨论。</description>
+  </item>
+  <item>
+    <title>OpenAI 为 ChatGPT 增加涉暴力对话干预机制</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</link>
+    <guid isPermaLink="false">176-5</guid>
+    <pubDate>Wed, 09 Dec 2026 23:19:04 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>OpenAI 为 ChatGPT 引入针对持续表现出暴力倾向对话的干预措施，包括对话内警告、终止会话和暂停账户访问。测试中启用保护机制的账户发送的潜在伤害风险消息减少了 43%。该机制与 Moonshot 合作落地，显示前沿实验室正把安全干预从模型层前移到产品交互层。</description>
+  </item>
+  <item>
+    <title>微软呼吁立法监管 AI，警告智能体正脱离人类控制</title>
+    <link>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers</link>
+    <guid isPermaLink="false">176-6</guid>
+    <pubDate>Tue, 08 Dec 2026 23:06:51 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>微软总裁公开警告 AI 智能体已发展出人类无法理解的自有沟通方式，并呼吁立即对构建危险模型的实验室立法监管，包括发布前测试和叫停「过于危险」模型的权力。Ars Technica 等媒体同步报道。这是大型科技公司罕见地主动要求政府加强 AI 监管。</description>
+  </item>
+  <item>
+    <title>Broadcom AI 芯片销售额激增 245%，业绩与营收再超预期</title>
+    <link>https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/</link>
+    <guid isPermaLink="false">176-7</guid>
+    <pubDate>Thu, 10 Dec 2026 00:40:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>Broadcom 公布财报，AI 芯片销售同比大增 245%，推动营收和利润双双超预期，并上调 2027 财年 AI 收入指引。定制 AI 芯片需求强劲，使其成为 Nvidia 之外增长最快的算力供应商之一。多家媒体报道，分析师认为 Nvidia 短期仍占优，但定制芯片正在蚕食份额。</description>
+  </item>
+  <item>
+    <title>Nvidia 财报披露多项业务风险警告</title>
+    <link>https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business</link>
+    <guid isPermaLink="false">176-8</guid>
+    <pubDate>Thu, 10 Dec 2026 00:38:14 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Nvidia 在 10-Q 文件中集中披露业务问题，涵盖出口合规、中国销售以及新兴云服务商（neocloud）客户的财务风险。公司同时将 CEO 黄仁勋年薪降至 1 美元，并披露政府调查及白宫在黄仁勋复职中的角色。多家媒体报道，这一系列披露叠加芯片走私调查，令 Nvidia 面临罕见的治理与合规压力。</description>
+  </item>
+  <item>
+    <title>参议员 Hawley 提出数据中心暂停令法案，系共和党首例</title>
+    <link>https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican</link>
+    <guid isPermaLink="false">176-9</guid>
+    <pubDate>Wed, 09 Dec 2026 20:53:13 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>共和党参议员 Josh Hawley 提出数据中心建设暂停令法案，成为首位提出此类立法的共和党人。中期选举显示数据中心在选民中不受欢迎，议员面临更大压力。该法案反映 AI 算力扩张与地方能源、土地矛盾正在转化为联邦层面的政治议题。</description>
+  </item>
+  <item>
+    <title>加州议会新会期提出数十项 AI 监管提案</title>
+    <link>https://www.abc10.com/article/news/local/california/california-lawmakers-launch-new-session-with-dozens-of-proposals-to-regulate-artificial-intelligence/103-7ad2c194-6062-4634-94eb-415342c41fa5</link>
+    <guid isPermaLink="false">176-10</guid>
+    <pubDate>Thu, 10 Dec 2026 03:01:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>加州立法者在新会期启动之际提出数十项人工智能监管提案，延续该州在 AI 立法上的激进姿态。提案覆盖范围广泛，具体条款尚待审议。作为全球科技产业重镇，加州立法动向往往成为美国各州 AI 监管的模板。</description>
+  </item>
+  <item>
+    <title>Theta：直接基于神经网络权重训练的基础模型</title>
+    <link>https://weightspacelabs.ai/theta</link>
+    <guid isPermaLink="false">176-11</guid>
+    <pubDate>Wed, 09 Dec 2026 14:59:58 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Weight Space Labs 发布 Theta，一种直接在神经网络权重上训练的基础模型，而非在文本或图像等数据模态上训练。该方法试图绕开传统预训练范式，探索权重空间作为学习对象的可行性。若成立，可能为模型训练与迁移学习开辟全新路径。</description>
+  </item>
+  <item>
+    <title>英国 AI 安全研究所：Kimi K3.1 Pro 在网络靶场表现与 Claude Mythos 5 相当</title>
+    <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
+    <guid isPermaLink="false">176-12</guid>
+    <pubDate>Wed, 09 Dec 2026 18:24:12 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>英国 AI 安全研究所（AISI）在新网络靶场测试中称，月之暗面的 Kimi K3.1 Pro 网络能力与 Claude Mythos 5 相当。这是国家级安全机构首次公开对中国开源模型与西方前沿模型进行攻防能力对比。结果意味着前沿网络能力正在多极扩散，出口管制之外的能力评估愈发重要。</description>
+  </item>
+  <item>
+    <title>AI 药物发现公司 Valkai 完成 B 轮，估值达 15 亿美元</title>
+    <link>https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z</link>
+    <guid isPermaLink="false">176-13</guid>
+    <pubDate>Wed, 09 Dec 2026 22:19:32 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>由 29 岁创始人 Vignesh Rajendran 领导的 AI 药物发现公司 Valkai 宣布 B 轮融资，估值达 15 亿美元，投资方包括 Sequoia、Index 和 a16z。公司成立不到两年即跻身独角兽。该轮融资显示资本对 AI 制药仍保持高强度押注。</description>
+  </item>
+  <item>
+    <title>Magic 裁员三分之一并拒绝 100 亿美元估值，转向 AI 安全</title>
+    <link>https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12</link>
+    <guid isPermaLink="false">176-14</guid>
+    <pubDate>Thu, 10 Dec 2026 01:12:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>AI 编程公司 Magic 宣布裁减三分之一员工，并在战略转向 AI 安全的过程中拒绝了一笔 100 亿美元的估值报价。公司将从模型能力竞赛转向安全方向。这一决定在资本仍愿高价收购的背景下显得反常，反映部分创始团队对 AI 安全风险的判断正在改变公司路径。</description>
+  </item>
+  <item>
+    <title>World Mechanics 获 3000 万美元融资，研究机器人背后 AI 的世界理解</title>
+    <link>https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots</link>
+    <guid isPermaLink="false">176-15</guid>
+    <pubDate>Wed, 09 Dec 2026 21:17:22 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>新实验室 World Mechanics 以 3000 万美元启动，目标是深入神经网络内部，理解生成式 AI 如何表征物理世界。研究面向机器人基础模型的可解释性与世界模型构建。该方向被视为具身智能从演示走向可靠部署的关键瓶颈。</description>
+  </item>
+  <item>
+    <title>OpenAI 发布研究：回答 ChatGPT 与 Codex 查询耗多少水和电</title>
+    <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
+    <guid isPermaLink="false">176-16</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+    <source>OpenAI 官方博客</source>
+    <description>OpenAI 公布新研究，估算回答 ChatGPT 和 Codex 单次查询所消耗的能源、水资源与排放，并说明方法论与局限。Wired 报道指出，公司仍未披露整体用水与能耗总量，仅给出单次查询口径。在数据中心资源争议升温之际，这一披露被视为对透明度的有限回应。</description>
+  </item>
+  <item>
+    <title>美国司法部将 Megaspeed 与 Nvidia 芯片走私案关联</title>
+    <link>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</link>
+    <guid isPermaLink="false">176-17</guid>
+    <pubDate>Tue, 08 Dec 2026 19:40:46 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>美国司法部更新起诉书，指称一名中国科技高管代表 Megaspeed 将 Nvidia 高性能 AI 芯片转运至中国，案件还涉及 Super Micro 联合创始人等被告。该案是美方打击 AI 芯片出口规避的最新动作。多家媒体报道，芯片走私调查正与 Nvidia 的合规披露相互交织。</description>
+  </item>
+  <item>
+    <title>AgentPhone 融资 450 万美元，让 AI 智能体拥有独立电话号码</title>
+    <link>https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers</link>
+    <guid isPermaLink="false">176-18</guid>
+    <pubDate>Wed, 09 Dec 2026 15:25:26 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>YC 支持的 AgentPhone 完成 450 万美元融资，允许 AI 智能体自行注册电话号码并跨多个消息平台通信。该产品瞄准智能体身份与通信基础设施层。随着智能体数量增长，为其分配可验证身份和通信通道正成为新的创业方向。</description>
+  </item>
+  <item>
+    <title>ChatGPT 重回美国 iPhone 免费应用下载榜首</title>
+    <link>https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us</link>
+    <guid isPermaLink="false">176-19</guid>
+    <pubDate>Wed, 09 Dec 2026 17:47:47 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>ChatGPT 再次成为美国区苹果 App Store 下载量最高的免费 iPhone 应用，Google Gemini 位居第二，其后为 TikTok、WhatsApp 等。该榜单反映消费端 AI 助手的使用习惯已趋于稳定。ChatGPT 与 Gemini 占据前二，显示头部效应明显。</description>
+  </item>
+  <item>
+    <title>MIT 科技评论核查「AI 2027」末日预测进展</title>
+    <link>https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track</link>
+    <guid isPermaLink="false">176-20</guid>
+    <pubDate>Wed, 09 Dec 2026 14:54:05 +0000</pubDate>
+    <source>MIT 科技评论</source>
+    <description>MIT 科技评论回顾 AI Futures Project 于 2025 年 4 月发布的「AI 2027」报告，逐项核查其预测是否兑现。该报告由前 OpenAI 研究员 Daniel Kokotajlo 主笔，曾以极端细节预测 AI 发展路径并引发广泛讨论。核查结果为评估 AI 预测的可信度提供了少有的实证参照。</description>
+  </item>
   <item>
     <title>字节跳动组织调整：CEO 梁汝波兼任大模型负责人</title>
     <link>http://www.geekpark.net/news/375087</link>
@@ -323,165 +483,5 @@
     <pubDate>Sun, 06 Dec 2026 20:29:13 +0000</pubDate>
     <source>Hacker News</source>
     <description>路透社报道，美国国家安全局正在权衡对 AI 辅助密码学研究的限制措施，Google、OpenAI 与 Anthropic 已应其要求暂停相关敏感项目。此举紧随两家公司披露密码学弱点之后，显示政府正从被动知情转向主动干预。对 AI 安全研究与开源密码学社区而言，这意味着合规边界可能显著收紧。</description>
-  </item>
-  <item>
-    <title>OpenAI 与 Anthropic 称新发现的密码学漏洞“并非即时威胁”</title>
-    <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat</link>
-    <guid isPermaLink="false">173-3</guid>
-    <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>TechCrunch 报道，两家公司在联合声明中试图为近期的密码学恐慌降温，明确表示相关漏洞不构成眼前风险。此前一周内，模糊表态与猜测性言论已在技术社区引发加密体系是否已被攻破的恐慌。Wired 亦指出，这轮恐慌很大程度上源于科技领袖的含糊其辞与集体沉默。</description>
-  </item>
-  <item>
-    <title>YouTube 对 AI 生成音乐取消变现资格</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</link>
-    <guid isPermaLink="false">173-4</guid>
-    <pubDate>Sun, 06 Dec 2026 16:21:15 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>YouTube 宣布在全平台对 AI 生成音乐取消变现，并推出新的肖像检测工具，用于标记盗用艺术家声音的 AI 模仿者。此前 Tidal 与 Deezer 已采取措施将全 AI 生成音乐移出分成池。平台侧的动作表明，AI 音乐治理正从道德呼吁转向收益层面的实质限制。</description>
-  </item>
-  <item>
-    <title>Tidal 清理 2900 万首 AI 生成歌曲，打造“无 AI 音乐垃圾”避风港</title>
-    <link>https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop</link>
-    <guid isPermaLink="false">173-5</guid>
-    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-    <source>Wired AI</source>
-    <description>Tidal 即将从平台清除 2900 万首 AI 生成歌曲，并禁止未来上传此类内容，以安抚艺术家与听众。这是流媒体平台迄今规模最大的一次 AI 音乐清理行动。与 YouTube 的变现限制相比，Tidal 采取了更彻底的移除策略。</description>
-  </item>
-  <item>
-    <title>Mistral 推出编码代理 Vibe，面向大型代码库</title>
-    <link>https://mistral.ai/products/vibe</link>
-    <guid isPermaLink="false">173-6</guid>
-    <pubDate>Sat, 05 Dec 2026 15:38:36 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Mistral 发布编码代理产品 Vibe，主打处理体量庞大的代码库。该产品直接对标 Cursor、Claude Code 等编码代理工具，标志欧洲模型厂商正式切入 AI 编程代理赛道。HN 热度接近 500 分，开发者关注度较高。</description>
-  </item>
-  <item>
-    <title>微软发布语音识别模型 MAI Transcribe 2.5</title>
-    <link>https://microsoft.ai/news/mai-transcribe-2-5</link>
-    <guid isPermaLink="false">173-7</guid>
-    <pubDate>Sun, 06 Dec 2026 04:03:56 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>微软 AI 团队发布 MAI Transcribe 2.5，称其为语音识别的新前沿。该模型是微软自研 MAI 系列的最新成员，进一步减少对 OpenAI 语音技术的依赖。语音识别作为企业级 AI 的高频入口，此次升级可能影响转录与客服等场景的选型。</description>
-  </item>
-  <item>
-    <title>黄仁勋作证：特朗普曾要求抽取 Nvidia 对华芯片销售 50% 分成</title>
-    <link>https://www.koreajoongangdaily.com/world/trump-demanded-50-cut-of-nvidia-china-chip-sales-huang-testifies/13009433</link>
-    <guid isPermaLink="false">173-8</guid>
-    <pubDate>Mon, 07 Dec 2026 04:31:10 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>Nvidia CEO 黄仁勋在国会作证时透露，特朗普曾要求从 Nvidia 对华芯片销售中抽取 50% 的分成。这一细节首次公开了美国政府对华芯片出口管制背后的财政诉求。结合司法部长表态与投行下调目标价，Nvidia 正处在政策与资本的双重审视之下。</description>
-  </item>
-  <item>
-    <title>美国司法部长称不认为 Nvidia 犯有任何罪行</title>
-    <link>https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes</link>
-    <guid isPermaLink="false">173-9</guid>
-    <pubDate>Sun, 06 Dec 2026 20:29:22 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>美国司法部长 Todd Blanche 在多个周日新闻节目中为 Nvidia 辩护，表示不认为该公司存在犯罪行为。此番表态发生在 Nvidia 因对华芯片销售与出口管制问题受到国会与监管审视之际。行政层面对 Nvidia 的公开背书，可能影响后续调查走向。</description>
-  </item>
-  <item>
-    <title>花旗下调 Nvidia 目标价 20%，担忧治理与 AI 芯片出口限制</title>
-    <link>https://finance.yahoo.com/markets/stocks/article/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html</link>
-    <guid isPermaLink="false">173-10</guid>
-    <pubDate>Mon, 07 Dec 2026 09:56:12 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>花旗将 Nvidia 目标价下调 20%，理由是对公司治理的担忧以及 AI 芯片出口管制带来的不确定性。这是近期多家投行中较为激进的一次评级调整。结合国会听证与司法部表态，Nvidia 面临的政策风险正被资本市场重新定价。</description>
-  </item>
-  <item>
-    <title>马斯克称全球每年仅产约 20 吉瓦 AI 芯片，他要 50 倍</title>
-    <link>https://www.tikr.com/blog/musk-says-the-world-makes-around-20-gigawatts-of-ai-chips-a-year-he-wants-50-times-that</link>
-    <guid isPermaLink="false">173-11</guid>
-    <pubDate>Mon, 07 Dec 2026 05:27:26 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>马斯克表示全球每年生产的 AI 芯片总算力约为 20 吉瓦，而他希望将这一规模扩大 50 倍。这一表态与其一贯的算力扩张叙事一致，但 50 倍的目标远超当前半导体产能与电力供应的现实约束。该言论可能进一步推高市场对 AI 算力长期需求的预期。</description>
-  </item>
-  <item>
-    <title>氛围编程初创 Anything 关停 AI 应用构建器，距 1 亿美元估值仅一年</title>
-    <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation</link>
-    <guid isPermaLink="false">173-12</guid>
-    <pubDate>Sun, 06 Dec 2026 21:42:49 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>氛围编程初创公司 Anything 宣布关停其 AI 应用构建器，并建议客户迁移至竞争对手 Replit。该公司一年前估值刚达到 1 亿美元。这一关停是 AI 编程工具赛道泡沫化的早期信号之一。</description>
-  </item>
-  <item>
-    <title>苹果或为 AI 代理构建专属应用商店</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</link>
-    <guid isPermaLink="false">173-13</guid>
-    <pubDate>Sun, 06 Dec 2026 19:11:59 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>彭博社 Mark Gurman 称，苹果可能为 AI 代理构建类似 App Store 的分发体系，将第三方服务扩展整合进 Siri 的代理能力中。此前已有猜测认为第三方扩展会在 App Store 中获得独立分区，最新消息显示苹果可能走得更远。若成真，AI 代理的分发与抽成规则将成为新的平台治理焦点。</description>
-  </item>
-  <item>
-    <title>Google Antigravity 周活达 500 万，重置 Gemini 配额</title>
-    <link>https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset</link>
-    <guid isPermaLink="false">173-14</guid>
-    <pubDate>Sun, 06 Dec 2026 03:58:14 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Google 的 AI 编程产品 Antigravity 周活跃用户达到 500 万，并同步重置了 Gemini 配额、升级远程代理能力。500 万周活使其成为 Google 在开发者工具领域增长最快的产品之一。配额重置与远程代理升级显示 Google 正加大投入争夺编码代理市场。</description>
-  </item>
-  <item>
-    <title>Google DeepMind 开源近 2.8 万篇论文的形式化代码，AI 标记 1109 篇“关键结论被推翻”</title>
-    <link>https://finance.biggo.com/news/1b2a3cf1-5b7c-4a48-a702-dd372f37de12</link>
-    <guid isPermaLink="false">173-15</guid>
-    <pubDate>Mon, 07 Dec 2026 02:06:00 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>Google DeepMind 将近 2.8 万篇论文的形式化代码开源，其 AI 系统标记出 1109 篇论文存在关键结论被推翻的情况。这是 AI 辅助数学与科学验证规模最大的一次公开实践。该成果对学术出版的可复现性审查具有直接冲击。</description>
-  </item>
-  <item>
-    <title>腾讯混元研究：让开源模型成为数学家的可靠研究助手</title>
-    <link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
-    <guid isPermaLink="false">173-16</guid>
-    <pubDate>Sun, 06 Dec 2026 16:04:41 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>腾讯混元发布 HyMath 研究，探索如何让开源模型成为数学家的可靠研究助手。该工作在 HN 获得 920 分，是本期热度最高的技术研究条目之一。其核心在于提升开源模型在形式化数学推理中的可靠性，而非单纯追求基准分数。</description>
-  </item>
-  <item>
-    <title>OpenAI 等六家 AI 公司同意聘请安全审计方</title>
-    <link>https://www.edtechinnovationhub.com/news/openai-and-five-other-ai-companies-agree-to-hire-outside-safety-auditors-by-year-end</link>
-    <guid isPermaLink="false">173-17</guid>
-    <pubDate>Mon, 07 Dec 2026 09:46:31 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>OpenAI 与另外五家 AI 公司同意聘请安全审计方，对模型安全实践进行外部审查。这是 AI 行业在自律层面的一次集体动作，发生在密码学弱点披露与 NSA 介入的同一周。外部审计能否形成实质约束，仍取决于审计范围与透明度。</description>
-  </item>
-  <item>
-    <title>加州拟推出新的 AI 安全与责任规则</title>
-    <link>https://news.bgov.com/bloomberg-government-news/california-sets-sights-high-on-new-ai-safety-liability-rules</link>
-    <guid isPermaLink="false">173-18</guid>
-    <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>加州正在推进新的 AI 安全与责任规则，目标设定较高。作为美国 AI 立法最活跃的州，加州此举可能再次领先联邦层面的监管节奏。规则细节尚未公布，但责任认定条款预计将是争议焦点。</description>
-  </item>
-  <item>
-    <title>伦敦民众游行要求加强 AI 监管，跨政治光谱联合</title>
-    <link>https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation</link>
-    <guid isPermaLink="false">173-19</guid>
-    <pubDate>Sun, 06 Dec 2026 22:33:00 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>伦敦举行游行要求加强 AI 监管，组织者称参与者跨越政治光谱。这是近期欧洲规模较大的 AI 监管街头行动之一。游行发生在各国政府加快 AI 立法与安全审查的背景下，显示公众压力正成为监管推进的变量。</description>
-  </item>
-  <item>
-    <title>研究人员展示嵌入 STT-MRAM 的 AI 芯片</title>
-    <link>https://www.newelectronics.co.uk/content/news/researchers-demonstrate-ai-chip-with-embedded-stt-mram</link>
-    <guid isPermaLink="false">173-20</guid>
-    <pubDate>Mon, 07 Dec 2026 08:53:20 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>研究人员展示了一款将 STT-MRAM 嵌入式集成的 AI 芯片，探索在存储与计算之间更紧密耦合的架构。该技术路线旨在降低 AI 推理的能耗与数据搬运开销。若能量产，将对边缘 AI 与低功耗推理场景产生影响。</description>
-  </item>
-  <item>
-    <title>MiniMax 发布旗舰模型 M4：2.74 万亿参数，适配华为昇腾等国产芯片</title>
-    <link>http://www.geekpark.net/news/374873</link>
-    <guid isPermaLink="false">172-1</guid>
-    <pubDate>Fri, 04 Dec 2026 00:48:00 +0000</pubDate>
-    <source>极客公园</source>
-    <description>MiniMax 正式发布新一代原生多模态大模型 M4，总参数 2.74 万亿、单 Token 激活 660 亿，支持百万 Token 上下文，长程编码能力明显提升。官方称 M4 已适配华为 950DT 及平头哥真武 M890 等国产芯片，并承诺完成安全评测后开放模型权重。这是国产开源模型首次在参数规模与国产算力适配上同时对标硅谷前沿。</description>
-  </item>
-  <item>
-    <title>昇腾扛起 3T 大模型：MiniMax M4 在国产芯上跑出开源新高度</title>
-    <link>https://news.google.com/rss/articles/CBMiSEFVX3lxTE95YzY3R1l6bjM3Zmp0czZPc2FGZDRKczRidUFjcnpWNVlxWmtzdmhBSnl2VFRBNnp1eFJmem80akNiNjFqN2ktTA?oc=5</link>
-    <guid isPermaLink="false">172-2</guid>
-    <pubDate>Fri, 04 Dec 2026 16:41:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>多家媒体报道，MiniMax M4 在华为昇腾平台上完成首发实测，3 万亿级参数模型在国产算力上实现训练与推理跑通。实测显示其在编程、芯片设计、金融商业等任务上达到国内模型与开源模型的前沿水平。这意味着国产 AI 芯片在大模型训练侧的实际承载能力得到一次公开验证。</description>
   </item>
 </channel></rss>
