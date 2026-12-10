@@ -3,7 +3,167 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Thu, 10 Dec 2026 13:19:40 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 07:30:54 +0000</lastBuildDate>
+  <item>
+    <title>诉讼文件称Dario Amodei批准从LibGen种子下载500万本书</title>
+    <link>https://twitter.com/i/trending/2130681329087906197</link>
+    <guid isPermaLink="false">177-1</guid>
+    <pubDate>Wed, 09 Dec 2026 18:43:50 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>法庭文件显示，Anthropic CEO Dario Amodei曾批准通过BitTorrent从LibGen获取约500万本图书用于模型训练。这一披露使该公司在版权诉讼中的处境更加不利，也可能影响其他AI公司对训练数据来源的合规策略。</description>
+  </item>
+  <item>
+    <title>黄仁勋提出防止英伟达芯片转售的新合规方案</title>
+    <link>https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion</link>
+    <guid isPermaLink="false">177-2</guid>
+    <pubDate>Thu, 10 Dec 2026 21:20:03 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>黄仁勋在向美国众议院情报委员会闭门听证准备的发言中表示，英伟达将对供应给区域云厂商的计算系统保留所有权，以回应芯片走私担忧。多家媒体报道称，这一安排意味着英伟达对客户运营获得前所未有的监督权，商业模式正从单纯卖芯片转向保留控制权。</description>
+  </item>
+  <item>
+    <title>黄仁勋闭门听证内容激怒众议院情报委员会成员</title>
+    <link>https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee</link>
+    <guid isPermaLink="false">177-3</guid>
+    <pubDate>Thu, 10 Dec 2026 23:21:20 +0000</pubDate>
+    <source>Wired AI</source>
+    <description>Wired报道称，黄仁勋在众议院情报委员会的闭门作证引发两党议员强烈不满，共和党议员Pat Fallon称“有些日子这份工作让你胃里翻江倒海”。听证聚焦英伟达芯片流向与出口管制执行，显示国会对其合规承诺仍存严重疑虑。</description>
+  </item>
+  <item>
+    <title>英伟达支持的Nscale因资金紧张暂停Anthropic数据中心建设</title>
+    <link>https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/</link>
+    <guid isPermaLink="false">177-4</guid>
+    <pubDate>Thu, 10 Dec 2026 20:10:31 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>Nscale表示已暂停为Anthropic建设的数据中心施工，原因是融资环境收紧。多家媒体报道称，这反映出英伟达“紧缩时代”正传导至其支持的算力基础设施项目，AI数据中心扩张的资金链压力开始显现。</description>
+  </item>
+  <item>
+    <title>美国众议院两项法案拟对开放权重AI实施KYC审查与发布禁令</title>
+    <link>https://twitter.com/superalesha/status/2130956967006908910</link>
+    <guid isPermaLink="false">177-5</guid>
+    <pubDate>Thu, 10 Dec 2026 18:59:11 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>两项众议院法案提议对开放权重模型引入客户身份验证（KYC）要求，并授权对特定模型实施权重发布禁令。若推进，将直接冲击开源模型生态与下载分发模式，引发开发者社区强烈反弹。</description>
+  </item>
+  <item>
+    <title>谷歌推出Gemini Transcribe 1与Transcribe Live 1转录模型</title>
+    <link>https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model</link>
+    <guid isPermaLink="false">177-6</guid>
+    <pubDate>Thu, 10 Dec 2026 19:29:32 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>谷歌发布两款音频转录模型Gemini Transcribe 1和Gemini Transcribe Live 1，直接集成在Gemini应用中，号称更高准确率并支持最多1000个自定义术语。多家媒体报道称，这标志着谷歌将专业级语音转写能力下放到消费级入口。</description>
+  </item>
+  <item>
+    <title>Gemini Transcribe 1登陆Hacker News热榜</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1</link>
+    <guid isPermaLink="false">177-7</guid>
+    <pubDate>Thu, 10 Dec 2026 17:17:34 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>谷歌Gemini Transcribe 1与Transcribe Live 1在Hacker News获得367分、209条评论，讨论集中在转录准确率、自定义术语上限与隐私处理方式。该条目与The Verge报道为同一发布事件，社区热度显示开发者对实时转录工具的高度关注。</description>
+  </item>
+  <item>
+    <title>阿里Qwen发布Qwen-SVG模型</title>
+    <link>https://github.com/QwenLM/Qwen-SVG</link>
+    <guid isPermaLink="false">177-8</guid>
+    <pubDate>Thu, 10 Dec 2026 12:50:21 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Qwen团队在GitHub发布Qwen-SVG，聚焦SVG矢量图形生成任务，登上Hacker News热榜获得608分。该模型延续Qwen系列在多模态与结构化输出方向的开源路线，具体参数与评测细节尚待社区验证。</description>
+  </item>
+  <item>
+    <title>GitLab向所有实例推送提示注入内容引发安全争议</title>
+    <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance</link>
+    <guid isPermaLink="false">177-9</guid>
+    <pubDate>Thu, 10 Dec 2026 20:13:06 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>有开发者披露GitLab向所有实例推送了包含提示注入的内容，在Hacker News获得302分、167条评论。事件凸显AI功能嵌入DevOps平台后，供应链式提示注入成为新的攻击面。</description>
+  </item>
+  <item>
+    <title>OpenAI与Ligo Biosciences发布冷冻电镜基准CryoAnalysisBench</title>
+    <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
+    <guid isPermaLink="false">177-10</guid>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+    <source>OpenAI 官方博客</source>
+    <description>OpenAI与Ligo Biosciences构建CryoAnalysisBench，用100项冷冻电镜任务测试AI能力，GPT-6.2 Astra在部分较简单的分子结构重建上达到专家水平。该基准为AI在结构生物学中的实际能力提供了可复现的评测框架。</description>
+  </item>
+  <item>
+    <title>DeepMind发布AlphaFold Kinome，绘制细胞信号传导图谱</title>
+    <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</link>
+    <guid isPermaLink="false">177-11</guid>
+    <pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
+    <source>Google DeepMind 博客</source>
+    <description>Google DeepMind推出AlphaFold Kinome，利用3D蛋白质结构映射六个物种中细胞如何传递信号。该工作将AlphaFold从单蛋白结构预测推进到激酶组层面的系统级信号网络解析。</description>
+  </item>
+  <item>
+    <title>Chrome中的Gemini可自动应用已保存的AI技能</title>
+    <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills</link>
+    <guid isPermaLink="false">177-12</guid>
+    <pubDate>Thu, 10 Dec 2026 18:49:39 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Chrome中的Gemini新增自动应用已保存技能的能力，用户可通过对话创建技能并附加参考文件。多家媒体报道称，这让浏览器内的AI助手从一次性问答转向可复用的自动化工作流。</description>
+  </item>
+  <item>
+    <title>Google AI Ultra订阅可在多家编码代理中使用Gemini 4</title>
+    <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents</link>
+    <guid isPermaLink="false">177-13</guid>
+    <pubDate>Wed, 09 Dec 2026 22:30:00 +0000</pubDate>
+    <source>Google 官方博客 AI</source>
+    <description>谷歌宣布Google AI Ultra订阅用户可在Amp Code、Vercel的fx、Hermes Agent、OpenCode、Pi等参与计划的编码代理中直接使用Gemini 4。此举将Gemini模型嵌入第三方开发者工具链，扩大其在编程场景的分发。</description>
+  </item>
+  <item>
+    <title>谷歌更新SynthID Detector并推出Verify AI API</title>
+    <link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector</link>
+    <guid isPermaLink="false">177-14</guid>
+    <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+    <source>Google 官方博客 AI</source>
+    <description>谷歌更新SynthID Detector，新增对C2PA内容凭证的校验，并发布Verify AI API供开发者集成。该组合试图为AI生成内容提供从检测到来源验证的完整链路。</description>
+  </item>
+  <item>
+    <title>Palantir前员工创办的Conduct估值达13.5亿美元</title>
+    <link>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss</link>
+    <guid isPermaLink="false">177-15</guid>
+    <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>由Palantir前员工创办的Conduct完成新一轮融资，估值升至13.5亿美元，不到六个月增长4.5倍。该公司押注AI编码工具难以覆盖的企业软件现代化改造需求。</description>
+  </item>
+  <item>
+    <title>OpenAI与Moonshot合作在ChatGPT中引入暴力风险早期干预</title>
+    <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
+    <guid isPermaLink="false">177-16</guid>
+    <pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
+    <source>OpenAI 官方博客</source>
+    <description>OpenAI与Moonshot合作，在ChatGPT中加入聊天内警告与临时账户暂停机制，以预防与暴力相关的伤害。该措施将安全干预从内容过滤前移到行为预警层面。</description>
+  </item>
+  <item>
+    <title>加州议员牵头提出AI安全法案与开发者护栏</title>
+    <link>https://timesofsandiego.com/tech/2026/12/10/california-legislators-lead-ai-fears-frontier-development/</link>
+    <guid isPermaLink="false">177-17</guid>
+    <pubDate>Thu, 10 Dec 2026 20:55:29 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>随着AI担忧升温，加州议员率先提出多项法案，要求开发者落实安全措施并建立“护栏”。多家媒体报道称，州级立法正在填补联邦层面的监管空白。</description>
+  </item>
+  <item>
+    <title>弗吉尼亚州州长Spanberger提出全面AI监管方案</title>
+    <link>https://www.13newsnow.com/article/tech/gov-spanberger-proposes-sweeping-ai-regulations-including-limits-on-dangerous-models-and-new-penalties/291-e13dc863-e571-412b-9e03-ede8ac0c5e9c</link>
+    <guid isPermaLink="false">177-18</guid>
+    <pubDate>Thu, 10 Dec 2026 22:39:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>弗吉尼亚州州长Abigail Spanberger公布全面AI监管提案，包括对危险模型的限制与新的处罚条款。多家媒体报道称，该方案涵盖模型风险评估与开发者责任，是州层面较为激进的立法尝试。</description>
+  </item>
+  <item>
+    <title>Proton推出开源编码代理Lumo Code</title>
+    <link>https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent</link>
+    <guid isPermaLink="false">177-19</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    <source>ZDNet AI</source>
+    <description>Proton发布开源编码代理Lumo Code，正式进入编码代理竞争，主打隐私与开源可审计。ZDNet指出，部分开发者仍对其安全模型持观望态度。</description>
+  </item>
+  <item>
+    <title>谷歌翻译工程师因抗议AI武器化与开发节奏辞职</title>
+    <link>https://whyileftgoogle.ai/</link>
+    <guid isPermaLink="false">177-20</guid>
+    <pubDate>Thu, 10 Dec 2026 14:57:43 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>在谷歌工作14年的工程师Jeff Klingner公开辞职，抗议公司背离此前关于不开发AI武器的立场以及“鲁莽的AI开发节奏”。TechCrunch等媒体报道了此事，引发对科技公司AI伦理承诺的讨论。</description>
+  </item>
   <item>
     <title>Google 发布 Nano Banana 3 图像模型，并更新 Gemini 应用图像生成体验</title>
     <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3</link>
@@ -323,165 +483,5 @@
     <pubDate>Tue, 08 Dec 2026 02:55:47 +0000</pubDate>
     <source>开源中国</source>
     <description>MiniMax 开源 MFlashKV，将推理时最占显存的 KV Cache 部分迁移到 NVMe SSD，让加速器直接读写。官方数据显示，全国产 SSD 方案可降低约 99.4% 的成本，并已适配华为昇腾 950DT。这为长上下文推理提供了一条绕开昂贵 HBM 的工程路径。</description>
-  </item>
-  <item>
-    <title>中国模型的大规模强化学习跑通：MiniMax M4 技术报告解读</title>
-    <link>https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html</link>
-    <guid isPermaLink="false">174-3</guid>
-    <pubDate>Mon, 07 Dec 2026 01:59:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>雷锋网解读 MiniMax M4 技术报告《Scaling Model Intelligence Under Compute Constraints》，指出 M4 将 3T 级基模与大规模强化学习结合，并在国产昇腾 950DT 上实现单芯片 1589 Token/s 解码吞吐、单用户 100 Token/s 生成速度。报告回应了高端算力受限下如何持续提升模型智能的核心问题。</description>
-  </item>
-  <item>
-    <title>阿里巴巴发布视频生成大模型 HappyWan：45 秒视频一次性直出，最低 0.3 元/秒</title>
-    <link>https://finance.sina.cn/2026-12-08/detail-inkckpft3106674.d.html?vt</link>
-    <guid isPermaLink="false">174-4</guid>
-    <pubDate>Tue, 08 Dec 2026 02:57:59 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>阿里巴巴发布新一代视频生成大模型 HappyWan，支持一次性生成 45 秒长视频，最低价格 0.3 元/秒。多家媒体报道该模型在材质、皮肤、方言等细节上做了针对性优化，标准版与不同档位定价同步公布。这标志着国产视频生成模型在时长与成本两个维度同时推进。</description>
-  </item>
-  <item>
-    <title>字节 Seed 放弃知识蒸馏，押注 Scaling 并把国产芯片推上预训练牌桌</title>
-    <link>https://www.tmtpost.com/8231962.html</link>
-    <guid isPermaLink="false">174-5</guid>
-    <pubDate>Tue, 08 Dec 2026 02:40:18 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>钛媒体报道，字节跳动 Seed 团队放弃知识蒸馏路线，转向以 Scaling 为核心的预训练策略，并开始在国产芯片上开展预训练工作。报道称这一调整意味着国产芯片首次被推上大模型预训练的主战场。这反映出头部厂商在算力约束下对训练范式的重新选择。</description>
-  </item>
-  <item>
-    <title>腾讯混元 Hy4 用开放权重模型解决 65 道数学开放问题并公开思维链</title>
-    <link>https://www.solidot.org/story?sid=86095</link>
-    <guid isPermaLink="false">174-6</guid>
-    <pubDate>Mon, 07 Dec 2026 07:05:16 +0000</pubDate>
-    <source>Solidot</source>
-    <description>腾讯使用开放权重模型混元 Hy4 解决了 65 道数学开放问题，并公布原始思维链轨迹。腾讯从论文与专家意见中整理出 140 道尚未解决的开放问题，涵盖几何、分析、代数、数论、组合、图论与理论计算机等方向，用于评估模型数学研究能力。这是开源模型首次系统性地公开数学开放问题的求解过程。</description>
-  </item>
-  <item>
-    <title>讯飞医疗影像大模型登顶哈佛 ReXrank，1 万例未公开病例盲测第一</title>
-    <link>https://www.qbitai.com/2026/12/515891.html</link>
-    <guid isPermaLink="false">174-7</guid>
-    <pubDate>Tue, 08 Dec 2026 01:01:02 +0000</pubDate>
-    <source>量子位</source>
-    <description>讯飞医疗影像大模型在哈佛 ReXrank 评测中以 1 万例未公开病例盲测取得第一，并探索“影像云平台+大模型”的长期运营模式。该评测使用未公开病例，对模型的泛化能力提出了更高要求。这表明国产医疗影像模型在国际权威盲测中具备竞争力。</description>
-  </item>
-  <item>
-    <title>中国电信 285B 大模型正式发布，实测覆盖 7 个场景</title>
-    <link>https://www.qbitai.com/2026/12/515753.html</link>
-    <guid isPermaLink="false">174-8</guid>
-    <pubDate>Mon, 07 Dec 2026 07:21:56 +0000</pubDate>
-    <source>量子位</source>
-    <description>中国电信正式发布 285B 参数大模型，量子位对其在 7 个场景中进行了实测。作为运营商自研大模型，其发布意味着央企在基础模型层面的投入进一步加大。该模型预计将与中国电信的云网与算力资源协同落地。</description>
-  </item>
-  <item>
-    <title>商汤大装置携手昆明呈贡区，共建万 P 国产智算集群</title>
-    <link>https://www.leiphone.com/category/ai/crXC0fIjlcPkjxkk.html</link>
-    <guid isPermaLink="false">174-9</guid>
-    <pubDate>Mon, 07 Dec 2026 08:09:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>商汤大装置与昆明市呈贡区签约，落地云南智算集群项目，预计年内完成一期 4100P 国产算力建设，后续分期扩容至 10000P 规模。双方还将探索 Token 工厂运营模式，目标建成面向西南、服务南亚及东南亚的区域算力枢纽。这是国产算力在西南地区的又一大型布局。</description>
-  </item>
-  <item>
-    <title>蚂蚁链开源零知识证明虚拟机 zkDTVM，一张显卡即可实现实时证明</title>
-    <link>https://www.qbitai.com/2026/12/515845.html</link>
-    <guid isPermaLink="false">174-10</guid>
-    <pubDate>Mon, 07 Dec 2026 09:22:45 +0000</pubDate>
-    <source>量子位</source>
-    <description>蚂蚁数科旗下蚂蚁链宣布开源自主研发的零知识证明虚拟机 zkDTVM，单张显卡即可实现实时证明。在 AI 冲击传统密码算法的背景下，该开源项目旨在降低零知识证明的使用门槛。多家媒体对此进行了报道。</description>
-  </item>
-  <item>
-    <title>中国信通院人工智能所联合发布《人工智能高质量数据集建设指南（2026年）》</title>
-    <link>http://stock.stockstar.com/IG2026120800014358.shtml</link>
-    <guid isPermaLink="false">174-11</guid>
-    <pubDate>Tue, 08 Dec 2026 03:03:01 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>中国信通院人工智能所联合相关机构发布《人工智能高质量数据集建设指南（2026年）》，面向高质量数据集的建设和评估提出规范。该指南发布正值大模型训练数据质量成为行业瓶颈之际。这为数据要素市场与模型训练数据治理提供了参考框架。</description>
-  </item>
-  <item>
-    <title>国产大模型与自主算力基座加速适配</title>
-    <link>https://www.36kr.com/newsflashes/4102815867291142</link>
-    <guid isPermaLink="false">174-12</guid>
-    <pubDate>Tue, 08 Dec 2026 01:53:45 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>36Kr 报道，国产大模型与自主算力基座正在加速适配，模型厂商与芯片、云平台之间的协同明显加强。在高端算力获取受限的背景下，适配效率成为影响模型迭代速度的关键变量。这一趋势与近期 MiniMax、字节等厂商在国产芯片上的动作相互印证。</description>
-  </item>
-  <item>
-    <title>扣子品牌升级为“TRAE 轻量版”，12 月 11 日起更名并打通积分权益</title>
-    <link>https://www.leiphone.com/category/industrynews/SvzlaT6BA8VWxRWU.html</link>
-    <guid isPermaLink="false">174-13</guid>
-    <pubDate>Mon, 07 Dec 2026 10:22:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>扣子官方公告称，12 月 11 日起品牌升级为“TRAE 轻量版”，网页、客户端和 App 同步启用新名称，官网迁至 lite.trae.cn。更名后扣子纳入 TRAE 产品体系，原有功能、权益和工作区数据保持不变，两端积分与会员权益打通。这是字节 AI 编程产品线的一次体系化整合。</description>
-  </item>
-  <item>
-    <title>评测正成为端侧 AI 的“最后一公里”</title>
-    <link>https://www.qbitai.com/2026/12/515814.html</link>
-    <guid isPermaLink="false">174-14</guid>
-    <pubDate>Mon, 07 Dec 2026 08:03:39 +0000</pubDate>
-    <source>量子位</source>
-    <description>量子位报道指出，评测已从研发流程末端的一道工序，变成与算力、模型并列的第三种产能。随着端侧 AI 部署规模扩大，评测能力直接影响模型选型与落地效率。这一判断反映出端侧 AI 竞争正从模型能力转向工程化与标准化。</description>
-  </item>
-  <item>
-    <title>开源工具 Strata 带火本地跑大模型：GitHub 趋势榜第二，星标约 5.6 万</title>
-    <link>https://tech.ifeng.com/c/8ygDvi1VRM5</link>
-    <guid isPermaLink="false">174-15</guid>
-    <pubDate>Mon, 07 Dec 2026 23:31:23 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>开源工具 Strata 因支持本地运行大模型而走红，登上 GitHub 趋势榜第二，星标约 5.6 万。该工具降低了在本地环境部署和运行大模型的门槛。这显示开发者对本地化、隐私可控的模型运行方案需求旺盛。</description>
-  </item>
-  <item>
-    <title>微软开源 Freehand：把智能体运行框架精简到只剩一个 bash</title>
-    <link>https://www.oschina.net/news/504114</link>
-    <guid isPermaLink="false">174-16</guid>
-    <pubDate>Mon, 07 Dec 2026 08:59:04 +0000</pubDate>
-    <source>开源中国</source>
-    <description>微软开源智能体运行框架 Freehand，只提供一段纯描述性的运行环境说明和一个 bash，把策略决定权全部交给模型，不再使用长系统提示词和几十个预制工具。该框架与常规 harness 的对照表在 README 中列出。这代表了对智能体框架设计哲学的一种激进简化。</description>
-  </item>
-  <item>
-    <title>无问芯穹：算力基础设施的下一站是自进化</title>
-    <link>https://www.qbitai.com/2026/12/515803.html</link>
-    <guid isPermaLink="false">174-17</guid>
-    <pubDate>Mon, 07 Dec 2026 07:47:59 +0000</pubDate>
-    <source>量子位</source>
-    <description>无问芯穹在 2026 腾冲科学家论坛上提出，算力基础设施发展将迎来基于 RSI 的第三次跃迁，下一站是自进化。该判断将算力基础设施的演进与模型自我进化能力联系起来。这为智算中心的长期形态提供了新的讨论框架。</description>
-  </item>
-  <item>
-    <title>五一视界发布具身智能全系列采集产品及云边端一体化平台</title>
-    <link>http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261208_3323406.shtml</link>
-    <guid isPermaLink="false">174-18</guid>
-    <pubDate>Tue, 08 Dec 2026 02:17:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>五一视界集中发布具身智能全系列数据采集产品及云边端一体化平台，切入物理 AI 数据基础设施赛道。随着具身智能模型对真实世界数据需求上升，数据采集设备与平台正成为新的竞争焦点。这标志着物理 AI 数据基础设施竞赛进一步升温。</description>
-  </item>
-  <item>
-    <title>“成都造”全尺寸人形机器人发布：身高 2.05 米，负载超 50kg</title>
-    <link>https://m.gasgoo.com/news/70480396.html</link>
-    <guid isPermaLink="false">174-19</guid>
-    <pubDate>Tue, 08 Dec 2026 02:15:20 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>一款“成都造”全尺寸人形机器人发布，身高 2.05 米，负载超过 50kg。该机型定位全尺寸、大负载，面向工业与特种场景。这显示国内人形机器人产品在尺寸与负载能力上持续向上突破。</description>
-  </item>
-  <item>
-    <title>Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证，瞄准智能体算力底座</title>
-    <link>https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE</link>
-    <guid isPermaLink="false">174-20</guid>
-    <pubDate>Mon, 07 Dec 2026 19:00:32 +0000</pubDate>
-    <source>InfoQ 中文</source>
-    <description>Arm AGI CPU 与国产操作系统 OpenCloudOS 9 完成兼容认证，双方瞄准智能体算力底座场景。该认证意味着 Arm 架构 CPU 在国产操作系统上的适配进一步成熟。这为智能体部署提供了更多元的算力底座选择。</description>
-  </item>
-  <item>
-    <title>OpenAI 与 Anthropic 联合声明：发现互联网密码学底层弱点</title>
-    <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-    <guid isPermaLink="false">173-1</guid>
-    <pubDate>Sat, 05 Dec 2026 17:22:31 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>两家公司分别独立识别出当前互联网加密体系所依赖的数学基础存在缺陷，并称已第一时间向美国政府披露。声明强调这些弱点并非迫在眉睫的威胁，但因其嵌入密码系统数学结构本身，修复难度极高。多家媒体报道称，此事已触发联邦安全机构的高度警觉。</description>
-  </item>
-  <item>
-    <title>NSA 考虑限制 AI 驱动的密码学研究，Google、OpenAI、Anthropic 应要求暂停敏感工作</title>
-    <link>https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06</link>
-    <guid isPermaLink="false">173-2</guid>
-    <pubDate>Sun, 06 Dec 2026 20:29:13 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>路透社报道，美国国家安全局正在权衡对 AI 辅助密码学研究的限制措施，Google、OpenAI 与 Anthropic 已应其要求暂停相关敏感项目。此举紧随两家公司披露密码学弱点之后，显示政府正从被动知情转向主动干预。对 AI 安全研究与开源密码学社区而言，这意味着合规边界可能显著收紧。</description>
   </item>
 </channel></rss>

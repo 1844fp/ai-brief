@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:19:40.202380",
+ "generated_at": "2026-12-11T07:30:54.061709",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 177,
+   "task": "news_daily",
+   "title": "国外 AI 每日要闻 · 2026-12-11",
+   "created_at": "2026-12-10T23:30:52.606694+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-11/news_daily-073052.html"
+  },
   {
    "id": 176,
    "task": "news_daily",
@@ -1533,6 +1542,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily",
+   "rank": 1,
+   "title": "诉讼文件称Dario Amodei批准从LibGen种子下载500万本书",
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "source": "Hacker News",
+   "summary": "法庭文件显示，Anthropic CEO Dario Amodei曾批准通过BitTorrent从LibGen获取约500万本图书用于模型训练。这一披露使该公司在版权诉讼中的处境更加不利，也可能影响其他AI公司对训练数据来源的合规策略。",
+   "why": null,
+   "category": "监管与法律",
+   "heat": 5,
+   "published": "2026-12-09T18:43:50+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 2,
+   "title": "黄仁勋提出防止英伟达芯片转售的新合规方案",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
+   "source": "TechCrunch AI",
+   "summary": "黄仁勋在向美国众议院情报委员会闭门听证准备的发言中表示，英伟达将对供应给区域云厂商的计算系统保留所有权，以回应芯片走私担忧。多家媒体报道称，这一安排意味着英伟达对客户运营获得前所未有的监督权，商业模式正从单纯卖芯片转向保留控制权。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 5,
+   "published": "2026-12-10T21:20:03+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 3,
+   "title": "黄仁勋闭门听证内容激怒众议院情报委员会成员",
+   "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee",
+   "source": "Wired AI",
+   "summary": "Wired报道称，黄仁勋在众议院情报委员会的闭门作证引发两党议员强烈不满，共和党议员Pat Fallon称“有些日子这份工作让你胃里翻江倒海”。听证聚焦英伟达芯片流向与出口管制执行，显示国会对其合规承诺仍存严重疑虑。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 5,
+   "published": "2026-12-10T23:21:20+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 4,
+   "title": "英伟达支持的Nscale因资金紧张暂停Anthropic数据中心建设",
+   "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+   "source": "Google News 英文",
+   "summary": "Nscale表示已暂停为Anthropic建设的数据中心施工，原因是融资环境收紧。多家媒体报道称，这反映出英伟达“紧缩时代”正传导至其支持的算力基础设施项目，AI数据中心扩张的资金链压力开始显现。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 4,
+   "published": "2026-12-10T20:10:31+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 5,
+   "title": "美国众议院两项法案拟对开放权重AI实施KYC审查与发布禁令",
+   "url": "https://twitter.com/superalesha/status/2130956967006908910",
+   "source": "Hacker News",
+   "summary": "两项众议院法案提议对开放权重模型引入客户身份验证（KYC）要求，并授权对特定模型实施权重发布禁令。若推进，将直接冲击开源模型生态与下载分发模式，引发开发者社区强烈反弹。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 4,
+   "published": "2026-12-10T18:59:11+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 6,
+   "title": "谷歌推出Gemini Transcribe 1与Transcribe Live 1转录模型",
+   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "source": "The Verge AI",
+   "summary": "谷歌发布两款音频转录模型Gemini Transcribe 1和Gemini Transcribe Live 1，直接集成在Gemini应用中，号称更高准确率并支持最多1000个自定义术语。多家媒体报道称，这标志着谷歌将专业级语音转写能力下放到消费级入口。",
+   "why": null,
+   "category": "模型与产品",
+   "heat": 4,
+   "published": "2026-12-10T19:29:32+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 7,
+   "title": "Gemini Transcribe 1登陆Hacker News热榜",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+   "source": "Hacker News",
+   "summary": "谷歌Gemini Transcribe 1与Transcribe Live 1在Hacker News获得367分、209条评论，讨论集中在转录准确率、自定义术语上限与隐私处理方式。该条目与The Verge报道为同一发布事件，社区热度显示开发者对实时转录工具的高度关注。",
+   "why": null,
+   "category": "模型与产品",
+   "heat": 4,
+   "published": "2026-12-10T17:17:34+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 8,
+   "title": "阿里Qwen发布Qwen-SVG模型",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "source": "Hacker News",
+   "summary": "Qwen团队在GitHub发布Qwen-SVG，聚焦SVG矢量图形生成任务，登上Hacker News热榜获得608分。该模型延续Qwen系列在多模态与结构化输出方向的开源路线，具体参数与评测细节尚待社区验证。",
+   "why": null,
+   "category": "模型与产品",
+   "heat": 4,
+   "published": "2026-12-10T12:50:21+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 9,
+   "title": "GitLab向所有实例推送提示注入内容引发安全争议",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+   "source": "Hacker News",
+   "summary": "有开发者披露GitLab向所有实例推送了包含提示注入的内容，在Hacker News获得302分、167条评论。事件凸显AI功能嵌入DevOps平台后，供应链式提示注入成为新的攻击面。",
+   "why": null,
+   "category": "AI安全",
+   "heat": 4,
+   "published": "2026-12-10T20:13:06+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 10,
+   "title": "OpenAI与Ligo Biosciences发布冷冻电镜基准CryoAnalysisBench",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "source": "OpenAI 官方博客",
+   "summary": "OpenAI与Ligo Biosciences构建CryoAnalysisBench，用100项冷冻电镜任务测试AI能力，GPT-6.2 Astra在部分较简单的分子结构重建上达到专家水平。该基准为AI在结构生物学中的实际能力提供了可复现的评测框架。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 4,
+   "published": "2026-12-10T08:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 11,
+   "title": "DeepMind发布AlphaFold Kinome，绘制细胞信号传导图谱",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+   "source": "Google DeepMind 博客",
+   "summary": "Google DeepMind推出AlphaFold Kinome，利用3D蛋白质结构映射六个物种中细胞如何传递信号。该工作将AlphaFold从单蛋白结构预测推进到激酶组层面的系统级信号网络解析。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 4,
+   "published": "2026-12-10T13:59:25+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 12,
+   "title": "Chrome中的Gemini可自动应用已保存的AI技能",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+   "source": "TechCrunch AI",
+   "summary": "Chrome中的Gemini新增自动应用已保存技能的能力，用户可通过对话创建技能并附加参考文件。多家媒体报道称，这让浏览器内的AI助手从一次性问答转向可复用的自动化工作流。",
+   "why": null,
+   "category": "模型与产品",
+   "heat": 3,
+   "published": "2026-12-10T18:49:39+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 13,
+   "title": "Google AI Ultra订阅可在多家编码代理中使用Gemini 4",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+   "source": "Google 官方博客 AI",
+   "summary": "谷歌宣布Google AI Ultra订阅用户可在Amp Code、Vercel的fx、Hermes Agent、OpenCode、Pi等参与计划的编码代理中直接使用Gemini 4。此举将Gemini模型嵌入第三方开发者工具链，扩大其在编程场景的分发。",
+   "why": null,
+   "category": "模型与产品",
+   "heat": 3,
+   "published": "2026-12-09T22:30:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 14,
+   "title": "谷歌更新SynthID Detector并推出Verify AI API",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+   "source": "Google 官方博客 AI",
+   "summary": "谷歌更新SynthID Detector，新增对C2PA内容凭证的校验，并发布Verify AI API供开发者集成。该组合试图为AI生成内容提供从检测到来源验证的完整链路。",
+   "why": null,
+   "category": "AI治理",
+   "heat": 3,
+   "published": "2026-12-10T17:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 15,
+   "title": "Palantir前员工创办的Conduct估值达13.5亿美元",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+   "source": "TechCrunch AI",
+   "summary": "由Palantir前员工创办的Conduct完成新一轮融资，估值升至13.5亿美元，不到六个月增长4.5倍。该公司押注AI编码工具难以覆盖的企业软件现代化改造需求。",
+   "why": null,
+   "category": "融资与并购",
+   "heat": 3,
+   "published": "2026-12-10T13:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 16,
+   "title": "OpenAI与Moonshot合作在ChatGPT中引入暴力风险早期干预",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "OpenAI 官方博客",
+   "summary": "OpenAI与Moonshot合作，在ChatGPT中加入聊天内警告与临时账户暂停机制，以预防与暴力相关的伤害。该措施将安全干预从内容过滤前移到行为预警层面。",
+   "why": null,
+   "category": "AI安全",
+   "heat": 3,
+   "published": "2026-12-09T18:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 17,
+   "title": "加州议员牵头提出AI安全法案与开发者护栏",
+   "url": "https://timesofsandiego.com/tech/2026/12/10/california-legislators-lead-ai-fears-frontier-development/",
+   "source": "Google News 英文",
+   "summary": "随着AI担忧升温，加州议员率先提出多项法案，要求开发者落实安全措施并建立“护栏”。多家媒体报道称，州级立法正在填补联邦层面的监管空白。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-10T20:55:29+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 18,
+   "title": "弗吉尼亚州州长Spanberger提出全面AI监管方案",
+   "url": "https://www.13newsnow.com/article/tech/gov-spanberger-proposes-sweeping-ai-regulations-including-limits-on-dangerous-models-and-new-penalties/291-e13dc863-e571-412b-9e03-ede8ac0c5e9c",
+   "source": "Google News 英文",
+   "summary": "弗吉尼亚州州长Abigail Spanberger公布全面AI监管提案，包括对危险模型的限制与新的处罚条款。多家媒体报道称，该方案涵盖模型风险评估与开发者责任，是州层面较为激进的立法尝试。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-10T22:39:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 19,
+   "title": "Proton推出开源编码代理Lumo Code",
+   "url": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent",
+   "source": "ZDNet AI",
+   "summary": "Proton发布开源编码代理Lumo Code，正式进入编码代理竞争，主打隐私与开源可审计。ZDNet指出，部分开发者仍对其安全模型持观望态度。",
+   "why": null,
+   "category": "模型与产品",
+   "heat": 3,
+   "published": "2026-12-10T11:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 20,
+   "title": "谷歌翻译工程师因抗议AI武器化与开发节奏辞职",
+   "url": "https://whyileftgoogle.ai/",
+   "source": "Hacker News",
+   "summary": "在谷歌工作14年的工程师Jeff Klingner公开辞职，抗议公司背离此前关于不开发AI武器的立场以及“鲁莽的AI开发节奏”。TechCrunch等媒体报道了此事，引发对科技公司AI伦理承诺的讨论。",
+   "why": null,
+   "category": "行业动态",
+   "heat": 3,
+   "published": "2026-12-10T14:57:43+00:00"
+  },
   {
    "task": "news_daily",
    "rank": 1,
