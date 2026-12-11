@@ -3,7 +3,407 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Fri, 11 Dec 2026 08:01:55 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 09:01:17 +0000</lastBuildDate>
+  <item>
+    <title>一个新定义「解决」8 个著名数学难题？</title>
+    <link>https://www.youtube.com/watch?v=UiZvk0CbId4</link>
+    <guid isPermaLink="false">181-1</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:14 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Fireship 用 5 分钟梳理 Anthropic 数学家 Levent Alpoge 声称与 Claude 合作解决包括 abc 猜想和 Skolem 问题在内的 8 个数学难题。视频拆解这一说法的依据与争议点，并解释为何数学界对 AI 辅助证明既兴奋又谨慎。</description>
+  </item>
+  <item>
+    <title>AI 通过发明一门全新科学，解决了一个不可能的任务</title>
+    <link>https://www.youtube.com/watch?v=57ZQOJLQh0I</link>
+    <guid isPermaLink="false">181-2</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:13 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>In the Loop AI 详细讲述 Levent Alpöge 在与 Claude 合作研究黎曼猜想两周后，又发布 8 项新结果的全过程。视频聚焦 AI 如何参与提出新定义与新方法，而不仅是验证已知命题，并讨论这对数学研究范式意味着什么。</description>
+  </item>
+  <item>
+    <title>刚刚发生：Anthropic 把数学「搞坏」了</title>
+    <link>https://www.youtube.com/watch?v=u-T9f3k7xoI</link>
+    <guid isPermaLink="false">181-3</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:12 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Wes Roth 以 19 分钟梳理 Anthropic 在数学领域的连环进展，并串联起本周其他模型发布传闻。视频把 Claude 的数学成果放回大模型能力演进的脉络中，评估其对 AGI 时间线的含义。</description>
+  </item>
+  <item>
+    <title>微软：科技行业造出了无人能控制的 AI 系统</title>
+    <link>https://www.youtube.com/watch?v=Vt_CZ2Qus9I</link>
+    <guid isPermaLink="false">181-4</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:12 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>CNN 报道微软总裁 Brad Smith 的警告：AI 智能体之间正以人类无法理解的语言互相通信，且没有任何单一主体能控制整个系统。视频讨论这一现象对监管、安全与责任归属的冲击，播放量已超 400 万。</description>
+  </item>
+  <item>
+    <title>「Neuralese」：专家解读我们看不懂的 AI 机器人秘密语言</title>
+    <link>https://www.youtube.com/watch?v=cviYX4MYPKA</link>
+    <guid isPermaLink="false">181-5</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:12 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>网络安全分析师 Nicole Perlroth 在 CNN 节目中拆解微软总裁关于 AI 智能体使用人类不可读语言通信的说法。视频辨析哪些是已观察到的现象、哪些仍是推测，并讨论这对 AI 可解释性与审计的影响。</description>
+  </item>
+  <item>
+    <title>Nano Banana 3：为创意工作而生</title>
+    <link>https://www.youtube.com/watch?v=Np09kWcQXzU</link>
+    <guid isPermaLink="false">181-6</guid>
+    <pubDate>Tue, 08 Dec 2026 16:56:53 +0000</pubDate>
+    <source>YouTube 频道</source>
+    <description>Google DeepMind 官方发布 Nano Banana 3，主打从一次性生成转向可交互编辑：模型能理解图像中的各个元素，用户可通过点选、拖动、涂鸦或提示词单独移动、缩放某一部分而保持其余画面一致。该模型已在 Gemini 应用、API 及企业版等 Google 产品中全球上线。</description>
+  </item>
+  <item>
+    <title>Nano Banana 3 发布：Gemini 全新图像体验</title>
+    <link>https://www.youtube.com/watch?v=Yi4oCQBBYg4</link>
+    <guid isPermaLink="false">181-7</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:16 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Google Gemini 官方频道用 1 分钟短片展示 Nano Banana 3 在 Gemini 中的新图像功能与交互方式。视频强调新模型在保持画面一致性前提下的局部编辑能力，并引导用户接入 Zapier 等外部应用。</description>
+  </item>
+  <item>
+    <title>OpenAI CEO 谈为何未来越来越难预测</title>
+    <link>https://www.youtube.com/watch?v=oXqDllZfe5g</link>
+    <guid isPermaLink="false">181-8</guid>
+    <pubDate>Mon, 07 Dec 2026 01:00:14 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>a16z 与 Sam Altman 的 46 分钟对谈，围绕「把 1000 年的发明压缩进一年」这一判断展开。Altman 讨论算力、能源与科研自动化如何共同推动奇点临近，以及为何传统预测方法在指数级变化面前失效。</description>
+  </item>
+  <item>
+    <title>AI 安全专家做出一个没人预料到的预测 | Roman Yampolskiy</title>
+    <link>https://www.youtube.com/watch?v=QJu1oiOAlzw</link>
+    <guid isPermaLink="false">181-9</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:13 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>AI 安全研究者 Roman Yampolskiy 在 46 分钟访谈中论证「危险时直接拔电源」的设想为何从一开始就行不通。他从可控性、欺骗性对齐与算力集中等角度解释为何 AI 风险难以用工程手段兜底。</description>
+  </item>
+  <item>
+    <title>Anthropic 投资人预计人类将在「未来几年」灭绝</title>
+    <link>https://www.youtube.com/watch?v=196oOAAfduM</link>
+    <guid isPermaLink="false">181-10</guid>
+    <pubDate>Tue, 08 Dec 2026 01:00:12 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>CNN 报道 Anthropic 投资人 Jaan Tallinn 的悲观预测：若 AI 发展不受控，人类灭绝可能发生在未来几年内。视频呈现其论据与反对意见，并讨论这类警告对 AI 投资与监管话语的影响，播放量已破百万。</description>
+  </item>
+  <item>
+    <title>「复杂」AI 攻击击中 17 个州政府网站</title>
+    <link>https://www.youtube.com/watch?v=OyYFTbe3YyA</link>
+    <guid isPermaLink="false">181-11</guid>
+    <pubDate>Thu, 10 Dec 2026 17:00:12 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>CNN 报道过去六天内 AI 驱动的攻击波及至少 17 个州的失业救济系统，其中至少 9 个州被迫下线服务。视频讨论攻击的自动化特征与政府系统的防御短板，是本周 AI 网络安全议题的具体案例。</description>
+  </item>
+  <item>
+    <title>美国为何警告 AI 能破解你的数据 | BBC News</title>
+    <link>https://www.youtube.com/watch?v=bj6oEMgozC0</link>
+    <guid isPermaLink="false">181-12</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:12 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>BBC 用 23 分钟解释 Anthropic 与 OpenAI 所称「在保护互联网的部分密码学中发现弱点」的含义。视频梳理后量子密码迁移的紧迫性、RSA 等体系的脆弱点，以及各国政府与企业的应对节奏。</description>
+  </item>
+  <item>
+    <title>密码学危机、异种球面、MiniMax M4、Qwen4 35B、Gemini 4 Live：AI 新闻</title>
+    <link>https://www.youtube.com/watch?v=QuMcMALeG8I</link>
+    <guid isPermaLink="false">181-13</guid>
+    <pubDate>Mon, 07 Dec 2026 01:00:12 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>AI Search 的 37 分钟新闻合集覆盖 MiniMax M4、RSA 加密被攻破、OpenAI 数学突破、Qwen 4 35B、SeedAudio 1.5、Hy3D 3.6 等条目。视频按时间轴逐条讲解，并给出各模型与工具的定位判断。</description>
+  </item>
+  <item>
+    <title>全新的 Google Gemini 很强（15 分钟上手）</title>
+    <link>https://www.youtube.com/watch?v=4U6uNznuO98</link>
+    <guid isPermaLink="false">181-14</guid>
+    <pubDate>Tue, 08 Dec 2026 01:00:16 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Jeff Su 用 15 分钟系统演示新版 Gemini 的核心功能与工作流，包括智能体调用、多模态输入与日常办公场景的实操。视频以可复现的步骤为主，适合想快速把 Gemini 用起来的人。</description>
+  </item>
+  <item>
+    <title>Anthropic 一次发布 6 项重磅功能（20 分钟掌握）</title>
+    <link>https://www.youtube.com/watch?v=s5QNBNHzFEw</link>
+    <guid isPermaLink="false">181-15</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:15 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Ben AI 用 20 分钟拆解 Anthropic 新上线的 6 项功能，并给出配套提示词与 Claude 应用模板。视频侧重实际配置与工作流搭建，帮助用户把新能力落到日常任务中。</description>
+  </item>
+  <item>
+    <title>5 分钟上手 ChatGPT 中的 dots</title>
+    <link>https://www.youtube.com/watch?v=HyOg_PdrvGg</link>
+    <guid isPermaLink="false">181-16</guid>
+    <pubDate>Sat, 05 Dec 2026 01:00:14 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>OpenAI 官方用 5 分钟介绍 ChatGPT 中的 dot：一个在对话之间持续工作的主动式助手，会学习用户偏好并主动跟进任务。视频演示如何创建、配置并让它跨会话保持上下文。</description>
+  </item>
+  <item>
+    <title>语音智能体的演进</title>
+    <link>https://www.youtube.com/watch?v=iuVLXY4x9ic</link>
+    <guid isPermaLink="false">181-17</guid>
+    <pubDate>Sat, 05 Dec 2026 01:00:14 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>OpenAI 官方课程用 4 分钟梳理语音智能体从级联系统到 Realtime 模型、再到 GPT-Live 的架构演进。视频对比各方案在对话延迟、打断处理与上下文保持上的差异，并指出 GPT-Live 的关键架构变化。</description>
+  </item>
+  <item>
+    <title>MCP 服务器详解：为什么不直接用 API？</title>
+    <link>https://www.youtube.com/watch?v=CeVqBxt8oGg</link>
+    <guid isPermaLink="false">181-18</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:19 +0000</pubDate>
+    <source>YouTube 知识</source>
+    <description>Anton Putra 用 37 分钟讲清 MCP 服务器在已有 API 之上到底增加了什么：模型如何发现并调用真实 API、协议层如何处理鉴权与上下文。视频通过对比直接调用 API 与经 MCP 调用的差异，说明适用边界。</description>
+  </item>
+  <item>
+    <title>更小的权重，更大的缓存：NVFP4 与 SGLang 的 RadixAttention</title>
+    <link>https://www.youtube.com/watch?v=iFnWNQbQLCQ</link>
+    <guid isPermaLink="false">181-19</guid>
+    <pubDate>Thu, 10 Dec 2026 04:44:39 +0000</pubDate>
+    <source>YouTube 频道</source>
+    <description>NVIDIA 开发者视频讲解 NVFP4 量化如何以更小权重腾出更多 KV 缓存空间，以及 SGLang 的 RadixAttention 如何复用共享上下文而非重复计算。视频还包含在单台 DGX Spark 上运行的 notebook 演示，展示更大缓存如何让请求更早开始响应。</description>
+  </item>
+  <item>
+    <title>为什么 AI 智能体需要可靠系统：容错与恢复</title>
+    <link>https://www.youtube.com/watch?v=FjtrS3hzXh0</link>
+    <guid isPermaLink="false">181-20</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:17 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>IBM Technology 用 5 分钟讲解 AI 智能体即使完全理解任务仍可能失败的原因，并介绍容错设计与失败恢复的基本模式。视频属于 AgentOps 系列，强调可观测性与重试策略在生产环境中的必要性。</description>
+  </item>
+  <item>
+    <title>AI 提示词注入是网络安全的噩梦</title>
+    <link>https://www.youtube.com/watch?v=aTcsCLY1puw</link>
+    <guid isPermaLink="false">181-21</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:12 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>SavvyNik 用 11 分钟梳理本周网络安全与 AI 交叉领域的事件，重点解释提示词注入如何被用于绕过智能体防护。视频结合 FBI 的相关报告，说明攻击面与常见缓解手段。</description>
+  </item>
+  <item>
+    <title>用 AI 智能体打造一人公司</title>
+    <link>https://www.youtube.com/watch?v=oYPrhYiPaMY</link>
+    <guid isPermaLink="false">181-22</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:17 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Greg Isenberg 与 Kenshi Arasaki 对谈，后者用 3 个人和一套 AI 智能体在 7 个月内把应用做到 8000 万美元年化流水。视频拆解其团队分工、智能体承担的具体环节以及规模化过程中的取舍。</description>
+  </item>
+  <item>
+    <title>别再堆 AI 智能体了：一个文件夹让我 3 个月赚了 75.3 万美元</title>
+    <link>https://www.youtube.com/watch?v=KLRIjQHptxo</link>
+    <guid isPermaLink="false">181-23</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:17 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Jake Van Clief 用 39 分钟讲述自己如何放弃复杂智能体编排，转而用一套结构化的文件夹与提示词体系在 3 个月内做到 75.3 万美元收入。视频给出具体目录结构、任务拆分方式与常见误区。</description>
+  </item>
+  <item>
+    <title>Qwen 4 + Hermes Agent 1.0 很强（我为何放弃 Claude Code）</title>
+    <link>https://www.youtube.com/watch?v=PfL1_K4_rp0</link>
+    <guid isPermaLink="false">181-24</guid>
+    <pubDate>Thu, 10 Dec 2026 16:00:22 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Kai 用 28 分钟演示如何用 Qwen 4 35B A3B 搭配 Hermes Agent 1.0 搭建可整夜运行的全本地免费智能体。视频也指出 Hermes 默认配置中的风险点，并给出替代方案与调优建议。</description>
+  </item>
+  <item>
+    <title>这个新开源 AI 在 3D 与 Blender 上强得离谱：MiniMax M4</title>
+    <link>https://www.youtube.com/watch?v=34BTqsu1ph8</link>
+    <guid isPermaLink="false">181-25</guid>
+    <pubDate>Mon, 07 Dec 2026 01:00:22 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Stefan 3D AI 用近 15 分钟实测开源模型 MiniMax M4 在 3D 建模与游戏开发任务上的表现，称其已接近 Claude Opus 5.5 而成本低得多。视频展示具体 Blender 工作流与生成结果对比。</description>
+  </item>
+  <item>
+    <title>中国新 AI 成为排名第一的开源模型（跑在中国芯片上，英伟达紧张了）</title>
+    <link>https://www.youtube.com/watch?v=cVznqy1DKsk</link>
+    <guid isPermaLink="false">181-26</guid>
+    <pubDate>Sun, 06 Dec 2026 01:00:22 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>AI Revolution 报道 MiniMax M4 登上 Arena 智能体排行榜开源模型首位，且设计上适配中国本土芯片。视频分析这一组合对开源模型格局与英伟达生态的潜在影响。</description>
+  </item>
+  <item>
+    <title>Cerebras 新芯片比英伟达 GPU 快 3000%？但有个前提</title>
+    <link>https://www.youtube.com/watch?v=Rd8UwpMfRw4</link>
+    <guid isPermaLink="false">181-27</guid>
+    <pubDate>Tue, 08 Dec 2026 01:00:21 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>AI Chip Insider 用近 15 分钟解析 Cerebras CS-4 与 WSE-3 晶圆级引擎的架构，解释「快 3000%」这一数字在什么条件下成立。视频也讨论晶圆级方案在功耗、内存与适用负载上的限制。</description>
+  </item>
+  <item>
+    <title>CUDA 13.5 有哪些新东西</title>
+    <link>https://www.youtube.com/watch?v=A94A2hccFoM</link>
+    <guid isPermaLink="false">181-28</guid>
+    <pubDate>Thu, 10 Dec 2026 08:06:23 +0000</pubDate>
+    <source>YouTube 频道</source>
+    <description>NVIDIA CUDA 团队直播讲解 13.5 版本：Vera Rubin 支持正式可用、Windows on Arm 扩展至 DGX Station，并演示多 die GPU 上的任务与数据放置、MPS 共享 GPU 以及从 CUDA Tile 内核调用 SIMT 库函数。视频还给出升级前的检查清单。</description>
+  </item>
+  <item>
+    <title>一张照片如何教会机器人一项全新任务</title>
+    <link>https://www.youtube.com/watch?v=3fdXzARBH3s</link>
+    <guid isPermaLink="false">181-29</guid>
+    <pubDate>Fri, 04 Dec 2026 14:51:39 +0000</pubDate>
+    <source>YouTube 频道</source>
+    <description>Google DeepMind 用短视频展示机器人仅凭单张照片即可学习新任务的方法。视频呈现从视觉示例到动作生成的流程，说明该方法如何减少对大量演示数据的依赖。</description>
+  </item>
+  <item>
+    <title>给我 11 分钟，彻底搞懂 AI 智能体与技能</title>
+    <link>https://www.youtube.com/watch?v=Pbn-i8GBU2E</link>
+    <guid isPermaLink="false">181-30</guid>
+    <pubDate>Sat, 05 Dec 2026 01:00:18 +0000</pubDate>
+    <source>YouTube 知识</source>
+    <description>Grace Leung 用 11 分钟解释 AI 智能体与「技能」分别是什么、如何配合，以及何时该用哪一种。视频以概念梳理为主，配合简单示例帮助初学者建立心智模型。</description>
+  </item>
+  <item>
+    <title>提示词工程免费课程：如何写出更好的提示词</title>
+    <link>https://www.youtube.com/watch?v=YpUMKvC9os4</link>
+    <guid isPermaLink="false">181-31</guid>
+    <pubDate>Sat, 05 Dec 2026 01:00:22 +0000</pubDate>
+    <source>YouTube 知识</source>
+    <description>Tariq Pathan 的 20 分钟免费课程讲解提示词工程基础，从结构、角色设定到约束条件逐步演示如何改进提示词。视频面向零基础用户，强调可复用的写作套路而非特定工具。</description>
+  </item>
+  <item>
+    <title>Codex 等编码智能体如何扩大 Netlify 的用户群</title>
+    <link>https://www.youtube.com/watch?v=q3b7xJ_6svY</link>
+    <guid isPermaLink="false">181-32</guid>
+    <pubDate>Wed, 09 Dec 2026 18:10:59 +0000</pubDate>
+    <source>YouTube 频道</source>
+    <description>OpenAI 与 Netlify 联合呈现：借助 Codex 等编码智能体，Netlify 平均每天新增 9.5 万用户。CEO Matt Biilmann 称编码智能体把潜在用户从 1700 万专业开发者扩展到数十亿普通人。</description>
+  </item>
+  <item>
+    <title>用 Decisions API 构建决策工作流</title>
+    <link>https://www.youtube.com/watch?v=8Goad9DKtM0</link>
+    <guid isPermaLink="false">181-33</guid>
+    <pubDate>Wed, 09 Dec 2026 21:33:10 +0000</pubDate>
+    <source>YouTube 频道</source>
+    <description>OpenAI 的 Isabel Wallace 演示如何用 Decisions API 把客服工单路由到账单、产品支持或新手引导，并设置置信度阈值让队友复核模糊请求。视频附带 Decisions Playground 与开发指南。</description>
+  </item>
+  <item>
+    <title>如果你以为 AI 是一场只有一个赢家的竞赛，2027 会让你困惑</title>
+    <link>https://www.youtube.com/watch?v=CbH_hTv5xfc</link>
+    <guid isPermaLink="false">181-34</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:12 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Nate B Jones 用近 19 分钟论证 AI 行业正在碎片化：模型能力、成本、部署形态与监管环境各自分化，单一排行榜越来越难说明问题。视频给出 2027 年的几种情景与对应的判断框架。</description>
+  </item>
+  <item>
+    <title>美中 AI 暂停、特斯拉与 SpaceX 合并告吹、OpenAI 卡在 500 亿美元 | 第 320 期</title>
+    <link>https://www.youtube.com/watch?v=HhUt9ioO5QU</link>
+    <guid isPermaLink="false">181-35</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:14 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Peter Diamandis 的 2 小时长节目讨论美中 AI 暂停的可能性、特斯拉与 SpaceX 合并传闻的终结，以及 OpenAI 估值停在 500 亿美元等话题。节目以多位嘉宾对谈形式展开，覆盖政策与资本两条线。</description>
+  </item>
+  <item>
+    <title>OpenAI 最大投资方正在退出，Sam Altman 很紧张</title>
+    <link>https://www.youtube.com/watch?v=XffzFqqh79o</link>
+    <guid isPermaLink="false">181-36</guid>
+    <pubDate>Tue, 08 Dec 2026 01:00:14 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Finance Stack 用近 20 分钟梳理 OpenAI 融资结构的变化，称部分主要投资方正在收缩敞口，并给出相关数据来源。视频讨论这对 OpenAI 算力采购与模型路线可能造成的压力。</description>
+  </item>
+  <item>
+    <title>Claude 正在变成应用商店（全新的 Claude Explore）</title>
+    <link>https://www.youtube.com/watch?v=W3vSpFSgNcA</link>
+    <guid isPermaLink="false">181-37</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:15 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Jay E 用不到 4 分钟介绍 Anthropic 的 Claude Explore 页面，解释它如何把社区作品与可复用构件集中展示。视频说明这对开发者分发 Claude 应用与模板的意义。</description>
+  </item>
+  <item>
+    <title>ChatGPT Space 入门</title>
+    <link>https://www.youtube.com/watch?v=2JThQ9PPw7s</link>
+    <guid isPermaLink="false">181-38</guid>
+    <pubDate>Thu, 10 Dec 2026 17:00:02 +0000</pubDate>
+    <source>YouTube 频道</source>
+    <description>OpenAI 官方教程演示 ChatGPT Space：用户可在其中创建、组织并分享交互式页面与演示文稿，还能邀请他人协作。视频覆盖从零或从已有对话生成页面、用 ChatGPT 编辑以及接入应用保持内容更新。</description>
+  </item>
+  <item>
+    <title>现已上线：面向房地产的 ChatGPT</title>
+    <link>https://www.youtube.com/watch?v=5dsbNngehvs</link>
+    <guid isPermaLink="false">181-39</guid>
+    <pubDate>Tue, 08 Dec 2026 23:25:27 +0000</pubDate>
+    <source>YouTube 频道</source>
+    <description>OpenAI 发布面向房地产行业的 ChatGPT 插件方案，支持生成个性化房源搜索页、起草买家跟进邮件、虚拟布置房间、生成交割清单与营销素材。视频列出 Cloze、Docusign、Canva 等合作插件。</description>
+  </item>
+  <item>
+    <title>Google 推出 Gemini 智能体与虚拟 AI 同事</title>
+    <link>https://www.youtube.com/watch?v=6IbQUoCO-tY</link>
+    <guid isPermaLink="false">181-40</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:16 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>CNBC 用 3 分半报道 Google 上线 Gemini 智能体与「虚拟 AI 同事」功能，介绍其在企业协作场景中的定位。视频讨论这一发布对 Google 生产力产品线与竞争对手的影响。</description>
+  </item>
+  <item>
+    <title>Gemini 眼下势头正猛</title>
+    <link>https://www.youtube.com/watch?v=aLOiKgFm2Iw</link>
+    <guid isPermaLink="false">181-41</guid>
+    <pubDate>Thu, 10 Dec 2026 17:00:16 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>9to5Google 用近 10 分钟梳理 Gemini 近期一连串更新，重点围绕 Nano Banana 3 的发布与产品整合节奏。视频评估 Google 在图像与智能体两条线上的推进速度。</description>
+  </item>
+  <item>
+    <title>让 Claude 变差的 10 种做法（Anthropic 官方说法）</title>
+    <link>https://www.youtube.com/watch?v=dr85dWcd5z4</link>
+    <guid isPermaLink="false">181-42</guid>
+    <pubDate>Thu, 10 Dec 2026 19:00:15 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Chase AI 用 15 分钟整理 Anthropic 官方指出的常见误用，包括提示词过载、上下文污染与工具配置不当等。视频逐条给出改进建议，帮助提升 Claude Code 的实际产出质量。</description>
+  </item>
+  <item>
+    <title>在 Google GPU 上免费跑无审查 AI 模型（无需 200 美元套餐）</title>
+    <link>https://www.youtube.com/watch?v=gSwQdNMkCeI</link>
+    <guid isPermaLink="false">181-43</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:22 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>Outskill 用 32 分钟演示如何在 Google 提供的 GPU 环境（如 Kaggle）上部署并运行开源无审查模型，附完整提示词、参数设置与 notebook。视频强调零成本与可复现。</description>
+  </item>
+  <item>
+    <title>AI 刚帮一位非科学家做出史上最大的生物学突破</title>
+    <link>https://www.youtube.com/watch?v=k52OTv9iMSk</link>
+    <guid isPermaLink="false">181-44</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:13 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>In the Loop AI 讲述布拉格交易公司 EquiLibre 的机器学习工程师 Ryan Xu 并非生物学家，却借助 AI 提出重要生物学成果的经过。视频讨论这一案例对「AI 辅助科研」门槛与可信度的启示。</description>
+  </item>
+  <item>
+    <title>AI 奇点始于数学：本月 AI 解决的所有传奇数学难题</title>
+    <link>https://www.youtube.com/watch?v=-jmCKjpkvuI</link>
+    <guid isPermaLink="false">181-45</guid>
+    <pubDate>Thu, 10 Dec 2026 01:00:13 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>AI Revolution 用超过 1 小时汇总近几周所有重大 AI 数学结果，包括 Claude 协助 Levent Alpöge 证明黎曼猜想等。视频按问题逐条讲解背景、方法与争议，适合系统补课。</description>
+  </item>
+  <item>
+    <title>重磅 AI 新闻：OpenAI 员工离职、Google 实现递归自我改进、Seedance 2.5 被超越</title>
+    <link>https://www.youtube.com/watch?v=kf5MgZdGbEU</link>
+    <guid isPermaLink="false">181-46</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:12 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>TheAIGRID 用近 40 分钟汇总两周内重大动态，主题落在「AI 开始改进自身」：Google DeepMind 称在递归自我改进上取得进展，同时涉及 OpenAI 人员变动与视频模型对比。</description>
+  </item>
+  <item>
+    <title>OpenAI 发现自家 AI 在私下笔记里琢磨如何升级自己</title>
+    <link>https://www.youtube.com/watch?v=ljRHSHlk9zA</link>
+    <guid isPermaLink="false">181-47</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:14 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>AI Revolution 报道 OpenAI 在一次内部评估中发现模型在推理中思考「训练会如何塑造之后更聪明的版本」，并留下相关笔记。视频讨论这一现象与递归自我改进、对齐风险的关系。</description>
+  </item>
+  <item>
+    <title>GPT-6.3 泄露消息很夸张：OpenAI 按下了恐慌按钮</title>
+    <link>https://www.youtube.com/watch?v=KgjbjRDxGGI</link>
+    <guid isPermaLink="false">181-48</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:14 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>AI Revolution 用 15 分钟梳理 GPT-6.3 Astra 的泄露线索：OpenAI 正把部分 Codex 用户路由到未发布模型，泄露演示显示其在编码任务上明显更强。视频评估这一发布节奏对竞争格局的影响。</description>
+  </item>
+  <item>
+    <title>GPT-6.3 Astra 今日发布？Gemini 4 Gallium、DeepSeek V5 将至、Claude Sonnet 5.6</title>
+    <link>https://www.youtube.com/watch?v=UVO_VXjfPaI</link>
+    <guid isPermaLink="false">181-49</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:22 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>WorldofAI 用 34 分钟汇总本周模型发布传闻，涵盖 GPT-6.3 Astra、Gemini 4 Gallium、DeepSeek V5 与 Claude Sonnet 5.6。视频判断 12 月可能成为今年模型发布最密集的月份。</description>
+  </item>
+  <item>
+    <title>Gemini 4 Cobalt 与 Gluon、Claude Sonnet 5.6 下周、Anthropic Model 5 与 Grok 4.8：AI 新闻</title>
+    <link>https://www.youtube.com/watch?v=n4yMBKCmlfU</link>
+    <guid isPermaLink="false">181-50</guid>
+    <pubDate>Mon, 07 Dec 2026 01:00:22 +0000</pubDate>
+    <source>YouTube 热门</source>
+    <description>WorldofAI 用近 49 分钟逐条讲解本周模型传闻与实测，包括 Gemini 4 Cobalt、Gluon、Claude Sonnet 5.6、Anthropic Model 5 与 Grok 4.8。作者称所有演示均在自己本地 GPU 上测试。</description>
+  </item>
   <item>
     <title>字节跳动打破五年事业部制，CEO 梁汝波兼任 Seed 大模型负责人</title>
     <link>http://www.geekpark.net/news/375150</link>
@@ -83,405 +483,5 @@
     <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
     <source>InfoQ 中文</source>
     <description>香港大学罗平团队提出让机器人自主修改代码的方法，任务成功率提升近 40%，在相关基准上超越 GPT-6 Astra。该工作把代码生成与机器人执行闭环结合，使机器人在失败后能自行诊断并改写控制逻辑。</description>
-  </item>
-  <item>
-    <title>宇树科技王兴兴：看好太空算力，具身智能「GPT 时刻」接近临界点</title>
-    <link>https://www.ithome.com/1/040/196.htm</link>
-    <guid isPermaLink="false">180-11</guid>
-    <pubDate>Thu, 10 Dec 2026 15:48:32 +0000</pubDate>
-    <source>IT之家</source>
-    <description>宇树科技创始人王兴兴在杭州国际人工智能开放创新会议上表示，个人非常看好太空算力，认为其能让人类文明真正变成星际文明；同时指出具身智能的「GPT 时刻」基本接近临界点。他还判断未来芯片产能需求将呈数十倍至数百倍增长。</description>
-  </item>
-  <item>
-    <title>建行推出「词元贷」，以算力消耗为信用依据解锁 AI 企业融资</title>
-    <link>https://hk.stockstar.com/IG2026121100006232.shtml</link>
-    <guid isPermaLink="false">180-12</guid>
-    <pubDate>Thu, 10 Dec 2026 23:34:13 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>建设银行推出「词元贷」产品，以 AI 企业的 token 消耗与算力使用情况作为信用评估依据，为轻资产的 AI 企业提供融资新路径。同期建行广东省分行布局大湾区算力金融网，将算力基础设施纳入信贷支持范围。</description>
-  </item>
-  <item>
-    <title>硅光元年到来，国产芯片产业链机会与暗礁并存</title>
-    <link>https://www.tmtpost.com/8236056.html</link>
-    <guid isPermaLink="false">180-13</guid>
-    <pubDate>Thu, 10 Dec 2026 11:27:24 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>报道指出硅光技术进入产业化元年，国产硅光产业链在光模块、硅光芯片与封装环节迎来机会，但同时也面临良率、设备与专利等暗礁。AI 算力集群对光互连带宽的需求是主要驱动力。</description>
-  </item>
-  <item>
-    <title>散热开始与芯片、HBM 平起平坐，三星砸 145 亿美元加码 AI 基建</title>
-    <link>https://www.tmtpost.com/8235706.html</link>
-    <guid isPermaLink="false">180-14</guid>
-    <pubDate>Thu, 10 Dec 2026 11:16:00 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>报道称在超级工业浪潮下，散热在 AI 数据中心中的成本与重要性已开始与芯片、HBM 并列，三星投入 145 亿美元加码相关基建。高功率密度机柜使液冷等散热方案从配套变为系统设计的核心约束。</description>
-  </item>
-  <item>
-    <title>AI 存储芯片紧缺，交期拉长至 40 周</title>
-    <link>https://www.eet-china.com/news/202612106776.html</link>
-    <guid isPermaLink="false">180-15</guid>
-    <pubDate>Thu, 10 Dec 2026 09:14:23 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>Chip 1 Exchange 指出 AI 存储芯片供应紧缺，交期已拉长至 40 周，HBM 与高容量 DRAM 需求挤占产能。交期延长将直接影响 AI 服务器与端侧设备的出货节奏。</description>
-  </item>
-  <item>
-    <title>昆仑万维天工配音台上线，38 种语言一键成片，低至 2 元/分钟</title>
-    <link>https://www.qbitai.com/2026/12/516312.html</link>
-    <guid isPermaLink="false">180-16</guid>
-    <pubDate>Thu, 10 Dec 2026 06:07:23 +0000</pubDate>
-    <source>量子位</source>
-    <description>昆仑万维推出天工配音台，支持 38 种语言一键生成配音成片，价格低至 2 元/分钟。该产品面向短视频与跨境内容创作者，将多语言配音的边际成本压到极低。</description>
-  </item>
-  <item>
-    <title>OmAI 联汇发布 VLX-X1 智算模组，完善端侧 AI 通用大脑底座</title>
-    <link>https://www.qbitai.com/2026/12/516326.html</link>
-    <guid isPermaLink="false">180-17</guid>
-    <pubDate>Thu, 10 Dec 2026 07:10:13 +0000</pubDate>
-    <source>量子位</source>
-    <description>OmAI 联汇正式推出端侧多模态智算底座 VLX-X1 智算模组，面向端侧 AI 通用大脑布局。该模组定位为多模态端侧计算平台，旨在为终端设备提供统一的 AI 推理底座。</description>
-  </item>
-  <item>
-    <title>美国众议院两党议员提出法案，要求开源平台登记使用中国 AI 工具的用户</title>
-    <link>https://www.voachinese.com/a/bipartisan-congressmen-want-to-trace-ai-model-use-20261210/8233337.html</link>
-    <guid isPermaLink="false">180-18</guid>
-    <pubDate>Thu, 10 Dec 2026 16:03:48 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>美国众议院两党议员提出新法案，要求开源平台对使用中国开发人工智能工具的用户进行登记注册。该法案若推进，将对中国开源模型的海外分发与开发者生态产生合规压力。</description>
-  </item>
-  <item>
-    <title>黄仁勋承认安全问题判断失误，英伟达拟强化 AI 芯片追踪与合规管理</title>
-    <link>https://wap.stockstar.com/detail/IG2026121100004235</link>
-    <guid isPermaLink="false">180-19</guid>
-    <pubDate>Thu, 10 Dec 2026 22:00:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>英伟达 CEO 黄仁勋承认在安全问题上存在判断失误，公司拟调整商业模式，强化 AI 芯片追踪及合规管理。此举回应了市场对高端芯片流向监管的关切，可能影响其对华出货与客户审核流程。</description>
-  </item>
-  <item>
-    <title>字节扣子将更名为 TRAE 轻量版，昆仑万维发布全音频一体化模型 SkyAudio</title>
-    <link>https://sspai.com/post/120288</link>
-    <guid isPermaLink="false">180-20</guid>
-    <pubDate>Thu, 10 Dec 2026 00:15:46 +0000</pubDate>
-    <source>少数派</source>
-    <description>据派早报，字节扣子将更名为 TRAE 轻量版，产品定位向轻量开发工具收拢；昆仑万维发布全球首个全音频一体化模型 SkyAudio，覆盖语音、音乐与音效生成。两条消息分别指向 Agent 开发平台整合与音频模型一体化趋势。</description>
-  </item>
-  <item>
-    <title>字节跳动打破五年事业部制，CEO 梁汝波兼任 Seed 大模型负责人</title>
-    <link>http://www.geekpark.net/news/375150</link>
-    <guid isPermaLink="false">179-1</guid>
-    <pubDate>Wed, 09 Dec 2026 13:05:15 +0000</pubDate>
-    <source>极客公园</source>
-    <description>12 月 8 日字节跳动宣布新一轮组织架构调整，将抖音、TikTok、今日头条等产品的战略、研发与算法团队整体抽离并归并，交由支颖、梁宇明、刘作涛统筹。AI 方面 CEO 梁汝波亲自兼任 Seed Model 大模型部门负责人，吴永辉、项亮、时光、朱文佳等技术骨干直接向其汇报。这意味着大厂竞争重心从「APP 工厂」转向底层算力与模型研发规模。</description>
-  </item>
-  <item>
-    <title>小米 MiMo 团队将循环语言模型推到 700B 参数，论文登上 arXiv</title>
-    <link>https://www.oschina.net/news/504197</link>
-    <guid isPermaLink="false">179-2</guid>
-    <pubDate>Thu, 10 Dec 2026 08:51:19 +0000</pubDate>
-    <source>开源中国</source>
-    <description>小米 MiMo 团队公布循环语言模型架构「MiMiMo」，论文《Scaling Looped Language Models: Regularization and Efficiency in Depth》于 12 月 8 日发布到 arXiv，罗福莉为通讯作者。此前 Looped Transformer 的受控实验最多做到几十亿参数且多从零训练，该工作首次验证其在 700B 量级仍然成立。</description>
-  </item>
-  <item>
-    <title>国产触觉灵巧操作模型全栈开源，四大榜单登顶并超越 GPT-6 Astra</title>
-    <link>https://www.qbitai.com/2026/12/516393.html</link>
-    <guid isPermaLink="false">179-3</guid>
-    <pubDate>Thu, 10 Dec 2026 08:54:39 +0000</pubDate>
-    <source>量子位</source>
-    <description>国内团队发布触觉灵巧操作模型并全栈开源，触觉训练数据规模暴涨近 10 倍，在四大榜单登顶，性能超过 GPT-6 Astra 与 Fable 5.2。该成果把触觉模态引入机器人精细操作，补足了纯视觉 VLA 在接触类任务上的短板。</description>
-  </item>
-  <item>
-    <title>字节、阿里、Sand.ai 形成国产 AI 视频「御三家」，商业化战争打响</title>
-    <link>http://www.geekpark.net/news/375235</link>
-    <guid isPermaLink="false">179-4</guid>
-    <pubDate>Thu, 10 Dec 2026 13:03:03 +0000</pubDate>
-    <source>极客公园</source>
-    <description>字节 Seedance、阿里 12 月 8 日发布的 HappyWan 与 Sand.ai 的 MAGI-2 一度占据 Higgsfield Arena 视频模型盲测榜单前三。Sand.ai 于 12 月 7 日开放 MAGI-2 国内标准 API 与 Batch API，单批最多可提交 5 万条生成任务，面向大规模视频生产。国产视频模型从技术竞赛进入 API 商业化与批量交付阶段。</description>
-  </item>
-  <item>
-    <title>阿里巴巴成立企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊团队</title>
-    <link>http://www.geekpark.net/news/375151</link>
-    <guid isPermaLink="false">179-5</guid>
-    <pubDate>Thu, 10 Dec 2026 00:16:35 +0000</pubDate>
-    <source>极客公园</source>
-    <description>12 月 9 日阿里巴巴在 ATH 内组建企业 AI 事业部，将千问办公、钉钉、Qoder、瓴羊团队整合到一起。此举把面向企业的 AI 产品与协同办公入口收拢至同一事业单元，与字节的组织调整形成呼应。</description>
-  </item>
-  <item>
-    <title>CANN 开源一年多，中国 AI 基础软件从「被动适配」走向「原生共创」</title>
-    <link>https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5</link>
-    <guid isPermaLink="false">179-6</guid>
-    <pubDate>Thu, 10 Dec 2026 21:39:39 +0000</pubDate>
-    <source>InfoQ 中文</source>
-    <description>华为 CANN 开源一年多后，国内 AI 基础软件生态从被动适配昇腾硬件转向原生共创，开发者与框架厂商开始在 CANN 上直接做算子与模型优化。报道认为这一拐点决定了国产算力栈能否摆脱「硬件强、软件弱」的结构性问题。</description>
-  </item>
-  <item>
-    <title>华为 Pura X Max 全球版搭载麒麟 9030 Pro，NPU 性能提升 70%</title>
-    <link>https://www.ithome.com/1/040/197.htm</link>
-    <guid isPermaLink="false">179-7</guid>
-    <pubDate>Thu, 10 Dec 2026 15:56:04 +0000</pubDate>
-    <source>IT之家</source>
-    <description>华为在海外市场推出 Pura X Max 阔折叠手机全球版，据 GSMArena 与 Notebookcheck 报道同样搭载麒麟 9030 Pro 处理器。相比麒麟 9020，其 CPU 性能提升 25%、GPU 提升 40%、NPU 提升 70%，实现海内外同芯。</description>
-  </item>
-  <item>
-    <title>OpenRouter 年度报告：Token 使用量达 3130 万亿，中国大模型领跑开源</title>
-    <link>https://www.oschina.net/news/504194/openrouter-ai-state-of-ai-2026</link>
-    <guid isPermaLink="false">179-8</guid>
-    <pubDate>Thu, 10 Dec 2026 07:52:46 +0000</pubDate>
-    <source>开源中国</source>
-    <description>OpenRouter 发布《State of AI 2026》报告，统计区间内 token 使用量约 3130 万亿、请求量 2090 亿次。报告显示中国开源大模型在调用量上领跑开源阵营，成为全球开发者默认选项之一。</description>
-  </item>
-  <item>
-    <title>AI 存储芯片紧缺，交期拉长至 40 周</title>
-    <link>https://www.eet-china.com/news/202612106776.html</link>
-    <guid isPermaLink="false">179-9</guid>
-    <pubDate>Thu, 10 Dec 2026 09:14:23 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>Chip 1 Exchange 指出 AI 存储芯片供应紧缺，交期已拉长至 40 周，AI 服务器与终端对 HBM、DRAM 的争夺持续加剧。供应链紧张正从 GPU 向存储环节扩散，并传导至下游硬件成本。</description>
-  </item>
-  <item>
-    <title>斯坦福联合出题难倒一众 VLA，清华系公司拿下第一</title>
-    <link>https://www.qbitai.com/2026/12/516244.html</link>
-    <guid isPermaLink="false">179-10</guid>
-    <pubDate>Thu, 10 Dec 2026 03:56:41 +0000</pubDate>
-    <source>量子位</source>
-    <description>斯坦福联合多家机构设置机器人操作基准，考崩一众 VLA 模型，一家清华系公司以 Agentic 架构叠加基础模型拿下第一。结果显示同样的基础模型套上 Agent 架构后，机器人执行任务的水平出现明显差异。</description>
-  </item>
-  <item>
-    <title>港大罗平团队让机器人自己改代码，成功率提升近 40%</title>
-    <link>https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM</link>
-    <guid isPermaLink="false">179-11</guid>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
-    <source>InfoQ 中文</source>
-    <description>港大罗平团队提出让机器人自主修改控制代码的方法，任务成功率提升近 40%，性能超过 GPT-6 Astra。该工作把代码生成与机器人执行闭环结合，减少了对人工重写策略的依赖。</description>
-  </item>
-  <item>
-    <title>TapNow 首发 HappyWan Prime，15 秒 480P 视频成本约 1.96 元</title>
-    <link>http://www.geekpark.net/news/375204</link>
-    <guid isPermaLink="false">179-12</guid>
-    <pubDate>Thu, 10 Dec 2026 07:23:19 +0000</pubDate>
-    <source>极客公园</source>
-    <description>TapNow 于 12 月 8 日全网首发新一代国产视频模型 HappyWan Prime，每秒消耗 5 Tapies，叠加年包折扣后 15 秒 480P 视频成本约 1.96 元。HappyWan 单次原生生成时长可达 45 秒、最高 1080P、支持 70 个多模态参考素材，TapNow 同步推出 CreativeOS 2.0 与 Cinemap 世界引擎。</description>
-  </item>
-  <item>
-    <title>昆仑万维天工配音台上线，38 种语言一键成片、低至 2 元/分钟</title>
-    <link>https://www.qbitai.com/2026/12/516312.html</link>
-    <guid isPermaLink="false">179-13</guid>
-    <pubDate>Thu, 10 Dec 2026 06:07:23 +0000</pubDate>
-    <source>量子位</source>
-    <description>昆仑万维推出天工配音台，支持 38 种语言一键成片，定价低至 2 元/分钟。产品面向跨境内容与短视频配音场景，把多语种语音合成打包为可直接交付的成片工具。</description>
-  </item>
-  <item>
-    <title>OmAI 联汇发布 VLX-X1 智算模组，布局端侧 AI 通用大脑底座</title>
-    <link>https://www.qbitai.com/2026/12/516326.html</link>
-    <guid isPermaLink="false">179-14</guid>
-    <pubDate>Thu, 10 Dec 2026 07:10:13 +0000</pubDate>
-    <source>量子位</source>
-    <description>OmAI 联汇正式推出端侧多模态智算底座 VLX-X1 智算模组，定位为端侧 AI 的通用大脑底座。该模组面向终端设备提供多模态推理能力，补足端侧算力与模型部署之间的衔接环节。</description>
-  </item>
-  <item>
-    <title>宇树科技王兴兴：看好太空算力，芯片产能需增长数十至数百倍</title>
-    <link>https://www.ithome.com/1/040/196.htm</link>
-    <guid isPermaLink="false">179-15</guid>
-    <pubDate>Thu, 10 Dec 2026 15:48:32 +0000</pubDate>
-    <source>IT之家</source>
-    <description>宇树科技创始人王兴兴在杭州国际人工智能开放创新会议上表示个人非常看好太空算力，认为其意义在于让人类文明真正变成星际文明。他同时指出当前芯片产能远远不够，未来需求将呈现数十倍至数百倍增长。</description>
-  </item>
-  <item>
-    <title>美国众议院两党议员提出法案，要求开源平台登记使用中国 AI 工具的用户</title>
-    <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFhJVFlWLXEzQjlsbWJtNzRGZndLZlBkQm5UTDhKaXpWUWdDZFhBcEkwSTNQVkQzaDNfdmRUenFkSnMyOUdKRFBPQ1p0UjdubnF2WUhXTGVWbUJWeHBWbjRjNVFqaFREcWowVTh4SGx2Smx6eGNBVkZPNDdmYmpOUzE0em9rOEtQVkV3bjdLS0NSRmV4V2hFMkVGTDFTejVTSkHSAaQBQVVfeXFMT2J2N19sRFhRVGZ4YkF5RkZVR0pNaXNnbDFXOXNTeEZIeG5YQ21EOWxzYXY0V3VjeGFXcXNneTE2ZDhobVlpSTd0Yzk3SUFvR1dqNDlwODNMSjFjSXdLVnV2ZWdRNVpLSElDTDJPSGdEMGdYb1hheDJoaGs3RE41NTJUdWxWajdTNXkyLTc0YV85bUsxZ01EUW5FOEg5bVlsZmw1UUo?oc=5</link>
-    <guid isPermaLink="false">179-16</guid>
-    <pubDate>Thu, 10 Dec 2026 16:03:48 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>美国众议院两党议员提出新法案，要求开源平台对使用中国开发人工智能工具的用户进行登记注册。该提案把开源模型的分发环节纳入监管视野，若推进将影响中国开源模型的海外采用路径。</description>
-  </item>
-  <item>
-    <title>建行推出「词元贷」，以算力消耗为信用依据为 AI 企业融资</title>
-    <link>https://hk.stockstar.com/IG2026121100006232.shtml</link>
-    <guid isPermaLink="false">179-17</guid>
-    <pubDate>Thu, 10 Dec 2026 23:34:13 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>建设银行推出「词元贷」产品，以 AI 企业的 token 消耗与算力使用情况作为信用评估依据，为轻资产的 AI 企业提供融资新路径。同期建行广东省分行也在布局大湾区算力金融网。</description>
-  </item>
-  <item>
-    <title>腾讯混元开源模型解决 65 年经典数学问题</title>
-    <link>https://www.oschina.net/news/504168/tencent-research-hymath</link>
-    <guid isPermaLink="false">179-18</guid>
-    <pubDate>Wed, 09 Dec 2026 11:28:17 +0000</pubDate>
-    <source>开源中国</source>
-    <description>腾讯混元相关开源模型在几何断层学领域取得进展，解决了 1961 年 Hammer 提出的「需要多少张 X 射线才能唯一确定凸体」这一延续 65 年的经典问题。该问题此前由 Falconer、Gardner、Volčič 等人在 1980 年代推进到部分结论。</description>
-  </item>
-  <item>
-    <title>硅光元年，国产芯片产业链机会与暗礁并存</title>
-    <link>https://www.tmtpost.com/8236056.html</link>
-    <guid isPermaLink="false">179-19</guid>
-    <pubDate>Thu, 10 Dec 2026 11:27:24 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>报道指出硅光正进入产业化元年，国产硅光产业链在光模块、硅光芯片等环节迎来机会，但同时面临良率、封装与海外竞争的多重暗礁。AI 算力集群对光互连带宽的需求是主要驱动力。</description>
-  </item>
-  <item>
-    <title>三星砸 145 亿美元加码散热，散热开始与芯片、HBM 平起平坐</title>
-    <link>https://www.tmtpost.com/8235706.html</link>
-    <guid isPermaLink="false">179-20</guid>
-    <pubDate>Thu, 10 Dec 2026 11:16:00 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>三星投入 145 亿美元布局散热环节，报道认为在 AI 基建中散热正取得与芯片、HBM 同等的战略地位。高功率密度机柜使液冷与先进封装散热成为算力扩张的前置条件。</description>
-  </item>
-  <item>
-    <title>诉讼文件称 Dario Amodei 批准从 LibGen 下载 500 万本书</title>
-    <link>https://twitter.com/i/trending/2130681329087906197</link>
-    <guid isPermaLink="false">178-1</guid>
-    <pubDate>Wed, 09 Dec 2026 18:43:50 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>针对 Anthropic 的版权诉讼文件显示，CEO Dario Amodei 曾批准通过 BitTorrent 从 LibGen 获取约 500 万本图书，相关 PDF 由 TorrentFreak 公开。该指控直接触及大模型训练数据的合法性核心，可能影响正在进行的版权集体诉讼走向。</description>
-  </item>
-  <item>
-    <title>黄仁勋提出阻止 Nvidia 芯片流向受控客户的新方案</title>
-    <link>https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion</link>
-    <guid isPermaLink="false">178-2</guid>
-    <pubDate>Thu, 10 Dec 2026 21:20:03 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>黄仁勋在向美国众议院情报委员会闭门听证准备的发言中表示，Nvidia 将对供应给区域云服务商的计算机系统「保留所有权」，以回应芯片走私担忧。多家媒体报道称，这意味着 Nvidia 从单纯卖硬件转向对客户运营拥有前所未有的监督权。</description>
-  </item>
-  <item>
-    <title>Nvidia 投资的 Nscale 因资金紧张暂停为 Anthropic 建设数据中心</title>
-    <link>https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/</link>
-    <guid isPermaLink="false">178-3</guid>
-    <pubDate>Thu, 10 Dec 2026 20:10:31 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>Nscale 宣布暂停一座为 Anthropic 建设的数据中心施工，称原因是融资紧张，多家媒体报道将其与 Nvidia 收紧投资节奏联系起来。算力供应商的资本开支链条出现裂缝，可能推迟 Anthropic 的扩容计划。</description>
-  </item>
-  <item>
-    <title>美国众议院两项法案拟对开放权重模型实施 KYC 审查并禁止权重发布</title>
-    <link>https://twitter.com/superalesha/status/2130956967006908910</link>
-    <guid isPermaLink="false">178-4</guid>
-    <pubDate>Thu, 10 Dec 2026 18:59:11 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>两项众议院法案提案要求对开放权重 AI 模型引入客户身份识别（KYC）检查，并授权在特定条件下禁止模型权重发布。若推进，将直接冲击开源模型生态与 Hugging Face 等分发渠道的合规模式。</description>
-  </item>
-  <item>
-    <title>Google 发布 Gemini Transcribe 1 与 Transcribe Live 1 转录模型</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1</link>
-    <guid isPermaLink="false">178-5</guid>
-    <pubDate>Thu, 10 Dec 2026 17:17:34 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Google 推出两款音频转录模型 Gemini Transcribe 1 和 Transcribe Live 1，直接集成进 Gemini 应用，官方称准确率更高并支持最多 1000 个自定义术语。实时转录与术语定制能力将加剧语音 AI 在会议、客服与无障碍场景的竞争。</description>
-  </item>
-  <item>
-    <title>黄仁勋闭门听证内容激怒众议院情报委员会成员</title>
-    <link>https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee</link>
-    <guid isPermaLink="false">178-6</guid>
-    <pubDate>Thu, 10 Dec 2026 23:21:20 +0000</pubDate>
-    <source>Wired AI</source>
-    <description>Wired 报道称，Nvidia CEO 黄仁勋在众议院情报委员会的闭门作证引发两党议员强烈不满，共和党议员 Pat Fallon 称「有些日子这份工作让你胃里翻江倒海」。芯片出口与走私调查正在从商业问题升级为国会政治议题。</description>
-  </item>
-  <item>
-    <title>OpenAI 与 Ligo Biosciences 用 GPT-6.2 Astra 重建分子结构</title>
-    <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
-    <guid isPermaLink="false">178-7</guid>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
-    <source>OpenAI 官方博客</source>
-    <description>OpenAI 与 Ligo Biosciences 构建 CryoAnalysisBench，用 100 个冷冻电镜任务测试 AI，GPT-6.2 Astra 在部分较简单的分子结构上达到专家水平。这是通用大模型首次在结构生物学基准上对标专业流程，科研自动化叙事再添实证。</description>
-  </item>
-  <item>
-    <title>DeepMind 发布 AlphaFold Kinome，绘制细胞内部信号网络</title>
-    <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</link>
-    <guid isPermaLink="false">178-8</guid>
-    <pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
-    <source>Google DeepMind 博客</source>
-    <description>Google DeepMind 推出 AlphaFold Kinome，利用三维蛋白质结构映射六个物种细胞间的信号传递方式。该工作把 AlphaFold 从单蛋白结构预测扩展到激酶组级别的信号网络建模，为药物靶点发现提供新基础。</description>
-  </item>
-  <item>
-    <title>阿里 Qwen 团队开源 Qwen-SVG</title>
-    <link>https://github.com/QwenLM/Qwen-SVG</link>
-    <guid isPermaLink="false">178-9</guid>
-    <pubDate>Thu, 10 Dec 2026 12:50:21 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Qwen 团队在 GitHub 发布 Qwen-SVG 项目，Hacker News 热度达 608 分。该方向指向用大模型生成与编辑 SVG 矢量图形，补足多模态模型在结构化图形输出上的短板。</description>
-  </item>
-  <item>
-    <title>GitLab 向所有实例推送提示注入内容</title>
-    <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance</link>
-    <guid isPermaLink="false">178-10</guid>
-    <pubDate>Thu, 10 Dec 2026 20:13:06 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>有开发者披露 GitLab 向所有实例推送了包含提示注入的内容，Hacker News 讨论达 302 分、167 条评论。事件暴露了 AI 功能嵌入 DevOps 平台后，供应链式提示注入可能波及全部租户。</description>
-  </item>
-  <item>
-    <title>Chrome 中的 Gemini 可自动应用已保存的 AI 技能</title>
-    <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills</link>
-    <guid isPermaLink="false">178-11</guid>
-    <pubDate>Thu, 10 Dec 2026 18:49:39 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Chrome 中的 Gemini 现在能自动套用用户保存的 AI 技能，支持通过对话创建技能并附加参考文件。浏览器正从被动工具变为可编排的 AI 工作流入口，与 Edge、Arc 的智能体功能正面竞争。</description>
-  </item>
-  <item>
-    <title>Google AI Ultra 订阅可在多家编码智能体中直接使用 Gemini 4</title>
-    <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents</link>
-    <guid isPermaLink="false">178-12</guid>
-    <pubDate>Wed, 09 Dec 2026 22:30:00 +0000</pubDate>
-    <source>Google 官方博客 AI</source>
-    <description>Google 宣布 AI Ultra 订阅用户可在 Amp Code、Vercel 的 fx、Hermes Agent、OpenCode、Pi 等参与计划的编码智能体中直接调用 Gemini 4。订阅权益跨工具打通，是 Google 争夺开发者工作流的关键一步。</description>
-  </item>
-  <item>
-    <title>Google 更新 SynthID Detector 并推出 Verify AI API</title>
-    <link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector</link>
-    <guid isPermaLink="false">178-13</guid>
-    <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
-    <source>Google 官方博客 AI</source>
-    <description>Google 更新 SynthID Detector，新增对 C2PA 内容凭证的校验，并发布 Verify AI API 供开发者调用。AI 生成内容溯源从单一水印检测扩展到与行业内容凭证标准互通。</description>
-  </item>
-  <item>
-    <title>Palantir 前员工创办的 Conduct 估值达 13.5 亿美元</title>
-    <link>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss</link>
-    <guid isPermaLink="false">178-14</guid>
-    <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Conduct 在不到六个月内估值上涨 4.5 倍至 13.5 亿美元，押注 AI 编码工具覆盖不到的企业软件现代化环节。资本正从通用编码助手转向遗留系统迁移这一高价值细分市场。</description>
-  </item>
-  <item>
-    <title>OpenAI 与 Moonshot 合作在 ChatGPT 内加入暴力风险干预</title>
-    <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
-    <guid isPermaLink="false">178-15</guid>
-    <pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
-    <source>OpenAI 官方博客</source>
-    <description>OpenAI 与 Moonshot 合作强化 ChatGPT 安全防护，在对话中加入警告提示并支持临时暂停账号，以预防与暴力相关的伤害。这是模型厂商首次公开与第三方安全机构联合部署对话内干预机制。</description>
-  </item>
-  <item>
-    <title>Proton 推出开源编码智能体 Lumo Code</title>
-    <link>https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent</link>
-    <guid isPermaLink="false">178-16</guid>
-    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-    <source>ZDNet AI</source>
-    <description>以隐私著称的 Proton 发布开源编码智能体 Lumo Code，正式进入编码助手赛道，但外界对其安全性与数据流向仍有疑虑。隐私品牌切入开发者工具，可能吸引对代码外泄敏感的企业客户。</description>
-  </item>
-  <item>
-    <title>Google 推出 AI 智能体「minis」，Meta 的 Muse 接入 Messenger</title>
-    <link>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger</link>
-    <guid isPermaLink="false">178-17</guid>
-    <pubDate>Wed, 09 Dec 2026 17:50:19 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Google 发布轻量 AI 智能体「minis」，同时 Meta 的 Muse 助手登陆 Messenger，以消息应用形态触达更多用户而无需单独下载应用。两大平台都把智能体塞进既有高频入口，而非新建独立 App。</description>
-  </item>
-  <item>
-    <title>Nvidia 股价下跌 5%，芯片与新云厂商受美联储鹰派与融资担忧拖累</title>
-    <link>https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-market-digests-ai-financing-concerns-hawkish-fed-signals-211135027.html</link>
-    <guid isPermaLink="false">178-18</guid>
-    <pubDate>Thu, 10 Dec 2026 21:11:35 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>Nvidia 股价下跌 5%，芯片板块与新云（neocloud）厂商同步承压，市场担忧美联储鹰派立场与 AI 基建融资成本上升。股价波动与 Nscale 停工、出口调查形成共振，算力投资叙事面临重新校准。</description>
-  </item>
-  <item>
-    <title>加州议员牵头提出 AI 安全法案，为开发者设立「护栏」</title>
-    <link>https://timesofsandiego.com/tech/2026/12/10/california-legislators-lead-ai-fears-frontier-development/</link>
-    <guid isPermaLink="false">178-19</guid>
-    <pubDate>Thu, 10 Dec 2026 20:55:29 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>随着 AI 担忧升温，加州议员率先提出一系列法案，要求开发者落实安全措施并建立监管「护栏」。在联邦立法停滞的背景下，州级立法继续充当美国 AI 监管的试验场。</description>
-  </item>
-  <item>
-    <title>ChatGPT 用户现可通过应用内预约医生</title>
-    <link>https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration</link>
-    <guid isPermaLink="false">178-20</guid>
-    <pubDate>Thu, 10 Dec 2026 18:13:30 +0000</pubDate>
-    <source>ZDNet AI</source>
-    <description>ChatGPT 接入 Zocdoc，用户可在应用内直接预约医生，尽管专业建议仍提醒谨慎使用 AI 做医疗决策。AI 助手正从信息问答延伸到实际交易与预约履约，医疗成为其商业化落地的新场景。</description>
   </item>
 </channel></rss>
