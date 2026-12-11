@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T08:01:27.830627",
+ "generated_at": "2026-12-11T08:01:55.477823",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 180,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-11",
+   "created_at": "2026-12-11T00:01:54.546182+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-11/news_daily_cn-080154.html"
+  },
   {
    "id": 179,
    "task": "news_daily_cn",
@@ -1560,6 +1569,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "字节跳动打破五年事业部制，CEO 梁汝波兼任 Seed 大模型负责人",
+   "url": "http://www.geekpark.net/news/375150",
+   "source": "极客公园",
+   "summary": "12 月 8 日，字节跳动宣布新一轮组织架构调整，将抖音、TikTok、今日头条等产品的战略、研发、算法团队整体抽离并归并，由支颖、梁宇明、刘作涛统筹；AI 方面 CEO 梁汝波兼任 Seed Model 大模型部门负责人，吴永辉、项亮、时光、朱文佳等技术骨干向其汇报。这标志着大模型时代下，大厂组织逻辑从「产品事业部」转向「算力与研发规模」驱动。",
+   "why": null,
+   "category": "大厂 AI 战略",
+   "heat": 5,
+   "published": "2026-12-09T13:05:15+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "小米 MiMo 负责人罗福莉公布循环语言模型架构 MiMiMo，参数规模推至 700B",
+   "url": "https://www.oschina.net/news/504197",
+   "source": "开源中国",
+   "summary": "小米 MiMo 团队将 Looped Transformer 架构扩展至 700B 参数，论文《Scaling Looped Language Models: Regularization and Efficiency in Depth》于 12 月 8 日发布到 arXiv，罗福莉为通讯作者。此前受控实验最多做到几十亿参数且多为从零训练，该工作首次验证了循环架构在超大规模下的可行性。",
+   "why": null,
+   "category": "大模型技术",
+   "heat": 5,
+   "published": "2026-12-10T08:51:19+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "国产触觉灵巧操作模型全栈开源，四大榜单登顶并超越 GPT-6 Astra 与 Fable 5.2",
+   "url": "https://www.qbitai.com/2026/12/516393.html",
+   "source": "量子位",
+   "summary": "国内团队发布触觉灵巧操作模型并全栈开源，触觉训练数据量暴涨近 10 倍，在四个权威榜单上登顶，性能超越 GPT-6 Astra 与 Fable 5.2。该成果将触觉感知与灵巧操作结合，为具身智能操作能力提供了可复现的开源基座。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 5,
+   "published": "2026-12-10T08:54:39+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "阿里巴巴成立企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊团队",
+   "url": "http://www.geekpark.net/news/375151",
+   "source": "极客公园",
+   "summary": "12 月 9 日，阿里巴巴在 ATH 内组建企业 AI 事业部，将千问办公、钉钉、Qoder、瓴羊等团队整合，面向企业级 AI 市场统一作战。此举意在把分散的办公与 Agent 能力收拢，形成对企业客户的完整交付体系。",
+   "why": null,
+   "category": "大厂 AI 战略",
+   "heat": 4,
+   "published": "2026-12-10T00:16:35+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "字节、阿里、Sand.ai 形成国产 AI 视频「御三家」，商业化战争打响",
+   "url": "http://www.geekpark.net/news/375235",
+   "source": "极客公园",
+   "summary": "字节 Seedance、阿里 12 月 8 日发布的 HappyWan、Sand.ai 的 MAGI-2 一度占据 Higgsfield Arena 视频模型盲测榜单前三。Sand.ai 于 12 月 7 日开放 MAGI-2 国内标准 API 与 Batch API，单批最多可提交 5 万条生成任务，标志 AI 视频从技术比拼进入规模化商业交付阶段。",
+   "why": null,
+   "category": "AI 视频",
+   "heat": 4,
+   "published": "2026-12-10T13:03:03+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "华为 Pura X Max 全球版搭载麒麟 9030 Pro，NPU 性能提升 70%",
+   "url": "https://www.ithome.com/1/040/197.htm",
+   "source": "IT之家",
+   "summary": "华为在海外推出 Pura X Max 阔折叠全球版，据 GSMArena 与 Notebookcheck 报道搭载麒麟 9030 Pro 处理器，相比麒麟 9020，CPU 性能提升 25%、GPU 提升 40%、NPU 提升 70%。海内外同芯表明麒麟高端芯片产能与良率已能支撑全球出货。",
+   "why": null,
+   "category": "AI 芯片",
+   "heat": 4,
+   "published": "2026-12-10T15:56:04+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "CANN 开源一年多，中国 AI 基础软件从「被动适配」走向「原生共创」",
+   "url": "https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5",
+   "source": "InfoQ 中文",
+   "summary": "华为 CANN 开源一年多后，国内 AI 基础软件生态跨过拐点，开发者从被动适配昇腾转向原生共创。报道梳理了算子开发、框架对接与社区协作的变化，显示国产算力软件栈正逐步补齐生态短板。",
+   "why": null,
+   "category": "AI 基础软件",
+   "heat": 4,
+   "published": "2026-12-10T21:39:39+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "OpenRouter 年度报告：Token 使用量达 3130 万亿，中国大模型领跑开源",
+   "url": "https://www.oschina.net/news/504194/openrouter-ai-state-of-ai-2026",
+   "source": "开源中国",
+   "summary": "OpenRouter《State of AI 2026》报告显示，2025 年 12 月至 2026 年 11 月共处理约 3130 万亿 token、2090 亿次请求。报告指出中国大模型在开源模型使用量上领跑，反映国产开源模型在全球开发者中的实际采用度。",
+   "why": null,
+   "category": "行业数据",
+   "heat": 4,
+   "published": "2026-12-10T07:52:46+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "斯坦福联合出题难倒机器人，清华系公司拿下 VLA 评测第一",
+   "url": "https://www.qbitai.com/2026/12/516244.html",
+   "source": "量子位",
+   "summary": "斯坦福联合多家机构发布机器人 VLA 评测任务，考崩一众模型，一家清华系公司拿下第一。结果显示，在大模型之上套用 Agentic 架构后，机器人任务完成水平出现明显差异，架构设计比单纯模型规模更关键。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-10T03:56:41+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "港大罗平团队让机器人自己改代码，成功率提升近 40% 并超越 GPT-6 Astra",
+   "url": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM",
+   "source": "InfoQ 中文",
+   "summary": "香港大学罗平团队提出让机器人自主修改代码的方法，任务成功率提升近 40%，在相关基准上超越 GPT-6 Astra。该工作把代码生成与机器人执行闭环结合，使机器人在失败后能自行诊断并改写控制逻辑。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-10T08:00:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "宇树科技王兴兴：看好太空算力，具身智能「GPT 时刻」接近临界点",
+   "url": "https://www.ithome.com/1/040/196.htm",
+   "source": "IT之家",
+   "summary": "宇树科技创始人王兴兴在杭州国际人工智能开放创新会议上表示，个人非常看好太空算力，认为其能让人类文明真正变成星际文明；同时指出具身智能的「GPT 时刻」基本接近临界点。他还判断未来芯片产能需求将呈数十倍至数百倍增长。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 3,
+   "published": "2026-12-10T15:48:32+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "建行推出「词元贷」，以算力消耗为信用依据解锁 AI 企业融资",
+   "url": "https://hk.stockstar.com/IG2026121100006232.shtml",
+   "source": "Google News 中文",
+   "summary": "建设银行推出「词元贷」产品，以 AI 企业的 token 消耗与算力使用情况作为信用评估依据，为轻资产的 AI 企业提供融资新路径。同期建行广东省分行布局大湾区算力金融网，将算力基础设施纳入信贷支持范围。",
+   "why": null,
+   "category": "算力金融",
+   "heat": 3,
+   "published": "2026-12-10T23:34:13+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "硅光元年到来，国产芯片产业链机会与暗礁并存",
+   "url": "https://www.tmtpost.com/8236056.html",
+   "source": "钛媒体",
+   "summary": "报道指出硅光技术进入产业化元年，国产硅光产业链在光模块、硅光芯片与封装环节迎来机会，但同时也面临良率、设备与专利等暗礁。AI 算力集群对光互连带宽的需求是主要驱动力。",
+   "why": null,
+   "category": "AI 芯片",
+   "heat": 3,
+   "published": "2026-12-10T11:27:24+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "散热开始与芯片、HBM 平起平坐，三星砸 145 亿美元加码 AI 基建",
+   "url": "https://www.tmtpost.com/8235706.html",
+   "source": "钛媒体",
+   "summary": "报道称在超级工业浪潮下，散热在 AI 数据中心中的成本与重要性已开始与芯片、HBM 并列，三星投入 145 亿美元加码相关基建。高功率密度机柜使液冷等散热方案从配套变为系统设计的核心约束。",
+   "why": null,
+   "category": "AI 基建",
+   "heat": 3,
+   "published": "2026-12-10T11:16:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "AI 存储芯片紧缺，交期拉长至 40 周",
+   "url": "https://www.eet-china.com/news/202612106776.html",
+   "source": "Google News 中文",
+   "summary": "Chip 1 Exchange 指出 AI 存储芯片供应紧缺，交期已拉长至 40 周，HBM 与高容量 DRAM 需求挤占产能。交期延长将直接影响 AI 服务器与端侧设备的出货节奏。",
+   "why": null,
+   "category": "AI 芯片",
+   "heat": 3,
+   "published": "2026-12-10T09:14:23+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "昆仑万维天工配音台上线，38 种语言一键成片，低至 2 元/分钟",
+   "url": "https://www.qbitai.com/2026/12/516312.html",
+   "source": "量子位",
+   "summary": "昆仑万维推出天工配音台，支持 38 种语言一键生成配音成片，价格低至 2 元/分钟。该产品面向短视频与跨境内容创作者，将多语言配音的边际成本压到极低。",
+   "why": null,
+   "category": "AI 应用",
+   "heat": 3,
+   "published": "2026-12-10T06:07:23+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "OmAI 联汇发布 VLX-X1 智算模组，完善端侧 AI 通用大脑底座",
+   "url": "https://www.qbitai.com/2026/12/516326.html",
+   "source": "量子位",
+   "summary": "OmAI 联汇正式推出端侧多模态智算底座 VLX-X1 智算模组，面向端侧 AI 通用大脑布局。该模组定位为多模态端侧计算平台，旨在为终端设备提供统一的 AI 推理底座。",
+   "why": null,
+   "category": "端侧 AI",
+   "heat": 3,
+   "published": "2026-12-10T07:10:13+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "美国众议院两党议员提出法案，要求开源平台登记使用中国 AI 工具的用户",
+   "url": "https://www.voachinese.com/a/bipartisan-congressmen-want-to-trace-ai-model-use-20261210/8233337.html",
+   "source": "Google News 中文",
+   "summary": "美国众议院两党议员提出新法案，要求开源平台对使用中国开发人工智能工具的用户进行登记注册。该法案若推进，将对中国开源模型的海外分发与开发者生态产生合规压力。",
+   "why": null,
+   "category": "政策监管",
+   "heat": 3,
+   "published": "2026-12-10T16:03:48+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 19,
+   "title": "黄仁勋承认安全问题判断失误，英伟达拟强化 AI 芯片追踪与合规管理",
+   "url": "https://wap.stockstar.com/detail/IG2026121100004235",
+   "source": "Google News 中文",
+   "summary": "英伟达 CEO 黄仁勋承认在安全问题上存在判断失误，公司拟调整商业模式，强化 AI 芯片追踪及合规管理。此举回应了市场对高端芯片流向监管的关切，可能影响其对华出货与客户审核流程。",
+   "why": null,
+   "category": "AI 芯片",
+   "heat": 3,
+   "published": "2026-12-10T22:00:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 20,
+   "title": "字节扣子将更名为 TRAE 轻量版，昆仑万维发布全音频一体化模型 SkyAudio",
+   "url": "https://sspai.com/post/120288",
+   "source": "少数派",
+   "summary": "据派早报，字节扣子将更名为 TRAE 轻量版，产品定位向轻量开发工具收拢；昆仑万维发布全球首个全音频一体化模型 SkyAudio，覆盖语音、音乐与音效生成。两条消息分别指向 Agent 开发平台整合与音频模型一体化趋势。",
+   "why": null,
+   "category": "AI 产品",
+   "heat": 3,
+   "published": "2026-12-10T00:15:46+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
