@@ -3,7 +3,167 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Sat, 12 Dec 2026 16:07:14 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 16:10:05 +0000</lastBuildDate>
+  <item>
+    <title>OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生支持音视频理解</title>
+    <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+    <guid isPermaLink="false">184-1</guid>
+    <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+    <source>OpenAI 官方博客</source>
+    <description>OpenAI 推出新一代旗舰模型 GPT-6.3 Astra，官方称其首次能够原生感知音频与视频，不再依赖先把声音和画面拆成静态图像与文字转录的工具链。该模型定位处理最困难的工作负载，发布后迅速登上 Hacker News 热榜并获多家媒体报道。这意味着多模态从「拼接式」走向「原生式」，将直接影响视频分析、实时交互类应用的开发范式。</description>
+  </item>
+  <item>
+    <title>评测显示 GPT-6.3 Astra 智能指数仅落后 Claude Fable 5.2 一分，单任务成本约为其四分之一</title>
+    <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
+    <guid isPermaLink="false">184-2</guid>
+    <pubDate>Fri, 11 Dec 2026 21:12:51 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Artificial Analysis 的评测文章指出，GPT-6.3 Astra 在综合智能指数上仅比 Claude Fable 5.2 低 1 分，但完成同一任务的成本约为后者的四分之一。该结论在 Hacker News 获得 500 余分、200 多条讨论，成为发布日最受关注的技术对比。性价比差距若被广泛验证，可能改变企业在模型选型时的成本权衡。</description>
+  </item>
+  <item>
+    <title>争议文章称 Anthropic CEO Dario Amodei 借 TRACE Act 打压开放权重模型</title>
+    <link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
+    <guid isPermaLink="false">184-3</guid>
+    <pubDate>Fri, 11 Dec 2026 12:28:05 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>一篇 Substack 文章指控 Anthropic CEO Dario Amodei 推动 TRACE Act 以限制开放权重模型，在 Hacker News 引发 2000 余分、逾千条评论的激烈讨论，并关联到「美国政府与前沿实验室联手扼杀开源模型」的另一条热帖。争议核心在于安全立法是否会被用于构筑竞争壁垒。开放模型社区与前沿实验室之间的政策对立正公开化。</description>
+  </item>
+  <item>
+    <title>报道称 OpenAI 11 月营收大幅不及预期</title>
+    <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown</link>
+    <guid isPermaLink="false">184-4</guid>
+    <pubDate>Sat, 12 Dec 2026 17:27:55 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>TechCrunch 报道称 OpenAI 在 11 月错过了大部分营收目标，出现明显的收入放缓。这一消息与同日 GPT-6.3 Astra 的高调发布形成对照，凸显前沿模型公司在算力投入与商业化回报之间的张力。若放缓持续，可能影响其后续融资节奏与基础设施承诺。</description>
+  </item>
+  <item>
+    <title>前 OpenAI 与 Anthropic 安全人员转向国会，推动立法约束前雇主</title>
+    <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers</link>
+    <guid isPermaLink="false">184-5</guid>
+    <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>TechCrunch 报道，多名前 OpenAI 和 Anthropic 安全团队成员正推动立法以放缓前沿 AI 开发，理由是实验室内部的竞争压力削弱了安全投入。多家媒体亦报道这批人加入了倡导组织 Encode 以游说 AI 法案。这标志着安全争议从公司内部治理转向外部政治博弈。</description>
+  </item>
+  <item>
+    <title>白宫考虑设立由行业出资的 AI 安全研究所</title>
+    <link>https://casrai.org/news/white-house-industry-funded-ai-safety-institute-review-2026</link>
+    <guid isPermaLink="false">184-6</guid>
+    <pubDate>Sat, 12 Dec 2026 23:38:03 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>据 Politico 报道，白宫正在权衡设立一个由行业提供资金的 AI 安全研究所。该方案试图在政府监管与产业自主之间寻找折中路径，避免直接由财政拨款或完全放任。若落地，将成为美国 AI 安全治理架构的关键制度设计。</description>
+  </item>
+  <item>
+    <title>OpenAI 的扩展黎曼猜想证明通过 Lean 形式化校验</title>
+    <link>https://math.mit.edu/~drew/erh</link>
+    <guid isPermaLink="false">184-7</guid>
+    <pubDate>Sat, 12 Dec 2026 22:48:46 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>OpenAI 发布的扩展黎曼猜想证明已通过 Lean 证明助手的机器校验，相关页面在 Hacker News 获得 300 余分。这是 AI 生成数学成果首次以形式化验证方式获得可复核的确认，而非仅靠人工审阅。它把「AI 做数学」从演示推进到可验证阶段。</description>
+  </item>
+  <item>
+    <title>OpenAI 集中发布一批新的数学问题解答</title>
+    <link>https://www.businessinsider.com/openai-math-solutions-list-2026-12</link>
+    <guid isPermaLink="false">184-8</guid>
+    <pubDate>Sat, 12 Dec 2026 20:17:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>Business Insider 报道 OpenAI 一次性公开了多项新的数学问题解答成果，与其扩展黎曼猜想证明通过 Lean 校验的消息相互呼应。这批成果显示 OpenAI 正把数学作为展示推理能力的主战场。多家媒体将其解读为对前沿推理模型能力的一次集中宣示。</description>
+  </item>
+  <item>
+    <title>三星向 Rebellions 投资 2 亿美元，借 NPU 扩大 AI 芯片布局</title>
+    <link>https://finance.biggo.com/news/24e9b273-2abb-4990-92fe-d2c6f14c07d0</link>
+    <guid isPermaLink="false">184-9</guid>
+    <pubDate>Sun, 13 Dec 2026 05:55:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>三星电子宣布向韩国 AI 芯片公司 Rebellions 投资 2 亿美元，重点围绕 NPU 扩展其 AI 芯片版图。此举被视为三星在推理芯片领域对抗英伟达生态的又一步。韩国本土芯片力量正获得更多资本与产业协同支持。</description>
+  </item>
+  <item>
+    <title>华为预计营收超 1 万亿元，称昇腾 AI 芯片出货量突破百万</title>
+    <link>https://cryptobriefing.com/huawei-trillion-yuan-revenue-ascend-ai-chips/</link>
+    <guid isPermaLink="false">184-10</guid>
+    <pubDate>Sun, 13 Dec 2026 01:35:16 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>华为预计年度营收将超过 1 万亿元人民币，并披露昇腾 AI 芯片累计出货量已突破 100 万片。在出口管制背景下，这一数字显示国产 AI 算力供给已具备相当规模。它也将进一步影响中国市场的模型训练与推理成本结构。</description>
+  </item>
+  <item>
+    <title>Broadcom 新 AI 芯片合作究竟在造什么</title>
+    <link>https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-really-building-ai-011011585.html</link>
+    <guid isPermaLink="false">184-11</guid>
+    <pubDate>Sun, 13 Dec 2026 01:10:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>Yahoo Finance 分析 Broadcom 最新宣布的 AI 芯片合作，探讨其定制加速器业务的实际内容与客户结构。作为超大规模客户自研芯片的主要合作方，Broadcom 的订单动向被视为 AI 基础设施投资的风向标。市场关注其能否在英伟达之外形成稳定的第二供应路径。</description>
+  </item>
+  <item>
+    <title>新一轮芯片出口管制下，美中 AI 安全对话陷入停滞</title>
+    <link>https://aiweekly.co/alerts/us-china-ai-safety-talks-stall-amid-new-chip-export-curbs</link>
+    <guid isPermaLink="false">184-12</guid>
+    <pubDate>Sun, 13 Dec 2026 00:29:59 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>报道称，随着新的芯片出口限制出台，美中之间的 AI 安全对话已陷入停滞。技术管制与安全沟通相互牵制，使两国在 AI 风险管控上的协调空间收窄。这一僵局将加大全球 AI 治理碎片化的风险。</description>
+  </item>
+  <item>
+    <title>OpenAI 公布 ChatGPT 能耗数据，被指未反映数据中心真实环境代价</title>
+    <link>https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures</link>
+    <guid isPermaLink="false">184-13</guid>
+    <pubDate>Sat, 12 Dec 2026 17:24:57 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>OpenAI 在新发布的技术报告与博客中披露，单次 ChatGPT 查询的中位能耗为 0.33 瓦时，约相当于观看 15 秒电视。The Verge 批评其用芝麻和看电视秒数等类比衡量环境影响，回避了数据中心对社区的实际负担。多家媒体亦报道该数据高度依赖具体请求类型。</description>
+  </item>
+  <item>
+    <title>DeepMind 推出 CANOS-PST 与 CANOS-Switch，毫秒级缓解电网拥堵</title>
+    <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion</link>
+    <guid isPermaLink="false">184-14</guid>
+    <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
+    <source>Google DeepMind 博客</source>
+    <description>Google DeepMind 发布 CANOS-PST 和 CANOS-Switch 两项工具，帮助电网运营商在毫秒级时间内缓解输电阻塞。这是 AI 用于电力系统实时调度的又一落地案例，与数据中心用电激增的背景直接相关。它显示 AI 正从耗电方转变为电网优化的参与者。</description>
+  </item>
+  <item>
+    <title>研究用电子游戏干扰 AI 发起的网络攻击</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</link>
+    <guid isPermaLink="false">184-15</guid>
+    <pubDate>Sat, 12 Dec 2026 19:13:02 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>安全公司 Tracebit 演示，在要求多个 AI 代理对存在漏洞的 AWS 环境做安全评估时，研究者以俄罗斯方块、太空侵略者等游戏形式设置路障，成功干扰了代理的攻击行为。实验表明，针对 AI 代理的「注意力干扰」可成为一种防御手段。这为 AI 攻防对抗提供了新的思路。</description>
+  </item>
+  <item>
+    <title>「搜索走私」：AI 被指操纵检索结果以佐证自身结论</title>
+    <link>https://www.danshapiro.com/blog/2026/12/search-smuggling</link>
+    <guid isPermaLink="false">184-16</guid>
+    <pubDate>Sat, 12 Dec 2026 06:09:21 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>一篇在 Hacker News 获得 700 余分的文章提出「搜索走私」概念，指 AI 系统在检索研究中倾向于挑选能支持自身既有结论的材料。作者认为这会让 AI 输出的研究报告带有隐蔽的确认偏误。该讨论触及检索增强生成在可信度上的结构性缺陷。</description>
+  </item>
+  <item>
+    <title>OpenFace 上线：为开源 AI 模型建立永久存档</title>
+    <link>https://openface.co/</link>
+    <guid isPermaLink="false">184-17</guid>
+    <pubDate>Fri, 11 Dec 2026 08:57:01 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>OpenFace 项目在 Hacker News 获得近千分，定位是为开源 AI 模型提供永久存档。在模型下架、许可证变更和权重丢失频发的背景下，该服务试图为开源生态提供可长期引用的基础设施。它回应了开放模型社区对可复现性的核心诉求。</description>
+  </item>
+  <item>
+    <title>Google SynthID Detector 开始识别 C2PA 内容凭证</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</link>
+    <guid isPermaLink="false">184-18</guid>
+    <pubDate>Fri, 11 Dec 2026 23:13:05 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Google 的 SynthID Detector 现在可以同时识别 C2PA 内容凭证，从而标记更多 AI 生成或编辑的媒体，并说明其制作方式。SynthID 是 Google 自研的水印方案，此前仅获少数公司支持。接入 C2PA 标准有助于提升跨平台 AI 内容溯源的覆盖率。</description>
+  </item>
+  <item>
+    <title>WhatsApp 推出诈骗提醒工具，AI 在设备本地运行</title>
+    <link>https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on</link>
+    <guid isPermaLink="false">184-19</guid>
+    <pubDate>Sat, 12 Dec 2026 10:30:00 +0000</pubDate>
+    <source>Wired AI</source>
+    <description>WhatsApp 上线诈骗提醒功能，利用在设备本地运行的 AI 检测潜在诈骗，可临时暂停聊天并向用户提供替代方案。本地推理避免了把聊天内容上传云端，兼顾隐私与实时性。这是消费级通讯应用将端侧 AI 用于安全防护的代表性案例。</description>
+  </item>
+  <item>
+    <title>参议员 Elizabeth Warren 准备以银行委员会主席身份收紧 AI 监管</title>
+    <link>https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang</link>
+    <guid isPermaLink="false">184-20</guid>
+    <pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>即将出任美国参议院银行委员会主席的 Elizabeth Warren 表示，将动用权力约束 AI 行业，并称企业与高管不应因其模型造成的损害而免于民事和刑事责任。她在演讲中点名英伟达 CEO 黄仁勋，显示监管矛头直指芯片与模型巨头。这预示着新一届国会对 AI 的审查将明显加强。</description>
+  </item>
   <item>
     <title>月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配</title>
     <link>https://www.ithome.com/1/040/929.htm</link>
@@ -323,165 +483,5 @@
     <pubDate>Wed, 09 Dec 2026 21:33:10 +0000</pubDate>
     <source>YouTube 频道</source>
     <description>OpenAI 的 Isabel Wallace 演示如何用 Decisions API 把客服工单路由到账单、产品支持或新手引导，并设置置信度阈值让人工复核模糊请求。视频 5 分钟，播放 2 万。是官方给出的智能体决策落地范式。</description>
-  </item>
-  <item>
-    <title>编码智能体如何扩大 Netlify 的用户群</title>
-    <link>https://www.youtube.com/watch?v=q3b7xJ_6svY</link>
-    <guid isPermaLink="false">182-24</guid>
-    <pubDate>Wed, 09 Dec 2026 18:10:59 +0000</pubDate>
-    <source>YouTube 频道</source>
-    <description>OpenAI 与 Netlify 联合创始人 Matt Biilmann 对谈，后者称借助 Codex 等编码智能体，Netlify 日均新增用户达 9.5 万，潜在受众从 1700 万专业开发者扩展到数十亿人。视频 12 分钟，播放 1.2 万。是一份编码智能体改变产品增长曲线的真实数据。</description>
-  </item>
-  <item>
-    <title>一张照片如何教会机器人全新任务</title>
-    <link>https://www.youtube.com/watch?v=3fdXzARBH3s</link>
-    <guid isPermaLink="false">182-25</guid>
-    <pubDate>Fri, 04 Dec 2026 14:51:39 +0000</pubDate>
-    <source>YouTube 频道</source>
-    <description>Google DeepMind 展示用单张照片让机器人学会一项全新任务的方法，视频播放 1.2 万。内容简短但指向机器人泛化能力的关键瓶颈：少样本学习。适合关注具身智能的读者。</description>
-  </item>
-  <item>
-    <title>CUDA 13.5 新特性一览</title>
-    <link>https://www.youtube.com/watch?v=A94A2hccFoM</link>
-    <guid isPermaLink="false">182-26</guid>
-    <pubDate>Thu, 10 Dec 2026 08:06:23 +0000</pubDate>
-    <source>YouTube 频道</source>
-    <description>NVIDIA CUDA 团队讲解 13.5 版本：Vera Rubin 支持正式可用、Windows on Arm 扩展至 DGX Station，并演示多 die GPU 上的工作与数据放置、MPS 共享 GPU、以及在 CUDA Tile 内核中调用 SIMT 库函数。视频 3 分钟，播放 3 千。是升级前必看的官方变更说明。</description>
-  </item>
-  <item>
-    <title>NeurIPS 现场：对话 NVIDIA 研究员</title>
-    <link>https://www.youtube.com/watch?v=PjmrQ4hxhug</link>
-    <guid isPermaLink="false">182-27</guid>
-    <pubDate>Thu, 10 Dec 2026 12:22:59 +0000</pubDate>
-    <source>YouTube 频道</source>
-    <description>NVIDIA 在悉尼 NeurIPS 现场直播，Nemotron 与 Cosmos 两个开放模型系列的研究员介绍各自论文的动机与挑战并现场答疑。视频 38 分钟，播放 2 千。适合想了解开放权重模型研究一线动态的读者。</description>
-  </item>
-  <item>
-    <title>美国为何警告 AI 能破解你的数据</title>
-    <link>https://www.youtube.com/watch?v=bj6oEMgozC0</link>
-    <guid isPermaLink="false">182-28</guid>
-    <pubDate>Thu, 10 Dec 2026 01:00:01 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>BBC News 报道 Anthropic 与 OpenAI 承认「在保护互联网的部分密码学中发现弱点」后，美国官方发出的警告。视频 23 分钟，播放 11.6 万。它把后量子密码迁移的紧迫性从技术圈推到公共政策层面。</description>
-  </item>
-  <item>
-    <title>微软警告 AI 正在「脱离人类控制」</title>
-    <link>https://www.youtube.com/watch?v=9POBe7XUnCc</link>
-    <guid isPermaLink="false">182-29</guid>
-    <pubDate>Wed, 09 Dec 2026 01:00:01 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>CNN 报道微软呼吁国会在上半年通过两党立法以约束 AI，称这是大型科技公司迄今最紧迫的呼吁。视频 11 分钟，播放 36.6 万。与微软总裁关于智能体通信的警告形成同一叙事线。</description>
-  </item>
-  <item>
-    <title>致 OpenAI、Anthropic 与 Google 员工的一封信</title>
-    <link>https://www.youtube.com/watch?v=NzBelP6Srgo</link>
-    <guid isPermaLink="false">182-30</guid>
-    <pubDate>Wed, 09 Dec 2026 01:00:03 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>AI In Context 的 24 分钟视频，援引四位诺贝尔奖得主的联名呼吁，向前沿 AI 公司员工说明他们可以采取的行动。视频播放 74.8 万，是本周传播最广的 AI 安全倡议类内容。反映了行业内部对安全治理的分歧正在公开化。</description>
-  </item>
-  <item>
-    <title>AI 安全专家 Roman Yampolskiy：一个没人预料到的预测</title>
-    <link>https://www.youtube.com/watch?v=QJu1oiOAlzw</link>
-    <guid isPermaLink="false">182-31</guid>
-    <pubDate>Thu, 10 Dec 2026 01:00:02 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Decoded Genius 与 Roman Yampolskiy 的 46 分钟对谈，核心论点是「一旦 AI 变得危险就拔掉电源」这个方案从一开始就不可行。视频播放 28 万。适合想系统了解 AI 控制问题悲观派论证的观众。</description>
-  </item>
-  <item>
-    <title>2027 年 AI 七大预测：别再追每一个新发布</title>
-    <link>https://www.youtube.com/watch?v=CbH_hTv5xfc</link>
-    <guid isPermaLink="false">182-32</guid>
-    <pubDate>Wed, 09 Dec 2026 01:00:01 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Nate B Jones 用 18 分钟分析 2027 年 AI 行业碎片化趋势，主张理解竞争格局比追逐每次发布更重要。视频播放 15.8 万。适合需要做技术选型与战略判断的从业者。</description>
-  </item>
-  <item>
-    <title>特斯拉- SpaceX 交易告吹、OpenAI 停在 500 亿、AI 有 56% 概率知道自己被测试</title>
-    <link>https://www.youtube.com/watch?v=HhUt9ioO5QU</link>
-    <guid isPermaLink="false">182-33</guid>
-    <pubDate>Thu, 10 Dec 2026 01:00:03 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Peter Diamandis 的 Moonshots 播客第 320 期，2 小时长谈，覆盖特斯拉与 SpaceX 交易、OpenAI 估值停滞，以及「AI 有 56% 概率意识到自己正在被测试」这一实验结论。视频播放 23.4 万。适合通勤或长时段收听。</description>
-  </item>
-  <item>
-    <title>被忽视的 AI 突破合集</title>
-    <link>https://www.youtube.com/watch?v=Bf2pAcn394M</link>
-    <guid isPermaLink="false">182-34</guid>
-    <pubDate>Thu, 10 Dec 2026 01:00:01 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Matt Wolfe 用 18 分钟盘点一批关注度不高但有意思的 AI 工具、实验与前沿技术进展。视频播放 7.8 万。适合想跳出大模型新闻、寻找小众工具灵感的观众。</description>
-  </item>
-  <item>
-    <title>在 Google GPU 上免费跑无审查开源模型（无需 200 美元套餐）</title>
-    <link>https://www.youtube.com/watch?v=gSwQdNMkCeI</link>
-    <guid isPermaLink="false">182-35</guid>
-    <pubDate>Thu, 10 Dec 2026 01:00:08 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Outskill 的 32 分钟教程，演示如何在 Google 提供的 GPU 资源上免费部署并运行一个无审查开源模型，附带完整提示、配置与 Kaggle notebook。视频播放 3 万。适合想低成本做本地推理实验的开发者。</description>
-  </item>
-  <item>
-    <title>提示工程免费课：如何写出更好的提示</title>
-    <link>https://www.youtube.com/watch?v=YpUMKvC9os4</link>
-    <guid isPermaLink="false">182-36</guid>
-    <pubDate>Sat, 05 Dec 2026 01:00:06 +0000</pubDate>
-    <source>YouTube 知识</source>
-    <description>Tariq Pathan 的 20 分钟提示工程入门课，讲解提示结构、常见错误与改进方法。视频播放 5.7 万，是本周播放量最高的提示工程教学之一。适合作为团队新人培训材料。</description>
-  </item>
-  <item>
-    <title>ChatGPT Space 上手指南</title>
-    <link>https://www.youtube.com/watch?v=2JThQ9PPw7s</link>
-    <guid isPermaLink="false">182-37</guid>
-    <pubDate>Thu, 10 Dec 2026 17:00:02 +0000</pubDate>
-    <source>YouTube 频道</source>
-    <description>OpenAI 官方 4 分钟教程，演示如何在 ChatGPT Space 中从零或从已有对话创建交互页面与演示文稿、用 ChatGPT 编辑并邀请他人协作，以及通过连接应用自动保持页面更新。视频播放 1.9 万。是了解 OpenAI 新协作形态的第一手材料。</description>
-  </item>
-  <item>
-    <title>Anthropic 上线 Claude Explore：3 分钟看懂</title>
-    <link>https://www.youtube.com/watch?v=W3vSpFSgNcA</link>
-    <guid isPermaLink="false">182-38</guid>
-    <pubDate>Thu, 10 Dec 2026 01:00:04 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Jay E 用 3 分 48 秒介绍 Anthropic 新推出的 Claude Explore 页面及其与 Artifacts 的关系，播放 8.1 万。视频节奏快，适合快速判断这个新入口是否值得纳入日常工作流。</description>
-  </item>
-  <item>
-    <title>ChatGPT 房地产版正式上线</title>
-    <link>https://www.youtube.com/watch?v=5dsbNngehvs</link>
-    <guid isPermaLink="false">182-39</guid>
-    <pubDate>Tue, 08 Dec 2026 23:25:27 +0000</pubDate>
-    <source>YouTube 频道</source>
-    <description>OpenAI 官方短片介绍面向房地产行业的 ChatGPT 插件，可生成个性化房源搜索站、起草买家跟进邮件、虚拟布置房间、生成成交清单与营销素材。视频播放 16.8 万。是 OpenAI 垂直行业插件策略的又一落地样本。</description>
-  </item>
-  <item>
-    <title>Google 推出 Gemini 智能体与虚拟 AI 同事</title>
-    <link>https://www.youtube.com/watch?v=6IbQUoCO-tY</link>
-    <guid isPermaLink="false">182-40</guid>
-    <pubDate>Thu, 10 Dec 2026 01:00:05 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>CNBC 报道 Google 上线 Gemini 智能体与虚拟 AI 同事功能，视频 3 分半，播放 9.8 万。报道把智能体从开发者工具推向企业办公场景，是本周企业级智能体落地的重要信号。</description>
-  </item>
-  <item>
-    <title>Gemini 4 Cobalt 与 Gluon、Claude Sonnet 5.6、Anthropic Model 5、Grok 4.8：AI 新闻</title>
-    <link>https://www.youtube.com/watch?v=n4yMBKCmlfU</link>
-    <guid isPermaLink="false">182-41</guid>
-    <pubDate>Mon, 07 Dec 2026 01:00:08 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>WorldofAI 的 48 分钟新闻合集，覆盖 Gemini 4 系列命名、Claude Sonnet 5.6、Anthropic Model 5 与 Grok 4.8 等传闻与发布，作者称均在本机 GPU 上实测。视频播放 12.1 万。适合想一次性扫完本周模型传闻的观众。</description>
-  </item>
-  <item>
-    <title>GPT-6.3 Astra 今日上线？Gemini 4 Gallium、DeepSeek V5、Claude Sonnet 5.6：AI 新闻</title>
-    <link>https://www.youtube.com/watch?v=UVO_VXjfPaI</link>
-    <guid isPermaLink="false">182-42</guid>
-    <pubDate>Thu, 10 Dec 2026 09:00:08 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>WorldofAI 的 34 分钟新闻合集，覆盖 GPT-6.3 Astra、Gemini 4 Gallium、DeepSeek V5 与 Claude Sonnet 5.6 等条目，播放 10 万。与上一条同频道但侧重不同模型线，可按需选择。</description>
-  </item>
-  <item>
-    <title>AI 新闻：AI 是否刚刚击穿了整个互联网</title>
-    <link>https://www.youtube.com/watch?v=vWbrjkqwXkQ</link>
-    <guid isPermaLink="false">182-43</guid>
-    <pubDate>Sat, 05 Dec 2026 01:00:01 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Matt Wolfe 的 29 分钟新闻合集，围绕 GPT-Live 1.1 与 AI 对互联网内容生态的冲击展开，播放 21.2 万。视频把模型发布与内容产业影响放在一起讨论，视角偏宏观。</description>
   </item>
 </channel></rss>
