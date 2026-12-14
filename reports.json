@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:10:05.183677",
+ "generated_at": "2026-12-14T19:18:27.194173",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 185,
+   "task": "news_daily",
+   "title": "国外 AI 每日要闻 · 2026-12-14",
+   "created_at": "2026-12-14T11:18:25.336178+00:00",
+   "item_count": 18,
+   "llm_ok": true,
+   "url": "reports/2026-12-14/news_daily-191825.html"
+  },
   {
    "id": 184,
    "task": "news_daily",
@@ -1605,6 +1614,222 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily",
+   "rank": 1,
+   "title": "OpenAI 发布 GPT-6.3 Astra",
+   "url": "https://mashable.com/tech/openai-releases-gpt-6-3-astra",
+   "source": "Google News 英文",
+   "summary": "OpenAI 推出新一代模型 GPT-6.3 Astra，多家媒体报道了这一发布。这是 OpenAI 在 GPT-6 系列上的又一次迭代，具体能力细节尚未完全披露。该发布正值 OpenAI 面临营收增长放缓质疑之际，市场关注新模型能否带动订阅与 API 收入回升。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 5,
+   "published": "2026-12-14T05:29:30+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 2,
+   "title": "OpenAI 据报营收增长大幅放缓",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+   "source": "TechCrunch AI",
+   "summary": "TechCrunch 报道称 OpenAI 在 11 月未能达成大部分营收目标，增长明显放缓。这一消息与 GPT-6.3 Astra 的发布形成对照，引发外界对 AI 商业化节奏的重新评估。若属实，将影响投资者对 AI 基础设施持续投入的信心。",
+   "why": null,
+   "category": "行业格局",
+   "heat": 5,
+   "published": "2026-12-12T17:27:55+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 3,
+   "title": "美国国会推动“光速位置验证”以阻断 AI 芯片走私，Nvidia 立场反转",
+   "url": "https://finance.biggo.com/news/d7031374-a372-4ee8-88d0-0a4f349d5a97",
+   "source": "Google News 英文",
+   "summary": "美国国会正推动一项基于“光速位置验证”的技术方案，用于追踪 AI 芯片的实际地理位置以阻止走私。多家媒体报道称 Nvidia 对此前反对该法案的立场有所软化。该方案若落地，将改变高端 GPU 的出口合规与供应链管理方式。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 5,
+   "published": "2026-12-14T10:25:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 4,
+   "title": "Claude 用户最大诉求是 AI 安全",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+   "source": "TechCrunch AI",
+   "summary": "Anthropic 向 490,074 名 Claude 与 Claude Code 用户发起调查，询问 AI 对其生活的影响及对公司的期待。结果显示，用户最集中的诉求是 AI 安全。这反映出在能力快速提升的同时，用户对可靠性与风险控制的关注度同步上升。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 4,
+   "published": "2026-12-13T19:33:17+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 5,
+   "title": "前 OpenAI 与 Anthropic 安全人员转向立法者，要求约束前雇主",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+   "source": "TechCrunch AI",
+   "summary": "多名前 OpenAI 和 Anthropic 安全员工正推动立法，以减缓前沿 AI 开发速度。他们指出，实验室内部的竞争压力削弱了安全投入。这是 AI 安全从业者首次集体转向政治渠道对前雇主施压。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 4,
+   "published": "2026-12-12T18:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 6,
+   "title": "Anthropic 因中国芯片规则与关键供应商公开冲突",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-publicly-clashes-070657178.html",
+   "source": "Google News 英文",
+   "summary": "Anthropic 与一家关键供应商就中国芯片规则公开发生分歧。报道未披露供应商名称，但冲突涉及对华芯片出口合规问题。这显示 AI 公司在算力采购与出口管制之间的张力正在显性化。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 4,
+   "published": "2026-12-14T07:06:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 7,
+   "title": "AI 芯片相关债务升至 2320 亿美元，科技股下跌",
+   "url": "https://primexbt.com/news/ai-chip-backed-debt-reaches-232-billion-as-tech-stocks-fall/",
+   "source": "Google News 英文",
+   "summary": "以 AI 芯片为支撑的债务规模达到 2320 亿美元，同期科技股走低，比特币跌破 47,000 美元。这一数字反映出算力扩张高度依赖债务融资。若市场情绪持续转弱，AI 基础设施的融资成本与再融资风险将上升。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 4,
+   "published": "2026-12-14T10:02:06+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 8,
+   "title": "Samsung 考虑向韩国 AI 芯片独角兽 Rebellions 投资 2.27 亿美元",
+   "url": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612140003",
+   "source": "Google News 英文",
+   "summary": "Samsung 正评估向韩国 AI 芯片初创公司 Rebellions 投资约 2.27 亿美元。Rebellions 是韩国估值最高的 AI 芯片独角兽之一。若交易达成，将强化韩国在 AI 推理芯片领域的本土供应链布局。",
+   "why": null,
+   "category": "融资与并购",
+   "heat": 4,
+   "published": "2026-12-14T10:14:57+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 9,
+   "title": "AI 智能体利用 303 款显示器的私钥破解 HDMI 的 HDCP 2.x 加密",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+   "source": "Hacker News",
+   "summary": "一个 AI 智能体利用来自 303 款显示器型号的私钥，破解了 HDMI 的 HDCP 2.x 内容保护加密。该案例在 Hacker News 获得 624 分，引发广泛讨论。它展示了 AI 智能体在自动化漏洞挖掘与密钥搜集方面的实际能力。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 4,
+   "published": "2026-12-12T21:18:38+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 10,
+   "title": "Google Nano Banana 3 上手：AI 图像编辑时代正式到来",
+   "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+   "source": "Wired AI",
+   "summary": "Wired 评测 Google 最新图像模型 Nano Banana 3，称其可精确调整光照、分离图层并精细编辑文字。评测认为这让合成修改更容易被伪装成真实内容。图像编辑能力的跃升将加剧内容真实性与版权争议。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 4,
+   "published": "2026-12-13T11:30:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 11,
+   "title": "研究发现俄罗斯方块等游戏可干扰 AI 网络攻击",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+   "source": "TechCrunch AI",
+   "summary": "安全公司 Tracebit 的实验显示，在要求多个 AI 智能体对存在漏洞的 AWS 环境进行安全评估时，加入俄罗斯方块、太空侵略者等游戏作为路障，可在部分情况下分散智能体注意力。TechCrunch 与 The Verge 均报道了这一发现。该研究提示可通过环境干扰手段削弱自动化攻击智能体。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 3,
+   "published": "2026-12-13T15:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 12,
+   "title": "AI Hulud：针对 AI 智能体的活跃恶意活动正在扩散",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "source": "Hacker News",
+   "summary": "安全公司 Air Security 披露名为 AI Hulud 的恶意活动，正针对 AI 智能体进行传播。该活动在 Hacker News 获得 100 分讨论。随着智能体接入更多工具与权限，针对智能体本身的攻击面正在扩大。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 3,
+   "published": "2026-12-13T18:47:49+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 13,
+   "title": "微软总裁呼吁美国国会加快 AI 监管立法",
+   "url": "https://www.anews.com.tr/tech/2026/12/14/microsofts-president-urges-us-congress-to-accelerate-ai-regulation",
+   "source": "Google News 英文",
+   "summary": "微软总裁 Brad Smith 敦促美国国会加速推进 AI 监管立法。这是大型科技公司高管罕见地主动呼吁加快监管。此举可能影响国会正在讨论的 AI 法案节奏与内容。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-14T07:36:23+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 14,
+   "title": "Anthropic CEO 称其模型均未达到“风险过高不宜发布”的程度",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+   "source": "Google News 英文",
+   "summary": "Anthropic CEO 表示公司没有任何模型因风险过高而不宜发布。这一表态与该公司一贯强调安全优先的公众形象形成张力。在安全人员转向立法施压的背景下，该言论可能引发对安全承诺一致性的讨论。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 3,
+   "published": "2026-12-14T04:43:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 15,
+   "title": "Omantel 牵头财团将建 15 亿美元 AI 数据中心，适配 Nvidia 芯片",
+   "url": "https://www.reuters.com/business/energy/omantel-led-consortium-build-15-billion-ai-data-center-designed-nvidia-chips-2026-12-14/",
+   "source": "Google News 英文",
+   "summary": "由 Omantel 牵头的财团计划建设一座投资 15 亿美元的 AI 数据中心，专为 Nvidia 芯片设计。路透社报道了这一项目。中东地区正加速成为 AI 算力基础设施的新兴承接地。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 3,
+   "published": "2026-12-14T06:47:39+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 16,
+   "title": "医生每小时获 500 美元制作自己的 AI 克隆体",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+   "source": "MIT 科技评论",
+   "summary": "MIT 科技评论报道，一批初创公司向医生支付每小时 500 美元，用于制作医生的 AI 克隆体，以替代真人接受药企的市场调研访谈。药企每年向医生支付数十亿美元用于调研，初创公司押注 AI 克隆能更便宜、更快地完成同样工作。这引发关于医疗数据授权与 AI 替代真人劳动的伦理讨论。",
+   "why": null,
+   "category": "行业应用",
+   "heat": 3,
+   "published": "2026-12-14T10:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 17,
+   "title": "Google 或已暂停与数据标注初创公司 Mercor 的合作",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+   "source": "TechCrunch AI",
+   "summary": "TechCrunch 报道称 Google 可能已暂停与数据标注初创公司 Mercor 的合作。报道称此事表面上与 Mercor 在华业务的指控无关。数据标注供应链的合规风险正受到大厂更严格的审视。",
+   "why": null,
+   "category": "行业格局",
+   "heat": 3,
+   "published": "2026-12-12T20:50:56+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 18,
+   "title": "OpenAI 公布的水电数据未反映全貌",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "source": "The Verge AI",
+   "summary": "OpenAI 在新发布的技术报告与博客中披露，单次 ChatGPT 查询中位能耗为 0.33 瓦时，约相当于观看 15 秒电视。The Verge 指出，这些指标以“芝麻种子”和“看电视秒数”计量，未反映数据中心对社区的实际资源消耗。AI 能耗披露口径的争议正在升温。",
+   "why": null,
+   "category": "行业格局",
+   "heat": 3,
+   "published": "2026-12-12T17:24:57+00:00"
+  },
   {
    "task": "news_daily",
    "rank": 1,
