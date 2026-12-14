@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:18:27.194173",
+ "generated_at": "2026-12-15T07:31:00.146265",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 186,
+   "task": "news_daily",
+   "title": "国外 AI 每日要闻 · 2026-12-15",
+   "created_at": "2026-12-14T23:30:58.955846+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-15/news_daily-073058.html"
+  },
   {
    "id": 185,
    "task": "news_daily",
@@ -1614,6 +1623,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily",
+   "rank": 1,
+   "title": "OpenAI 发布 Skydive：ChatGPT 可实时查看并操控你的 Mac",
+   "url": "https://openai.com/index/meet-skydive",
+   "source": "OpenAI 官方博客",
+   "summary": "OpenAI 推出 Skydive，让 ChatGPT 能够实时查看并操作 Mac 桌面，用户可通过文字或语音指令引导其执行任务。官方称其操作电脑的速度可超过人类，多家媒体同步报道。这标志着通用智能体从对话走向直接接管本地操作系统，是消费级 AI 助手形态的重要跃迁。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 5,
+   "published": "2026-12-14T18:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 2,
+   "title": "Google 向美国、加拿大、澳大利亚和韩国用户开放 Gemini Agent",
+   "url": "https://gemini.google/overview/agent",
+   "source": "Hacker News",
+   "summary": "Google 宣布新的 Gemini 智能体面向美国、加拿大、澳大利亚和韩国用户开放，可代为处理邮件与日常事务。路透社等多家媒体报道称这是 Gemini 助手能力的重大扩展。此举直接对标 OpenAI 的智能体产品，消费级智能体竞争进入白热化。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 5,
+   "published": "2026-12-14T17:12:31+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 3,
+   "title": "Perplexity 以 350 亿美元估值融资，Nvidia 参投",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+   "source": "TechCrunch AI",
+   "summary": "Perplexity 完成新一轮融资，估值达 350 亿美元，Nvidia 参与投资。报道指出其向企业级 AI 的战略转型正在见效。在 AI 搜索赛道竞争加剧的背景下，这一估值显示资本市场对其企业化路径的认可。",
+   "why": null,
+   "category": "融资并购",
+   "heat": 5,
+   "published": "2026-12-14T20:41:52+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 4,
+   "title": "参议员 Hawley 提出法案，禁止对华 AI 芯片出口",
+   "url": "https://news.bgov.com/bloomberg-government-news/hawley-introduces-legislation-banning-ai-chip-exports-to-china",
+   "source": "Google News 英文",
+   "summary": "美国共和党参议员 Hawley 提出立法，拟禁止向中国出口 AI 芯片并限制对中国 AI 领域的投资。多家媒体报道称该法案旨在全面切断高端算力流向中国。若推进，将进一步收紧美国对华 AI 技术管制，冲击 Nvidia 等厂商的海外营收。",
+   "why": null,
+   "category": "监管政策",
+   "heat": 5,
+   "published": "2026-12-14T17:27:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 5,
+   "title": "参议员施压立即叫停 Nvidia 对华及东南亚 AI 芯片销售",
+   "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36",
+   "source": "Google News 英文",
+   "summary": "多名美国参议员呼吁立即停止 Nvidia 向中国及东南亚地区销售 AI 芯片，理由涉及芯片转运风险。此前有参议员在商务部长 Lutnick 作证前要求就芯片流向问题采取行动。监管压力持续升级，Nvidia 的合规与销售策略面临更大不确定性。",
+   "why": null,
+   "category": "监管政策",
+   "heat": 4,
+   "published": "2026-12-14T21:23:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 6,
+   "title": "81 个美国联邦机构遭 AI 辅助攻击，利用微软漏洞窃取凭据",
+   "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa",
+   "source": "ZDNet AI",
+   "summary": "安全公司称黑客利用一款开源 AI 工具，在 13 小时内从包括 NASA 在内的多个联邦机构窃取凭据，受影响机构达 81 个。攻击利用了微软 IIS 的漏洞。这是 AI 被用于自动化网络攻击的典型案例，凸显 AI 安全防御的紧迫性。",
+   "why": null,
+   "category": "安全",
+   "heat": 4,
+   "published": "2026-12-14T16:36:36+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 7,
+   "title": "出版商称 Meta 策划「Project Vellum」扫描数百万图书训练 AI",
+   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+   "source": "The Verge AI",
+   "summary": "据 Politico 报道，Meta 内部文件显示其通过购买数百万册实体书并用工业扫描仪扫描，以规避盗版争议来训练 AI 模型，该行动代号「Project Vellum」。相关文件在针对 Meta 的版权诉讼中被披露。此举可能加剧科技公司与出版业之间的版权对抗。",
+   "why": null,
+   "category": "版权与法律",
+   "heat": 4,
+   "published": "2026-12-14T15:27:04+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 8,
+   "title": "DeepSeek v4.1 Flash 1214 上线 OpenRouter，引发使用讨论",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "source": "Hacker News",
+   "summary": "DeepSeek 新版本 v4.1 Flash 1214 在 OpenRouter 上线，Hacker News 用户分享了一小时使用体验。该模型延续 DeepSeek 的高性价比路线，在开发者社区获得关注。中国开源模型持续迭代，对全球推理市场价格与能力基准形成压力。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 4,
+   "published": "2026-12-14T13:59:18+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 9,
+   "title": "Google Nano Banana 3 上手：AI 图像编辑时代正式到来",
+   "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+   "source": "Wired AI",
+   "summary": "Wired 记者体验 Google 最新图像模型 Nano Banana 3，称其可精确调整光照、分离图层并编辑文字。文章认为这使合成修改更难被识破，AI 编辑时代已经到来。图像生成与编辑能力的提升也带来内容真实性与溯源的新挑战。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 4,
+   "published": "2026-12-13T11:30:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 10,
+   "title": "Kara 融资 820 万美元，用实验室培育钻石为 AI 芯片散热",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+   "source": "TechCrunch AI",
+   "summary": "Kara 完成 820 万美元融资，计划用实验室培育钻石为 AI 芯片散热。报道指出芯片散热已成为行业最顽固且昂贵的瓶颈之一。随着算力密度攀升，新型散热材料与方案正成为算力基础设施投资的新热点。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 3,
+   "published": "2026-12-14T17:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 11,
+   "title": "Apple 发布 iOS 27.3，扩展 Siri AI 能力",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "source": "The Verge AI",
+   "summary": "Apple 发布 iOS 27.3，为 Siri AI 带来扩展能力，并更新 Safari、健康与 Apple TV 应用。这是继 9 月 iOS 27 推出 Siri AI 大改版后的又一次重要更新。Bloomberg 称更大规模的多任务更新将在后续版本到来，显示 Apple 正加速补齐 AI 短板。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 3,
+   "published": "2026-12-14T18:32:19+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 12,
+   "title": "Apple 推迟 Siri Recap 与 Live Rewind 发布以「处理反馈」",
+   "url": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed",
+   "source": "ZDNet AI",
+   "summary": "Apple 表示将推迟 Siri Recap 与 Live Rewind 功能发布，以继续打磨音频智能特性，同时在其他应用与设备上推进新的 Siri AI 工具。多家媒体报道了这一延期。功能延期反映 Apple 在 AI 交付节奏上仍趋谨慎。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 3,
+   "published": "2026-12-14T21:43:22+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 13,
+   "title": "OpenAI 阐述如何在超级智能时代保持人类主导",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "source": "OpenAI 官方博客",
+   "summary": "OpenAI 发文说明其计划如何让 AI 研究始终处于人类指导之下，并明确表示不会追求完全递归式自我改进。这是 OpenAI 在安全治理立场上的公开表态。在超级智能讨论升温之际，头部实验室的自我约束承诺受到广泛关注。",
+   "why": null,
+   "category": "安全与治理",
+   "heat": 3,
+   "published": "2026-12-14T12:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 14,
+   "title": "Anthropic 调研近 49 万 Claude 用户：最大诉求是 AI 安全",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+   "source": "TechCrunch AI",
+   "summary": "Anthropic 对 490,074 名 Claude 与 Claude Code 用户进行调研，询问 AI 对其生活的影响及对公司的期待。结果显示用户最集中的诉求是 AI 安全。这一大规模用户反馈为 Anthropic 的安全优先定位提供了数据支撑。",
+   "why": null,
+   "category": "行业动态",
+   "heat": 3,
+   "published": "2026-12-13T19:33:17+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 15,
+   "title": "医生以每小时 500 美元报酬创建自己的 AI 克隆",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+   "source": "MIT 科技评论",
+   "summary": "制药公司每年向医生支付数十亿美元用于市场调研，一批初创公司则押注更便宜快捷的方式：付费采访医生的 AI 克隆而非本人。医生创建 AI 克隆的报酬可达每小时 500 美元。AI 克隆经济正在医疗调研等专业服务领域落地。",
+   "why": null,
+   "category": "行业应用",
+   "heat": 3,
+   "published": "2026-12-14T10:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 16,
+   "title": "Anthropic 股价在锁定期解禁前上涨，OpenAI 缩小差距",
+   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-rises-ahead-of-lockup-release-as-openai-closes-the-gap-151358335.html",
+   "source": "Google News 英文",
+   "summary": "Yahoo Finance 报道称，Anthropic 股价在锁定期解禁前走高，同时 OpenAI 正在缩小与其差距。这反映二级市场对头部 AI 公司估值与竞争格局的重新定价。AI 独角兽的估值分化与流动性事件值得持续跟踪。",
+   "why": null,
+   "category": "资本市场",
+   "heat": 3,
+   "published": "2026-12-14T15:13:58+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 17,
+   "title": "华尔街随芯片股下跌，AI 担忧情绪持续",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html",
+   "source": "Google News 英文",
+   "summary": "Yahoo Finance 报道称，华尔街股市随芯片股走低，围绕 AI 的担忧情绪仍未消散。市场对 AI 投资回报与估值泡沫的疑虑持续影响科技股表现。芯片股作为 AI 行情风向标，其波动反映投资者情绪趋于谨慎。",
+   "why": null,
+   "category": "资本市场",
+   "heat": 3,
+   "published": "2026-12-14T21:00:34+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 18,
+   "title": "调查：62% 的 AI 负责人不敢向投资者披露投资回报数据",
+   "url": "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey",
+   "source": "ZDNet AI",
+   "summary": "Dataiku 2026 年调查显示，62% 的 AI 负责人不愿向投资者透露投资回报数字。尽管 2026 年 AI 提升了生产力，但许多企业并不清楚其智能体的具体行为与成本。企业 AI 治理与成本透明度不足，可能影响后续投资决策。",
+   "why": null,
+   "category": "行业调研",
+   "heat": 3,
+   "published": "2026-12-14T15:41:05+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 19,
+   "title": "开源后训练工具栈 Grad 发布，基于生产环境匿名轨迹训练小模型",
+   "url": "https://github.com/gradiated/grad",
+   "source": "Hacker News",
+   "summary": "开发者发布开源后训练工具栈 Grad，称过去六个月用生产环境匿名 LLM 轨迹训练小规模开放权重模型，在多数窄域任务上优于 astra 与 fable。项目已在 GitHub 开源。这显示基于真实生产数据的小模型后训练正成为开发者可复用的工程实践。",
+   "why": null,
+   "category": "开源工具",
+   "heat": 3,
+   "published": "2026-12-14T17:25:06+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 20,
+   "title": "Opus 5.5 登顶 ReverseBench，被指引用记忆化答案",
+   "url": "https://github.com/nagisanzenin/ReverseBench",
+   "source": "Hacker News",
+   "summary": "Hacker News 讨论显示 Opus 5.5 在 ReverseBench 基准上排名第一，但有人指出其引用了记忆化的答案。该讨论质疑基准测试的有效性与模型记忆污染问题。基准可信度与评测方法正成为模型能力评估的焦点争议。",
+   "why": null,
+   "category": "评测与研究",
+   "heat": 2,
+   "published": "2026-12-14T12:19:50+00:00"
+  },
   {
    "task": "news_daily",
    "rank": 1,
