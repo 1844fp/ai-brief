@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:01:54.002705",
+ "generated_at": "2026-12-17T07:30:55.799029",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 193,
+   "task": "news_daily",
+   "title": "国外 AI 每日要闻 · 2026-12-17",
+   "created_at": "2026-12-16T23:30:53.786487+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-17/news_daily-073053.html"
+  },
   {
    "id": 192,
    "task": "news_daily_cn",
@@ -1677,6 +1686,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily",
+   "rank": 1,
+   "title": "Google DeepMind 发布 Gemini Titanium 前沿网络安全模型",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+   "source": "Hacker News",
+   "summary": "Google 推出首个专为网络安全打造的前沿模型 Gemini Titanium，据称已协助研究人员在关键系统中发现零日漏洞，并在多项安全基准上超过 Claude Mythos 与 GPT Astra。DeepMind 研究人员还透露了公司在递归自我改进方面的使用情况。多家媒体报道，这是 Google 将前沿能力定向用于攻防安全场景的首个专用模型。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 5,
+   "published": "2026-12-16T16:03:28+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 2,
+   "title": "Google 以 10 亿美元与 FTC 和解，允许学校关闭 AI 搜索模式",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+   "source": "Hacker News",
+   "summary": "Google 同意支付 10 亿美元并与美国联邦贸易委员会达成和解，将允许学校管理员选择不含 AI 摘要等功能的搜索版本。此前 Google 曾称 AI 与搜索深度集成，学校无法在不失去搜索访问的情况下禁用 AI 功能。多家媒体报道，这一反转结束了围绕教育场景强制推送 AI 的争议。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 5,
+   "published": "2026-12-16T15:54:59+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 3,
+   "title": "四州起诉 OpenAI、Anthropic、Google、Meta 与 SpaceX，要求叫停“超危险”AI 开发",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "source": "The Verge AI",
+   "summary": "四个州的总检察长联合起诉多家全球最大 AI 公司，主张前沿模型开发构成对公共安全的“真实且迫近的威胁”，要求在高风险模型发布前强制采取安全措施。起诉方援引长期存在的过失、公共妨害等既有法律，而非等待新立法。多家媒体报道，OpenAI 同时推动联邦层面统一规则以对抗州级诉讼。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 5,
+   "published": "2026-12-16T13:13:06+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 4,
+   "title": "Anthropic 发布 Claude Opus 5.5，公布基准、定价与安全措施",
+   "url": "https://mashable.com/tech/claude-opus-launch-promises-better-performance-cheaper-price",
+   "source": "Google News 英文",
+   "summary": "Anthropic 推出新一代旗舰模型 Claude Opus 5.5，并同步披露基准测试结果、定价与安全评估信息。该发布正值四州起诉 AI 公司、监管压力上升的时点。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 5,
+   "published": "2026-12-16T21:58:51+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 5,
+   "title": "智能体安全公司 Cyera 融资 10 亿美元，估值达 200 亿美元",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+   "source": "TechCrunch AI",
+   "summary": "专注智能体安全的 Cyera 完成 10 亿美元融资，估值升至 200 亿美元，其平台帮助企业监控并审批 AI 智能体的行为。这是智能体治理赛道迄今规模最大的单笔融资之一。",
+   "why": null,
+   "category": "融资与并购",
+   "heat": 4,
+   "published": "2026-12-16T19:13:34+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 6,
+   "title": "OpenAI 寻求新增信贷额度遭多家银行抵制",
+   "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/",
+   "source": "Google News 英文",
+   "summary": "据路透社独家报道，OpenAI 在争取额外信贷额度时遭遇银行方面的阻力。此事发生在其算力与基础设施支出持续扩张的背景下。",
+   "why": null,
+   "category": "融资与并购",
+   "heat": 4,
+   "published": "2026-12-16T19:43:25+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 7,
+   "title": "报道称 SpaceX 与 Broadcom 合作开发 AI 芯片",
+   "url": "https://www.barrons.com/articles/spacex-broadcom-nvidia-chips-ai-tech-6daf6161",
+   "source": "Google News 英文",
+   "summary": "有报道称 SpaceX 正与 Broadcom 联合开发 AI 芯片，市场关注此举对 Nvidia 的潜在冲击。若属实，这将是又一家大型科技公司自研算力芯片。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 4,
+   "published": "2026-12-16T22:50:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 8,
+   "title": "Apollo 与高盛设计新融资结构，支撑 5000 亿美元 Nvidia 芯片计划",
+   "url": "https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work",
+   "source": "Google News 英文",
+   "summary": "Apollo 与高盛为一项规模达 5000 亿美元的 Nvidia 芯片计划设计了新型融资结构。该结构旨在解决超大规模算力采购的资金安排问题。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 4,
+   "published": "2026-12-16T22:34:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 9,
+   "title": "Ramp 融资 30 亿美元，估值半年内接近翻倍至 780 亿美元",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+   "source": "TechCrunch AI",
+   "summary": "金融运营平台 Ramp 完成年内第三轮融资，募资 30 亿美元，估值达 780 亿美元，较六个月前接近翻倍。资金将用于扩展平台及其不断增长的 AI 工具套件。",
+   "why": null,
+   "category": "融资与并购",
+   "heat": 4,
+   "published": "2026-12-16T15:54:58+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 10,
+   "title": "OpenAI 安全审计方 Goodfire 融资 2 亿美元，估值 21 亿美元",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+   "source": "TechCrunch AI",
+   "summary": "2024 年成立的 Goodfire 完成 2 亿美元融资，估值 21 亿美元。该公司是 OpenAI 近期聘请的少数安全审计机构之一，帮助其理解并控制自研模型。",
+   "why": null,
+   "category": "融资与并购",
+   "heat": 4,
+   "published": "2026-12-15T23:35:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 11,
+   "title": "Cloudflare：2026 年机器人流量增长 94%，AI 代理请求中 Claude 超过 ChatGPT",
+   "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude",
+   "source": "ZDNet AI",
+   "summary": "Cloudflare 年度报告显示，2026 年机器人流量同比增长 94%，AI 训练爬虫的规模已可与搜索爬虫比肩。在 AI 代理发起的请求中，Claude 已超过 ChatGPT。",
+   "why": null,
+   "category": "行业格局",
+   "heat": 4,
+   "published": "2026-12-16T14:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 12,
+   "title": "MIT 科技评论：机器人数量首次超过人类，数据已证实",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+   "source": "MIT 科技评论",
+   "summary": "MIT 科技评论基于 Cloudflare 年度回顾指出，机器人流量首次超过人类流量，互联网从未如此繁忙却又显得格外冷清。该结论与 Cloudflare 官方报告相互印证。",
+   "why": null,
+   "category": "行业格局",
+   "heat": 4,
+   "published": "2026-12-16T14:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 13,
+   "title": "Cognition 收购 Zellic，两个月内第二笔网络安全并购",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+   "source": "TechCrunch AI",
+   "summary": "AI 编程智能体 Devin 的开发商 Cognition 收购安全初创公司 Zellic，这是其两个月内的第二笔网络安全收购。此举意在补齐其安全产品线。",
+   "why": null,
+   "category": "融资与并购",
+   "heat": 3,
+   "published": "2026-12-16T18:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 14,
+   "title": "Google 发布 Gemini Live 1 与 Gemini Live Duplex 1 语音模型",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+   "source": "Hacker News",
+   "summary": "Google 推出两款 Gemini Live 语音模型，其中 Gemini Live Duplex 1 可同时听、看、说，实现全双工实时交互。多家媒体报道，这是 Google 在实时多模态语音交互上的新一代能力。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 4,
+   "published": "2026-12-16T20:07:25+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 15,
+   "title": "Meta 将 Muse 引入美国 AI 智能眼镜，以测试版上线",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+   "source": "TechCrunch AI",
+   "summary": "Meta 开始在美国的 AI 智能眼镜上以测试版形式推送 Muse，用户可通过呼唤名称唤醒眼镜。该功能支持购物时设置降价提醒等场景。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 3,
+   "published": "2026-12-16T20:38:07+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 16,
+   "title": "美国众议院民主党人发布 AI 监管原则，提出“AI 权利法案”",
+   "url": "https://www.politico.com/news/2026/12/16/house-democrats-release-principles-for-regulating-ai-01214787",
+   "source": "Google News 英文",
+   "summary": "众议院民主党人公布了一套 AI 监管原则，被媒体称为“AI 权利法案”。该文件出台于四州起诉 AI 公司、联邦与州级监管路径之争升温之际。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-16T17:36:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 17,
+   "title": "特朗普政府设立 AI 劳动力中心，追踪对就业市场的影响",
+   "url": "https://www.nextgov.com/artificial-intelligence/2026/12/trump-admin-launches-ai-workforce-hub-track-impacts-labor-market/417845/?oref",
+   "source": "Google News 英文",
+   "summary": "特朗普政府启动 AI 劳动力中心，用于追踪 AI 对劳动力市场的影响。这是联邦层面首次以专门机构监测 AI 带来的就业变化。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-16T22:39:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 18,
+   "title": "Adobe 允许 Photoshop 与 Lightroom 用户关闭生成式 AI 功能",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+   "source": "TechCrunch AI",
+   "summary": "Adobe 新增设置项，允许用户关闭 Creative Cloud 中的全部生成式 AI 功能，首批覆盖 Photoshop 与 Lightroom。此举回应了创意工作者对控制权与透明度的诉求。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 3,
+   "published": "2026-12-16T14:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 19,
+   "title": "Meta 数据中心扩张开局不顺，内部文件显示 2026 年算力目标或落空",
+   "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets",
+   "source": "Wired AI",
+   "summary": "Wired 获得的内部文件显示，Meta 可能无法达成 2026 年的某项算力容量目标，同时大量前亚马逊高管加入令部分员工不安。Meta 表示计划仍在正轨上。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 3,
+   "published": "2026-12-16T11:45:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 20,
+   "title": "“停止培训放射科医生”十年后，AI 在完整 CT 报告上失败率达 81%–93%",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+   "source": "Hacker News",
+   "summary": "一项基准研究显示，尽管放射学 AI 在单项任务上得分亮眼，但在真实完整 CT 报告上失败率高达 81%–93%。研究指出，脱离真实临床报告场景的评测分数难以反映实际可用性。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 4,
+   "published": "2026-12-16T11:02:32+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,

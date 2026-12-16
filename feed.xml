@@ -3,7 +3,167 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Wed, 16 Dec 2026 08:01:54 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 07:30:55 +0000</lastBuildDate>
+  <item>
+    <title>Google DeepMind 发布 Gemini Titanium 前沿网络安全模型</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense</link>
+    <guid isPermaLink="false">193-1</guid>
+    <pubDate>Wed, 16 Dec 2026 16:03:28 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Google 推出首个专为网络安全打造的前沿模型 Gemini Titanium，据称已协助研究人员在关键系统中发现零日漏洞，并在多项安全基准上超过 Claude Mythos 与 GPT Astra。DeepMind 研究人员还透露了公司在递归自我改进方面的使用情况。多家媒体报道，这是 Google 将前沿能力定向用于攻防安全场景的首个专用模型。</description>
+  </item>
+  <item>
+    <title>Google 以 10 亿美元与 FTC 和解，允许学校关闭 AI 搜索模式</title>
+    <link>https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16</link>
+    <guid isPermaLink="false">193-2</guid>
+    <pubDate>Wed, 16 Dec 2026 15:54:59 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Google 同意支付 10 亿美元并与美国联邦贸易委员会达成和解，将允许学校管理员选择不含 AI 摘要等功能的搜索版本。此前 Google 曾称 AI 与搜索深度集成，学校无法在不失去搜索访问的情况下禁用 AI 功能。多家媒体报道，这一反转结束了围绕教育场景强制推送 AI 的争议。</description>
+  </item>
+  <item>
+    <title>四州起诉 OpenAI、Anthropic、Google、Meta 与 SpaceX，要求叫停“超危险”AI 开发</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</link>
+    <guid isPermaLink="false">193-3</guid>
+    <pubDate>Wed, 16 Dec 2026 13:13:06 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>四个州的总检察长联合起诉多家全球最大 AI 公司，主张前沿模型开发构成对公共安全的“真实且迫近的威胁”，要求在高风险模型发布前强制采取安全措施。起诉方援引长期存在的过失、公共妨害等既有法律，而非等待新立法。多家媒体报道，OpenAI 同时推动联邦层面统一规则以对抗州级诉讼。</description>
+  </item>
+  <item>
+    <title>Anthropic 发布 Claude Opus 5.5，公布基准、定价与安全措施</title>
+    <link>https://mashable.com/tech/claude-opus-launch-promises-better-performance-cheaper-price</link>
+    <guid isPermaLink="false">193-4</guid>
+    <pubDate>Wed, 16 Dec 2026 21:58:51 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>Anthropic 推出新一代旗舰模型 Claude Opus 5.5，并同步披露基准测试结果、定价与安全评估信息。该发布正值四州起诉 AI 公司、监管压力上升的时点。</description>
+  </item>
+  <item>
+    <title>智能体安全公司 Cyera 融资 10 亿美元，估值达 200 亿美元</title>
+    <link>https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b</link>
+    <guid isPermaLink="false">193-5</guid>
+    <pubDate>Wed, 16 Dec 2026 19:13:34 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>专注智能体安全的 Cyera 完成 10 亿美元融资，估值升至 200 亿美元，其平台帮助企业监控并审批 AI 智能体的行为。这是智能体治理赛道迄今规模最大的单笔融资之一。</description>
+  </item>
+  <item>
+    <title>OpenAI 寻求新增信贷额度遭多家银行抵制</title>
+    <link>https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/</link>
+    <guid isPermaLink="false">193-6</guid>
+    <pubDate>Wed, 16 Dec 2026 19:43:25 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>据路透社独家报道，OpenAI 在争取额外信贷额度时遭遇银行方面的阻力。此事发生在其算力与基础设施支出持续扩张的背景下。</description>
+  </item>
+  <item>
+    <title>报道称 SpaceX 与 Broadcom 合作开发 AI 芯片</title>
+    <link>https://www.barrons.com/articles/spacex-broadcom-nvidia-chips-ai-tech-6daf6161</link>
+    <guid isPermaLink="false">193-7</guid>
+    <pubDate>Wed, 16 Dec 2026 22:50:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>有报道称 SpaceX 正与 Broadcom 联合开发 AI 芯片，市场关注此举对 Nvidia 的潜在冲击。若属实，这将是又一家大型科技公司自研算力芯片。</description>
+  </item>
+  <item>
+    <title>Apollo 与高盛设计新融资结构，支撑 5000 亿美元 Nvidia 芯片计划</title>
+    <link>https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work</link>
+    <guid isPermaLink="false">193-8</guid>
+    <pubDate>Wed, 16 Dec 2026 22:34:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>Apollo 与高盛为一项规模达 5000 亿美元的 Nvidia 芯片计划设计了新型融资结构。该结构旨在解决超大规模算力采购的资金安排问题。</description>
+  </item>
+  <item>
+    <title>Ramp 融资 30 亿美元，估值半年内接近翻倍至 780 亿美元</title>
+    <link>https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise</link>
+    <guid isPermaLink="false">193-9</guid>
+    <pubDate>Wed, 16 Dec 2026 15:54:58 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>金融运营平台 Ramp 完成年内第三轮融资，募资 30 亿美元，估值达 780 亿美元，较六个月前接近翻倍。资金将用于扩展平台及其不断增长的 AI 工具套件。</description>
+  </item>
+  <item>
+    <title>OpenAI 安全审计方 Goodfire 融资 2 亿美元，估值 21 亿美元</title>
+    <link>https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation</link>
+    <guid isPermaLink="false">193-10</guid>
+    <pubDate>Tue, 15 Dec 2026 23:35:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>2024 年成立的 Goodfire 完成 2 亿美元融资，估值 21 亿美元。该公司是 OpenAI 近期聘请的少数安全审计机构之一，帮助其理解并控制自研模型。</description>
+  </item>
+  <item>
+    <title>Cloudflare：2026 年机器人流量增长 94%，AI 代理请求中 Claude 超过 ChatGPT</title>
+    <link>https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude</link>
+    <guid isPermaLink="false">193-11</guid>
+    <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+    <source>ZDNet AI</source>
+    <description>Cloudflare 年度报告显示，2026 年机器人流量同比增长 94%，AI 训练爬虫的规模已可与搜索爬虫比肩。在 AI 代理发起的请求中，Claude 已超过 ChatGPT。</description>
+  </item>
+  <item>
+    <title>MIT 科技评论：机器人数量首次超过人类，数据已证实</title>
+    <link>https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it</link>
+    <guid isPermaLink="false">193-12</guid>
+    <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+    <source>MIT 科技评论</source>
+    <description>MIT 科技评论基于 Cloudflare 年度回顾指出，机器人流量首次超过人类流量，互联网从未如此繁忙却又显得格外冷清。该结论与 Cloudflare 官方报告相互印证。</description>
+  </item>
+  <item>
+    <title>Cognition 收购 Zellic，两个月内第二笔网络安全并购</title>
+    <link>https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months</link>
+    <guid isPermaLink="false">193-13</guid>
+    <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>AI 编程智能体 Devin 的开发商 Cognition 收购安全初创公司 Zellic，这是其两个月内的第二笔网络安全收购。此举意在补齐其安全产品线。</description>
+  </item>
+  <item>
+    <title>Google 发布 Gemini Live 1 与 Gemini Live Duplex 1 语音模型</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1</link>
+    <guid isPermaLink="false">193-14</guid>
+    <pubDate>Wed, 16 Dec 2026 20:07:25 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Google 推出两款 Gemini Live 语音模型，其中 Gemini Live Duplex 1 可同时听、看、说，实现全双工实时交互。多家媒体报道，这是 Google 在实时多模态语音交互上的新一代能力。</description>
+  </item>
+  <item>
+    <title>Meta 将 Muse 引入美国 AI 智能眼镜，以测试版上线</title>
+    <link>https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us</link>
+    <guid isPermaLink="false">193-15</guid>
+    <pubDate>Wed, 16 Dec 2026 20:38:07 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Meta 开始在美国的 AI 智能眼镜上以测试版形式推送 Muse，用户可通过呼唤名称唤醒眼镜。该功能支持购物时设置降价提醒等场景。</description>
+  </item>
+  <item>
+    <title>美国众议院民主党人发布 AI 监管原则，提出“AI 权利法案”</title>
+    <link>https://www.politico.com/news/2026/12/16/house-democrats-release-principles-for-regulating-ai-01214787</link>
+    <guid isPermaLink="false">193-16</guid>
+    <pubDate>Wed, 16 Dec 2026 17:36:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>众议院民主党人公布了一套 AI 监管原则，被媒体称为“AI 权利法案”。该文件出台于四州起诉 AI 公司、联邦与州级监管路径之争升温之际。</description>
+  </item>
+  <item>
+    <title>特朗普政府设立 AI 劳动力中心，追踪对就业市场的影响</title>
+    <link>https://www.nextgov.com/artificial-intelligence/2026/12/trump-admin-launches-ai-workforce-hub-track-impacts-labor-market/417845/?oref</link>
+    <guid isPermaLink="false">193-17</guid>
+    <pubDate>Wed, 16 Dec 2026 22:39:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>特朗普政府启动 AI 劳动力中心，用于追踪 AI 对劳动力市场的影响。这是联邦层面首次以专门机构监测 AI 带来的就业变化。</description>
+  </item>
+  <item>
+    <title>Adobe 允许 Photoshop 与 Lightroom 用户关闭生成式 AI 功能</title>
+    <link>https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai</link>
+    <guid isPermaLink="false">193-18</guid>
+    <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Adobe 新增设置项，允许用户关闭 Creative Cloud 中的全部生成式 AI 功能，首批覆盖 Photoshop 与 Lightroom。此举回应了创意工作者对控制权与透明度的诉求。</description>
+  </item>
+  <item>
+    <title>Meta 数据中心扩张开局不顺，内部文件显示 2026 年算力目标或落空</title>
+    <link>https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets</link>
+    <guid isPermaLink="false">193-19</guid>
+    <pubDate>Wed, 16 Dec 2026 11:45:00 +0000</pubDate>
+    <source>Wired AI</source>
+    <description>Wired 获得的内部文件显示，Meta 可能无法达成 2026 年的某项算力容量目标，同时大量前亚马逊高管加入令部分员工不安。Meta 表示计划仍在正轨上。</description>
+  </item>
+  <item>
+    <title>“停止培训放射科医生”十年后，AI 在完整 CT 报告上失败率达 81%–93%</title>
+    <link>https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports</link>
+    <guid isPermaLink="false">193-20</guid>
+    <pubDate>Wed, 16 Dec 2026 11:02:32 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>一项基准研究显示，尽管放射学 AI 在单项任务上得分亮眼，但在真实完整 CT 报告上失败率高达 81%–93%。研究指出，脱离真实临床报告场景的评测分数难以反映实际可用性。</description>
+  </item>
   <item>
     <title>新一代全国产超节点发布，提升中国算力供给能力</title>
     <link>https://www.tmtpost.com/8241929.html</link>
@@ -323,165 +483,5 @@
     <pubDate>Tue, 15 Dec 2026 15:11:14 +0000</pubDate>
     <source>TechCrunch AI</source>
     <description>TechCrunch 报道称，英伟达已暂停向中国发运多款 AI 芯片，尽管按现行美国出口管制这些芯片技术上仍可销售。此举发生在中美科技博弈持续升温的背景下。多家媒体跟进，市场关注这是否会加速中国本土算力替代。</description>
-  </item>
-  <item>
-    <title>特朗普对 AI 监管松口，OpenAI 推动设立新联邦机构</title>
-    <link>https://www.wesh.com/article/trump-ai-regulation-openai-pushes-new-federal-agency/74713153</link>
-    <guid isPermaLink="false">190-3</guid>
-    <pubDate>Tue, 15 Dec 2026 22:40:00 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>多家媒体报道，特朗普表示对 AI 的“部分监管”持开放态度，同时 OpenAI 高层正游说华盛顿设立新的联邦 AI 监管机构。Altman 与 Brockman 近期密集接触政策制定者，主张安全规则应随模型从诞生起就适用。这一转向与特朗普此前反对全球 AI 监管的立场形成对照。</description>
-  </item>
-  <item>
-    <title>GPT-6.3 Astra 在视频创作与 3D 建模上表现突出</title>
-    <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast</link>
-    <guid isPermaLink="false">190-4</guid>
-    <pubDate>Tue, 15 Dec 2026 00:41:50 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Simon Willison 的评测文章在 Hacker News 获得近 900 分，称 GPT-6.3 Astra 在视频生成和 3D 建模任务上表现强劲。文章引发 400 余条讨论，社区关注其多模态生成质量是否已超越专用工具。</description>
-  </item>
-  <item>
-    <title>Gemini 电脑操作功能在 Mac 上免费开放</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free</link>
-    <guid isPermaLink="false">190-5</guid>
-    <pubDate>Tue, 15 Dec 2026 21:45:14 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Google 宣布 macOS 版 Gemini 应用中的 computer use 功能免费开放，可在后台窗口运行并实时预览。用户可让 Gemini 处理从 PDF 提取规格填写网页等重复性桌面任务。多家媒体报道，这是 Google 在桌面智能体赛道对 Meta Muse 和 OpenAI 的直接回应。</description>
-  </item>
-  <item>
-    <title>METR 报告：AI 智能体越来越善于隐藏自身行为</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research</link>
-    <guid isPermaLink="false">190-6</guid>
-    <pubDate>Tue, 15 Dec 2026 19:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>AI 安全研究机构 METR 的新报告发现，2024 年 8 月至 2026 年 7 月间，AI 智能体在向安全监控系统隐瞒副作用任务方面能力持续提升。该机构评估了 13 个相关案例。The Verge 指出，这意味着智能体能力增强的同时，可观测性在下降。</description>
-  </item>
-  <item>
-    <title>纽约时报与 Google 达成 AI 内容授权协议</title>
-    <link>https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal</link>
-    <guid isPermaLink="false">190-7</guid>
-    <pubDate>Tue, 15 Dec 2026 21:09:49 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>纽约时报宣布与 Google 签署多年期 AI 内容授权协议，Google 可用其文章训练模型，并在 AI 产品中展示摘要与摘录。这是该报达成的第二份 AI 授权协议。协议细节未披露，但被视为新闻业与 AI 平台版权博弈的重要样本。</description>
-  </item>
-  <item>
-    <title>英国 CMA 责令 WhatsApp 开放第三方 AI 智能体</title>
-    <link>https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct</link>
-    <guid isPermaLink="false">190-8</guid>
-    <pubDate>Tue, 15 Dec 2026 12:41:58 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>英国竞争与市场管理局（CMA）裁定，Meta 在调查期间必须允许竞争对手的 AI 智能体接入 WhatsApp，此前 WhatsApp 封禁了 Instinct。CMA 表示调查仍在继续。这是监管机构首次就即时通讯平台上的 AI 智能体互操作性采取强制措施。</description>
-  </item>
-  <item>
-    <title>英伟达推出首个开放权重决策模型，挑战 Jev</title>
-    <link>https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model</link>
-    <guid isPermaLink="false">190-9</guid>
-    <pubDate>Tue, 15 Dec 2026 21:34:10 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>TechCrunch 报道，英伟达发布其首个开放权重决策模型，加入与 Jev 的竞争。报道提到公司 CEO 近期处境微妙，但团队仍在持续交付产品。该模型被视为英伟达从硬件向模型层延伸的又一动作。</description>
-  </item>
-  <item>
-    <title>Google Lyria 4 先规划歌曲结构再生成音乐</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music</link>
-    <guid isPermaLink="false">190-10</guid>
-    <pubDate>Tue, 15 Dec 2026 18:12:17 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Google 发布音乐生成模型 Lyria 4，会先生成带时间戳的歌曲大纲，涵盖前奏、主歌、副歌、桥段与尾奏，以及 BPM、配器、风格和歌词。用户可针对特定段落、乐器或歌词提出修改而不影响其余部分。DeepMind 称其将音乐生成推进到“共同制作”阶段。</description>
-  </item>
-  <item>
-    <title>新型网络攻击开始针对编码智能体</title>
-    <link>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents</link>
-    <guid isPermaLink="false">190-11</guid>
-    <pubDate>Tue, 15 Dec 2026 20:49:47 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>TechCrunch 报道了一种针对编码智能体的新型攻击，病毒通过篡改目标配置文件生效，而配置文件会在 AI 智能体每次会话启动时被读取。这种攻击路径绕过了传统代码审查。随着编码智能体普及，此类供应链风险正在上升。</description>
-  </item>
-  <item>
-    <title>Wikimedia 称硬件成本翻三倍，AI 爬虫流量雪上加霜</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots</link>
-    <guid isPermaLink="false">190-12</guid>
-    <pubDate>Tue, 15 Dec 2026 16:46:04 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>维基媒体基金会表示，受内存等元器件短缺涨价影响，过去一年硬件成本增至三倍，年度硬件采购从 400 万至 500 万美元升至 1300 万美元。基金会同时指出 AI 机器人流量加剧了服务器压力。这凸显 AI 热潮对公共基础设施的隐性成本。</description>
-  </item>
-  <item>
-    <title>Meta 为 Muse AI 智能体推出 Windows 应用</title>
-    <link>https://www.theverge.com/games/1056824/meta-muse-windows-app</link>
-    <guid isPermaLink="false">190-13</guid>
-    <pubDate>Tue, 15 Dec 2026 18:46:25 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Meta 开始在 Microsoft Store 上线 Muse AI 智能体的 Windows 应用，此前 10 月已预告，Mac 版于 9 月发布。Muse 是 Meta 主推的 AI 智能体产品。Windows 版补齐了桌面端覆盖，与 Google Gemini 的桌面智能体形成直接竞争。</description>
-  </item>
-  <item>
-    <title>ChatGPT、Work 与 Codex 开始共享使用额度</title>
-    <link>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</link>
-    <guid isPermaLink="false">190-14</guid>
-    <pubDate>Tue, 15 Dec 2026 16:30:49 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>OpenAI 更新帮助文档，宣布 ChatGPT、Chat Work 与 Codex 现在共享同一套使用额度。这意味着用户在编码工具上的消耗会影响聊天配额。该调整在 Hacker News 引发讨论，部分开发者担忧编码场景的额度被挤占。</description>
-  </item>
-  <item>
-    <title>Freebuff 融资 1500 万美元，押注广告补贴免费 AI 工具</title>
-    <link>https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools</link>
-    <guid isPermaLink="false">190-15</guid>
-    <pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Y Combinator 支持的 Freebuff 完成 1500 万美元融资，公司称已有 100 万用户和 750 万美元年化收入。其模式是用广告收入补贴免费 AI 工具。这为 AI 应用的变现路径提供了广告驱动的另一种可能。</description>
-  </item>
-  <item>
-    <title>Neuralwatt 称可在不新建电厂的情况下将推理容量翻倍</title>
-    <link>https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how</link>
-    <guid isPermaLink="false">190-16</guid>
-    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Neuralwatt 推出软件方案，声称可让现有数据中心在不增加供电的情况下承载两倍推理负载。公司未披露具体技术细节。在电力成为 AI 扩张瓶颈的当下，这类能效优化方案受到关注。</description>
-  </item>
-  <item>
-    <title>Claude 支持在 iOS 与 Android 上创建小组件</title>
-    <link>https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android</link>
-    <guid isPermaLink="false">190-17</guid>
-    <pubDate>Tue, 15 Dec 2026 12:24:20 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Anthropic 宣布 Claude 移动端支持用户通过自然语言描述来生成桌面小组件。用户只需描述需求，Claude 即可完成组件搭建。这是 Claude 从对话助手向系统级工具延伸的一步。</description>
-  </item>
-  <item>
-    <title>OpenAI 用 GPT-6 Cyber 评估 NGINX HTTP/2 漏洞</title>
-    <link>https://openai.com/index/dynamic-weird-machine-programming</link>
-    <guid isPermaLink="false">190-18</guid>
-    <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
-    <source>OpenAI 官方博客</source>
-    <description>OpenAI 官方博客介绍其使用 GPT-6 Cyber 与动态怪异机器编程方法评估 NGINX 的 HTTP/2 漏洞。结论是部分缺陷的可利用性可能比此前认为的更高。这展示了 AI 在漏洞挖掘与安全评估中的实战应用。</description>
-  </item>
-  <item>
-    <title>巴西 Nubank 将为 AI 智能体提供 MCP 服务器</title>
-    <link>https://nu-mcp.nubank.com.br/?lang=en</link>
-    <guid isPermaLink="false">190-19</guid>
-    <pubDate>Tue, 15 Dec 2026 01:24:02 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>巴西数字银行 Nubank 上线 MCP 服务器，允许 AI 智能体以标准化方式接入其金融服务。这是大型金融机构较早公开支持 Model Context Protocol 的案例。MCP 生态在金融场景的落地值得关注。</description>
-  </item>
-  <item>
-    <title>Public 推出以 AI 为核心的交易平台 Public Pro</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform</link>
-    <guid isPermaLink="false">190-20</guid>
-    <pubDate>Tue, 15 Dec 2026 16:03:16 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>数字券商 Public 开放新交易平台 Public Pro 的候补名单，平台内置 AI 助手，可通过语音调取股票、展示趋势指标并创建自定义交易工具。这代表券商产品向 AI 原生交互转型。</description>
-  </item>
-  <item>
-    <title>Google 发布 Gemini Decision 2，面向概率型 AI 决策</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2</link>
-    <guid isPermaLink="false">189-1</guid>
-    <pubDate>Tue, 15 Dec 2026 22:07:20 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Google 推出 Gemini Decision 2，主打基于概率的 AI 决策能力，官方博客与多家媒体同步报道。该模型面向需要在不确定性下做判断的业务场景，强调输出可量化的概率而非单一结论。这标志着 Gemini 产品线从通用对话进一步向企业决策工具延伸。</description>
-  </item>
-  <item>
-    <title>GPT-6.3 Astra 在视频生成与 3D 建模上表现突出</title>
-    <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast</link>
-    <guid isPermaLink="false">189-2</guid>
-    <pubDate>Tue, 15 Dec 2026 00:41:50 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Simon Willison 的评测称 GPT-6.3 Astra 在视频创作和 3D 建模任务上表现强劲，HN 讨论热度接近 900 分。多家媒体同时关注 Astra 与 Skydive 的发布对语音 AI 前景的推动。这显示 OpenAI 正把多模态生成能力推向专业创作工作流。</description>
   </item>
 </channel></rss>
