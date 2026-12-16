@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:01:20.474709",
+ "generated_at": "2026-12-16T08:01:54.002705",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 192,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-16",
+   "created_at": "2026-12-16T00:01:52.132333+00:00",
+   "item_count": 18,
+   "llm_ok": true,
+   "url": "reports/2026-12-16/news_daily_cn-080152.html"
+  },
   {
    "id": 191,
    "task": "news_daily_cn",
@@ -1668,6 +1677,222 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "新一代全国产超节点发布，提升中国算力供给能力",
+   "url": "https://www.tmtpost.com/8241929.html",
+   "source": "钛媒体",
+   "summary": "多家媒体报道，新一代全国产超节点正式发布，通过芯片与超节点系统级协同提升中国算力供给能力。同期腾讯 CodeBuddy 更名 WorkBuddy Code 并发布 5.0 版本，显示国内大厂在算力底座与 AI 编程工具两端同步推进。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-15T23:20:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "大晓机器人开源 Kairos 3.2 世界动作基础模型，真机少样本成功率升至 75%",
+   "url": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
+   "source": "雷锋网",
+   "summary": "大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2），这是具身行业首个为物理智能体原生设计的世界动作基础模型，基于 20 万小时第一视角视频和 22.9 亿条多粒度指令树预训练。真机少样本成功率从 46.4% 提升到 75%，陌生技能 One-Shot 成功率从 0% 升至 70%，端侧单次推理 100 毫秒，发布首日即完成沐曦、华为云、海光、壁仞、阿里云等国产算力 Day-0 适配。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 5,
+   "published": "2026-12-15T09:32:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "阿里云发布 AI 视频精品化创作与出海解决方案",
+   "url": "https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html",
+   "source": "雷锋网",
+   "summary": "阿里云在 HappyWan 创作大会上发布 AI 视频精品化创作+出海解决方案，覆盖创意策划、分镜预演、资产创建、视频制作、剪辑成片和全球发行六个环节。方案通过 Qwen4-Max 撰写对白、调用 Blender 生成三维场景预演，再由 HappyWan 生成镜头，推动 AI 创作从生成片段走向完整作品与全球同步发布。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 4,
+   "published": "2026-12-15T07:52:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "百川智能联手中再寿险发布个体保险风险预测大模型",
+   "url": "https://www.leiphone.com/category/industrynews/V5jshch7g8z93TGR.html",
+   "source": "雷锋网",
+   "summary": "百川智能与中再寿险联合发布个体保险风险预测大模型及先见-智能体应用，基于百川生命世界模型实现从群体精算向个体风险预测的跨越。该模型可一次性预判未来多年多达 367 种疾病的患病风险，先见-智能体可在 30 秒内解析复杂病史并推演未来十年健康风险，打通核保、风控与营销场景。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 4,
+   "published": "2026-12-15T09:12:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "QuestMobile：Personal Agent 成 AI 应用下一站，蚂蚁灵光 2.0 入选代表案例",
+   "url": "https://www.leiphone.com/category/industrynews/NXjnNZcAEYvzBc8F.html",
+   "source": "雷锋网",
+   "summary": "QuestMobile 发布年度报告，认为 AI 应用正从通用问答的响应式服务向具备长期记忆、后台运行和持续执行的主动式服务演进，Personal Agent 是核心方向。蚂蚁集团旗下灵光 App 入选国内代表案例，周活跃用户规模跻身行业前十，其能力依托蚂蚁与支付宝的信任体系托管个人事务。",
+   "why": null,
+   "category": "AI 应用",
+   "heat": 4,
+   "published": "2026-12-15T08:43:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "可灵发布 Preview 版本，45 秒一镜到底动作戏达 SOTA",
+   "url": "https://www.qbitai.com/2026/12/517263.html",
+   "source": "量子位",
+   "summary": "可灵在 AI 视频年终竞争中发布 Preview 版本，支持 45 秒一镜到底生成，高难度打斗戏达到 SOTA 水平。该版本将 AI 动作戏生成推进至专业影视级，显示国产视频生成模型在长镜头连贯性与复杂动作控制上取得突破。",
+   "why": null,
+   "category": "多模态模型",
+   "heat": 4,
+   "published": "2026-12-15T01:58:15+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "国产高端算力新品密集发布，产业走向系统深层次协同",
+   "url": "https://stock.stockstar.com/IG2026121600006792.shtml",
+   "source": "Google News 中文",
+   "summary": "多家媒体报道，国产高端算力新品近期密集发布，芯片与超节点强化协同突破，产业正从单点芯片性能竞争走向系统级深层次协同。这一趋势与新一代全国产超节点的发布相互印证，反映国内算力供给正以系统集成方式弥补单芯片差距。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-15T23:31:01+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "GPT-6.3 开始操控真实机器人，机器人大脑公司平台溢价松动",
+   "url": "https://www.tmtpost.com/8241462.html",
+   "source": "钛媒体",
+   "summary": "钛媒体报道，GPT-6.3 已开始操控真实机器人，通用大模型直接介入机器人控制，使机器人大脑公司的平台溢价面临松动。文章认为未来真正值钱的将是数据、场景、工程能力和复制效率，而非单纯的模型平台定位。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-15T09:46:42+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "187 页报告拆解中美算力布局：制造到调用的 73 倍、11 倍与 8 倍差距",
+   "url": "https://www.tmtpost.com/8239519.html",
+   "source": "钛媒体",
+   "summary": "钛媒体援引一份 187 页报告拆解中美算力布局，从制造到调用环节给出 73 倍、11 倍和 8 倍三组关键差距数据。报告系统对比两国在芯片制造、算力集群与模型调用效率上的结构性差异，为判断国产算力追赶路径提供量化参照。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-15T13:51:56+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "淘天 SRE Agent 长程任务后训练实践亮相 AICon 北京",
+   "url": "https://www.infoq.cn/article/ojduPqwIxM1HjQeBp1i9",
+   "source": "InfoQ 中文",
+   "summary": "淘天集团在 AICon 北京分享 SRE Agent 的长程任务后训练实践，介绍如何通过后训练让智能体在运维场景中处理跨步骤、长周期的复杂任务。该实践代表国内电商巨头将 Agent 能力深入基础设施运维环节的工程探索。",
+   "why": null,
+   "category": "智能体",
+   "heat": 3,
+   "published": "2026-12-15T19:20:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
+   "url": "https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX",
+   "source": "InfoQ 中文",
+   "summary": "美团在 AICon 北京分享企业级 Agent 平台实践，梳理从手脑分离架构到人机协作模式的演进路径。该平台面向企业内部复杂业务场景，探索智能体与人类员工的分工边界与协作机制。",
+   "why": null,
+   "category": "智能体",
+   "heat": 3,
+   "published": "2026-12-15T18:14:53+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "东南大学发布全国首个建筑学学科大模型筑芯",
+   "url": "https://www.yzwb.net/news/jy/202612/t20261215_422666.html",
+   "source": "Google News 中文",
+   "summary": "东南大学发布全国首个建筑学学科大模型筑芯，面向建筑设计与学科教学场景构建垂直领域能力。这是高校主导的学科大模型落地案例，显示垂直领域大模型正从通用行业向具体学科渗透。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-15T12:54:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "华升股份终止 6.6 亿元算力并购，跨界重组历时一年半告吹",
+   "url": "https://www.tmtpost.com/8241541.html",
+   "source": "钛媒体",
+   "summary": "华升股份宣布终止历时一年半的跨界重组，放弃 6.6 亿元算力并购，纺织+智算的转型路径进入下一场考验。该交易终止反映传统企业跨界算力赛道的整合难度与监管审慎态度。",
+   "why": null,
+   "category": "产业与资本",
+   "heat": 3,
+   "published": "2026-12-15T09:58:42+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "天承科技溢价 753% 收购慧科高新 70% 股权，豪赌 AI PCB 电镀添加剂",
+   "url": "https://www.tmtpost.com/8241782.html",
+   "source": "钛媒体",
+   "summary": "天承科技以 5.46 亿元对价、溢价 753% 收购慧科高新 70% 股权，标的主营 AI PCB 电镀添加剂。天承科技 2025 年营收仅 4.71 亿元，此次高溢价并购被视为对 AI 服务器 PCB 材料赛道的重注。",
+   "why": null,
+   "category": "产业与资本",
+   "heat": 3,
+   "published": "2026-12-15T12:22:11+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "Omdia 预计存储芯片价格 2028 年开始回落，AI 投资放缓与产能扩张形成双重压力",
+   "url": "https://www.cls.cn/detail/2562786",
+   "source": "Google News 中文",
+   "summary": "Omdia 预计存储芯片价格将在 2028 年开始回落，AI 投资放缓与产能扩张形成双重压力。这一判断为当前高景气的存储与算力硬件市场提供了中期拐点预警。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-15T22:26:21+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "qOntology 本体工程平台开源版 V1.1.6 发布，新增场景化模型调用配置",
+   "url": "https://www.oschina.net/news/504300",
+   "source": "开源中国",
+   "summary": "qOntology 本体工程平台开源版 V1.1.6 发布，新增系统模型配置功能，支持统一设置默认对话模型和默认向量模型。版本同时优化密钥脱敏展示、AI 辅助建模结果保存与抽取任务执行记录，提升模型调用与日常使用体验。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 2,
+   "published": "2026-12-15T02:27:16+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "Rust 终端 AI 编程智能体 phimint v0.17.0 发布，无 Python 环境也可运行代码",
+   "url": "https://www.oschina.net/news/504286",
+   "source": "开源中国",
+   "summary": "Rust 编写的终端 AI 编程智能体 phimint 发布 v0.17.0，机器未安装 Python 3 也能运行代码，工具菜单按任务场景选择，上下文轮转交由 handoff 自动接管。该版本进一步降低终端 AI 编程工具的部署门槛。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 2,
+   "published": "2026-12-14T06:47:08+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "开源 AI 语音通话框架 SmartCall v2.1.1 发布，智能 IVR 支持流程编排与按键收号",
+   "url": "https://www.oschina.net/news/504294",
+   "source": "开源中国",
+   "summary": "SmartCall v2.1.1 发布，智能 IVR 升级，AI 通话支持流程编排与按键收号。该框架基于大模型、Asterisk 通信引擎与实时音频链路构建，通过 ASR→LLM→TTS 全双工对话实现语音交互，同时支持端到端实时语音模型。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 2,
+   "published": "2026-12-14T12:46:57+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
