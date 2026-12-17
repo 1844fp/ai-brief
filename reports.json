@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:01:01.973376",
+ "generated_at": "2026-12-17T08:01:50.743577",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 196,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-17",
+   "created_at": "2026-12-17T00:01:49.595277+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-17/news_daily_cn-080149.html"
+  },
   {
    "id": 195,
    "task": "news_daily_cn",
@@ -1704,6 +1713,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "算力情报：国产 AI 芯片先进产能缺口或达 160 万颗，大厂合规卡暂停出货",
+   "url": "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html",
+   "source": "雷锋网",
+   "summary": "据供应链人士透露，国内唯一可规模化量产 AI 芯片的 N+2 先进制程产线全年预计产出约 260 万颗，而国产 AI 芯片总需求约 420 万颗，缺口约 160 万颗，且某国内大厂独占 43% 产能。同时，国内互联网大厂原计划采购的 300 万至 800 万张英伟达合规卡已传出非正式停货，另有头部模型厂遭算力供应商拉黑。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-16T03:58:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "美国收紧芯片跨境许可后，东南亚智算中心建设开始停工止损",
+   "url": "https://www.leiphone.com/category/chips/KsCaJ628OW9SqV26.html",
+   "source": "雷锋网",
+   "summary": "11 月 19 日生效的美国 BIS 新规进一步收紧先进芯片跨境流转及远程算力访问许可，导致东南亚部分已进入机电施工阶段的智算中心项目工期从半年延长至两年。业主开始盘算止损，承包商与供应商担忧回款，出海建设团队重新考虑去留。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 5,
+   "published": "2026-12-16T09:48:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "千问办公上线“应用”与生态开放平台，让 Agent 直接进入 SaaS 业务现场",
+   "url": "https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6",
+   "source": "InfoQ 中文",
+   "summary": "千问办公推出“应用”功能与生态开放平台，目标是让 Agent 直接嵌入 SaaS 产品的业务流程中执行任务，而非停留在对话层。这是阿里在办公 Agent 赛道从模型能力向生态集成延伸的关键一步。",
+   "why": null,
+   "category": "大厂 AI 战略",
+   "heat": 4,
+   "published": "2026-12-16T10:27:21+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "DeepSeek V4.1 Flash-1214 发布",
+   "url": "https://sspai.com/post/120800",
+   "source": "少数派",
+   "summary": "DeepSeek 发布 V4.1 Flash-1214 版本，属于其 Flash 轻量系列的更新。此前 12 月以来 DeepSeek 已出现多次服务异常，新版本发布与稳定性问题同时受到关注。",
+   "why": null,
+   "category": "国产模型发布",
+   "heat": 4,
+   "published": "2026-12-16T01:30:35+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "美团医药健康建档家庭破 8000 万，AI 助手“小团健康管家”月活破 1500 万",
+   "url": "https://www.leiphone.com/category/industrynews/lORzNdBAX1hY3RSX.html",
+   "source": "雷锋网",
+   "summary": "截至 11 月底，美团医药健康建档家庭突破 8000 万户，同比增长 20%，会员产品“家庭健康卡”付费用户破 300 万。今年 4 月上线的 AI 助手“小团健康管家”在未做推广的情况下月活用户突破 1500 万。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 4,
+   "published": "2026-12-16T09:52:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "深圳某公司宣布全面转型 AI，全员协商解除劳动关系",
+   "url": "https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html",
+   "source": "雷锋网",
+   "summary": "深圳一家网赚游戏业务公司向全体员工发布内部信，宣布国内业务全面转型 AI，原有产品、研发体系与团队组织方式全部调整，所有业务由新组建的 AI 团队接手，并对全员协商解除劳动关系。",
+   "why": null,
+   "category": "行业动态",
+   "heat": 4,
+   "published": "2026-12-16T05:57:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "晶泰科技与韩国 JW Holdings 达成五年战略合作，推进 AI 自主实验室落地韩国",
+   "url": "https://www.leiphone.com/category/aihealth/x3TWlAFFN70CeDD6.html",
+   "source": "雷锋网",
+   "summary": "晶泰科技宣布与韩国制药集团控股平台 JW Holdings 达成五年战略合作，由后者作为本地化商业伙伴，推动晶泰 AI 驱动的自主合成实验室平台在韩国生物医药、化工材料等场景的商业化应用。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-16T03:36:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "快手用 AI 将研发对端交付周期缩短 41%",
+   "url": "https://www.infoq.cn/article/pG6UL6wEqzoM5h2E3yy5",
+   "source": "InfoQ 中文",
+   "summary": "快手分享了其用 AI 改造研发流程的实践，通过对端交付周期缩短 41%，实现研发“日不落”的协作模式。案例覆盖需求、开发、测试到交付的多个环节。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-16T10:18:53+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "OpenAI 发布 Skydive：语音实时操控电脑，Altman 对标初代 iPhone",
+   "url": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s",
+   "source": "InfoQ 中文",
+   "summary": "OpenAI 为 Mac 版 ChatGPT 桌面应用新增 Skydive 功能，用户通过语音或文字指令即可让 ChatGPT 实时操作电脑，包括移动鼠标、点击按钮、跨应用切换。OpenAI 称其响应速度较此前方案最高提升 17 倍，Altman 将其对标初代 iPhone 的交互变革。",
+   "why": null,
+   "category": "海外 AI 动态",
+   "heat": 4,
+   "published": "2026-12-15T20:24:50+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "OpenAI Skydive 发布即被逆向，GitHub 项目获 6.3k 星",
+   "url": "https://www.qbitai.com/2026/12/517519.html",
+   "source": "量子位",
+   "summary": "Skydive 发布后不久，社区即在 GitHub 上出现逆向实现项目，短时间内获得约 6.3k 星标，开发者尝试复现其语音操控电脑的能力。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-16T01:45:06+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "OpenAI 讨论最早 2 月底递交 IPO 文件，冲刺春季上市",
+   "url": "https://www.ithome.com/1/043/194.htm",
+   "source": "IT之家",
+   "summary": "据 The Information 报道，OpenAI 高管曾讨论最早在 2 月下旬提交 IPO 文件，为春季上市做准备，但管理层仍在评估多个时间表。公司今年 6 月已秘密提交文件，竞争对手 Anthropic 上月已上市且股价较发行价上涨 56%。",
+   "why": null,
+   "category": "资本市场",
+   "heat": 4,
+   "published": "2026-12-16T23:21:16+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "谷歌发布 Gemini Live Duplex 1，首款能同时看、听、说的全双工模型",
+   "url": "https://www.ithome.com/1/043/187.htm",
+   "source": "IT之家",
+   "summary": "谷歌推出 Gemini Live Duplex 1，称其为首款能够同时看、听、说的全双工音频模型，可主动倾听、适时插话并对展示内容做出实时反应。该模型与 Gemini Live 1 共享基于 Gemini 4 Live 的升级底座，并采用全新命名体系。",
+   "why": null,
+   "category": "海外 AI 动态",
+   "heat": 3,
+   "published": "2026-12-16T22:51:49+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "谷歌发布网络安全模型 Gemini Titanium，Chrome 漏洞发现量为竞品 5 倍",
+   "url": "https://www.ithome.com/1/043/183.htm",
+   "source": "IT之家",
+   "summary": "谷歌推出专为网络防御打造的前沿模型 Gemini Titanium，在 Chrome 测试中发现的已验证漏洞数量是同级竞争模型的 5 倍，包含 140 个此前未知漏洞。模型定价为输入每百万 Tokens 6 美元、输出 30 美元，仅通过需额外审查的 Fairwind Beacon 层级向获批合作伙伴提供。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 3,
+   "published": "2026-12-16T16:16:02+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "SpaceX 与博通合作自研 AI 芯片，计划最早 2028 年投产",
+   "url": "https://www.ithome.com/1/043/190.htm",
+   "source": "IT之家",
+   "summary": "据路透社报道，SpaceX 正与博通合作开发自研 AI 芯片，以降低对英伟达的依赖，计划最早 2028 年年中投产，代工外包给台积电。该芯片将用于地球上的数据中心，计划仍处早期阶段。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-16T23:09:07+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "OpenAI 自研芯片推理性能超过英伟达，GPT 参与研发",
+   "url": "https://www.qbitai.com/2026/12/517511.html",
+   "source": "量子位",
+   "summary": "报道称 OpenAI 自研 AI 芯片在推理性能上超过英伟达方案，且 GPT 参与了芯片研发过程，核心指标聚焦每瓦吞吐量。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-16T01:18:27+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "亚马逊推出 Ergo：1.1 万亿参数开放权重智能体模型",
+   "url": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs",
+   "source": "InfoQ 中文",
+   "summary": "亚马逊发布名为 Ergo 的开放权重智能体模型，参数量达 1.1 万亿，面向 Agent 场景设计。",
+   "why": null,
+   "category": "海外 AI 动态",
+   "heat": 3,
+   "published": "2026-12-16T14:00:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "浙大博士生称“彻底解决 JEPA”引海外热议，LeCun 现身评论区",
+   "url": "https://www.leiphone.com/category/ai/zQAjSeeo6gglippn.html",
+   "source": "雷锋网",
+   "summary": "浙江大学博士生孙俊涵在 X 平台发文称已彻底解决 JEPA 并将开源，帖子浏览量达 736 万，获 2.4 万点赞，JEPA 路线主要推动者 Yann LeCun 在评论区回复问号表示关注。JEPA 被视为 LeCun 押注的下一代非自回归架构。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 3,
+   "published": "2026-12-16T09:49:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "GPT-6.3 Astra 20 分钟还原碎纸机文件，原生多模态能力引热议",
+   "url": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
+   "source": "雷锋网",
+   "summary": "博主实测将四份含隐私信息的文件经 P-4 级碎纸机粉碎后拍照交给 GPT-6.3 Astra，模型在无提示情况下约 20 分钟完整复原文件内容，相关视频播放量达 2420 万。实测者称若扫描画质更高，理论上可还原更细碎级别的碎片。",
+   "why": null,
+   "category": "海外 AI 动态",
+   "heat": 3,
+   "published": "2026-12-16T11:39:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 19,
+   "title": "英伟达开源表格语言预测模型 Kumo-Labs TLP",
+   "url": "https://www.oschina.net/news/504351/nvidia-kumo-labs-tabular-language-prediction-model",
+   "source": "开源中国",
+   "summary": "英伟达发布开源模型 Kumo-Labs TLP，面向表格数据的语言预测任务，试图让模型结合表外知识理解列含义与业务规则，而非仅依赖表格字段本身。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 2,
+   "published": "2026-12-16T09:56:32+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 20,
+   "title": "开源辅助驾驶系统 openpilot 发布 1.0 版本，支持 26 个品牌 335 款车型",
+   "url": "https://www.ithome.com/1/043/165.htm",
+   "source": "IT之家",
+   "summary": "Comma.ai 旗下开源辅助驾驶系统 openpilot 在发布十年后推出 1.0 版本，Autospeed 功能默认启用，并推出 3.75 亿参数的 Springbok 模型与可在本地运行的 2790 万参数蒸馏版 Scarab。模型采用预训练加世界模型仿真强化学习的两阶段训练。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 2,
+   "published": "2026-12-16T15:12:17+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
