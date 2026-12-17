@@ -3,7 +3,303 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Thu, 17 Dec 2026 07:30:55 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 08:01:01 +0000</lastBuildDate>
+  <item>
+    <title>字节跳动大模型业务 ARR 突破 500 亿元，豆包工作日活用户超 1200 万</title>
+    <link>https://www.tmtpost.com/8243543.html</link>
+    <guid isPermaLink="false">195-1</guid>
+    <pubDate>Wed, 16 Dec 2026 11:02:01 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>字节跳动披露大模型业务总体 ARR 已突破 500 亿元人民币，豆包工作日活用户突破 1200 万，与飞书合计的企业客户 ARR 超过 65 亿元。这是国内大模型厂商首次公开如此规模的收入数据，标志着国产大模型从烧钱投入转向规模化商业兑现。</description>
+  </item>
+  <item>
+    <title>字节跳动 Seedance 2.6 视频模型正式发布，3.0 版本已在路上</title>
+    <link>https://www.ifanr.com/1701883</link>
+    <guid isPermaLink="false">195-2</guid>
+    <pubDate>Wed, 16 Dec 2026 06:16:54 +0000</pubDate>
+    <source>爱范儿</source>
+    <description>字节跳动正式发布 Seedance 2.6 视频生成模型，延续其在视频生成领域的领先位置，并透露 3.0 版本已在研发中。同期李连杰已在使用 Seedance 2.6 的案例被多家媒体报道，显示该模型在专业内容创作场景的渗透。</description>
+  </item>
+  <item>
+    <title>中兴通讯拟向长鑫香港发行 1.48 亿股新 H 股，募资用于算力研发</title>
+    <link>https://www.tmtpost.com/8243787.html</link>
+    <guid isPermaLink="false">195-3</guid>
+    <pubDate>Wed, 16 Dec 2026 23:20:00 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>中兴通讯公告拟向长鑫香港发行 1.48 亿股新 H 股，募集资金将用于算力研发。同期寒武纪回应市场传闻称公司经营与研发工作有序推进，多家媒体报道显示国产算力产业链的资本运作与产能扩张正在加速。</description>
+  </item>
+  <item>
+    <title>模思智能发布 MOSS-Live 1.1 全双工实时交互系统</title>
+    <link>https://www.qbitai.com/2026/12/517531.html</link>
+    <guid isPermaLink="false">195-4</guid>
+    <pubDate>Wed, 16 Dec 2026 07:33:27 +0000</pubDate>
+    <source>量子位</source>
+    <description>模思智能发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1，主打 AI 持续在线与实时对话能力。该方向与谷歌同日发布的 Gemini Live Duplex 1 形成直接对标，显示全双工交互成为语音 AI 的新竞争点。</description>
+  </item>
+  <item>
+    <title>美国四州联手起诉中美 AI 巨头，要求实施独立安全监管</title>
+    <link>https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261216-%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%81%94%E6%89%8B%E8%B5%B7%E8%AF%89%E4%B8%AD%E7%BE%8Eai%E5%B7%A8%E5%A4%B4-%E8%A6%81%E6%B1%82%E5%AE%9E%E6%96%BD%E7%8B%AC%E7%AB%8B%E5%AE%89%E5%85%A8%E7%9B%91%E7%AE%A1</link>
+    <guid isPermaLink="false">195-5</guid>
+    <pubDate>Wed, 16 Dec 2026 21:25:00 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>美国四个州联合对中美 AI 巨头提起诉讼，要求对 AI 产品实施独立安全监管。这是美国州层面针对 AI 安全监管的又一次集体行动，涉及中美多家头部 AI 企业，可能对相关公司的合规成本与产品部署节奏产生影响。</description>
+  </item>
+  <item>
+    <title>谷歌因儿童隐私问题向 FTC 缴纳 10 亿美元罚款，同意学校可停用 AI 工具</title>
+    <link>https://www.ithome.com/1/043/192.htm</link>
+    <guid isPermaLink="false">195-6</guid>
+    <pubDate>Wed, 16 Dec 2026 23:17:09 +0000</pubDate>
+    <source>IT之家</source>
+    <description>谷歌与美国 FTC 达成和解，缴纳 10 亿美元罚款，并允许家长和学校自行选择停用 AI 工具，同时为学校提供不带 AI 聊天功能的搜索引擎。该罚款创下美国《儿童在线隐私保护法》实施以来最高纪录，对 AI 产品默认开启策略形成强约束。</description>
+  </item>
+  <item>
+    <title>豆包工作四个月做到行业第一，企业级 Agent 落地加速</title>
+    <link>https://www.tmtpost.com/8243539.html</link>
+    <guid isPermaLink="false">195-7</guid>
+    <pubDate>Wed, 16 Dec 2026 12:25:58 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>钛媒体报道豆包工作上线四个月即做到行业第一，主打替打工人和企业处理高频事务性工作。结合字节披露的企业客户 ARR 超 65 亿元，显示企业级 Agent 产品在国内已进入规模化落地阶段。</description>
+  </item>
+  <item>
+    <title>华为云携手任意门、元汐发布多场景交互 AI 硬件解决方案</title>
+    <link>https://www.qbitai.com/2026/12/517527.html</link>
+    <guid isPermaLink="false">195-8</guid>
+    <pubDate>Wed, 16 Dec 2026 07:17:20 +0000</pubDate>
+    <source>量子位</source>
+    <description>华为云联合任意门、元汐发布多场景交互 AI 硬件解决方案，面向多种终端场景提供 AI 交互能力。这是华为云在 AI 硬件生态上的又一次联合发布，显示云厂商正通过硬件方案扩大 AI 能力的分发入口。</description>
+  </item>
+  <item>
+    <title>具身智能爆发，国产算力能否撑起机器人的虚拟训练场</title>
+    <link>https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E</link>
+    <guid isPermaLink="false">195-9</guid>
+    <pubDate>Wed, 16 Dec 2026 10:16:31 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>InfoQ 报道具身智能进入爆发期，机器人虚拟训练场对算力的需求激增，国产算力能否支撑成为关键问题。文章聚焦仿真训练环节的算力瓶颈，涉及国产 GPU 与云算力在机器人训练场景的适配进展。</description>
+  </item>
+  <item>
+    <title>百曜科技发布 AI 虚拟细胞计划，打造生命科学版 EDA</title>
+    <link>https://www.qbitai.com/2026/12/517538.html</link>
+    <guid isPermaLink="false">195-10</guid>
+    <pubDate>Wed, 16 Dec 2026 09:43:28 +0000</pubDate>
+    <source>量子位</source>
+    <description>百曜科技公布 AI 虚拟细胞“登月”计划，目标是将 AI 虚拟细胞打造为生命科学领域的核心仿真与预测引擎，类比 EDA 在芯片设计中的地位。该计划代表 AI for Science 在国内生命科学方向的又一重要布局。</description>
+  </item>
+  <item>
+    <title>Kition 开源 16 款专业编辑器，覆盖文档、设计、视频与 CAD</title>
+    <link>https://my.oschina.net/u/4545365/blog/19839724</link>
+    <guid isPermaLink="false">195-11</guid>
+    <pubDate>Wed, 16 Dec 2026 02:24:21 +0000</pubDate>
+    <source>开源中国</source>
+    <description>Kition 正式亮相并开源 16 个专业编辑器，涵盖文档、表格、PPT、PDF、修图、矢量、视频剪辑、动效、CAD 与 3D 等场景。其核心卖点是直接修改原文件并保留图层与公式，解决 AI 编辑办公文件时重新生成导致格式丢失的痛点。</description>
+  </item>
+  <item>
+    <title>FaceMind 钱金阳：大模型 Scaling 正从参数规模转向计算深度</title>
+    <link>https://www.qbitai.com/2026/12/517503.html</link>
+    <guid isPermaLink="false">195-12</guid>
+    <pubDate>Wed, 16 Dec 2026 00:30:35 +0000</pubDate>
+    <source>量子位</source>
+    <description>FaceMind 钱金阳在 MEET2027 上提出，大模型 Scaling 的重点正从参数规模转向计算深度，算力分配方式需要重塑。该观点针对当前模型训练中算力投入结构的变化，对国内模型团队的训练策略具有参考价值。</description>
+  </item>
+  <item>
+    <title>CowAgent 开源架构实践：构建开放式 Personal Agent</title>
+    <link>https://www.infoq.cn/article/csClJCxLQQba7FeLymTO</link>
+    <guid isPermaLink="false">195-13</guid>
+    <pubDate>Wed, 16 Dec 2026 11:30:00 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>InfoQ 报道 CowAgent 的开源架构实践，聚焦开放式 Personal Agent 的构建方式。内容涉及个人智能体的架构设计与开源实现路径，为开发者构建个人 Agent 提供可参考的工程方案。</description>
+  </item>
+  <item>
+    <title>本地运行 Agent 存在 API key 泄露风险，开发者账户被超额扣费</title>
+    <link>https://www.oschina.net/news/504345</link>
+    <guid isPermaLink="false">195-14</guid>
+    <pubDate>Wed, 16 Dec 2026 08:28:02 +0000</pubDate>
+    <source>开源中国</source>
+    <description>开源中国报道一起案例：开发者在本地运行 Agent 后收到 OpenAI 异常活动提醒，账户超额欠费 40 美元。事件暴露了本地 Agent 在密钥管理与权限隔离上的安全隐患，提醒开发者重视 Agent 运行时的凭证保护。</description>
+  </item>
+  <item>
+    <title>JS 网页全自动翻译 v4.2 发布配套翻译模型 GLMMT-1.8B</title>
+    <link>https://www.oschina.net/news/504342</link>
+    <guid isPermaLink="false">195-15</guid>
+    <pubDate>Wed, 16 Dec 2026 07:45:50 +0000</pubDate>
+    <source>开源中国</source>
+    <description>JS 网页全自动翻译工具发布 v4.2 版本及配套翻译模型 GLMMT-1.8B，该模型基于腾讯混元 Hy-MT3-1.8B 权重扩展词表与相关权重。工具支持两行 JS 实现 HTML 全自动翻译，无需改动页面与 API Key，对 SEO 友好。</description>
+  </item>
+  <item>
+    <title>财报 CT 发布 Python 零依赖 SDK 与远程 MCP 服务，支持 5580 家 A 股财报核查</title>
+    <link>https://www.oschina.net/news/504322</link>
+    <guid isPermaLink="false">195-16</guid>
+    <pubDate>Wed, 16 Dec 2026 04:18:01 +0000</pubDate>
+    <source>开源中国</source>
+    <description>财报 CT 发布 9.0.0 版本，提供基于 Python 标准库的零依赖 SDK 和远程免 Key MCP 服务，支持 5580 家以上 A 股上市公司法定财报的硬红线核查。功能覆盖财务风险筛查、同业指标对比与现金流分析，面向金融合规场景。</description>
+  </item>
+  <item>
+    <title>禅道开源版 23.0 发布，AI 对话与智能体支持编码</title>
+    <link>https://www.oschina.net/news/504324</link>
+    <guid isPermaLink="false">195-17</guid>
+    <pubDate>Wed, 16 Dec 2026 05:27:13 +0000</pubDate>
+    <source>开源中国</source>
+    <description>禅道开源版 23.0 正式发布，将 AI 深度融入研发全流程，支持 AI 对话与智能体辅助编码，并新增需求规模按人天记录、表单自动保存等功能。产品定位从研发管理软件升级为“智能研发工厂”。</description>
+  </item>
+  <item>
+    <title>Google 发布首个前沿网络安全专用模型 Gemini Titanium</title>
+    <link>https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model</link>
+    <guid isPermaLink="false">194-1</guid>
+    <pubDate>Wed, 16 Dec 2026 22:01:11 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Google 推出其首个面向网络安全的专用前沿模型 Gemini Titanium，公司称该模型已用于帮助研究人员在关键系统中发现零日漏洞。多家媒体报道称其在关键安全基准上超过 Claude Mythos 与 GPT Astra。这标志着前沿实验室开始为安全攻防场景单独训练专用模型，而非仅依赖通用模型的通用能力。</description>
+  </item>
+  <item>
+    <title>美国四州起诉 OpenAI、Anthropic、Google、Meta 与 SpaceX，要求叫停“超危险”AI 开发</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</link>
+    <guid isPermaLink="false">194-2</guid>
+    <pubDate>Wed, 16 Dec 2026 13:13:06 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>四个州的检察长对 OpenAI、Anthropic、Google、Meta 和 SpaceX 提起诉讼，主张前沿模型开发构成“超危险活动”，要求在高风险模型发布前采取安全措施。多家媒体报道称，州检察长援引过失、公共妨害等既有法律，而非等待新立法。此举可能把 AI 安全责任从立法博弈推向司法与产品责任领域。</description>
+  </item>
+  <item>
+    <title>Anthropic 发布 Claude Opus 5.5：基准、定价与安全</title>
+    <link>https://mashable.com/tech/claude-opus-launch-promises-better-performance-cheaper-price</link>
+    <guid isPermaLink="false">194-3</guid>
+    <pubDate>Wed, 16 Dec 2026 21:58:51 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>Anthropic 推出 Claude Opus 5.5，并同步公布基准成绩、定价与安全措施。该模型直接对标 Google 与 OpenAI 的最新旗舰，进一步压缩前沿模型的迭代周期。对开发者而言，定价与安全策略的变化将影响企业级部署的选型。</description>
+  </item>
+  <item>
+    <title>Google 以 10 亿美元与 FTC 和解，允许学校关闭搜索中的 AI 模式</title>
+    <link>https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16</link>
+    <guid isPermaLink="false">194-4</guid>
+    <pubDate>Wed, 16 Dec 2026 15:54:59 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Google 与 FTC 达成和解，将支付 10 亿美元，并允许学校管理员选择不含 AI 概览等功能的搜索版本。此前 Google 曾称 AI 与搜索深度集成、无法单独关闭。该和解为教育场景下的 AI 功能开关设定了先例。</description>
+  </item>
+  <item>
+    <title>智能体安全公司 Cyera 融资 10 亿美元，估值达 200 亿美元</title>
+    <link>https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b</link>
+    <guid isPermaLink="false">194-5</guid>
+    <pubDate>Wed, 16 Dec 2026 19:13:34 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>专注智能体安全的 Cyera 完成 10 亿美元融资，估值升至 200 亿美元。其平台帮助企业监控并审批 AI 智能体的行为。随着企业大规模部署智能体，行为审计与权限治理正成为独立的高价值赛道。</description>
+  </item>
+  <item>
+    <title>Google 发布 Gemini Live 1 与 Gemini Live Duplex 1 语音模型</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1</link>
+    <guid isPermaLink="false">194-6</guid>
+    <pubDate>Wed, 16 Dec 2026 20:07:25 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Google 推出 Gemini Live 1 与 Gemini Live Duplex 1 两款语音模型，后者可同时听、看、说。这使实时多模态交互更接近自然对话，而非轮流发言。语音交互能力正成为消费级 AI 助手竞争的关键差异点。</description>
+  </item>
+  <item>
+    <title>DeepSeek 新 Flash 模型在编码基准上超过 Sonnet 5.5 与 GPT-6 Astra</title>
+    <link>https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark</link>
+    <guid isPermaLink="false">194-7</guid>
+    <pubDate>Wed, 16 Dec 2026 16:53:55 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>第三方基准显示，DeepSeek 新发布的 Flash 模型在编码任务上超过 Sonnet 5.5 与 GPT-6 Astra。该结果来自 Requesty 的编码基准测试。若结果可复现，将进一步压低编码类模型的性价比门槛。</description>
+  </item>
+  <item>
+    <title>Ramp 融资 30 亿美元，估值半年内接近翻倍至 780 亿美元</title>
+    <link>https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise</link>
+    <guid isPermaLink="false">194-8</guid>
+    <pubDate>Wed, 16 Dec 2026 15:54:58 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Ramp 以 780 亿美元估值完成 30 亿美元融资，为其年内第三轮融资。资金将用于扩展财务运营平台与 AI 工具套件。企业财务自动化正成为 AI 落地的高确定性场景之一。</description>
+  </item>
+  <item>
+    <title>OpenAI 追加信贷遇银行阻力</title>
+    <link>https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/</link>
+    <guid isPermaLink="false">194-9</guid>
+    <pubDate>Wed, 16 Dec 2026 19:43:25 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>据路透社独家报道，OpenAI 在寻求额外信贷额度时遭到部分银行抵制。这反映出市场对 AI 基础设施巨额资本开支的融资风险趋于谨慎。融资成本变化可能影响其算力扩张节奏。</description>
+  </item>
+  <item>
+    <title>SpaceX 据报与 Broadcom 合作开发 AI 芯片</title>
+    <link>https://www.barrons.com/articles/spacex-broadcom-nvidia-chips-ai-tech-6daf6161</link>
+    <guid isPermaLink="false">194-10</guid>
+    <pubDate>Wed, 16 Dec 2026 22:50:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>据 Barron's 报道，SpaceX 正与 Broadcom 合作开发 AI 芯片。报道同时提示这对 Nvidia 构成的潜在风险。大型科技公司自研芯片的趋势正从云厂商扩展到更多领域。</description>
+  </item>
+  <item>
+    <title>Cloudflare：2026 年机器人流量增长 94%，AI 代理请求中 Claude 超过 ChatGPT</title>
+    <link>https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude</link>
+    <guid isPermaLink="false">194-11</guid>
+    <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+    <source>ZDNet AI</source>
+    <description>Cloudflare 年度报告显示，2026 年机器人流量增长 94%，AI 训练爬虫规模已可与搜索爬虫相比。报告还指出，在 AI 代理请求中 Claude 已超过 ChatGPT。互联网流量结构正被 AI 代理与训练数据抓取重塑。</description>
+  </item>
+  <item>
+    <title>Cognition 收购 Zellic，两个月内第二笔网络安全收购</title>
+    <link>https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months</link>
+    <guid isPermaLink="false">194-12</guid>
+    <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>AI 编码智能体 Devin 的开发商 Cognition 收购网络安全初创公司 Zellic。这是其两个月内的第二笔安全领域收购。编码智能体厂商正通过并购补齐安全能力。</description>
+  </item>
+  <item>
+    <title>OpenAI 安全审计方 Goodfire 融资 2 亿美元，估值 21 亿美元</title>
+    <link>https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation</link>
+    <guid isPermaLink="false">194-13</guid>
+    <pubDate>Tue, 15 Dec 2026 23:35:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Goodfire 以 21 亿美元估值完成 2 亿美元融资，该公司于 2024 年成立，是 OpenAI 聘请的少数安全审计方之一。其业务聚焦于理解和控制强大模型。模型可解释性与安全审计正获得独立资本定价。</description>
+  </item>
+  <item>
+    <title>美国众议院民主党人发布 AI 监管原则</title>
+    <link>https://www.politico.com/news/2026/12/16/house-democrats-release-principles-for-regulating-ai-01214787</link>
+    <guid isPermaLink="false">194-14</guid>
+    <pubDate>Wed, 16 Dec 2026 17:36:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>众议院民主党人公布一套 AI 监管原则，被媒体称为“AI 权利法案”。该文件与四州起诉 AI 公司几乎同期出现，显示联邦层面的立法讨论正在升温。联邦与州层面的监管路径分歧将进一步显现。</description>
+  </item>
+  <item>
+    <title>特朗普政府设立 AI 劳动力中心，追踪对就业市场的影响</title>
+    <link>https://www.nextgov.com/artificial-intelligence/2026/12/trump-admin-launches-ai-workforce-hub-track-impacts-labor-market/417845/?oref</link>
+    <guid isPermaLink="false">194-15</guid>
+    <pubDate>Wed, 16 Dec 2026 22:39:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>特朗普政府启动 AI 劳动力中心，用于追踪 AI 对劳动力市场的影响。该机构将承担数据监测与政策评估职能。AI 对就业的冲击正被纳入官方统计与政策框架。</description>
+  </item>
+  <item>
+    <title>研究：放射学 AI 在真实 CT 报告上失败率达 81%–93%</title>
+    <link>https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports</link>
+    <guid isPermaLink="false">194-16</guid>
+    <pubDate>Wed, 16 Dec 2026 11:02:32 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>一项基准研究显示，放射学 AI 在完整 CT 报告任务上的失败率为 81%–93%，与实验室高分形成鲜明反差。研究指出，真实报告的复杂性与长尾情况是主要失分点。这提醒医疗 AI 的评估需贴近真实临床工作流。</description>
+  </item>
+  <item>
+    <title>Meta 将 Muse 引入美国 AI 智能眼镜</title>
+    <link>https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us</link>
+    <guid isPermaLink="false">194-17</guid>
+    <pubDate>Wed, 16 Dec 2026 20:38:07 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Meta 开始在美国的 AI 智能眼镜上以测试版形式推出 Muse，用户可通过唤醒词启动。该功能支持购物时设置降价提醒等场景。可穿戴设备正成为语音助手的下一入口。</description>
+  </item>
+  <item>
+    <title>Adobe 允许 Photoshop 与 Lightroom 用户关闭生成式 AI</title>
+    <link>https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai</link>
+    <guid isPermaLink="false">194-18</guid>
+    <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Adobe 新增设置，可关闭 Creative Cloud 中“所有生成式 AI 功能”，首批覆盖 Photoshop 与 Lightroom。此举回应了创意工作者对控制权与透明度的诉求。生成式 AI 的默认开启策略开始出现回退。</description>
+  </item>
+  <item>
+    <title>Meta 数据中心扩张开局不顺</title>
+    <link>https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets</link>
+    <guid isPermaLink="false">194-19</guid>
+    <pubDate>Wed, 16 Dec 2026 11:45:00 +0000</pubDate>
+    <source>Wired AI</source>
+    <description>据 Wired 获得的内部文件，Meta 可能无法达成 2026 年的一项算力容量目标，同时大量前亚马逊高管加入令部分员工不安。Meta 表示计划仍在正轨。算力扩张的执行风险开始进入公众视野。</description>
+  </item>
+  <item>
+    <title>开放智能基金会呼吁国会保护开源与开放权重 AI</title>
+    <link>https://openintelligence.foundation/protect-open-models</link>
+    <guid isPermaLink="false">194-20</guid>
+    <pubDate>Wed, 16 Dec 2026 00:36:57 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>开放智能基金会发起公开呼吁，要求美国国会保护开源与开放权重 AI。该倡议在 Hacker News 获得高热度讨论。开源模型的政策空间正成为行业争论焦点。</description>
+  </item>
   <item>
     <title>Google DeepMind 发布 Gemini Titanium 前沿网络安全模型</title>
     <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense</link>
@@ -187,301 +483,5 @@
     <pubDate>Tue, 15 Dec 2026 07:52:00 +0000</pubDate>
     <source>雷锋网</source>
     <description>阿里云在 HappyWan 创作大会上发布 AI 视频精品化创作+出海解决方案，覆盖创意策划、分镜预演、资产创建、视频制作、剪辑成片和全球发行六个环节。方案通过 Qwen4-Max 撰写对白、调用 Blender 生成三维场景预演，再由 HappyWan 生成镜头，推动 AI 创作从生成片段走向完整作品与全球同步发布。</description>
-  </item>
-  <item>
-    <title>百川智能联手中再寿险发布个体保险风险预测大模型</title>
-    <link>https://www.leiphone.com/category/industrynews/V5jshch7g8z93TGR.html</link>
-    <guid isPermaLink="false">192-4</guid>
-    <pubDate>Tue, 15 Dec 2026 09:12:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>百川智能与中再寿险联合发布个体保险风险预测大模型及先见-智能体应用，基于百川生命世界模型实现从群体精算向个体风险预测的跨越。该模型可一次性预判未来多年多达 367 种疾病的患病风险，先见-智能体可在 30 秒内解析复杂病史并推演未来十年健康风险，打通核保、风控与营销场景。</description>
-  </item>
-  <item>
-    <title>QuestMobile：Personal Agent 成 AI 应用下一站，蚂蚁灵光 2.0 入选代表案例</title>
-    <link>https://www.leiphone.com/category/industrynews/NXjnNZcAEYvzBc8F.html</link>
-    <guid isPermaLink="false">192-5</guid>
-    <pubDate>Tue, 15 Dec 2026 08:43:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>QuestMobile 发布年度报告，认为 AI 应用正从通用问答的响应式服务向具备长期记忆、后台运行和持续执行的主动式服务演进，Personal Agent 是核心方向。蚂蚁集团旗下灵光 App 入选国内代表案例，周活跃用户规模跻身行业前十，其能力依托蚂蚁与支付宝的信任体系托管个人事务。</description>
-  </item>
-  <item>
-    <title>可灵发布 Preview 版本，45 秒一镜到底动作戏达 SOTA</title>
-    <link>https://www.qbitai.com/2026/12/517263.html</link>
-    <guid isPermaLink="false">192-6</guid>
-    <pubDate>Tue, 15 Dec 2026 01:58:15 +0000</pubDate>
-    <source>量子位</source>
-    <description>可灵在 AI 视频年终竞争中发布 Preview 版本，支持 45 秒一镜到底生成，高难度打斗戏达到 SOTA 水平。该版本将 AI 动作戏生成推进至专业影视级，显示国产视频生成模型在长镜头连贯性与复杂动作控制上取得突破。</description>
-  </item>
-  <item>
-    <title>国产高端算力新品密集发布，产业走向系统深层次协同</title>
-    <link>https://stock.stockstar.com/IG2026121600006792.shtml</link>
-    <guid isPermaLink="false">192-7</guid>
-    <pubDate>Tue, 15 Dec 2026 23:31:01 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>多家媒体报道，国产高端算力新品近期密集发布，芯片与超节点强化协同突破，产业正从单点芯片性能竞争走向系统级深层次协同。这一趋势与新一代全国产超节点的发布相互印证，反映国内算力供给正以系统集成方式弥补单芯片差距。</description>
-  </item>
-  <item>
-    <title>GPT-6.3 开始操控真实机器人，机器人大脑公司平台溢价松动</title>
-    <link>https://www.tmtpost.com/8241462.html</link>
-    <guid isPermaLink="false">192-8</guid>
-    <pubDate>Tue, 15 Dec 2026 09:46:42 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>钛媒体报道，GPT-6.3 已开始操控真实机器人，通用大模型直接介入机器人控制，使机器人大脑公司的平台溢价面临松动。文章认为未来真正值钱的将是数据、场景、工程能力和复制效率，而非单纯的模型平台定位。</description>
-  </item>
-  <item>
-    <title>187 页报告拆解中美算力布局：制造到调用的 73 倍、11 倍与 8 倍差距</title>
-    <link>https://www.tmtpost.com/8239519.html</link>
-    <guid isPermaLink="false">192-9</guid>
-    <pubDate>Tue, 15 Dec 2026 13:51:56 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>钛媒体援引一份 187 页报告拆解中美算力布局，从制造到调用环节给出 73 倍、11 倍和 8 倍三组关键差距数据。报告系统对比两国在芯片制造、算力集群与模型调用效率上的结构性差异，为判断国产算力追赶路径提供量化参照。</description>
-  </item>
-  <item>
-    <title>淘天 SRE Agent 长程任务后训练实践亮相 AICon 北京</title>
-    <link>https://www.infoq.cn/article/ojduPqwIxM1HjQeBp1i9</link>
-    <guid isPermaLink="false">192-10</guid>
-    <pubDate>Tue, 15 Dec 2026 19:20:00 +0000</pubDate>
-    <source>InfoQ 中文</source>
-    <description>淘天集团在 AICon 北京分享 SRE Agent 的长程任务后训练实践，介绍如何通过后训练让智能体在运维场景中处理跨步骤、长周期的复杂任务。该实践代表国内电商巨头将 Agent 能力深入基础设施运维环节的工程探索。</description>
-  </item>
-  <item>
-    <title>美团企业级 Agent 平台实践：从手脑分离到人机协作</title>
-    <link>https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX</link>
-    <guid isPermaLink="false">192-11</guid>
-    <pubDate>Tue, 15 Dec 2026 18:14:53 +0000</pubDate>
-    <source>InfoQ 中文</source>
-    <description>美团在 AICon 北京分享企业级 Agent 平台实践，梳理从手脑分离架构到人机协作模式的演进路径。该平台面向企业内部复杂业务场景，探索智能体与人类员工的分工边界与协作机制。</description>
-  </item>
-  <item>
-    <title>东南大学发布全国首个建筑学学科大模型筑芯</title>
-    <link>https://www.yzwb.net/news/jy/202612/t20261215_422666.html</link>
-    <guid isPermaLink="false">192-12</guid>
-    <pubDate>Tue, 15 Dec 2026 12:54:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>东南大学发布全国首个建筑学学科大模型筑芯，面向建筑设计与学科教学场景构建垂直领域能力。这是高校主导的学科大模型落地案例，显示垂直领域大模型正从通用行业向具体学科渗透。</description>
-  </item>
-  <item>
-    <title>华升股份终止 6.6 亿元算力并购，跨界重组历时一年半告吹</title>
-    <link>https://www.tmtpost.com/8241541.html</link>
-    <guid isPermaLink="false">192-13</guid>
-    <pubDate>Tue, 15 Dec 2026 09:58:42 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>华升股份宣布终止历时一年半的跨界重组，放弃 6.6 亿元算力并购，纺织+智算的转型路径进入下一场考验。该交易终止反映传统企业跨界算力赛道的整合难度与监管审慎态度。</description>
-  </item>
-  <item>
-    <title>天承科技溢价 753% 收购慧科高新 70% 股权，豪赌 AI PCB 电镀添加剂</title>
-    <link>https://www.tmtpost.com/8241782.html</link>
-    <guid isPermaLink="false">192-14</guid>
-    <pubDate>Tue, 15 Dec 2026 12:22:11 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>天承科技以 5.46 亿元对价、溢价 753% 收购慧科高新 70% 股权，标的主营 AI PCB 电镀添加剂。天承科技 2025 年营收仅 4.71 亿元，此次高溢价并购被视为对 AI 服务器 PCB 材料赛道的重注。</description>
-  </item>
-  <item>
-    <title>Omdia 预计存储芯片价格 2028 年开始回落，AI 投资放缓与产能扩张形成双重压力</title>
-    <link>https://www.cls.cn/detail/2562786</link>
-    <guid isPermaLink="false">192-15</guid>
-    <pubDate>Tue, 15 Dec 2026 22:26:21 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>Omdia 预计存储芯片价格将在 2028 年开始回落，AI 投资放缓与产能扩张形成双重压力。这一判断为当前高景气的存储与算力硬件市场提供了中期拐点预警。</description>
-  </item>
-  <item>
-    <title>qOntology 本体工程平台开源版 V1.1.6 发布，新增场景化模型调用配置</title>
-    <link>https://www.oschina.net/news/504300</link>
-    <guid isPermaLink="false">192-16</guid>
-    <pubDate>Tue, 15 Dec 2026 02:27:16 +0000</pubDate>
-    <source>开源中国</source>
-    <description>qOntology 本体工程平台开源版 V1.1.6 发布，新增系统模型配置功能，支持统一设置默认对话模型和默认向量模型。版本同时优化密钥脱敏展示、AI 辅助建模结果保存与抽取任务执行记录，提升模型调用与日常使用体验。</description>
-  </item>
-  <item>
-    <title>Rust 终端 AI 编程智能体 phimint v0.17.0 发布，无 Python 环境也可运行代码</title>
-    <link>https://www.oschina.net/news/504286</link>
-    <guid isPermaLink="false">192-17</guid>
-    <pubDate>Mon, 14 Dec 2026 06:47:08 +0000</pubDate>
-    <source>开源中国</source>
-    <description>Rust 编写的终端 AI 编程智能体 phimint 发布 v0.17.0，机器未安装 Python 3 也能运行代码，工具菜单按任务场景选择，上下文轮转交由 handoff 自动接管。该版本进一步降低终端 AI 编程工具的部署门槛。</description>
-  </item>
-  <item>
-    <title>开源 AI 语音通话框架 SmartCall v2.1.1 发布，智能 IVR 支持流程编排与按键收号</title>
-    <link>https://www.oschina.net/news/504294</link>
-    <guid isPermaLink="false">192-18</guid>
-    <pubDate>Mon, 14 Dec 2026 12:46:57 +0000</pubDate>
-    <source>开源中国</source>
-    <description>SmartCall v2.1.1 发布，智能 IVR 升级，AI 通话支持流程编排与按键收号。该框架基于大模型、Asterisk 通信引擎与实时音频链路构建，通过 ASR→LLM→TTS 全双工对话实现语音交互，同时支持端到端实时语音模型。</description>
-  </item>
-  <item>
-    <title>DeepSeek 首次确认与华为联合训练模型，昇腾算子效率提升至 3.57 倍</title>
-    <link>https://www.ithome.com/1/042/534.htm</link>
-    <guid isPermaLink="false">191-1</guid>
-    <pubDate>Tue, 15 Dec 2026 23:26:30 +0000</pubDate>
-    <source>IT之家</source>
-    <description>DeepSeek 在 12 月 14 日公告中首次明确在英伟达和华为加速卡上联合训练 DeepSeek-V4.1-Flash-1214 模型，并携手华为开发评测集，使昇腾加速卡算子效率提升至 3.57 倍。这是国产大模型首次公开确认在国产算力上完成训练，意味着国产芯片在训练环节的可用性得到头部模型厂商背书。多家媒体报道，该进展对国产算力生态具有标志性意义。</description>
-  </item>
-  <item>
-    <title>DeepSeek 重磅更新：华为昇腾参与训练，许愿式编程能力再进化</title>
-    <link>https://www.ifanr.com/1701279</link>
-    <guid isPermaLink="false">191-2</guid>
-    <pubDate>Mon, 14 Dec 2026 22:52:57 +0000</pubDate>
-    <source>爱范儿</source>
-    <description>爱范儿报道 DeepSeek 发布重磅更新，华为昇腾参与模型训练，同时「许愿式编程」能力进一步进化。报道认为中国 AI 的想象空间在于持续产出比今天 DeepSeek 更强的模型。该条与 DeepSeek 联合华为训练的公告为同一事件的不同报道角度。</description>
-  </item>
-  <item>
-    <title>DeepSeek 确认使用华为芯片训练模型，并加码 AI 智能体</title>
-    <link>https://www.tmtpost.com/8241990.html</link>
-    <guid isPermaLink="false">191-3</guid>
-    <pubDate>Tue, 15 Dec 2026 14:00:22 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>钛媒体英文报道称，DeepSeek 首次确认已使用华为芯片训练其模型，同时正在加强 AI 智能体方向的布局。这是对 DeepSeek 与华为合作事件的英文侧报道，进一步印证国产算力在训练场景的落地。</description>
-  </item>
-  <item>
-    <title>国产超节点旗舰发布：单柜 192 卡全互连</title>
-    <link>https://www.qbitai.com/2026/12/517388.html</link>
-    <guid isPermaLink="false">191-4</guid>
-    <pubDate>Tue, 15 Dec 2026 10:59:50 +0000</pubDate>
-    <source>量子位</source>
-    <description>量子位报道国产超节点旗舰产品发布，单柜支持 192 卡全互连，瞄准大规模训练集群的系统级协同能力。超节点通过高密度互连提升集群通信效率，是国产算力从单卡性能竞争转向系统架构竞争的代表性产品。</description>
-  </item>
-  <item>
-    <title>海光发布「深算四号」，国产算力瞄准 2027 黄金期</title>
-    <link>https://www.cls.cn/detail/2563090</link>
-    <guid isPermaLink="false">191-5</guid>
-    <pubDate>Tue, 15 Dec 2026 15:38:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>财联社报道海光信息发布「深算四号」芯片，国产算力厂商将 2027 年视为市场黄金期。海光深算系列是国产 GPGPU 的重要产品线，新一代产品发布意味着国产 AI 芯片供给能力继续增强。</description>
-  </item>
-  <item>
-    <title>英伟达暂停四款对华芯片供应，美议员盯上「海外租算力」漏洞</title>
-    <link>https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/15/nvidia-china-ai-chip-shipments-compute-rentals/</link>
-    <guid isPermaLink="false">191-6</guid>
-    <pubDate>Tue, 15 Dec 2026 21:20:38 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>自由亚洲电台报道，英伟达暂停四款对华芯片的供应，同时美国议员开始关注通过海外租用算力规避出口管制的漏洞。出口管制进一步收紧，将加速国内厂商转向国产算力方案。</description>
-  </item>
-  <item>
-    <title>中科曙光历军：未来算力竞争不只是单颗芯片峰值性能的竞争</title>
-    <link>https://news.sina.com.cn/o/2026-12-15/doc-inkefnrf4443608.shtml</link>
-    <guid isPermaLink="false">191-7</guid>
-    <pubDate>Tue, 15 Dec 2026 19:59:46 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>中科曙光历军表示，未来算力的竞争并不只是单颗芯片峰值性能的竞争，而是系统级能力的较量。这一判断与国产超节点、集群互连等系统架构方向的产品发布相互呼应。</description>
-  </item>
-  <item>
-    <title>阿里发布世界模型 HappyOyster 1.5，新增实时文本指令控制、画面 1 秒响应</title>
-    <link>https://www.qbitai.com/2026/12/517377.html</link>
-    <guid isPermaLink="false">191-8</guid>
-    <pubDate>Tue, 15 Dec 2026 09:41:45 +0000</pubDate>
-    <source>量子位</source>
-    <description>阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝 1.5），新增实时文本指令控制能力，画面响应时间约 1 秒。世界模型是具身智能与视频生成的重要基础设施，实时指令控制意味着交互式生成能力提升。</description>
-  </item>
-  <item>
-    <title>商汤 SenseNova 6.9 Flash 用代码重建整个卢浮宫</title>
-    <link>https://www.qbitai.com/2026/12/517454.html</link>
-    <guid isPermaLink="false">191-9</guid>
-    <pubDate>Tue, 15 Dec 2026 13:06:02 +0000</pubDate>
-    <source>量子位</source>
-    <description>量子位报道商汤 SenseNova 6.9 Flash 模型通过代码重建了整个卢浮宫，且该模型为 Flash 轻量版本。这展示了国产模型在三维资产与代码生成结合场景下的能力，也体现了轻量模型在复杂生成任务上的可用性。</description>
-  </item>
-  <item>
-    <title>美团 AI 浏览器 Tabbit 2.0 上线，中文名「页问」同步启用</title>
-    <link>https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html</link>
-    <guid isPermaLink="false">191-10</guid>
-    <pubDate>Tue, 15 Dec 2026 12:56:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>美团上线 AI 浏览器 Tabbit 2.0 并启用中文名「页问」，将 AI 执行环境从云端延伸至本机，推出本地任务模式与「妙用」应用搭建功能，底层采用 Apache-2.0 开源的 Codex CLI 作为执行引擎。新版本还上线定制首页、多账户数据隔离与全功能 Linux 客户端，推动 AI 浏览器从「能回答」迈向「帮完成」。</description>
-  </item>
-  <item>
-    <title>模思智能升级全双工实时交互系统 MOSS-Live 1.1，API 限时免费</title>
-    <link>https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html</link>
-    <guid isPermaLink="false">191-11</guid>
-    <pubDate>Tue, 15 Dec 2026 11:28:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>模思智能发布全双工实时交互系统 MOSS-Live 1.1，升级视觉主动交互、多人对话识别与场景化接话策略，并新增面向持续在线场景的待机模式。官方称在两项公开基准测试中六项全双工交互指标均优于 GPT-Live，12 月 14 日至 20 日 API 面向开发者限时免费。</description>
-  </item>
-  <item>
-    <title>国行 Apple 智能正式上线，与阿里巴巴合作接入千问</title>
-    <link>https://www.oschina.net/news/504304/apple-intelligence-available-to-users-in-china</link>
-    <guid isPermaLink="false">191-12</guid>
-    <pubDate>Tue, 15 Dec 2026 03:55:33 +0000</pubDate>
-    <source>开源中国</source>
-    <description>12 月 15 日随 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 更新，苹果在中国推出首批 Apple 智能功能。Apple 智能由苹果自建生成式模型驱动，并与阿里巴巴合作在部分体验中加入千问支持，用户可在 Siri、写作工具等场景直接使用。</description>
-  </item>
-  <item>
-    <title>正行创新开源 Lento 1.0，真机端到端闭环决策比 GPT-6 Astra 快 12.5 倍</title>
-    <link>https://www.qbitai.com/2026/12/517336.html</link>
-    <guid isPermaLink="false">191-13</guid>
-    <pubDate>Tue, 15 Dec 2026 08:30:13 +0000</pubDate>
-    <source>量子位</source>
-    <description>正行创新开源 Lento 1.0，主打真机端到端闭环决策，官方称决策速度比 GPT-6 Astra 快 12.5 倍，真机闭环决策进入亚秒级。该开源项目面向机器人等具身智能场景，强调实时性与闭环控制能力。</description>
-  </item>
-  <item>
-    <title>群核用机器狗与 3D 高斯改造数据流水线，批量生产机器人训练数据</title>
-    <link>https://www.qbitai.com/2026/12/517395.html</link>
-    <guid isPermaLink="false">191-14</guid>
-    <pubDate>Tue, 15 Dec 2026 11:05:05 +0000</pubDate>
-    <source>量子位</source>
-    <description>量子位报道群核科技用机器狗结合 3D 高斯技术改造数据流水线，批量生产机器人训练数据，并称硅谷巨头已排队合作。该方案试图解决物理 AI 训练数据稀缺的问题，世界模型不必在仿真与真实数据之间二选一。</description>
-  </item>
-  <item>
-    <title>成立仅两个月的逻辑起源登顶 RoboDojo「珠峰」，并官宣超亿元融资</title>
-    <link>https://www.qbitai.com/2026/12/517316.html</link>
-    <guid isPermaLink="false">191-15</guid>
-    <pubDate>Tue, 15 Dec 2026 07:36:40 +0000</pubDate>
-    <source>量子位</source>
-    <description>量子位报道成立仅两个月的逻辑起源在 RoboDojo 评测中斩获双项第一，登顶「珠峰」榜单，同时官宣超亿元融资。该事件反映具身智能赛道新公司融资与评测竞争同步升温。</description>
-  </item>
-  <item>
-    <title>纯仿真训练效果逼近遥操作，整套训练系统开源</title>
-    <link>https://www.qbitai.com/2026/12/517350.html</link>
-    <guid isPermaLink="false">191-16</guid>
-    <pubDate>Tue, 15 Dec 2026 08:49:21 +0000</pubDate>
-    <source>量子位</source>
-    <description>量子位报道一套机器人训练系统实现纯仿真训练效果逼近遥操作数据，并已整套开源。该进展有望降低机器人数据采集成本，减少对昂贵遥操作数据的依赖。</description>
-  </item>
-  <item>
-    <title>清华、北大等联合发布首个参数化三维资产生成评测榜单 Param3DBench</title>
-    <link>https://www.qbitai.com/2026/12/517293.html</link>
-    <guid isPermaLink="false">191-17</guid>
-    <pubDate>Tue, 15 Dec 2026 04:17:01 +0000</pubDate>
-    <source>量子位</source>
-    <description>清华大学、北京大学、同济大学、UNSW、厦门大学与自动化所联合发布 Param3DBench，这是首个面向编程智能体的参数化三维资产生成评测体系。该榜单为 AI Coding 在三维资产生成方向提供了统一评测标准。</description>
-  </item>
-  <item>
-    <title>Soul、华为云、元汐联合打造 AI 硬件新方案，从云端走向终端</title>
-    <link>https://www.qbitai.com/2026/12/517305.html</link>
-    <guid isPermaLink="false">191-18</guid>
-    <pubDate>Tue, 15 Dec 2026 05:58:57 +0000</pubDate>
-    <source>量子位</source>
-    <description>量子位报道 Soul、华为云与元汐联合推出 AI 硬件新方案，探索 AI 走出手机的新方向。该合作将云端模型能力与终端硬件结合，是 AI 硬件生态的落地尝试。</description>
-  </item>
-  <item>
-    <title>货拉拉 Agent 六类分层记忆架构的生产实践</title>
-    <link>https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G</link>
-    <guid isPermaLink="false">191-19</guid>
-    <pubDate>Tue, 15 Dec 2026 19:30:00 +0000</pubDate>
-    <source>InfoQ 中文</source>
-    <description>InfoQ 报道货拉拉在 AICon 北京分享其 Agent 六类分层记忆架构的取舍与生产实践，从记住事实走向理解用户。该案例展示了物流场景下智能体记忆系统的工程化设计。</description>
-  </item>
-  <item>
-    <title>开源堡垒机 Casvisor 新增 AI 智能体支持，Claude Code、Codex 可经 MCP 操作服务器</title>
-    <link>https://www.oschina.net/news/504295</link>
-    <guid isPermaLink="false">191-20</guid>
-    <pubDate>Mon, 14 Dec 2026 14:45:36 +0000</pubDate>
-    <source>开源中国</source>
-    <description>Apache-2.0 开源堡垒机 Casvisor 新增面向 AI 智能体的 MCP 服务，Claude Code、Codex 等智能体可经其操作服务器、数据库和 Kubernetes。该更新将 AI 智能体接入运维权限体系，兼顾自动化与审计合规。</description>
-  </item>
-  <item>
-    <title>Google 发布 Gemini Decision 2，面向概率型 AI 决策</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2</link>
-    <guid isPermaLink="false">190-1</guid>
-    <pubDate>Tue, 15 Dec 2026 22:07:20 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Google 推出 Gemini Decision 2，主打基于概率的 AI 决策能力，官方博客与 DeepMind 同步披露。该模型面向需要输出置信度与风险判断的业务场景，而非单纯生成文本。多家媒体报道，这标志着 Gemini 产品线从内容生成向决策支持延伸。</description>
-  </item>
-  <item>
-    <title>英伟达据报暂停对华 AI 芯片出货</title>
-    <link>https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china</link>
-    <guid isPermaLink="false">190-2</guid>
-    <pubDate>Tue, 15 Dec 2026 15:11:14 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>TechCrunch 报道称，英伟达已暂停向中国发运多款 AI 芯片，尽管按现行美国出口管制这些芯片技术上仍可销售。此举发生在中美科技博弈持续升温的背景下。多家媒体跟进，市场关注这是否会加速中国本土算力替代。</description>
   </item>
 </channel></rss>
