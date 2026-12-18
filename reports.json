@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:01:50.743577",
+ "generated_at": "2026-12-18T18:16:59.911087",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 197,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-18",
+   "created_at": "2026-12-18T10:16:58.094530+00:00",
+   "item_count": 19,
+   "llm_ok": true,
+   "url": "reports/2026-12-18/news_daily_cn-181658.html"
+  },
   {
    "id": 196,
    "task": "news_daily_cn",
@@ -1713,6 +1722,234 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "HappyWan 上线一周，阿里 MaaS 年化收入突破 300 亿元",
+   "url": "https://www.leiphone.com/category/industrynews/gKIBgb1VhqqeBW8c.html",
+   "source": "雷锋网",
+   "summary": "阿里视频模型 HappyWan 上线一周即带动 MaaS ARR 突破 300 亿元，提前三个月完成本财年目标，视频模型单日收入一周内增长 250%。该模型单次可生成最长 45 秒含对白与配乐的视频，支持最多 70 个参考素材，API 价格每秒 0.3 元起，发布当天已有 40 多家创作平台接入。多家企业开始削减对其他头部视频模型的采购，转向 HappyWan。",
+   "why": null,
+   "category": "大模型与商业化",
+   "heat": 5,
+   "published": "2026-12-17T06:18:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "消息称华为计划 2027 年 AI 芯片出货量翻番，存储芯片短缺或成瓶颈",
+   "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261218-%E6%B6%88%E6%81%AF%E4%BA%BA%E5%A3%AB-%E5%8D%8E%E4%B8%BA%E8%AE%A1%E5%88%922027%E5%B9%B4ai%E8%8A%AF%E7%89%87%E5%87%BA%E8%B4%A7%E9%87%8F%E7%BF%BB%E7%95%AA%EF%BC%8C%E4%BD%86%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E7%9F%AD%E7%BC%BA%E6%81%90%E6%88%90%E5%85%B3%E9%94%AE%E7%93%B6%E9%A2%88",
+   "source": "Google News 中文",
+   "summary": "多家媒体报道，华为计划在 2027 年将 AI 芯片出货量提升至当前的两倍，目标直指英伟达市场份额。但消息人士指出，存储芯片短缺可能成为关键瓶颈，制约产能扩张节奏。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-18T09:31:38+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "中科曙光与海光发布单柜 192 卡超节点，十万卡集群却选择 96 卡方案",
+   "url": "https://www.leiphone.com/category/chips/uJCt4fwRKl49sBid.html",
+   "source": "雷锋网",
+   "summary": "在 HAIC 2026 大会上，中科曙光与海光信息发布 scaleX192 超节点，单柜装入 192 颗海光深算四号 DCU，满配整机功耗突破 1 兆瓦、重量超过 4 吨。在先进制程受限背景下，国产算力厂商以更大规模芯粒封装、更高功耗和更高速片间互联换取系统级性能，但供电、散热与承重成为数据中心新难题。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-17T07:19:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "腾讯混元发布 Hy Image3.5，支撑精准可控的专业创作工作流",
+   "url": "https://www.qbitai.com/2026/12/517675.html",
+   "source": "量子位",
+   "summary": "腾讯混元发布图像模型 Hy Image3.5，内部盲测显示其综合能力较上一代预览版提升超过 30%。新模型主打精准可控的专业创作工作流，面向设计、广告等对可控性要求较高的场景。",
+   "why": null,
+   "category": "大模型与产品",
+   "heat": 4,
+   "published": "2026-12-17T03:24:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "豆包座舱助手双擎版发布：新增端侧多模态能力，AIVA ME7 首发搭载",
+   "url": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK",
+   "source": "InfoQ 中文",
+   "summary": "豆包座舱助手双擎版发布，新增端侧多模态能力，可在车机本地完成多模态理解与交互。该版本由 AIVA ME7 车型首发搭载，标志着字节大模型能力进一步向智能座舱场景落地。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 4,
+   "published": "2026-12-17T20:16:22+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "九部门印发人形机器人产业标准体系建设指南，安全伦理列为重点",
+   "url": "https://www.tmtpost.com/8245932.html",
+   "source": "钛媒体",
+   "summary": "九部门联合印发《国家人形机器人产业标准体系建设指南（2026 版）》，多家媒体报道。指南将安全与伦理列为标准体系建设的重点方向，为产业规模化应用划定规范框架。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 4,
+   "published": "2026-12-18T06:19:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "地平线发布新旗舰芯片：模型性能提升 5 倍，4TB/s 总线带宽，支持 2 到 32bit 计算",
+   "url": "https://m.zhidx.com/p/621620.html",
+   "source": "Google News 中文",
+   "summary": "地平线在技术生态大会上发布新旗舰智驾芯片，模型性能提升 5 倍，总线带宽达 4TB/s，支持 2 到 32bit 计算精度。创始人余凯同时呼吁行业以 8bit 稠密算力作为统一算力口径，并披露调研显示 35% 用户遇到智驾宣传与实际不符、46% 用户将过度营销列为不信任原因。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-18T07:01:02+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "DeepSeek 开源昇腾推理代码后，国产大模型开始反向优化国产芯片",
+   "url": "https://www.qbitai.com/2026/12/517805.html",
+   "source": "量子位",
+   "summary": "DeepSeek 开源面向昇腾的推理代码后，国产大模型与国产芯片的协同优化进入新阶段，模型侧开始反过来针对国产硬件做适配与调优。这为国产算力生态提供了模型与芯片联合迭代的新路径。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-17T10:54:26+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策闭环",
+   "url": "https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html",
+   "source": "雷锋网",
+   "summary": "北京智源人工智能研究院 OpenComplex 团队开源模块化药物设计引擎 OCDDE v0.1，构建于全原子生成式基础模型 OpenComplex 2.5 之上。该框架采用采样优先的构象系综策略，科研人员或大模型 Agent 仅凭蛋白质序列与 2D SMILES 即可在本地完成药物发现与优化的决策级分析。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 4,
+   "published": "2026-12-17T09:57:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "36B 国产具身模型刷新榜单，推理成本不到 7 分钱并免费开放 API",
+   "url": "https://www.qbitai.com/2026/12/517829.html",
+   "source": "量子位",
+   "summary": "一款 36B 参数的国产具身智能模型刷新相关榜单，具备跨本体、跨任务的零样本泛化能力，单次推理成本不到 7 分钱。该模型已免费开放 API，降低了具身智能应用的调用门槛。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-17T11:50:19+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "模思智能全双工实时交互系统 MOSS-Live 1.1 上线",
+   "url": "https://www.oschina.net/news/504373",
+   "source": "开源中国",
+   "summary": "模思智能将全双工实时语音交互系统 MOSS-Live 升级至 1.1 版，距 1.0 发布仅一个月。该系统打破传统语音 AI 轮流说话的半双工模式，支持边说边听、实时打断与自然交互。",
+   "why": null,
+   "category": "大模型与产品",
+   "heat": 3,
+   "published": "2026-12-17T08:58:50+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "微信拒绝与 OpenAI Skydive 共存，检测到即强制退出登录",
+   "url": "https://www.oschina.net/news/504363",
+   "source": "开源中国",
+   "summary": "OpenAI 发布 Mac 版 ChatGPT 新交互界面 Skydive，可通过语音或文字指令直接操作电脑桌面，官方称响应速度最高达旧版 26 倍。上线两天后，用户反馈让 Skydive 操作电脑时微信会被强制退出登录，显示微信对第三方桌面自动化工具采取拦截措施。",
+   "why": null,
+   "category": "行业动态",
+   "heat": 3,
+   "published": "2026-12-17T03:35:37+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "德适科技发布人体世界模型 iMed-6 Horus，可追踪人体内部立体结构变化",
+   "url": "https://www.leiphone.com/category/industrynews/87EDYCPksxaUfpnm.html",
+   "source": "雷锋网",
+   "summary": "德适科技发布人体世界模型 iMed-6 Horus，可基于医学影像追踪人体内部立体结构，对比数月间的细微变化，并能在超过 8 亿像素的病理切片中寻找疾病线索。该模型尝试跨越空间、时间与尺度理解人体，辅助区分血管与肿瘤等易混淆结构。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-17T08:47:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "业内首个模型训推行业标准落地，算力服务转向性能交付",
+   "url": "http://business.china.com.cn/2026-12/18/content_43512413.shtml",
+   "source": "Google News 中文",
+   "summary": "业内首个面向模型训练与推理的算力服务行业标准正式落地，推动算力服务从资源租赁模式转向以性能交付为核心的计价与验收体系。该标准有望规范算力服务质量评估，减少供需双方在性能口径上的争议。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 3,
+   "published": "2026-12-18T08:39:43+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "24 小时 AI 自主科研系统完全开源，可自主研究量子物理",
+   "url": "https://www.qbitai.com/2026/12/517821.html",
+   "source": "量子位",
+   "summary": "一款可 24 小时运行的 AI 自主科研系统完全开源，能够自主开展量子物理等方向的研究任务。该系统展示了 AI 从辅助工具向自主研究主体演进的潜力。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-17T11:48:44+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "OmAI 联汇发布 OttoPlex 御行 F1 智飞盒子，布局无人机具身智能通用大脑",
+   "url": "https://www.qbitai.com/2026/12/517693.html",
+   "source": "量子位",
+   "summary": "OmAI 联汇正式发布 OttoPlex 御行 F1 智飞盒子，以软硬一体形态为无人机提供具身智能通用大脑。该产品面向无人机自主飞行与任务执行场景，试图以通用大脑降低行业应用的开发门槛。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 3,
+   "published": "2026-12-17T06:04:03+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+   "url": "https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB",
+   "source": "InfoQ 中文",
+   "summary": "Hugging Face 推出容器仓库服务，支持托管 OCI 镜像及模型，将模型分发与容器化部署进一步整合。开发者可在同一平台管理模型权重与推理镜像，简化部署流程。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-18T11:00:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "美商务部长听证会展望芯片追踪新规：受限 AI 芯片入华或触发远程停机",
+   "url": "https://www.eet-china.com/news/202612185086.html",
+   "source": "Google News 中文",
+   "summary": "美国商务部长卢特尼克在听证会上展望芯片追踪新规，提出在芯片中内置软件 GPS 式定位机制，受限 AI 芯片进入中国或可触发远程停机。该设想若落地，将改变 AI 芯片出口管制的执行方式。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 3,
+   "published": "2026-12-18T07:23:27+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 19,
+   "title": "铠侠收购东芝 SSD 菲律宾业务，交易额超 300 亿日元以应对 AI 需求",
+   "url": "https://www.ithome.com/1/044/190.htm",
+   "source": "IT之家",
+   "summary": "铠侠宣布收购承接东芝信息设备（菲律宾）SSD 生产业务的新设公司全部股份，交易额据日经报道超过 300 亿日元，约合 12.46 亿元人民币，计划 2027 年 11 月完成。铠侠称此举旨在确保数据中心及企业级 SSD 的组装基地，应对 AI 市场扩张带来的存储需求增长。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-18T09:11:57+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
