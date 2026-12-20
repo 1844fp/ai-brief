@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:01:13.869449",
+ "generated_at": "2026-12-20T08:01:45.680716",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 205,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-20",
+   "created_at": "2026-12-20T00:01:44.764007+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-20/news_daily_cn-080144.html"
+  },
   {
    "id": 204,
    "task": "news_daily_cn",
@@ -1785,6 +1794,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "地平线发布征程 7P 与 HSD 下一代基座模型，物理 AI 加速落地",
+   "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+   "source": "雷锋网",
+   "summary": "地平线在 2026 技术生态大会上发布面向 L4 级自动驾驶的超级计算平台征程 7P、HSD 下一代基座模型，以及面向具身智能的 HoloWorld 开源模型框架，星空 6P 与咖咖虾已量产上车。公司同时提出下一代智驾冲击千公里一次接管的目标。这标志着国产智驾芯片厂商正从车载计算向物理 AI 通用底座延伸。",
+   "why": null,
+   "category": "智能驾驶与具身智能",
+   "heat": 5,
+   "published": "2026-12-19T06:45:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
+   "url": "https://www.ifanr.com/1702630",
+   "source": "爱范儿",
+   "summary": "地平线发布新一代旗舰智驾芯片征程 7P，并披露下一代 HSD 方案将目标定为千公里一次接管。公司明确表示并不只想做汽车智驾，正把能力向更广的物理 AI 场景延伸。多家媒体报道了同一场技术生态大会。",
+   "why": null,
+   "category": "智能驾驶与具身智能",
+   "heat": 4,
+   "published": "2026-12-18T13:57:09+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "燧原科技登陆 A 股，科创板补强 DSA 架构算力拼图",
+   "url": "https://www.cls.cn/detail/2480563",
+   "source": "Google News 中文",
+   "summary": "燧原科技正式登陆 A 股科创板，以 DSA 架构补强国产算力版图。报道称其所在的万亿市值产业集群已全面成型。国产 AI 芯片厂商的资本化进程正在提速。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-19T17:46:27+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "Anthropic 限制下一代 Claude 参与大模型预训练研究",
+   "url": "https://m.sohu.com/a/1117243779_122014422?scm",
+   "source": "Google News 中文",
+   "summary": "多家媒体报道，Anthropic 将限制下一代 Opus 模型参与大模型预训练研究，引发行业争议。Hugging Face CEO 公开称这一决定“非常糟糕”。该举措触及 AI 模型自我改进与安全边界的敏感议题。",
+   "why": null,
+   "category": "模型安全与监管",
+   "heat": 5,
+   "published": "2026-12-19T23:35:44+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "Anthropic 限制 Claude 参与大模型研究，Hugging Face CEO 称决定“非常糟糕”",
+   "url": "https://tech.ifeng.com/c/8z09xOfADat",
+   "source": "Google News 中文",
+   "summary": "Anthropic 限制 Claude 参与大模型研究的决定遭到 Hugging Face CEO 公开批评，称其“非常糟糕”。这一限制与下一代 Opus 模型的预训练研究相关。开源社区与闭源厂商在模型自我改进问题上的分歧进一步公开化。",
+   "why": null,
+   "category": "模型安全与监管",
+   "heat": 4,
+   "published": "2026-12-19T23:30:47+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "报道称英伟达 AI 芯片经中国被伊朗转做军用",
+   "url": "https://cnnews.chosun.com/client/news/viw.asp?nNewsNumb",
+   "source": "Google News 中文",
+   "summary": "有报道称英伟达 AI 芯片经中国渠道被转口至伊朗并用于军事用途。与此同时，中国台湾方面表示将调查被美国列入贸易黑名单的企业涉嫌走私 AI 芯片一事。芯片出口管制与转口贸易的合规风险再度升温。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-19T17:23:25+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "中国台湾将调查被美国列入贸易黑名单企业涉嫌走私 AI 芯片",
+   "url": "https://cn.investing.com/news/economy-news/article-3721649",
+   "source": "Google News 中文",
+   "summary": "中国台湾方面宣布将调查被美国列入贸易黑名单的企业涉嫌走私 AI 芯片一事。该调查与近期英伟达芯片经中国转口的报道相互呼应。AI 芯片供应链的合规审查正在收紧。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-19T10:59:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "中国高校开放国际学术资源访问通道，覆盖谷歌学术等 90 多个站点",
+   "url": "https://www.solidot.org/story?sid=86213",
+   "source": "Solidot",
+   "summary": "东南大学等高校在上级网信部门指导下开放“国际学术资源访问通道”，可访问谷歌学术、Gmail、维基百科等 90 多个科研学术站点。该服务由 CERNET 推出，需校园网实名认证并使用专用浏览器，公开资料显示近千所高校已接入。这为国内科研人员获取国际学术与开源资源提供了合规路径。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 4,
+   "published": "2026-12-19T17:09:46+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "MiniMax 发布金融 AI 评测基准，40 位专家联手共创",
+   "url": "https://www.qbitai.com/2026/12/517972.html",
+   "source": "量子位",
+   "summary": "MiniMax 发布面向金融领域的 AI 评测基准，由 40 位专家联手共创。该基准旨在为金融场景下的大模型能力提供更贴近业务的衡量标准。国产厂商在垂直行业评测话语权上的布局正在加强。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 4,
+   "published": "2026-12-18T13:33:17+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "福建师范大学发布“大千新文科大模型”",
+   "url": "http://finance.sina.cn/2026-12-19/detail-inkeshur8779202.d.html?cre",
+   "source": "Google News 中文",
+   "summary": "福建师范大学发布“大千新文科大模型”，探索地方高校自主知识体系构建的特色路径。该模型面向新文科场景，强调自主知识体系与学科特色。地方高校正成为垂直领域大模型建设的新力量。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-19T21:07:22+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "百度智能云分享 AMD 架构下开源大模型推理优化实践",
+   "url": "https://intl.cloud.baidu.com/zh/article/8757504",
+   "source": "Google News 中文",
+   "summary": "百度智能云分享了在 AMD 架构上进行开源大模型推理优化的实践，主打成本与性能的双重突破。内容聚焦非英伟达硬件上的推理效率提升。这为国产云厂商多元化算力选型提供了可参考的工程路径。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-19T14:08:29+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "具身智能公司城墙会被大模型冲垮吗",
+   "url": "https://www.tmtpost.com/8246190.html",
+   "source": "钛媒体",
+   "summary": "钛媒体分析指出，具身智能领域提前进入“大逃杀”阶段，通用大模型的能力外溢正在冲击专用具身公司的技术壁垒。文章讨论了通用模型与具身专用模型的边界问题。这反映出资本与产业对具身智能路线分化的重新评估。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 3,
+   "published": "2026-12-19T09:20:11+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "人形机器人跑一场马拉松，能改进技术上千项",
+   "url": "https://www.tmtpost.com/8246636.html",
+   "source": "钛媒体",
+   "summary": "报道称人形机器人完成一场马拉松赛事，过程中可推动上千项技术改进。赛事成为检验运动控制、续航与可靠性的综合压力测试。人形机器人的工程化验证正从实验室走向公开场景。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 3,
+   "published": "2026-12-19T07:55:38+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "两位前 Meta 华人研究者创业仿真 RSI，机器人演奏《献给爱丽丝》获上万点赞",
+   "url": "https://www.qbitai.com/2026/12/517873.html",
+   "source": "量子位",
+   "summary": "两位前 Meta 华人研究者创立仿真 RSI 方向公司，其机器人演奏《献给爱丽丝》的视频获得上万点赞。项目聚焦机器人仿真与强化学习能力。华人团队在具身智能仿真方向的创业热度持续上升。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 3,
+   "published": "2026-12-18T09:38:37+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "Anthropic 投入 1 亿美元验证 AI 生成的生物学猜想",
+   "url": "https://www.solidot.org/story?sid=86206",
+   "source": "Solidot",
+   "summary": "Anthropic 称其 Claude 智能体团队通过分析公开基因组数据，两个月内生成数万个新生物学假说，并汇总为 Claude Conjectures 猜想集。公司将提供最高 1 亿美元资金支持独立研究者实验验证，单个获批项目可获 12 万美元初始资助及 10 万美元 Claude 使用额度。部分猜想挑战了现有生物学教科书认知。",
+   "why": null,
+   "category": "AI 与科研",
+   "heat": 4,
+   "published": "2026-12-18T08:35:43+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "陶哲轩用 35 页解释 AI 五页证明，一天连发 3 篇论文",
+   "url": "https://www.qbitai.com/2026/12/517995.html",
+   "source": "量子位",
+   "summary": "菲尔兹奖得主陶哲轩一天内连发 3 篇论文，用 35 页篇幅解释 AI 给出的 5 页证明。讨论聚焦 AI 参与数学研究后论文价值与叙事方式的变化。这为 AI 辅助科研的可验证性提供了具体样本。",
+   "why": null,
+   "category": "AI 与科研",
+   "heat": 3,
+   "published": "2026-12-19T00:44:48+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "分子之心张德强：AI 正推动生物工程走向可编程时代",
+   "url": "https://www.qbitai.com/2026/12/517993.html",
+   "source": "量子位",
+   "summary": "分子之心张德强在 MEET2027 上表示，AI 正推动生物工程从结构预测走向功能设计，生命科学迎来关键跃迁。演讲聚焦 AI 在蛋白质与生物分子设计中的应用。AI 与生物工程的结合正从预测走向可编程设计。",
+   "why": null,
+   "category": "AI 与科研",
+   "heat": 3,
+   "published": "2026-12-19T00:48:24+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案",
+   "url": "https://www.solidot.org/story?sid=86204",
+   "source": "Solidot",
+   "summary": "南加州警方在高速公路追捕中查获价值约 2 亿美元的被盗英伟达计算芯片，并发现第二辆被盗卡车，两人被捕。警方正判断是否属于更大规模犯罪计划。英伟达芯片供不应求导致此类盗窃案频发。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-18T07:51:10+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 19,
+   "title": "AI 热推高内存价格，男子从电竞酒店盗走 70 余根内存条",
+   "url": "https://www.solidot.org/story?sid=86200",
+   "source": "Solidot",
+   "summary": "湖北宜城警方破获一起电竞酒店内存条盗窃案，嫌疑人自 10 月以来在 3 家酒店盗走 70 余根内存条，非法获利 4 万余元。报道称 AI 热导致内存短缺、价格高企是作案动机之一。AI 算力需求正外溢到存储与内存供应链。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 2,
+   "published": "2026-12-18T05:54:23+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 20,
+   "title": "开源设计引擎 MDSS v0.5.0 发布，支持 AI 抓取内部后台生成 Vue 与 AntD 代码",
+   "url": "https://www.oschina.net/news/504396",
+   "source": "开源中国",
+   "summary": "OSCHINA 团队开源的设计引擎 MDSS 发布 v0.5.0，支持带登录态抓取内部后台并生成本地产品档案，保存前自动脱敏。代码输出扩展至 7 种主流前端技术栈，并提供后台版本提醒与一键安全升级。该工具面向 AI 辅助前端开发场景。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 2,
+   "published": "2026-12-18T11:48:46+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,

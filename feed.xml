@@ -3,7 +3,167 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Sun, 20 Dec 2026 08:01:13 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 08:01:45 +0000</lastBuildDate>
+  <item>
+    <title>地平线发布征程 7P 与 HSD 下一代基座模型，物理 AI 加速落地</title>
+    <link>https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html</link>
+    <guid isPermaLink="false">205-1</guid>
+    <pubDate>Sat, 19 Dec 2026 06:45:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>地平线在 2026 技术生态大会上发布面向 L4 级自动驾驶的超级计算平台征程 7P、HSD 下一代基座模型，以及面向具身智能的 HoloWorld 开源模型框架，星空 6P 与咖咖虾已量产上车。公司同时提出下一代智驾冲击千公里一次接管的目标。这标志着国产智驾芯片厂商正从车载计算向物理 AI 通用底座延伸。</description>
+  </item>
+  <item>
+    <title>地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管</title>
+    <link>https://www.ifanr.com/1702630</link>
+    <guid isPermaLink="false">205-2</guid>
+    <pubDate>Fri, 18 Dec 2026 13:57:09 +0000</pubDate>
+    <source>爱范儿</source>
+    <description>地平线发布新一代旗舰智驾芯片征程 7P，并披露下一代 HSD 方案将目标定为千公里一次接管。公司明确表示并不只想做汽车智驾，正把能力向更广的物理 AI 场景延伸。多家媒体报道了同一场技术生态大会。</description>
+  </item>
+  <item>
+    <title>燧原科技登陆 A 股，科创板补强 DSA 架构算力拼图</title>
+    <link>https://www.cls.cn/detail/2480563</link>
+    <guid isPermaLink="false">205-3</guid>
+    <pubDate>Sat, 19 Dec 2026 17:46:27 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>燧原科技正式登陆 A 股科创板，以 DSA 架构补强国产算力版图。报道称其所在的万亿市值产业集群已全面成型。国产 AI 芯片厂商的资本化进程正在提速。</description>
+  </item>
+  <item>
+    <title>Anthropic 限制下一代 Claude 参与大模型预训练研究</title>
+    <link>https://m.sohu.com/a/1117243779_122014422?scm</link>
+    <guid isPermaLink="false">205-4</guid>
+    <pubDate>Sat, 19 Dec 2026 23:35:44 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>多家媒体报道，Anthropic 将限制下一代 Opus 模型参与大模型预训练研究，引发行业争议。Hugging Face CEO 公开称这一决定“非常糟糕”。该举措触及 AI 模型自我改进与安全边界的敏感议题。</description>
+  </item>
+  <item>
+    <title>Anthropic 限制 Claude 参与大模型研究，Hugging Face CEO 称决定“非常糟糕”</title>
+    <link>https://tech.ifeng.com/c/8z09xOfADat</link>
+    <guid isPermaLink="false">205-5</guid>
+    <pubDate>Sat, 19 Dec 2026 23:30:47 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>Anthropic 限制 Claude 参与大模型研究的决定遭到 Hugging Face CEO 公开批评，称其“非常糟糕”。这一限制与下一代 Opus 模型的预训练研究相关。开源社区与闭源厂商在模型自我改进问题上的分歧进一步公开化。</description>
+  </item>
+  <item>
+    <title>报道称英伟达 AI 芯片经中国被伊朗转做军用</title>
+    <link>https://cnnews.chosun.com/client/news/viw.asp?nNewsNumb</link>
+    <guid isPermaLink="false">205-6</guid>
+    <pubDate>Sat, 19 Dec 2026 17:23:25 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>有报道称英伟达 AI 芯片经中国渠道被转口至伊朗并用于军事用途。与此同时，中国台湾方面表示将调查被美国列入贸易黑名单的企业涉嫌走私 AI 芯片一事。芯片出口管制与转口贸易的合规风险再度升温。</description>
+  </item>
+  <item>
+    <title>中国台湾将调查被美国列入贸易黑名单企业涉嫌走私 AI 芯片</title>
+    <link>https://cn.investing.com/news/economy-news/article-3721649</link>
+    <guid isPermaLink="false">205-7</guid>
+    <pubDate>Sat, 19 Dec 2026 10:59:00 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>中国台湾方面宣布将调查被美国列入贸易黑名单的企业涉嫌走私 AI 芯片一事。该调查与近期英伟达芯片经中国转口的报道相互呼应。AI 芯片供应链的合规审查正在收紧。</description>
+  </item>
+  <item>
+    <title>中国高校开放国际学术资源访问通道，覆盖谷歌学术等 90 多个站点</title>
+    <link>https://www.solidot.org/story?sid=86213</link>
+    <guid isPermaLink="false">205-8</guid>
+    <pubDate>Sat, 19 Dec 2026 17:09:46 +0000</pubDate>
+    <source>Solidot</source>
+    <description>东南大学等高校在上级网信部门指导下开放“国际学术资源访问通道”，可访问谷歌学术、Gmail、维基百科等 90 多个科研学术站点。该服务由 CERNET 推出，需校园网实名认证并使用专用浏览器，公开资料显示近千所高校已接入。这为国内科研人员获取国际学术与开源资源提供了合规路径。</description>
+  </item>
+  <item>
+    <title>MiniMax 发布金融 AI 评测基准，40 位专家联手共创</title>
+    <link>https://www.qbitai.com/2026/12/517972.html</link>
+    <guid isPermaLink="false">205-9</guid>
+    <pubDate>Fri, 18 Dec 2026 13:33:17 +0000</pubDate>
+    <source>量子位</source>
+    <description>MiniMax 发布面向金融领域的 AI 评测基准，由 40 位专家联手共创。该基准旨在为金融场景下的大模型能力提供更贴近业务的衡量标准。国产厂商在垂直行业评测话语权上的布局正在加强。</description>
+  </item>
+  <item>
+    <title>福建师范大学发布“大千新文科大模型”</title>
+    <link>http://finance.sina.cn/2026-12-19/detail-inkeshur8779202.d.html?cre</link>
+    <guid isPermaLink="false">205-10</guid>
+    <pubDate>Sat, 19 Dec 2026 21:07:22 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>福建师范大学发布“大千新文科大模型”，探索地方高校自主知识体系构建的特色路径。该模型面向新文科场景，强调自主知识体系与学科特色。地方高校正成为垂直领域大模型建设的新力量。</description>
+  </item>
+  <item>
+    <title>百度智能云分享 AMD 架构下开源大模型推理优化实践</title>
+    <link>https://intl.cloud.baidu.com/zh/article/8757504</link>
+    <guid isPermaLink="false">205-11</guid>
+    <pubDate>Sat, 19 Dec 2026 14:08:29 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>百度智能云分享了在 AMD 架构上进行开源大模型推理优化的实践，主打成本与性能的双重突破。内容聚焦非英伟达硬件上的推理效率提升。这为国产云厂商多元化算力选型提供了可参考的工程路径。</description>
+  </item>
+  <item>
+    <title>具身智能公司城墙会被大模型冲垮吗</title>
+    <link>https://www.tmtpost.com/8246190.html</link>
+    <guid isPermaLink="false">205-12</guid>
+    <pubDate>Sat, 19 Dec 2026 09:20:11 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>钛媒体分析指出，具身智能领域提前进入“大逃杀”阶段，通用大模型的能力外溢正在冲击专用具身公司的技术壁垒。文章讨论了通用模型与具身专用模型的边界问题。这反映出资本与产业对具身智能路线分化的重新评估。</description>
+  </item>
+  <item>
+    <title>人形机器人跑一场马拉松，能改进技术上千项</title>
+    <link>https://www.tmtpost.com/8246636.html</link>
+    <guid isPermaLink="false">205-13</guid>
+    <pubDate>Sat, 19 Dec 2026 07:55:38 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>报道称人形机器人完成一场马拉松赛事，过程中可推动上千项技术改进。赛事成为检验运动控制、续航与可靠性的综合压力测试。人形机器人的工程化验证正从实验室走向公开场景。</description>
+  </item>
+  <item>
+    <title>两位前 Meta 华人研究者创业仿真 RSI，机器人演奏《献给爱丽丝》获上万点赞</title>
+    <link>https://www.qbitai.com/2026/12/517873.html</link>
+    <guid isPermaLink="false">205-14</guid>
+    <pubDate>Fri, 18 Dec 2026 09:38:37 +0000</pubDate>
+    <source>量子位</source>
+    <description>两位前 Meta 华人研究者创立仿真 RSI 方向公司，其机器人演奏《献给爱丽丝》的视频获得上万点赞。项目聚焦机器人仿真与强化学习能力。华人团队在具身智能仿真方向的创业热度持续上升。</description>
+  </item>
+  <item>
+    <title>Anthropic 投入 1 亿美元验证 AI 生成的生物学猜想</title>
+    <link>https://www.solidot.org/story?sid=86206</link>
+    <guid isPermaLink="false">205-15</guid>
+    <pubDate>Fri, 18 Dec 2026 08:35:43 +0000</pubDate>
+    <source>Solidot</source>
+    <description>Anthropic 称其 Claude 智能体团队通过分析公开基因组数据，两个月内生成数万个新生物学假说，并汇总为 Claude Conjectures 猜想集。公司将提供最高 1 亿美元资金支持独立研究者实验验证，单个获批项目可获 12 万美元初始资助及 10 万美元 Claude 使用额度。部分猜想挑战了现有生物学教科书认知。</description>
+  </item>
+  <item>
+    <title>陶哲轩用 35 页解释 AI 五页证明，一天连发 3 篇论文</title>
+    <link>https://www.qbitai.com/2026/12/517995.html</link>
+    <guid isPermaLink="false">205-16</guid>
+    <pubDate>Sat, 19 Dec 2026 00:44:48 +0000</pubDate>
+    <source>量子位</source>
+    <description>菲尔兹奖得主陶哲轩一天内连发 3 篇论文，用 35 页篇幅解释 AI 给出的 5 页证明。讨论聚焦 AI 参与数学研究后论文价值与叙事方式的变化。这为 AI 辅助科研的可验证性提供了具体样本。</description>
+  </item>
+  <item>
+    <title>分子之心张德强：AI 正推动生物工程走向可编程时代</title>
+    <link>https://www.qbitai.com/2026/12/517993.html</link>
+    <guid isPermaLink="false">205-17</guid>
+    <pubDate>Sat, 19 Dec 2026 00:48:24 +0000</pubDate>
+    <source>量子位</source>
+    <description>分子之心张德强在 MEET2027 上表示，AI 正推动生物工程从结构预测走向功能设计，生命科学迎来关键跃迁。演讲聚焦 AI 在蛋白质与生物分子设计中的应用。AI 与生物工程的结合正从预测走向可编程设计。</description>
+  </item>
+  <item>
+    <title>加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案</title>
+    <link>https://www.solidot.org/story?sid=86204</link>
+    <guid isPermaLink="false">205-18</guid>
+    <pubDate>Fri, 18 Dec 2026 07:51:10 +0000</pubDate>
+    <source>Solidot</source>
+    <description>南加州警方在高速公路追捕中查获价值约 2 亿美元的被盗英伟达计算芯片，并发现第二辆被盗卡车，两人被捕。警方正判断是否属于更大规模犯罪计划。英伟达芯片供不应求导致此类盗窃案频发。</description>
+  </item>
+  <item>
+    <title>AI 热推高内存价格，男子从电竞酒店盗走 70 余根内存条</title>
+    <link>https://www.solidot.org/story?sid=86200</link>
+    <guid isPermaLink="false">205-19</guid>
+    <pubDate>Fri, 18 Dec 2026 05:54:23 +0000</pubDate>
+    <source>Solidot</source>
+    <description>湖北宜城警方破获一起电竞酒店内存条盗窃案，嫌疑人自 10 月以来在 3 家酒店盗走 70 余根内存条，非法获利 4 万余元。报道称 AI 热导致内存短缺、价格高企是作案动机之一。AI 算力需求正外溢到存储与内存供应链。</description>
+  </item>
+  <item>
+    <title>开源设计引擎 MDSS v0.5.0 发布，支持 AI 抓取内部后台生成 Vue 与 AntD 代码</title>
+    <link>https://www.oschina.net/news/504396</link>
+    <guid isPermaLink="false">205-20</guid>
+    <pubDate>Fri, 18 Dec 2026 11:48:46 +0000</pubDate>
+    <source>开源中国</source>
+    <description>OSCHINA 团队开源的设计引擎 MDSS 发布 v0.5.0，支持带登录态抓取内部后台并生成本地产品档案，保存前自动脱敏。代码输出扩展至 7 种主流前端技术栈，并提供后台版本提醒与一键安全升级。该工具面向 AI 辅助前端开发场景。</description>
+  </item>
   <item>
     <title>地平线发布下一代 HSD 基座模型与征程 7P，目标千公里接管</title>
     <link>https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html</link>
@@ -323,165 +483,5 @@
     <pubDate>Sat, 19 Dec 2026 22:39:53 +0000</pubDate>
     <source>Google News 英文</source>
     <description>稳定币发行方 Tether 通过 QVAC Grid 项目扩展至人工智能领域。这是加密行业资本向 AI 基础设施延伸的又一案例。具体技术路线与规模尚待披露。</description>
-  </item>
-  <item>
-    <title>Anthropic 正成为科学自由的最大威胁之一</title>
-    <link>https://twitter.com/mark_k/status/2134189805395120497</link>
-    <guid isPermaLink="false">202-1</guid>
-    <pubDate>Sat, 19 Dec 2026 14:06:24 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Hacker News 上一则批评 Anthropic 收紧 Claude 在生物学等敏感研究领域使用限制的帖子获得 1828 分、670 条评论，成为当日最热讨论。发帖者与多位研究者指出，Anthropic 对「生物学相关」代码与研究的限制正在实际阻碍科研工作，并质疑其动机是安全考量还是压制竞争对手。多家媒体亦报道 Anthropic 扩大了 Claude 在 AI 研究方面的安全防护措施。</description>
-  </item>
-  <item>
-    <title>Anthropic 限制 AI 研究：为安全，还是为削弱竞争对手？</title>
-    <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors</link>
-    <guid isPermaLink="false">202-2</guid>
-    <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>TechCrunch 报道称，Anthropic 近期对预训练等 AI 研究用途施加限制，公司自己承认「预计这一做法不会受欢迎」。外界质疑其真实动机是安全考量，还是借安全之名限制竞争对手的研究能力。该报道与 HN 上的大规模讨论相互呼应。</description>
-  </item>
-  <item>
-    <title>Opus 5.5 拒绝处理任何「与生物学沾边」的代码</title>
-    <link>https://news.ycombinator.com/item?id=50968353</link>
-    <guid isPermaLink="false">202-3</guid>
-    <pubDate>Sat, 19 Dec 2026 18:29:30 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>一位生物医学博士后报告称，其团队使用 Claude For Science 套餐约两个月后，模型开始拒绝处理与人类血细胞计算分析相关的深度学习代码。该帖在 HN 获得 917 分、316 条评论，多位研究者表示在所属机构内遇到类似情况。这被视为 Anthropic 生物学限制政策落到具体科研场景的直接证据。</description>
-  </item>
-  <item>
-    <title>Anthropic 悬赏最高 1 亿美元，请科学家验证 Claude 的数千项生物学「发现」</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
-    <guid isPermaLink="false">202-4</guid>
-    <pubDate>Fri, 18 Dec 2026 13:00:03 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Anthropic 称其 Claude 智能体已在生物学领域生成「数万条」潜在发现，现邀请人类科学家在真实世界中验证这些「猜想」。公司为此提供最高 1 亿美元的资助。这一举措与其收紧生物学研究使用限制的做法形成对照。</description>
-  </item>
-  <item>
-    <title>OpenAI 推出 Skydive，让 ChatGPT 通过实时视频操控电脑</title>
-    <link>https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/</link>
-    <guid isPermaLink="false">202-5</guid>
-    <pubDate>Sat, 19 Dec 2026 14:30:32 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>OpenAI 将 Skydive 语音操控模式从 macOS 扩展至 Windows 版 ChatGPT 桌面应用，并临时向更低价位的 ChatGPT 套餐开放。该功能最初仅面向 Pro 套餐用户。多家媒体报道了这一发布。</description>
-  </item>
-  <item>
-    <title>MIT + NO CLAUDE 许可证（MITNC-1.0）</title>
-    <link>https://github.com/the-shop/mitnc</link>
-    <guid isPermaLink="false">202-6</guid>
-    <pubDate>Sat, 19 Dec 2026 16:14:51 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>一个名为 MITNC-1.0 的开源许可证在 GitHub 发布，在 MIT 许可证基础上增加了禁止使用 Claude 的条款，HN 热度达 1552 分、392 条评论。该许可证的出现与近期 Anthropic 限制科研使用的争议直接相关。</description>
-  </item>
-  <item>
-    <title>Meta 发布 Muse Glimmer 1.5</title>
-    <link>https://dev.meta.ai/models/muse-glimmer</link>
-    <guid isPermaLink="false">202-7</guid>
-    <pubDate>Fri, 18 Dec 2026 21:24:54 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Meta 推出 Muse Glimmer 1.5，Hugging Face 上对应 30B 参数版本，HN 热度 739 分、227 条评论。这是 Meta 在开源模型路线上的又一次更新。</description>
-  </item>
-  <item>
-    <title>FTC 与 DOJ 明确「反向收购式招聘」须接受反垄断审查</title>
-    <link>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</link>
-    <guid isPermaLink="false">202-8</guid>
-    <pubDate>Fri, 18 Dec 2026 22:37:33 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>美国联邦贸易委员会与司法部发布政策声明，指出企业同时收购另一家公司人才与技术的「反向收购式招聘」交易仍需依法申报并接受反垄断审查。此类交易在 AI 时代已成为科技巨头吞并初创公司的常见手段。</description>
-  </item>
-  <item>
-    <title>AI 芯片「远程熔断」机制是一场安全噩梦</title>
-    <link>https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare</link>
-    <guid isPermaLink="false">202-9</guid>
-    <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-    <source>Wired AI</source>
-    <description>美国政府正考虑强制要求 AI 芯片在进入黑名单地区时被远程禁用，安全专家与 Nvidia 均强烈反对。Wired 报道指出，该机制可能带来严重的安全与供应链风险。</description>
-  </item>
-  <item>
-    <title>Google 开源工具，降低编码智能体的 token 消耗</title>
-    <link>https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</link>
-    <guid isPermaLink="false">202-10</guid>
-    <pubDate>Sat, 19 Dec 2026 16:58:16 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Google 发布开源工具，通过在 Spanner 上构建代码图谱来削减 AI 编码智能体的 token 成本。该工具在 HN 获得 89 分、26 条评论。</description>
-  </item>
-  <item>
-    <title>OpenAI 与 Etched 合作提升推理速度</title>
-    <link>https://openai.com/index/faster-inference-with-etched</link>
-    <guid isPermaLink="false">202-11</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    <source>OpenAI 官方博客</source>
-    <description>OpenAI 表示其模型在 Etched 芯片上实现了推理加速，团队在 28 小时内构建并优化了一个 Kimi-K3 内核，达到预估性能上限的 97%。</description>
-  </item>
-  <item>
-    <title>EFF 呼吁 Google 允许所有人关闭搜索中的 AI，并推出移除 AI 的浏览器扩展</title>
-    <link>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension</link>
-    <guid isPermaLink="false">202-12</guid>
-    <pubDate>Fri, 18 Dec 2026 22:19:44 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>数字权利组织 EFF 呼吁 Google 让所有用户都能关闭搜索中的 AI 功能，同时发布了一款免费浏览器扩展，用于移除 Google 和 Bing 中的 AI 生成摘要。</description>
-  </item>
-  <item>
-    <title>Anthropic 想放慢 AI 发展，华尔街却在押注加速</title>
-    <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration</link>
-    <guid isPermaLink="false">202-13</guid>
-    <pubDate>Fri, 18 Dec 2026 20:48:26 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>TechCrunch 报道称，华尔街对 Anthropic 给出了万亿美元级营收预期，而该公司本身、安全研究者与立法者却在推动限制更强模型的开发节奏。资本预期与安全立场之间的分歧日益明显。</description>
-  </item>
-  <item>
-    <title>Thinking Machines 有限预览其实时 AI 模型</title>
-    <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it</link>
-    <guid isPermaLink="false">202-14</guid>
-    <pubDate>Fri, 18 Dec 2026 01:32:25 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Murati 创立的 Thinking Machines 在经历动荡的一年后，推出了此前预告的实时 AI 模型，目前处于有限预览阶段。该模型首次亮相约在七个月前。</description>
-  </item>
-  <item>
-    <title>FAA 举报人称 AI 部署让空管人员「困惑且沮丧」</title>
-    <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated</link>
-    <guid isPermaLink="false">202-15</guid>
-    <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>一名美国联邦航空管理局空管人员举报称，名为 SMART 的 AI 工具「仓促整合」导致同事「困惑且沮丧」。该举报引发对 AI 进入高安全等级关键系统的质疑。</description>
-  </item>
-  <item>
-    <title>新泽西州总检察长在 Character.AI 破产出售中争取隐私与 AI 安全保护</title>
-    <link>https://wrnjradio.com/nj-attorney-general-secures-privacy-ai-safety-protections-in-character-ai-bankruptcy-sale/</link>
-    <guid isPermaLink="false">202-16</guid>
-    <pubDate>Sat, 19 Dec 2026 09:45:51 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>新泽西州总检察长在 Character.AI 的破产出售交易中争取到了隐私与 AI 安全方面的保护条款。该案成为州级监管介入 AI 公司资产处置的先例。</description>
-  </item>
-  <item>
-    <title>Google 的 Gemini Titanium 网络安全模型在关键基准上领先</title>
-    <link>https://cryptobriefing.com/google-gemini-titanium-cybersecurity-model-benchmarks/</link>
-    <guid isPermaLink="false">202-17</guid>
-    <pubDate>Sat, 19 Dec 2026 20:12:26 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>Google 的 Gemini Titanium 网络安全模型在多项关键基准测试中取得领先成绩。该模型面向安全攻防场景。</description>
-  </item>
-  <item>
-    <title>Meta 巨型 AI 数据中心考验国会新许可法</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</link>
-    <guid isPermaLink="false">202-18</guid>
-    <pubDate>Fri, 18 Dec 2026 02:01:55 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>为给 Meta 位于路易斯安那州农村的数据中心供电，当地公用事业公司 Entergy 计划新建七座燃气发电厂。该案成为国会新许可法的首个重要检验，也凸显 AI 能耗可能推高周边居民电费。</description>
-  </item>
-  <item>
-    <title>数据中心热潮背后惊人的甲烷账</title>
-    <link>https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom</link>
-    <guid isPermaLink="false">202-19</guid>
-    <pubDate>Fri, 18 Dec 2026 10:00:00 +0000</pubDate>
-    <source>MIT 科技评论</source>
-    <description>MIT 科技评论报道称，为 Anthropic、Google、Meta 和 OpenAI 提供算力的部分大型数据中心开发商，计划采用一种可能大幅增加甲烷排放的燃气发动机。甲烷是强效温室气体。</description>
-  </item>
-  <item>
-    <title>Tether 推出 QVAC Grid，进军人工智能</title>
-    <link>https://coinpaper.com/40811/tether-expands-into-artificial-intelligence-with-its-qvac-grid-launch</link>
-    <guid isPermaLink="false">202-20</guid>
-    <pubDate>Sat, 19 Dec 2026 22:39:53 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>稳定币发行方 Tether 通过推出 QVAC Grid 正式扩展至人工智能领域。这是加密资本向 AI 基础设施延伸的又一案例。</description>
   </item>
 </channel></rss>
