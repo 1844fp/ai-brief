@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:31:12.947064",
+ "generated_at": "2026-12-21T08:01:00.361332",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 208,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-21",
+   "created_at": "2026-12-21T00:00:59.404586+00:00",
+   "item_count": 18,
+   "llm_ok": true,
+   "url": "reports/2026-12-21/news_daily_cn-080059.html"
+  },
   {
    "id": 207,
    "task": "news_daily",
@@ -1812,6 +1821,222 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "华为盘古重写三大核心算子，昇腾最高加速 3.5 倍并全部开源",
+   "url": "https://www.qbitai.com/2026/12/518186.html",
+   "source": "量子位",
+   "summary": "华为盘古团队重写了三个核心算子，在昇腾平台上实现最高 3.5 倍加速，并将成果全部开源。这一做法从“算得更少”转向“硬件代价最小”，直接针对国产算力生态的软件栈短板。对昇腾生态而言，核心算子开源有助于降低开发者迁移门槛，提升国产芯片在大模型训练与推理中的实际可用性。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-20T13:10:09+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "Anthropic 限制外部使用下一代 Opus 模型开展大模型预训练研究",
+   "url": "https://www.qbitai.com/2026/12/518018.html",
+   "source": "量子位",
+   "summary": "Anthropic 宣布扩大 AI 研究安全限制，从下一代 Claude Opus 模型起禁止外部用户将其用于大模型预训练相关研究，但自家模型不受此限。此举引发杨立昆、Hugging Face CEO、马斯克、Epic Games CEO 等业界人士公开反对，英伟达官方账号也发文称“试图限制研究让我们感到困惑”。多家媒体报道显示，前沿模型厂商对研究用途的封闭化倾向正在加剧行业分歧。",
+   "why": null,
+   "category": "模型与安全治理",
+   "heat": 5,
+   "published": "2026-12-20T07:02:36+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "美国参议院通过三项芯片出口管制法案，众议院预计 21 日表决",
+   "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261220-%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E4%B8%89%E9%A1%B9%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E4%BC%97%E8%AE%AE%E9%99%A2%E6%96%99%E4%BA%8E21%E6%97%A5%E8%A1%A8%E5%86%B3",
+   "source": "Google News 中文",
+   "summary": "美国参议院通过三项先进 AI 芯片出口管制相关法案，众议院预计于 21 日进行表决。法案旨在进一步限制先进芯片流向中国，多家媒体报道称这是美方对华芯片管制的最新升级。若众议院通过，将直接影响国内 AI 算力采购与供应链安排，加速国产替代进程。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 5,
+   "published": "2026-12-20T21:08:17+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "AI 芯片厂商曦华科技拟赴港 IPO，募资 4.51 亿港元",
+   "url": "https://www.dahecube.com/live/912209.html",
+   "source": "Google News 中文",
+   "summary": "AI 芯片制造商曦华科技计划通过香港 IPO 募资 4.51 亿港元。在国产算力需求上升与出口管制趋严的背景下，国内 AI 芯片企业正加快对接资本市场。此次募资规模不大，但反映出国产芯片厂商在融资窗口期的活跃度。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-20T23:37:42+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "字节 Seedance 使用五年前芯片，视频生成仅占推理 Token 的 1.4%",
+   "url": "http://news.10jqka.com.cn/20261221/c683069705.shtml",
+   "source": "Google News 中文",
+   "summary": "字节跳动视频生成模型 Seedance 被曝使用五年前的老旧芯片运行，视频生成仅占其推理 Token 总量的 1.4%。这一数据说明视频生成在字节整体推理负载中占比有限，也显示通过工程优化可在旧硬件上支撑生成式视频业务。对行业而言，这为算力成本控制与模型部署策略提供了参考。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-20T23:07:25+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "蔚来李斌：芯片价格涨了好几倍，还得感谢供应商愿意供货",
+   "url": "https://www.ithome.com/1/044/829.htm",
+   "source": "IT之家",
+   "summary": "蔚来创始人李斌在 2026 NIO DAY 后表示，芯片价格已上涨数倍，车企仍需感谢供应商供货。他指出汽车供应链分化明显，电池与芯片等强势环节盈利突出，传统供应链企业承压。这一表态反映出 AI 与智能化需求推高芯片价格后，车企成本压力正在上升。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 4,
+   "published": "2026-12-20T13:34:28+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "地平线技术生态大会：发布征程 7P、BPU 黎曼与整车智能体操作系统",
+   "url": "https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html",
+   "source": "雷锋网",
+   "summary": "第二届地平线技术生态大会在深圳举行，创始人余凯提出物理 AI 大幕拉开，并展示迈向 L4 的超级计算平台征程 7P、物理 AI 原生计算架构 BPU 黎曼、HSD 下一代基座模型及整车智能体操作系统咖咖虾 KKClaw。大会汇聚汽车、机器人产业链千余位决策者，聚焦智驾向具身智能外溢。多家媒体报道显示，地平线正从芯片供应商转向物理 AI 计算平台。",
+   "why": null,
+   "category": "智能驾驶与具身智能",
+   "heat": 4,
+   "published": "2026-12-20T06:53:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "北京人形中试验证平台实现“机器人造机器人”，完成 7 项核心工艺",
+   "url": "https://www.ithome.com/1/044/835.htm",
+   "source": "IT之家",
+   "summary": "北京人形机器人创新中心中试验证平台在国内率先落地“机器人智造机器人”产线，完成头部轴承压装、芯片安装、航插头装配等 7 项核心工艺的自主精密作业。该平台占地 9700 平方米，配备 500 台套设备，年产能 5000 台套，平均 1 小时可完成一台整机组装。方案具备跨任务泛化与自进化能力，为柔性精密装配提供可复制范式。",
+   "why": null,
+   "category": "智能驾驶与具身智能",
+   "heat": 4,
+   "published": "2026-12-20T14:24:29+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制",
+   "url": "https://www.qbitai.com/2026/12/518015.html",
+   "source": "量子位",
+   "summary": "优必选发布 Thinker-RSI，把递归自我改进机制引入人形机器人全身控制，构建机器人持续学习与自我进化新范式。该工作从世界预测走向自主进化，试图解决人形机器人在真实环境中持续适应的问题。对具身智能而言，这是国内厂商在机器人学习范式上的前沿探索。",
+   "why": null,
+   "category": "智能驾驶与具身智能",
+   "heat": 3,
+   "published": "2026-12-20T07:04:25+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "北京市首个人工智能安全产业园在朝阳开园",
+   "url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
+   "source": "雷锋网",
+   "summary": "北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园正式开园，360 集团作为链主企业提供技术支持。北京市经信局表示已将“人工智能安全治理能力建设”列入全市“十五五”重大工程包。园区定位为人工智能安全产业创新策源地与特色集聚区，市区两级将在算力、数据、人才等方面加强保障。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 3,
+   "published": "2026-12-20T11:12:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "DeepSeek 缓存保留 72 小时，梁文锋称“打工人也要过周末”",
+   "url": "https://www.tmtpost.com/8246901.html",
+   "source": "钛媒体",
+   "summary": "DeepSeek 缓存保留 72 小时的设计引发讨论，梁文锋回应称“打工人也要过周末”。报道同时提及梁文锋将幻方量化的部分经验“开源”。这一细节反映出 DeepSeek 在推理成本与工程运维上的取舍思路。",
+   "why": null,
+   "category": "模型与产品",
+   "heat": 3,
+   "published": "2026-12-20T08:46:15+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "地平线调整芯片算力标注口径，反思行业算力崇拜",
+   "url": "https://www.tmtpost.com/8246814.html",
+   "source": "钛媒体",
+   "summary": "地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯试图寻找新的评价标准。作为卖算力的芯片厂商，地平线主动质疑算力崇拜，指向智驾芯片评价体系从峰值算力转向实际效能。这一调整可能影响行业对智驾芯片的宣传与选型方式。",
+   "why": null,
+   "category": "智能驾驶与具身智能",
+   "heat": 3,
+   "published": "2026-12-20T03:15:42+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "面壁智能姚远：端侧 AI 已至“撞线前夜”，模型与硬件协同边界待重定义",
+   "url": "https://www.qbitai.com/2026/12/518200.html",
+   "source": "量子位",
+   "summary": "面壁智能姚远在 MEET2027 上提出端侧 AI 已到“撞线前夜”，模型与硬件的协同边界正在被重新定义。这一判断指向端侧模型在算力受限设备上的部署拐点。对国内端侧 AI 生态而言，模型与芯片协同优化成为竞争关键。",
+   "why": null,
+   "category": "模型与产品",
+   "heat": 3,
+   "published": "2026-12-20T13:21:15+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "紫东太初分享 AI4S 新实践：多模态大模型如何重塑科学研究",
+   "url": "https://www.qbitai.com/2026/12/518027.html",
+   "source": "量子位",
+   "summary": "紫东太初在 MEET2027 上分享多模态大模型在科学研究中的应用实践，提出科学大模型正在突破人类感知极限。作为国内科学大模型代表，紫东太初展示了 AI4S 的落地路径。这反映出国产多模态模型正从通用能力向科研场景纵深拓展。",
+   "why": null,
+   "category": "模型与产品",
+   "heat": 3,
+   "published": "2026-12-20T09:23:58+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "WorkBuddy、千问办公、豆包工作横向对比：谁更懂打工人",
+   "url": "https://www.tmtpost.com/8246734.html",
+   "source": "钛媒体",
+   "summary": "钛媒体组织五位重度用户对 WorkBuddy、千问办公、豆包工作三款办公 AI 产品进行横向体验对比。报道从实际工作场景出发，观察各产品在理解用户需求上的差异。这类一线产品观察为办公 AI 的落地效果提供了用户视角参考。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-20T09:00:32+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "AI 生意从按 Token 计费转向按结果成交",
+   "url": "https://www.tmtpost.com/8246993.html",
+   "source": "钛媒体",
+   "summary": "钛媒体报道称，AI 商业模式正告别按 Token 算账，转向按结果成交。竞争焦点不再只是调用量，而是在企业智能体工作流中拿到长期卡位权。这一趋势意味着 AI 厂商的定价与价值衡量方式正在发生变化。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-20T06:48:07+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "“国芯四强”浮现，国产算力走向体系化突破",
+   "url": "https://m.sohu.com/a/1117458441_121356614?scm",
+   "source": "Google News 中文",
+   "summary": "报道指出国产芯片领域“国芯四强”格局浮现，国产算力正从单点突破走向体系化。在出口管制趋严与国内需求上升的双重背景下，国产算力生态的协同成为关键。这一判断呼应了近期国产芯片厂商融资与软件栈开源的动作。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-20T13:45:03+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "赛力斯推出面向家庭场景的物理 AI 助手",
+   "url": "https://www.qbitai.com/2026/12/518025.html",
+   "source": "量子位",
+   "summary": "赛力斯推出一款定位家庭场景的物理 AI 助手，试图让机器人从 4S 店展示走向客厅日常使用。报道称其针对“买完吃灰”的痛点设计。这是车企将具身智能能力向家庭场景延伸的尝试。",
+   "why": null,
+   "category": "智能驾驶与具身智能",
+   "heat": 2,
+   "published": "2026-12-20T09:19:59+00:00"
+  },
   {
    "task": "news_daily",
    "rank": 1,

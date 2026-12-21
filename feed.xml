@@ -3,7 +3,151 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Mon, 21 Dec 2026 07:31:12 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 08:01:00 +0000</lastBuildDate>
+  <item>
+    <title>华为盘古重写三大核心算子，昇腾最高加速 3.5 倍并全部开源</title>
+    <link>https://www.qbitai.com/2026/12/518186.html</link>
+    <guid isPermaLink="false">208-1</guid>
+    <pubDate>Sun, 20 Dec 2026 13:10:09 +0000</pubDate>
+    <source>量子位</source>
+    <description>华为盘古团队重写了三个核心算子，在昇腾平台上实现最高 3.5 倍加速，并将成果全部开源。这一做法从“算得更少”转向“硬件代价最小”，直接针对国产算力生态的软件栈短板。对昇腾生态而言，核心算子开源有助于降低开发者迁移门槛，提升国产芯片在大模型训练与推理中的实际可用性。</description>
+  </item>
+  <item>
+    <title>Anthropic 限制外部使用下一代 Opus 模型开展大模型预训练研究</title>
+    <link>https://www.qbitai.com/2026/12/518018.html</link>
+    <guid isPermaLink="false">208-2</guid>
+    <pubDate>Sun, 20 Dec 2026 07:02:36 +0000</pubDate>
+    <source>量子位</source>
+    <description>Anthropic 宣布扩大 AI 研究安全限制，从下一代 Claude Opus 模型起禁止外部用户将其用于大模型预训练相关研究，但自家模型不受此限。此举引发杨立昆、Hugging Face CEO、马斯克、Epic Games CEO 等业界人士公开反对，英伟达官方账号也发文称“试图限制研究让我们感到困惑”。多家媒体报道显示，前沿模型厂商对研究用途的封闭化倾向正在加剧行业分歧。</description>
+  </item>
+  <item>
+    <title>美国参议院通过三项芯片出口管制法案，众议院预计 21 日表决</title>
+    <link>https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261220-%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E4%B8%89%E9%A1%B9%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E4%BC%97%E8%AE%AE%E9%99%A2%E6%96%99%E4%BA%8E21%E6%97%A5%E8%A1%A8%E5%86%B3</link>
+    <guid isPermaLink="false">208-3</guid>
+    <pubDate>Sun, 20 Dec 2026 21:08:17 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>美国参议院通过三项先进 AI 芯片出口管制相关法案，众议院预计于 21 日进行表决。法案旨在进一步限制先进芯片流向中国，多家媒体报道称这是美方对华芯片管制的最新升级。若众议院通过，将直接影响国内 AI 算力采购与供应链安排，加速国产替代进程。</description>
+  </item>
+  <item>
+    <title>AI 芯片厂商曦华科技拟赴港 IPO，募资 4.51 亿港元</title>
+    <link>https://www.dahecube.com/live/912209.html</link>
+    <guid isPermaLink="false">208-4</guid>
+    <pubDate>Sun, 20 Dec 2026 23:37:42 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>AI 芯片制造商曦华科技计划通过香港 IPO 募资 4.51 亿港元。在国产算力需求上升与出口管制趋严的背景下，国内 AI 芯片企业正加快对接资本市场。此次募资规模不大，但反映出国产芯片厂商在融资窗口期的活跃度。</description>
+  </item>
+  <item>
+    <title>字节 Seedance 使用五年前芯片，视频生成仅占推理 Token 的 1.4%</title>
+    <link>http://news.10jqka.com.cn/20261221/c683069705.shtml</link>
+    <guid isPermaLink="false">208-5</guid>
+    <pubDate>Sun, 20 Dec 2026 23:07:25 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>字节跳动视频生成模型 Seedance 被曝使用五年前的老旧芯片运行，视频生成仅占其推理 Token 总量的 1.4%。这一数据说明视频生成在字节整体推理负载中占比有限，也显示通过工程优化可在旧硬件上支撑生成式视频业务。对行业而言，这为算力成本控制与模型部署策略提供了参考。</description>
+  </item>
+  <item>
+    <title>蔚来李斌：芯片价格涨了好几倍，还得感谢供应商愿意供货</title>
+    <link>https://www.ithome.com/1/044/829.htm</link>
+    <guid isPermaLink="false">208-6</guid>
+    <pubDate>Sun, 20 Dec 2026 13:34:28 +0000</pubDate>
+    <source>IT之家</source>
+    <description>蔚来创始人李斌在 2026 NIO DAY 后表示，芯片价格已上涨数倍，车企仍需感谢供应商供货。他指出汽车供应链分化明显，电池与芯片等强势环节盈利突出，传统供应链企业承压。这一表态反映出 AI 与智能化需求推高芯片价格后，车企成本压力正在上升。</description>
+  </item>
+  <item>
+    <title>地平线技术生态大会：发布征程 7P、BPU 黎曼与整车智能体操作系统</title>
+    <link>https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html</link>
+    <guid isPermaLink="false">208-7</guid>
+    <pubDate>Sun, 20 Dec 2026 06:53:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>第二届地平线技术生态大会在深圳举行，创始人余凯提出物理 AI 大幕拉开，并展示迈向 L4 的超级计算平台征程 7P、物理 AI 原生计算架构 BPU 黎曼、HSD 下一代基座模型及整车智能体操作系统咖咖虾 KKClaw。大会汇聚汽车、机器人产业链千余位决策者，聚焦智驾向具身智能外溢。多家媒体报道显示，地平线正从芯片供应商转向物理 AI 计算平台。</description>
+  </item>
+  <item>
+    <title>北京人形中试验证平台实现“机器人造机器人”，完成 7 项核心工艺</title>
+    <link>https://www.ithome.com/1/044/835.htm</link>
+    <guid isPermaLink="false">208-8</guid>
+    <pubDate>Sun, 20 Dec 2026 14:24:29 +0000</pubDate>
+    <source>IT之家</source>
+    <description>北京人形机器人创新中心中试验证平台在国内率先落地“机器人智造机器人”产线，完成头部轴承压装、芯片安装、航插头装配等 7 项核心工艺的自主精密作业。该平台占地 9700 平方米，配备 500 台套设备，年产能 5000 台套，平均 1 小时可完成一台整机组装。方案具备跨任务泛化与自进化能力，为柔性精密装配提供可复制范式。</description>
+  </item>
+  <item>
+    <title>优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制</title>
+    <link>https://www.qbitai.com/2026/12/518015.html</link>
+    <guid isPermaLink="false">208-9</guid>
+    <pubDate>Sun, 20 Dec 2026 07:04:25 +0000</pubDate>
+    <source>量子位</source>
+    <description>优必选发布 Thinker-RSI，把递归自我改进机制引入人形机器人全身控制，构建机器人持续学习与自我进化新范式。该工作从世界预测走向自主进化，试图解决人形机器人在真实环境中持续适应的问题。对具身智能而言，这是国内厂商在机器人学习范式上的前沿探索。</description>
+  </item>
+  <item>
+    <title>北京市首个人工智能安全产业园在朝阳开园</title>
+    <link>https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html</link>
+    <guid isPermaLink="false">208-10</guid>
+    <pubDate>Sun, 20 Dec 2026 11:12:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园正式开园，360 集团作为链主企业提供技术支持。北京市经信局表示已将“人工智能安全治理能力建设”列入全市“十五五”重大工程包。园区定位为人工智能安全产业创新策源地与特色集聚区，市区两级将在算力、数据、人才等方面加强保障。</description>
+  </item>
+  <item>
+    <title>DeepSeek 缓存保留 72 小时，梁文锋称“打工人也要过周末”</title>
+    <link>https://www.tmtpost.com/8246901.html</link>
+    <guid isPermaLink="false">208-11</guid>
+    <pubDate>Sun, 20 Dec 2026 08:46:15 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>DeepSeek 缓存保留 72 小时的设计引发讨论，梁文锋回应称“打工人也要过周末”。报道同时提及梁文锋将幻方量化的部分经验“开源”。这一细节反映出 DeepSeek 在推理成本与工程运维上的取舍思路。</description>
+  </item>
+  <item>
+    <title>地平线调整芯片算力标注口径，反思行业算力崇拜</title>
+    <link>https://www.tmtpost.com/8246814.html</link>
+    <guid isPermaLink="false">208-12</guid>
+    <pubDate>Sun, 20 Dec 2026 03:15:42 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯试图寻找新的评价标准。作为卖算力的芯片厂商，地平线主动质疑算力崇拜，指向智驾芯片评价体系从峰值算力转向实际效能。这一调整可能影响行业对智驾芯片的宣传与选型方式。</description>
+  </item>
+  <item>
+    <title>面壁智能姚远：端侧 AI 已至“撞线前夜”，模型与硬件协同边界待重定义</title>
+    <link>https://www.qbitai.com/2026/12/518200.html</link>
+    <guid isPermaLink="false">208-13</guid>
+    <pubDate>Sun, 20 Dec 2026 13:21:15 +0000</pubDate>
+    <source>量子位</source>
+    <description>面壁智能姚远在 MEET2027 上提出端侧 AI 已到“撞线前夜”，模型与硬件的协同边界正在被重新定义。这一判断指向端侧模型在算力受限设备上的部署拐点。对国内端侧 AI 生态而言，模型与芯片协同优化成为竞争关键。</description>
+  </item>
+  <item>
+    <title>紫东太初分享 AI4S 新实践：多模态大模型如何重塑科学研究</title>
+    <link>https://www.qbitai.com/2026/12/518027.html</link>
+    <guid isPermaLink="false">208-14</guid>
+    <pubDate>Sun, 20 Dec 2026 09:23:58 +0000</pubDate>
+    <source>量子位</source>
+    <description>紫东太初在 MEET2027 上分享多模态大模型在科学研究中的应用实践，提出科学大模型正在突破人类感知极限。作为国内科学大模型代表，紫东太初展示了 AI4S 的落地路径。这反映出国产多模态模型正从通用能力向科研场景纵深拓展。</description>
+  </item>
+  <item>
+    <title>WorkBuddy、千问办公、豆包工作横向对比：谁更懂打工人</title>
+    <link>https://www.tmtpost.com/8246734.html</link>
+    <guid isPermaLink="false">208-15</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:32 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>钛媒体组织五位重度用户对 WorkBuddy、千问办公、豆包工作三款办公 AI 产品进行横向体验对比。报道从实际工作场景出发，观察各产品在理解用户需求上的差异。这类一线产品观察为办公 AI 的落地效果提供了用户视角参考。</description>
+  </item>
+  <item>
+    <title>AI 生意从按 Token 计费转向按结果成交</title>
+    <link>https://www.tmtpost.com/8246993.html</link>
+    <guid isPermaLink="false">208-16</guid>
+    <pubDate>Sun, 20 Dec 2026 06:48:07 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>钛媒体报道称，AI 商业模式正告别按 Token 算账，转向按结果成交。竞争焦点不再只是调用量，而是在企业智能体工作流中拿到长期卡位权。这一趋势意味着 AI 厂商的定价与价值衡量方式正在发生变化。</description>
+  </item>
+  <item>
+    <title>“国芯四强”浮现，国产算力走向体系化突破</title>
+    <link>https://m.sohu.com/a/1117458441_121356614?scm</link>
+    <guid isPermaLink="false">208-17</guid>
+    <pubDate>Sun, 20 Dec 2026 13:45:03 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>报道指出国产芯片领域“国芯四强”格局浮现，国产算力正从单点突破走向体系化。在出口管制趋严与国内需求上升的双重背景下，国产算力生态的协同成为关键。这一判断呼应了近期国产芯片厂商融资与软件栈开源的动作。</description>
+  </item>
+  <item>
+    <title>赛力斯推出面向家庭场景的物理 AI 助手</title>
+    <link>https://www.qbitai.com/2026/12/518025.html</link>
+    <guid isPermaLink="false">208-18</guid>
+    <pubDate>Sun, 20 Dec 2026 09:19:59 +0000</pubDate>
+    <source>量子位</source>
+    <description>赛力斯推出一款定位家庭场景的物理 AI 助手，试图让机器人从 4S 店展示走向客厅日常使用。报道称其针对“买完吃灰”的痛点设计。这是车企将具身智能能力向家庭场景延伸的尝试。</description>
+  </item>
   <item>
     <title>美国参议院通过新的 AI 芯片出口管制法案</title>
     <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls</link>
@@ -339,149 +483,5 @@
     <pubDate>Fri, 18 Dec 2026 13:33:17 +0000</pubDate>
     <source>量子位</source>
     <description>MiniMax 发布面向金融领域的 AI 评测基准，由 40 位专家联手共创。该基准旨在为金融场景下的大模型能力提供更贴近业务的衡量标准。国产厂商在垂直行业评测话语权上的布局正在加强。</description>
-  </item>
-  <item>
-    <title>福建师范大学发布“大千新文科大模型”</title>
-    <link>http://finance.sina.cn/2026-12-19/detail-inkeshur8779202.d.html?cre</link>
-    <guid isPermaLink="false">205-10</guid>
-    <pubDate>Sat, 19 Dec 2026 21:07:22 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>福建师范大学发布“大千新文科大模型”，探索地方高校自主知识体系构建的特色路径。该模型面向新文科场景，强调自主知识体系与学科特色。地方高校正成为垂直领域大模型建设的新力量。</description>
-  </item>
-  <item>
-    <title>百度智能云分享 AMD 架构下开源大模型推理优化实践</title>
-    <link>https://intl.cloud.baidu.com/zh/article/8757504</link>
-    <guid isPermaLink="false">205-11</guid>
-    <pubDate>Sat, 19 Dec 2026 14:08:29 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>百度智能云分享了在 AMD 架构上进行开源大模型推理优化的实践，主打成本与性能的双重突破。内容聚焦非英伟达硬件上的推理效率提升。这为国产云厂商多元化算力选型提供了可参考的工程路径。</description>
-  </item>
-  <item>
-    <title>具身智能公司城墙会被大模型冲垮吗</title>
-    <link>https://www.tmtpost.com/8246190.html</link>
-    <guid isPermaLink="false">205-12</guid>
-    <pubDate>Sat, 19 Dec 2026 09:20:11 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>钛媒体分析指出，具身智能领域提前进入“大逃杀”阶段，通用大模型的能力外溢正在冲击专用具身公司的技术壁垒。文章讨论了通用模型与具身专用模型的边界问题。这反映出资本与产业对具身智能路线分化的重新评估。</description>
-  </item>
-  <item>
-    <title>人形机器人跑一场马拉松，能改进技术上千项</title>
-    <link>https://www.tmtpost.com/8246636.html</link>
-    <guid isPermaLink="false">205-13</guid>
-    <pubDate>Sat, 19 Dec 2026 07:55:38 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>报道称人形机器人完成一场马拉松赛事，过程中可推动上千项技术改进。赛事成为检验运动控制、续航与可靠性的综合压力测试。人形机器人的工程化验证正从实验室走向公开场景。</description>
-  </item>
-  <item>
-    <title>两位前 Meta 华人研究者创业仿真 RSI，机器人演奏《献给爱丽丝》获上万点赞</title>
-    <link>https://www.qbitai.com/2026/12/517873.html</link>
-    <guid isPermaLink="false">205-14</guid>
-    <pubDate>Fri, 18 Dec 2026 09:38:37 +0000</pubDate>
-    <source>量子位</source>
-    <description>两位前 Meta 华人研究者创立仿真 RSI 方向公司，其机器人演奏《献给爱丽丝》的视频获得上万点赞。项目聚焦机器人仿真与强化学习能力。华人团队在具身智能仿真方向的创业热度持续上升。</description>
-  </item>
-  <item>
-    <title>Anthropic 投入 1 亿美元验证 AI 生成的生物学猜想</title>
-    <link>https://www.solidot.org/story?sid=86206</link>
-    <guid isPermaLink="false">205-15</guid>
-    <pubDate>Fri, 18 Dec 2026 08:35:43 +0000</pubDate>
-    <source>Solidot</source>
-    <description>Anthropic 称其 Claude 智能体团队通过分析公开基因组数据，两个月内生成数万个新生物学假说，并汇总为 Claude Conjectures 猜想集。公司将提供最高 1 亿美元资金支持独立研究者实验验证，单个获批项目可获 12 万美元初始资助及 10 万美元 Claude 使用额度。部分猜想挑战了现有生物学教科书认知。</description>
-  </item>
-  <item>
-    <title>陶哲轩用 35 页解释 AI 五页证明，一天连发 3 篇论文</title>
-    <link>https://www.qbitai.com/2026/12/517995.html</link>
-    <guid isPermaLink="false">205-16</guid>
-    <pubDate>Sat, 19 Dec 2026 00:44:48 +0000</pubDate>
-    <source>量子位</source>
-    <description>菲尔兹奖得主陶哲轩一天内连发 3 篇论文，用 35 页篇幅解释 AI 给出的 5 页证明。讨论聚焦 AI 参与数学研究后论文价值与叙事方式的变化。这为 AI 辅助科研的可验证性提供了具体样本。</description>
-  </item>
-  <item>
-    <title>分子之心张德强：AI 正推动生物工程走向可编程时代</title>
-    <link>https://www.qbitai.com/2026/12/517993.html</link>
-    <guid isPermaLink="false">205-17</guid>
-    <pubDate>Sat, 19 Dec 2026 00:48:24 +0000</pubDate>
-    <source>量子位</source>
-    <description>分子之心张德强在 MEET2027 上表示，AI 正推动生物工程从结构预测走向功能设计，生命科学迎来关键跃迁。演讲聚焦 AI 在蛋白质与生物分子设计中的应用。AI 与生物工程的结合正从预测走向可编程设计。</description>
-  </item>
-  <item>
-    <title>加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案</title>
-    <link>https://www.solidot.org/story?sid=86204</link>
-    <guid isPermaLink="false">205-18</guid>
-    <pubDate>Fri, 18 Dec 2026 07:51:10 +0000</pubDate>
-    <source>Solidot</source>
-    <description>南加州警方在高速公路追捕中查获价值约 2 亿美元的被盗英伟达计算芯片，并发现第二辆被盗卡车，两人被捕。警方正判断是否属于更大规模犯罪计划。英伟达芯片供不应求导致此类盗窃案频发。</description>
-  </item>
-  <item>
-    <title>AI 热推高内存价格，男子从电竞酒店盗走 70 余根内存条</title>
-    <link>https://www.solidot.org/story?sid=86200</link>
-    <guid isPermaLink="false">205-19</guid>
-    <pubDate>Fri, 18 Dec 2026 05:54:23 +0000</pubDate>
-    <source>Solidot</source>
-    <description>湖北宜城警方破获一起电竞酒店内存条盗窃案，嫌疑人自 10 月以来在 3 家酒店盗走 70 余根内存条，非法获利 4 万余元。报道称 AI 热导致内存短缺、价格高企是作案动机之一。AI 算力需求正外溢到存储与内存供应链。</description>
-  </item>
-  <item>
-    <title>开源设计引擎 MDSS v0.5.0 发布，支持 AI 抓取内部后台生成 Vue 与 AntD 代码</title>
-    <link>https://www.oschina.net/news/504396</link>
-    <guid isPermaLink="false">205-20</guid>
-    <pubDate>Fri, 18 Dec 2026 11:48:46 +0000</pubDate>
-    <source>开源中国</source>
-    <description>OSCHINA 团队开源的设计引擎 MDSS 发布 v0.5.0，支持带登录态抓取内部后台并生成本地产品档案，保存前自动脱敏。代码输出扩展至 7 种主流前端技术栈，并提供后台版本提醒与一键安全升级。该工具面向 AI 辅助前端开发场景。</description>
-  </item>
-  <item>
-    <title>地平线发布下一代 HSD 基座模型与征程 7P，目标千公里接管</title>
-    <link>https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html</link>
-    <guid isPermaLink="false">204-1</guid>
-    <pubDate>Sat, 19 Dec 2026 13:33:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>地平线在 2026 技术生态大会上公布下一代 HSD 基座模型技术进展，提出城区平均关键接管里程从百公里级提升至 1200 公里的目标，并首次亮相面向 L4 级自动驾驶的征程 7P 计算平台与第四代 BPU 黎曼架构。过去一年其 HSD 城区 MPCI 已提升 6 倍，显示智驾竞争正从功能覆盖转向模型能力。</description>
-  </item>
-  <item>
-    <title>地平线星空 6P 与咖咖虾整车智能体操作系统量产，风云 T9L 全球首搭</title>
-    <link>https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html</link>
-    <guid isPermaLink="false">204-2</guid>
-    <pubDate>Sat, 19 Dec 2026 06:37:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>地平线与奇瑞宣布全新风云 T9L 成为全球首款量产搭载星空 6P 舱驾融合芯片与咖咖虾整车智能体操作系统的车型。该方案以单颗芯片统一座舱与智驾计算，替代传统分立架构，标志舱驾融合进入量产上车阶段。</description>
-  </item>
-  <item>
-    <title>阿里、腾讯、字节拟缩减多年内存采购合同并压价</title>
-    <link>https://www.tmtpost.com/8245322.html</link>
-    <guid isPermaLink="false">204-3</guid>
-    <pubDate>Sat, 19 Dec 2026 09:23:08 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>据钛媒体报道，阿里、腾讯、字节三家正与三星、SK 海力士重新谈判，寻求缩减此前已签多年期合同中的内存采购数量并压低价格。此举反映大模型训练与推理的算力投入正从扩张转向精细化，存储成本成为大厂重点管控项。</description>
-  </item>
-  <item>
-    <title>中科曙光发布新一代旗舰超节点，DeepSeek 发布 V4.1-Flash-1214</title>
-    <link>https://www.tmtpost.com/8246516.html</link>
-    <guid isPermaLink="false">204-4</guid>
-    <pubDate>Sat, 19 Dec 2026 07:25:07 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>钛媒体数智周报汇总本周关键进展：中科曙光发布新一代旗舰超节点，DeepSeek 推出 V4.1-Flash-1214，豆包发布世界模型 Seed-World1.0 Preview，千问办公应用首批上架 20 款 SaaS 软件。国产算力底座与模型版本迭代同步推进。</description>
-  </item>
-  <item>
-    <title>新一代全国产超节点发布，运营商集采需求加速扩容</title>
-    <link>https://www.cls.cn/detail/2562692</link>
-    <guid isPermaLink="false">204-5</guid>
-    <pubDate>Sat, 19 Dec 2026 18:35:30 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>财联社报道，新一代全国产超节点发布，运营商相关集采需求加速扩容。国产算力供给与电信运营商采购形成共振，为国产 AI 芯片与整机厂商带来订单增量。</description>
-  </item>
-  <item>
-    <title>紫光股份回应 AI 算力话题：H3C UniPoD S80000 超节点兼容多厂商异构算力</title>
-    <link>https://stock.stockstar.com/RB2026122000000150.shtml</link>
-    <guid isPermaLink="false">204-6</guid>
-    <pubDate>Sat, 19 Dec 2026 23:00:50 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>紫光股份 12 月 19 日回应 AI 算力话题，称 H3C UniPoD S80000 超节点可兼容多厂商异构算力。该定位强调开放兼容，试图在国产算力集群建设中降低单一芯片绑定风险。</description>
-  </item>
-  <item>
-    <title>分析称华为拟产 200 万颗 AI 芯片，面临两大难关</title>
-    <link>https://www.epochtimes.com/gb/26/12/19/n14910527.htm</link>
-    <guid isPermaLink="false">204-7</guid>
-    <pubDate>Sat, 19 Dec 2026 22:10:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>大纪元援引分析称，华为计划生产 200 万颗 AI 芯片，但在先进制程产能与配套供应链上面临两大难关。该数字若兑现，将显著改变国内 AI 芯片供给格局。</description>
   </item>
 </channel></rss>
