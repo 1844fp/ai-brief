@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:01:46.654344",
+ "generated_at": "2026-12-21T09:00:45.606076",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,24 @@
   }
  },
  "reports": [
+  {
+   "id": 211,
+   "task": "github_weekly",
+   "title": "GitHub 每周 AI 高星项目 · 2026-12-21",
+   "created_at": "2026-12-21T01:00:44.527932+00:00",
+   "item_count": 10,
+   "llm_ok": true,
+   "url": "reports/2026-12-21/github_weekly-090044.html"
+  },
+  {
+   "id": 210,
+   "task": "github_weekly",
+   "title": "GitHub 每周 AI 高星项目 · 2026-12-21",
+   "created_at": "2026-12-21T01:00:42.207364+00:00",
+   "item_count": 10,
+   "llm_ok": true,
+   "url": "reports/2026-12-21/github_weekly-090042.html"
+  },
   {
    "id": 209,
    "task": "news_daily_cn",
@@ -1830,6 +1848,246 @@
   }
  ],
  "items": [
+  {
+   "task": "github_weekly",
+   "rank": 1,
+   "title": "Freefall：跨平台语音与屏幕智能体，可接入任意模型",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "source": "GitHub",
+   "summary": "Freefall 是 OpenAI Skydive 的开源替代方案，支持 macOS、Windows 与 Linux，可接入 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型。它实时流式传输屏幕与语音，在用户说话时即开始执行操作，并把快速判断交给轻量决策模型、大模型只负责规划。项目已发布 0.3.0 版本，文档与安装说明较完整，适合希望自托管桌面智能体的开发者与高级用户。",
+   "why": null,
+   "category": "智能体 / 电脑操作",
+   "heat": 5,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 2,
+   "title": "Bob：面向 AI 智能体的单文件 3D 建模与路径追踪引擎",
+   "url": "https://github.com/Bndrwe/bob",
+   "source": "GitHub",
+   "summary": "Bob 是一个 1.15 MB、零依赖的 3D 建模、布光与渲染引擎，专为 AI 智能体设计：智能体编写简短脚本、读取引擎返回的检查信息并自行修正错误，最终输出模型、图片或视频。v1.0.1 版本改进了布尔运算的稳定性并缩小了 GLB 体积，产物可在 Blender 等工具中继续编辑。适合需要让 Agent 生成 3D 内容的开发者，采用 MIT 许可可商用。",
+   "why": null,
+   "category": "3D / 智能体工具",
+   "heat": 5,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 3,
+   "title": "Pretrain Index：Markdown 优先的预训练知识库与轻量图谱",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "source": "GitHub",
+   "summary": "该项目以 Markdown 为核心组织预训练相关知识，收录 354 份规格说明、1,450 条关系边、24 个前沿实验室的模型舰队信息以及 1,104 条经实时校验的来源。它提供 REST 与 Scalar API 以及 MCP 接口，便于智能体直接检索。适合研究大模型训练与基础设施的工程师，文档与接口较完善。",
+   "why": null,
+   "category": "知识库 / 数据工具",
+   "heat": 4,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 4,
+   "title": "Lowb：AI 订阅卡网比价与 API 中转站监控雷达",
+   "url": "https://github.com/xuliang2024/lowb",
+   "source": "GitHub",
+   "summary": "Lowb 聚合 1,440 余家自助小店、39,500 余件商品报价与 170 多个 API 中转站，覆盖 ChatGPT、Claude、Gemini、Grok、Cursor 等订阅与额度产品。它提供 90 天价格历史、30 天心跳监控，并内置零依赖的 AI Agent 采购命令行工具。适合需要比价与稳定性评估的个人开发者和团队，项目有公开文档与在线站点。",
+   "why": null,
+   "category": "数据工具 / 成本监控",
+   "heat": 4,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 5,
+   "title": "fcode：原生 Rust 编码智能体框架，含 TUI 与桌面端",
+   "url": "https://github.com/ftooling/fcode",
+   "source": "GitHub",
+   "summary": "fcode 是用 Rust 编写的编码智能体运行框架，同时提供命令行、Ratatui 终端界面与 Tauri v2 桌面应用，并支持 MCP、ACP 协议与内置的 /swarm 多智能体协作模式。项目强调原生性能与多端一致体验，适合偏好本地化、低资源占用的开发者。仓库较新，文档仍在完善中。",
+   "why": null,
+   "category": "编码智能体 / 开发工具",
+   "heat": 4,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 6,
+   "title": "NanoSkydive：约 900 行的极简桌面与机械臂控制循环",
+   "url": "https://github.com/TianyuCodings/NanoSkydive",
+   "source": "GitHub",
+   "summary": "NanoSkydive 用两个现成视觉模型加一个极小的控制循环，在 macOS 与 Linux 上驱动桌面、网页乃至 MuJoCo 机械臂，全程约 900 行代码，无需训练、无需打包应用。它把「电脑操作智能体」压缩到可读可改的规模，适合研究者与想理解底层机制的学习者。项目为开源代码，文档以 README 为主。",
+   "why": null,
+   "category": "智能体 / 机器人",
+   "heat": 4,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 7,
+   "title": "Glide：macOS 菜单栏实时语音与文本控制应用",
+   "url": "https://github.com/kendrekaran/glide",
+   "source": "GitHub",
+   "summary": "Glide 是开源的 macOS 菜单栏应用，让 AI 模型实时操作电脑：用户通过打字或语音下达指令，模型执行点击、输入与滚动，过程中可随时接管鼠标或要求模型仅做屏幕标注。它支持 Claude Code 本地命令行、OpenCode 免费模型、DeepSeek、Kimi、MiniMax、OpenRouter、Gemini、Groq 以及 Ollama 离线模型。适合 macOS 用户，采用 Swift 编写，文档较完整。",
+   "why": null,
+   "category": "智能体 / 电脑操作",
+   "heat": 4,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 8,
+   "title": "Chicane：面向 AI 攻击者的欺骗式反向代理",
+   "url": "https://github.com/manifold-security/chicane",
+   "source": "GitHub",
+   "summary": "Chicane 是用 Go 编写的开源反向代理，部署在 Web 应用前端，把 AI 攻击智能体与自动化扫描器引导至诱饵文件、伪造凭据与模拟写入，而真实用户不受影响。它采用规则驱动，请求路径上不调用大模型，单实例无外部依赖。适合安全团队与运维工程师，提供快速上手与部署文档。",
+   "why": null,
+   "category": "安全 / 智能体防御",
+   "heat": 4,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 9,
+   "title": "Morel Flash：线性时间语言模型的开源研究实现",
+   "url": "https://github.com/morel-ai-lab/morel-flash",
+   "source": "GitHub",
+   "summary": "Morel Flash 由 MoreL AI（墨理AI）开源，探索线性时间语言模型架构，核心是 delta 规则矩阵记忆、衰减门控与半滑动窗口注意力的组合。项目面向长上下文场景降低计算与显存开销，支持 ROCm 环境。适合关注线性注意力与高效推理的研究者，目前以研究代码形态发布。",
+   "why": null,
+   "category": "模型架构 / 推理加速",
+   "heat": 3,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 10,
+   "title": "Chotu-TTS：一兆字节的流式语音合成，单核约 100 倍实时",
+   "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+   "source": "GitHub",
+   "summary": "Chotu-TTS 是一个约 1 MB 的流式文本转语音模型，在单个 CPU 核心上可达约 100 倍实时速度，支持离线运行，并提供 Python 与基于 ONNX + WebAssembly 的浏览器版本。它面向大模型语音智能体与边缘设备，降低语音交互的部署门槛。项目为开源代码，适合嵌入式与前端开发者。",
+   "why": null,
+   "category": "语音 / 边缘推理",
+   "heat": 3,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 1,
+   "title": "Freefall：跨平台语音与屏幕智能体，支持任意模型",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "source": "GitHub",
+   "summary": "Freefall 是面向 macOS、Windows 与 Linux 的语音加屏幕智能体，可接入 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型，在用户说话的同时流式读取屏幕并开始执行操作。其核心设计是把快速判断交给小模型、把规划交给大模型，以降低延迟。项目已发布 0.3.0 版本，Windows 与 Linux 仍为预览状态，适合希望自建桌面操作智能体的开发者与重度用户。",
+   "why": null,
+   "category": "桌面智能体 / 计算机操作",
+   "heat": 5,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 2,
+   "title": "Bob：面向 AI 智能体的 3D 建模、布光与路径追踪引擎",
+   "url": "https://github.com/Bndrwe/bob",
+   "source": "GitHub",
+   "summary": "Bob 是一个单文件 1.15MB、无外部依赖的 3D 建模与渲染引擎，专为 AI 智能体设计：智能体编写简短脚本、读取引擎返回的检查信息并自行修正，最终产出模型、图片或视频。v1.0.1 版本改进了布尔运算的稳定性并缩小了 GLB 体积，产物可在 Blender 等工具中继续编辑。适合需要让编码代理完成 3D 内容生成的团队，文档与 FAQ 齐备。",
+   "why": null,
+   "category": "3D / 智能体工具",
+   "heat": 4,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 3,
+   "title": "Pretrain Index：Markdown 优先的预训练知识库与轻量图谱",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "source": "GitHub",
+   "summary": "该项目以 Markdown 为核心组织预训练相关知识，收录 354 份规格说明、1450 条关系边、24 个前沿实验室的模型舰队信息与 1104 条经在线核验的来源，并提供 REST、Scalar API 与 MCP 接口。它解决的是大模型预训练与选型信息分散、难以检索的问题，适合模型研究者、基础设施工程师与需要接入知识库的智能体。项目文档与 API 较为完整。",
+   "why": null,
+   "category": "知识库 / 数据工具",
+   "heat": 4,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 4,
+   "title": "Lowb：AI 订阅卡网比价与 API 中转站监控雷达",
+   "url": "https://github.com/xuliang2024/lowb",
+   "source": "GitHub",
+   "summary": "Lowb 聚合 1440 余家自助小店、39500 余件在售商品与 170 多个 API 中转站，覆盖 ChatGPT、Claude、Gemini、Grok、Cursor 等订阅与额度商品，提供 90 天价格历史、30 天心跳监控与可用率数据。项目内置零依赖的 AI Agent 采购命令行工具，适合需要比价与稳定性评估的个人用户和小团队。需注意其数据来自第三方卡网，商用与合规性需自行评估。",
+   "why": null,
+   "category": "数据工具 / 成本监控",
+   "heat": 4,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 5,
+   "title": "fcode：原生 Rust 编码智能体框架，含 CLI、TUI 与桌面端",
+   "url": "https://github.com/ftooling/fcode",
+   "source": "GitHub",
+   "summary": "fcode 用 Rust 实现了编码智能体运行框架，同时提供命令行、Ratatui 终端界面与 Tauri v2 桌面应用，支持 MCP 与 ACP 协议，并内置 /swarm 多智能体协作模式。它面向希望摆脱 Node 运行时、追求单二进制分发与低资源占用的开发者。项目创建时间较短，文档与社区生态仍在建设中。",
+   "why": null,
+   "category": "编码智能体 / 开发框架",
+   "heat": 3,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 6,
+   "title": "NanoSkydive：约 900 行的极简桌面与机械臂操作智能体",
+   "url": "https://github.com/TianyuCodings/NanoSkydive",
+   "source": "GitHub",
+   "summary": "NanoSkydive 用两个现成视觉模型加一个极小的控制循环，在 macOS 与 Linux 上驱动桌面、网页甚至 MuJoCo 机械臂，全部代码约 900 行，无需训练、无需独立应用。它把计算机操作智能体的核心逻辑压缩到可读规模，适合研究者、教学场景与想理解底层机制的开发者。项目为研究性质，生产可用性有限。",
+   "why": null,
+   "category": "桌面智能体 / 研究",
+   "heat": 3,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 7,
+   "title": "Qwen4-8G-Turbo：8GB 显存运行 35B 本地推理引擎",
+   "url": "https://github.com/appergb/Qwen4-8G-Turbo",
+   "source": "GitHub",
+   "summary": "该项目宣称在普通 8GB 显存笔记本上以 186.67 tok/s 运行 Qwen4-35B-A3B 无审查版本，支持约 100 万 token 上下文与 99.80% 的智能体前缀缓存，并重构为兼容 OpenAI Responses API 的网关，支持多密钥鉴权与租户隔离。它面向希望本地部署大模型、避免云端订阅的开发者。目前以便携包与基准测试为主，完整源码尚未放出，商用需谨慎评估。",
+   "why": null,
+   "category": "推理加速 / 本地部署",
+   "heat": 3,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 8,
+   "title": "MoreL Flash：线性时间语言模型研究实现",
+   "url": "https://github.com/morel-ai-lab/morel-flash",
+   "source": "GitHub",
+   "summary": "MoreL Flash 由 MoreL AI（墨理AI）开源，采用 delta-rule 矩阵记忆、衰减门控与半滑动窗口注意力组合，探索线性时间复杂度的语言模型架构，并支持 ROCm 环境。它面向关注长上下文效率与线性注意力路线的研究者与模型工程师。项目处于研究阶段，文档与训练配方仍在完善。",
+   "why": null,
+   "category": "模型架构 / 研究",
+   "heat": 3,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 9,
+   "title": "Chotu-TTS：1MB 流式语音合成，单核约 100 倍实时",
+   "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+   "source": "GitHub",
+   "summary": "Chotu-TTS 是一个约 1MB 的流式文本转语音模型，在单个 CPU 核心上可达到约 100 倍实时速度，支持离线运行，并提供 Python 与基于 ONNX 加 WebAssembly 的浏览器端两种形态。它专为 LLM 语音智能体与边缘设备设计，解决端侧语音合成体积大、依赖云服务的问题。项目较新，文档与多语言支持仍在补充。",
+   "why": null,
+   "category": "语音合成 / 端侧 AI",
+   "heat": 3,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 10,
+   "title": "Chicane：面向 AI 攻击者的欺骗式反向代理",
+   "url": "https://github.com/manifold-security/chicane",
+   "source": "GitHub",
+   "summary": "Chicane 是用 Go 编写的反向代理，部署在 Web 应用前端，将 AI 攻击智能体与自动化扫描器引导至诱饵文件、虚假凭据与模拟写入路径，而真实用户不受影响。其规则基于配置、请求路径上不调用大模型，单实例无外部依赖，适合安全团队与运维工程师用于主动防御。项目提供文档与基准测试，但实际防护效果需结合自身环境验证。",
+   "why": null,
+   "category": "AI 安全 / 防御",
+   "heat": 3,
+   "published": null
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,

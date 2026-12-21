@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 每周 AI 高星项目 · 2026-12-21</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1a1d24;--muted:#6b7280;--line:#e5e7eb;--accent:#2563eb;--warn:#b45309}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:28px 20px 80px}
+header.top{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;border-radius:14px;
+ padding:26px 28px;margin-bottom:22px}
+header.top h1{margin:0 0 6px;font-size:26px;line-height:1.3}
+header.top .sub{opacity:.9;font-size:14px}
+.overview{background:#eef4ff;border-left:4px solid var(--accent);border-radius:8px;
+ padding:16px 18px;margin:0 0 22px;white-space:pre-wrap}
+h2.group{font-size:19px;margin:30px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;
+ padding:18px 20px;margin-bottom:14px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+article h3{margin:0 0 8px;font-size:18px;line-height:1.45}
+article h3 .idx{color:var(--accent);font-weight:700;margin-right:6px}
+.meta{color:var(--muted);font-size:13px;margin-bottom:10px}
+.summary{margin:0 0 10px}
+.why{color:#334155;background:#f8fafc;border-radius:8px;padding:8px 12px;font-size:14px;margin:0 0 10px}
+.why b{color:var(--accent)}
+.link{font-size:14px;word-break:break-all}
+.link a{color:var(--accent);text-decoration:none}
+.link a:hover{text-decoration:underline}
+.orig{color:var(--muted);font-size:12px;margin-top:6px}
+.badge{display:inline-block;background:#fee2e2;color:#b91c1c;border-radius:6px;
+ padding:0 6px;font-size:12px;margin-left:6px}
+footer{color:var(--muted);font-size:13px;margin-top:34px}
+details.health{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-top:26px}
+details.health summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;margin-top:12px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f3f4f6}
+.notes{background:#fffbeb;border-left:4px solid var(--warn);border-radius:8px;padding:12px 16px;margin-top:22px;font-size:14px}
+nav a{color:var(--accent);margin-right:14px;text-decoration:none;font-size:14px}
+</style></head><body><div class="wrap">
+<header class="top">
+  <h1>GitHub 每周 AI 高星项目 · 2026-12-21</h1>
+  <div class="sub">统计区间：最近 7 天新创建/活跃的 AI 相关仓库，按 Star 排序取前十 ｜ 生成于 2026-12-21 09:00</div>
+  <div class="sub">生成时间 2026-12-21 09:00（北京时间） ｜
+    抓取 137 条 ｜ 入选 10 条 ｜ 大模型摘要 ｜ 网络：境外源经代理 http://127.0.0.1:7897</div>
+  <nav style="margin-top:10px"><a href="../../index.html">首页</a><a href="../../index.html">← 返回看板首页</a></nav>
+</header>
+<div class="overview">本周 GitHub AI 高星项目呈现三条主线：一是桌面与计算机操作智能体（computer-use）集中爆发，多个项目以「开源版 OpenAI Skydive」为定位，覆盖 macOS、Windows、Linux 并支持任意模型；二是面向 AI 智能体的专业工具链快速细分，从 3D 建模渲染、BIM 工程技能到代码审查、文档生成，均以 MCP 或 Agent Skills 形式接入编码代理；三是推理与训练侧出现轻量化探索，包括 8GB 显存运行 35B 模型的推理引擎、线性注意力语言模型与单文件 MoE 架构实现。此外，AI 订阅与 API 中转比价、AI 股票评分等数据工具也获得可观关注，反映出开发者对成本与行情信息的需求。整体看，智能体生态正从「能对话」转向「能操作、能调用专业工具、能自检」，但部分高星项目仍处于早期或仅提供便携包，生态成熟度差异明显。</div><article>
+<h3><span class="idx">1.</span>Freefall：跨平台语音与屏幕智能体，支持任意模型<span class="badge">★★★★★</span></h3>
+<div class="meta">⭐ 36.2k · Python · GitHub</div>
+<p class="summary">Freefall 是面向 macOS、Windows 与 Linux 的语音加屏幕智能体，可接入 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型，在用户说话的同时流式读取屏幕并开始执行操作。其核心设计是把快速判断交给小模型、把规划交给大模型，以降低延迟。项目已发布 0.3.0 版本，Windows 与 Linux 仍为预览状态，适合希望自建桌面操作智能体的开发者与重度用户。</p>
+<p class="why"><b>为什么重要</b>：以 3.6 万 Star 成为本周最热项目，代表「开源版 OpenAI Skydive」这一赛道已形成规模关注。</p>
+<div class="link">原文链接：<a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">https://github.com/walidboulanouar/freefall</a></div>
+<div class="orig">原标题：walidboulanouar/freefall</div>
+</article><article>
+<h3><span class="idx">2.</span>Bob：面向 AI 智能体的 3D 建模、布光与路径追踪引擎<span class="badge">★★★★</span></h3>
+<div class="meta">⭐ 2.4k · Python · GitHub</div>
+<p class="summary">Bob 是一个单文件 1.15MB、无外部依赖的 3D 建模与渲染引擎，专为 AI 智能体设计：智能体编写简短脚本、读取引擎返回的检查信息并自行修正，最终产出模型、图片或视频。v1.0.1 版本改进了布尔运算的稳定性并缩小了 GLB 体积，产物可在 Blender 等工具中继续编辑。适合需要让编码代理完成 3D 内容生成的团队，文档与 FAQ 齐备。</p>
+<p class="why"><b>为什么重要</b>：把 3D 创作能力封装成智能体可自检的工具，填补了编码代理在三维内容生成上的空白。</p>
+<div class="link">原文链接：<a href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener">https://github.com/Bndrwe/bob</a></div>
+<div class="orig">原标题：Bndrwe/bob</div>
+</article><article>
+<h3><span class="idx">3.</span>Pretrain Index：Markdown 优先的预训练知识库与轻量图谱<span class="badge">★★★★</span></h3>
+<div class="meta">⭐ 859 · TypeScript · GitHub</div>
+<p class="summary">该项目以 Markdown 为核心组织预训练相关知识，收录 354 份规格说明、1450 条关系边、24 个前沿实验室的模型舰队信息与 1104 条经在线核验的来源，并提供 REST、Scalar API 与 MCP 接口。它解决的是大模型预训练与选型信息分散、难以检索的问题，适合模型研究者、基础设施工程师与需要接入知识库的智能体。项目文档与 API 较为完整。</p>
+<p class="why"><b>为什么重要</b>：以结构化知识库加 MCP 的方式服务预训练决策，是本周少见的「数据与知识基础设施」类高星项目。</p>
+<div class="link">原文链接：<a href="https://github.com/Sudhendra/pretrain-index" target="_blank" rel="noopener">https://github.com/Sudhendra/pretrain-index</a></div>
+<div class="orig">原标题：Sudhendra/pretrain-index</div>
+</article><article>
+<h3><span class="idx">4.</span>Lowb：AI 订阅卡网比价与 API 中转站监控雷达<span class="badge">★★★★</span></h3>
+<div class="meta">⭐ 851 · TypeScript · GitHub</div>
+<p class="summary">Lowb 聚合 1440 余家自助小店、39500 余件在售商品与 170 多个 API 中转站，覆盖 ChatGPT、Claude、Gemini、Grok、Cursor 等订阅与额度商品，提供 90 天价格历史、30 天心跳监控与可用率数据。项目内置零依赖的 AI Agent 采购命令行工具，适合需要比价与稳定性评估的个人用户和小团队。需注意其数据来自第三方卡网，商用与合规性需自行评估。</p>
+<p class="why"><b>为什么重要</b>：直击 AI 订阅与 API 采购信息不透明的痛点，以可核验的历史价格与可用率形成差异化。</p>
+<div class="link">原文链接：<a href="https://github.com/xuliang2024/lowb" target="_blank" rel="noopener">https://github.com/xuliang2024/lowb</a></div>
+<div class="orig">原标题：xuliang2024/lowb</div>
+</article><article>
+<h3><span class="idx">5.</span>fcode：原生 Rust 编码智能体框架，含 CLI、TUI 与桌面端<span class="badge">★★★</span></h3>
+<div class="meta">⭐ 193 · Rust · GitHub</div>
+<p class="summary">fcode 用 Rust 实现了编码智能体运行框架，同时提供命令行、Ratatui 终端界面与 Tauri v2 桌面应用，支持 MCP 与 ACP 协议，并内置 /swarm 多智能体协作模式。它面向希望摆脱 Node 运行时、追求单二进制分发与低资源占用的开发者。项目创建时间较短，文档与社区生态仍在建设中。</p>
+<p class="why"><b>为什么重要</b>：在编码智能体普遍依赖 Python 或 Node 的背景下，原生 Rust 实现提供了性能与分发上的另一种选择。</p>
+<div class="link">原文链接：<a href="https://github.com/ftooling/fcode" target="_blank" rel="noopener">https://github.com/ftooling/fcode</a></div>
+<div class="orig">原标题：ftooling/fcode</div>
+</article><article>
+<h3><span class="idx">6.</span>NanoSkydive：约 900 行的极简桌面与机械臂操作智能体<span class="badge">★★★</span></h3>
+<div class="meta">⭐ 168 · Python · GitHub</div>
+<p class="summary">NanoSkydive 用两个现成视觉模型加一个极小的控制循环，在 macOS 与 Linux 上驱动桌面、网页甚至 MuJoCo 机械臂，全部代码约 900 行，无需训练、无需独立应用。它把计算机操作智能体的核心逻辑压缩到可读规模，适合研究者、教学场景与想理解底层机制的开发者。项目为研究性质，生产可用性有限。</p>
+<p class="why"><b>为什么重要</b>：以极小代码量复现桌面操作智能体的关键闭环，是理解 computer-use 原理的高性价比样本。</p>
+<div class="link">原文链接：<a href="https://github.com/TianyuCodings/NanoSkydive" target="_blank" rel="noopener">https://github.com/TianyuCodings/NanoSkydive</a></div>
+<div class="orig">原标题：TianyuCodings/NanoSkydive</div>
+</article><article>
+<h3><span class="idx">7.</span>Qwen4-8G-Turbo：8GB 显存运行 35B 本地推理引擎<span class="badge">★★★</span></h3>
+<div class="meta">⭐ 41 · Python · GitHub</div>
+<p class="summary">该项目宣称在普通 8GB 显存笔记本上以 186.67 tok/s 运行 Qwen4-35B-A3B 无审查版本，支持约 100 万 token 上下文与 99.80% 的智能体前缀缓存，并重构为兼容 OpenAI Responses API 的网关，支持多密钥鉴权与租户隔离。它面向希望本地部署大模型、避免云端订阅的开发者。目前以便携包与基准测试为主，完整源码尚未放出，商用需谨慎评估。</p>
+<p class="why"><b>为什么重要</b>：低显存运行大参数模型是本地推理的长期痛点，该项目给出了激进的性能宣称，值得持续验证。</p>
+<div class="link">原文链接：<a href="https://github.com/appergb/Qwen4-8G-Turbo" target="_blank" rel="noopener">https://github.com/appergb/Qwen4-8G-Turbo</a></div>
+<div class="orig">原标题：appergb/Qwen4-8G-Turbo</div>
+</article><article>
+<h3><span class="idx">8.</span>MoreL Flash：线性时间语言模型研究实现<span class="badge">★★★</span></h3>
+<div class="meta">⭐ 111 · Python · GitHub</div>
+<p class="summary">MoreL Flash 由 MoreL AI（墨理AI）开源，采用 delta-rule 矩阵记忆、衰减门控与半滑动窗口注意力组合，探索线性时间复杂度的语言模型架构，并支持 ROCm 环境。它面向关注长上下文效率与线性注意力路线的研究者与模型工程师。项目处于研究阶段，文档与训练配方仍在完善。</p>
+<p class="why"><b>为什么重要</b>：线性注意力是降低长上下文计算成本的重要方向，该实现给出了可复现的架构组合。</p>
+<div class="link">原文链接：<a href="https://github.com/morel-ai-lab/morel-flash" target="_blank" rel="noopener">https://github.com/morel-ai-lab/morel-flash</a></div>
+<div class="orig">原标题：morel-ai-lab/morel-flash</div>
+</article><article>
+<h3><span class="idx">9.</span>Chotu-TTS：1MB 流式语音合成，单核约 100 倍实时<span class="badge">★★★</span></h3>
+<div class="meta">⭐ 83 · JavaScript · GitHub</div>
+<p class="summary">Chotu-TTS 是一个约 1MB 的流式文本转语音模型，在单个 CPU 核心上可达到约 100 倍实时速度，支持离线运行，并提供 Python 与基于 ONNX 加 WebAssembly 的浏览器端两种形态。它专为 LLM 语音智能体与边缘设备设计，解决端侧语音合成体积大、依赖云服务的问题。项目较新，文档与多语言支持仍在补充。</p>
+<p class="why"><b>为什么重要</b>：把流式 TTS 压缩到 1MB 并可在浏览器离线运行，为端侧语音智能体提供了轻量方案。</p>
+<div class="link">原文链接：<a href="https://github.com/zhu-j-faceonlive/Chotu-TTS" target="_blank" rel="noopener">https://github.com/zhu-j-faceonlive/Chotu-TTS</a></div>
+<div class="orig">原标题：zhu-j-faceonlive/Chotu-TTS</div>
+</article><article>
+<h3><span class="idx">10.</span>Chicane：面向 AI 攻击者的欺骗式反向代理<span class="badge">★★★</span></h3>
+<div class="meta">⭐ 162 · Go · GitHub</div>
+<p class="summary">Chicane 是用 Go 编写的反向代理，部署在 Web 应用前端，将 AI 攻击智能体与自动化扫描器引导至诱饵文件、虚假凭据与模拟写入路径，而真实用户不受影响。其规则基于配置、请求路径上不调用大模型，单实例无外部依赖，适合安全团队与运维工程师用于主动防御。项目提供文档与基准测试，但实际防护效果需结合自身环境验证。</p>
+<p class="why"><b>为什么重要</b>：在智能体被用于自动化攻击的背景下，以低成本欺骗层消耗攻击者，是安全侧的新思路。</p>
+<div class="link">原文链接：<a href="https://github.com/manifold-security/chicane" target="_blank" rel="noopener">https://github.com/manifold-security/chicane</a></div>
+<div class="orig">原标题：manifold-security/chicane</div>
+</article>
+<details class="health"><summary>数据源健康（1 个源）</summary>
+<table><tr><th>来源</th><th>类型</th><th>抓取</th><th>保留</th><th>耗时</th><th>状态</th></tr>
+<tr><td>GitHub</td><td>github</td><td>137</td><td>137</td><td>14.6s</td><td>正常</td></tr></table></details>
+<footer>由 AI 情报助手生成 · 2026-12-21 09:00:42</footer>
+</div></body></html>

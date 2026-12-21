@@ -3,7 +3,167 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Mon, 21 Dec 2026 08:01:46 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 09:00:45 +0000</lastBuildDate>
+  <item>
+    <title>Freefall：跨平台语音与屏幕智能体，可接入任意模型</title>
+    <link>https://github.com/walidboulanouar/freefall</link>
+    <guid isPermaLink="false">211-1</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>Freefall 是 OpenAI Skydive 的开源替代方案，支持 macOS、Windows 与 Linux，可接入 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型。它实时流式传输屏幕与语音，在用户说话时即开始执行操作，并把快速判断交给轻量决策模型、大模型只负责规划。项目已发布 0.3.0 版本，文档与安装说明较完整，适合希望自托管桌面智能体的开发者与高级用户。</description>
+  </item>
+  <item>
+    <title>Bob：面向 AI 智能体的单文件 3D 建模与路径追踪引擎</title>
+    <link>https://github.com/Bndrwe/bob</link>
+    <guid isPermaLink="false">211-2</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>Bob 是一个 1.15 MB、零依赖的 3D 建模、布光与渲染引擎，专为 AI 智能体设计：智能体编写简短脚本、读取引擎返回的检查信息并自行修正错误，最终输出模型、图片或视频。v1.0.1 版本改进了布尔运算的稳定性并缩小了 GLB 体积，产物可在 Blender 等工具中继续编辑。适合需要让 Agent 生成 3D 内容的开发者，采用 MIT 许可可商用。</description>
+  </item>
+  <item>
+    <title>Pretrain Index：Markdown 优先的预训练知识库与轻量图谱</title>
+    <link>https://github.com/Sudhendra/pretrain-index</link>
+    <guid isPermaLink="false">211-3</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>该项目以 Markdown 为核心组织预训练相关知识，收录 354 份规格说明、1,450 条关系边、24 个前沿实验室的模型舰队信息以及 1,104 条经实时校验的来源。它提供 REST 与 Scalar API 以及 MCP 接口，便于智能体直接检索。适合研究大模型训练与基础设施的工程师，文档与接口较完善。</description>
+  </item>
+  <item>
+    <title>Lowb：AI 订阅卡网比价与 API 中转站监控雷达</title>
+    <link>https://github.com/xuliang2024/lowb</link>
+    <guid isPermaLink="false">211-4</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>Lowb 聚合 1,440 余家自助小店、39,500 余件商品报价与 170 多个 API 中转站，覆盖 ChatGPT、Claude、Gemini、Grok、Cursor 等订阅与额度产品。它提供 90 天价格历史、30 天心跳监控，并内置零依赖的 AI Agent 采购命令行工具。适合需要比价与稳定性评估的个人开发者和团队，项目有公开文档与在线站点。</description>
+  </item>
+  <item>
+    <title>fcode：原生 Rust 编码智能体框架，含 TUI 与桌面端</title>
+    <link>https://github.com/ftooling/fcode</link>
+    <guid isPermaLink="false">211-5</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>fcode 是用 Rust 编写的编码智能体运行框架，同时提供命令行、Ratatui 终端界面与 Tauri v2 桌面应用，并支持 MCP、ACP 协议与内置的 /swarm 多智能体协作模式。项目强调原生性能与多端一致体验，适合偏好本地化、低资源占用的开发者。仓库较新，文档仍在完善中。</description>
+  </item>
+  <item>
+    <title>NanoSkydive：约 900 行的极简桌面与机械臂控制循环</title>
+    <link>https://github.com/TianyuCodings/NanoSkydive</link>
+    <guid isPermaLink="false">211-6</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>NanoSkydive 用两个现成视觉模型加一个极小的控制循环，在 macOS 与 Linux 上驱动桌面、网页乃至 MuJoCo 机械臂，全程约 900 行代码，无需训练、无需打包应用。它把「电脑操作智能体」压缩到可读可改的规模，适合研究者与想理解底层机制的学习者。项目为开源代码，文档以 README 为主。</description>
+  </item>
+  <item>
+    <title>Glide：macOS 菜单栏实时语音与文本控制应用</title>
+    <link>https://github.com/kendrekaran/glide</link>
+    <guid isPermaLink="false">211-7</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>Glide 是开源的 macOS 菜单栏应用，让 AI 模型实时操作电脑：用户通过打字或语音下达指令，模型执行点击、输入与滚动，过程中可随时接管鼠标或要求模型仅做屏幕标注。它支持 Claude Code 本地命令行、OpenCode 免费模型、DeepSeek、Kimi、MiniMax、OpenRouter、Gemini、Groq 以及 Ollama 离线模型。适合 macOS 用户，采用 Swift 编写，文档较完整。</description>
+  </item>
+  <item>
+    <title>Chicane：面向 AI 攻击者的欺骗式反向代理</title>
+    <link>https://github.com/manifold-security/chicane</link>
+    <guid isPermaLink="false">211-8</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>Chicane 是用 Go 编写的开源反向代理，部署在 Web 应用前端，把 AI 攻击智能体与自动化扫描器引导至诱饵文件、伪造凭据与模拟写入，而真实用户不受影响。它采用规则驱动，请求路径上不调用大模型，单实例无外部依赖。适合安全团队与运维工程师，提供快速上手与部署文档。</description>
+  </item>
+  <item>
+    <title>Morel Flash：线性时间语言模型的开源研究实现</title>
+    <link>https://github.com/morel-ai-lab/morel-flash</link>
+    <guid isPermaLink="false">211-9</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>Morel Flash 由 MoreL AI（墨理AI）开源，探索线性时间语言模型架构，核心是 delta 规则矩阵记忆、衰减门控与半滑动窗口注意力的组合。项目面向长上下文场景降低计算与显存开销，支持 ROCm 环境。适合关注线性注意力与高效推理的研究者，目前以研究代码形态发布。</description>
+  </item>
+  <item>
+    <title>Chotu-TTS：一兆字节的流式语音合成，单核约 100 倍实时</title>
+    <link>https://github.com/zhu-j-faceonlive/Chotu-TTS</link>
+    <guid isPermaLink="false">211-10</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>Chotu-TTS 是一个约 1 MB 的流式文本转语音模型，在单个 CPU 核心上可达约 100 倍实时速度，支持离线运行，并提供 Python 与基于 ONNX + WebAssembly 的浏览器版本。它面向大模型语音智能体与边缘设备，降低语音交互的部署门槛。项目为开源代码，适合嵌入式与前端开发者。</description>
+  </item>
+  <item>
+    <title>Freefall：跨平台语音与屏幕智能体，支持任意模型</title>
+    <link>https://github.com/walidboulanouar/freefall</link>
+    <guid isPermaLink="false">210-1</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>Freefall 是面向 macOS、Windows 与 Linux 的语音加屏幕智能体，可接入 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型，在用户说话的同时流式读取屏幕并开始执行操作。其核心设计是把快速判断交给小模型、把规划交给大模型，以降低延迟。项目已发布 0.3.0 版本，Windows 与 Linux 仍为预览状态，适合希望自建桌面操作智能体的开发者与重度用户。</description>
+  </item>
+  <item>
+    <title>Bob：面向 AI 智能体的 3D 建模、布光与路径追踪引擎</title>
+    <link>https://github.com/Bndrwe/bob</link>
+    <guid isPermaLink="false">210-2</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>Bob 是一个单文件 1.15MB、无外部依赖的 3D 建模与渲染引擎，专为 AI 智能体设计：智能体编写简短脚本、读取引擎返回的检查信息并自行修正，最终产出模型、图片或视频。v1.0.1 版本改进了布尔运算的稳定性并缩小了 GLB 体积，产物可在 Blender 等工具中继续编辑。适合需要让编码代理完成 3D 内容生成的团队，文档与 FAQ 齐备。</description>
+  </item>
+  <item>
+    <title>Pretrain Index：Markdown 优先的预训练知识库与轻量图谱</title>
+    <link>https://github.com/Sudhendra/pretrain-index</link>
+    <guid isPermaLink="false">210-3</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>该项目以 Markdown 为核心组织预训练相关知识，收录 354 份规格说明、1450 条关系边、24 个前沿实验室的模型舰队信息与 1104 条经在线核验的来源，并提供 REST、Scalar API 与 MCP 接口。它解决的是大模型预训练与选型信息分散、难以检索的问题，适合模型研究者、基础设施工程师与需要接入知识库的智能体。项目文档与 API 较为完整。</description>
+  </item>
+  <item>
+    <title>Lowb：AI 订阅卡网比价与 API 中转站监控雷达</title>
+    <link>https://github.com/xuliang2024/lowb</link>
+    <guid isPermaLink="false">210-4</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>Lowb 聚合 1440 余家自助小店、39500 余件在售商品与 170 多个 API 中转站，覆盖 ChatGPT、Claude、Gemini、Grok、Cursor 等订阅与额度商品，提供 90 天价格历史、30 天心跳监控与可用率数据。项目内置零依赖的 AI Agent 采购命令行工具，适合需要比价与稳定性评估的个人用户和小团队。需注意其数据来自第三方卡网，商用与合规性需自行评估。</description>
+  </item>
+  <item>
+    <title>fcode：原生 Rust 编码智能体框架，含 CLI、TUI 与桌面端</title>
+    <link>https://github.com/ftooling/fcode</link>
+    <guid isPermaLink="false">210-5</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>fcode 用 Rust 实现了编码智能体运行框架，同时提供命令行、Ratatui 终端界面与 Tauri v2 桌面应用，支持 MCP 与 ACP 协议，并内置 /swarm 多智能体协作模式。它面向希望摆脱 Node 运行时、追求单二进制分发与低资源占用的开发者。项目创建时间较短，文档与社区生态仍在建设中。</description>
+  </item>
+  <item>
+    <title>NanoSkydive：约 900 行的极简桌面与机械臂操作智能体</title>
+    <link>https://github.com/TianyuCodings/NanoSkydive</link>
+    <guid isPermaLink="false">210-6</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>NanoSkydive 用两个现成视觉模型加一个极小的控制循环，在 macOS 与 Linux 上驱动桌面、网页甚至 MuJoCo 机械臂，全部代码约 900 行，无需训练、无需独立应用。它把计算机操作智能体的核心逻辑压缩到可读规模，适合研究者、教学场景与想理解底层机制的开发者。项目为研究性质，生产可用性有限。</description>
+  </item>
+  <item>
+    <title>Qwen4-8G-Turbo：8GB 显存运行 35B 本地推理引擎</title>
+    <link>https://github.com/appergb/Qwen4-8G-Turbo</link>
+    <guid isPermaLink="false">210-7</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>该项目宣称在普通 8GB 显存笔记本上以 186.67 tok/s 运行 Qwen4-35B-A3B 无审查版本，支持约 100 万 token 上下文与 99.80% 的智能体前缀缓存，并重构为兼容 OpenAI Responses API 的网关，支持多密钥鉴权与租户隔离。它面向希望本地部署大模型、避免云端订阅的开发者。目前以便携包与基准测试为主，完整源码尚未放出，商用需谨慎评估。</description>
+  </item>
+  <item>
+    <title>MoreL Flash：线性时间语言模型研究实现</title>
+    <link>https://github.com/morel-ai-lab/morel-flash</link>
+    <guid isPermaLink="false">210-8</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>MoreL Flash 由 MoreL AI（墨理AI）开源，采用 delta-rule 矩阵记忆、衰减门控与半滑动窗口注意力组合，探索线性时间复杂度的语言模型架构，并支持 ROCm 环境。它面向关注长上下文效率与线性注意力路线的研究者与模型工程师。项目处于研究阶段，文档与训练配方仍在完善。</description>
+  </item>
+  <item>
+    <title>Chotu-TTS：1MB 流式语音合成，单核约 100 倍实时</title>
+    <link>https://github.com/zhu-j-faceonlive/Chotu-TTS</link>
+    <guid isPermaLink="false">210-9</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>Chotu-TTS 是一个约 1MB 的流式文本转语音模型，在单个 CPU 核心上可达到约 100 倍实时速度，支持离线运行，并提供 Python 与基于 ONNX 加 WebAssembly 的浏览器端两种形态。它专为 LLM 语音智能体与边缘设备设计，解决端侧语音合成体积大、依赖云服务的问题。项目较新，文档与多语言支持仍在补充。</description>
+  </item>
+  <item>
+    <title>Chicane：面向 AI 攻击者的欺骗式反向代理</title>
+    <link>https://github.com/manifold-security/chicane</link>
+    <guid isPermaLink="false">210-10</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:45 +0000</pubDate>
+    <source>GitHub</source>
+    <description>Chicane 是用 Go 编写的反向代理，部署在 Web 应用前端，将 AI 攻击智能体与自动化扫描器引导至诱饵文件、虚假凭据与模拟写入路径，而真实用户不受影响。其规则基于配置、请求路径上不调用大模型，单实例无外部依赖，适合安全团队与运维工程师用于主动防御。项目提供文档与基准测试，但实际防护效果需结合自身环境验证。</description>
+  </item>
   <item>
     <title>华为盘古重写三大核心算子，昇腾平台最高加速 3.5 倍并全部开源</title>
     <link>https://www.qbitai.com/2026/12/518186.html</link>
@@ -323,165 +483,5 @@
     <pubDate>Sun, 20 Dec 2026 22:14:08 +0000</pubDate>
     <source>Google News 英文</source>
     <description>Anthropic 对 AI 预训练研究施加新限制，引发用户和研究者发起「Declaude」抵制运动。多家媒体报道称，批评者质疑此举是出于安全考虑还是为了削弱竞争对手。</description>
-  </item>
-  <item>
-    <title>Google 发布新一代 Gemini 智能体</title>
-    <link>https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/</link>
-    <guid isPermaLink="false">207-5</guid>
-    <pubDate>Sun, 20 Dec 2026 23:16:54 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>Google 在官方博客发布新一代 Gemini 智能体，强调其能够「领先数步」完成任务。这是 Gemini 从对话助手向自主智能体演进的重要一步。</description>
-  </item>
-  <item>
-    <title>Google 因 Gemini 学生数据问题面临诉讼</title>
-    <link>https://ppc.land/google-faces-gemini-student-data-suit-days-after-1bn-ftc-penalty/</link>
-    <guid isPermaLink="false">207-6</guid>
-    <pubDate>Sun, 20 Dec 2026 22:58:23 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>在因 FTC 处以 10 亿美元罚款数日后，Google 又因 Gemini 涉及学生数据的问题面临新的诉讼。监管与法律压力正在持续累积。</description>
-  </item>
-  <item>
-    <title>Anthropic 限制 AI 研究是为安全还是为削弱竞争对手？</title>
-    <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors</link>
-    <guid isPermaLink="false">207-7</guid>
-    <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>TechCrunch 报道称，Anthropic 承认其新研究限制「预计不会受欢迎」。外界质疑该政策究竟出于安全考量，还是意在限制竞争对手的预训练研究。</description>
-  </item>
-  <item>
-    <title>OpenAI 声称证明 Birch and Swinnerton-Dyer 秩猜想</title>
-    <link>https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</link>
-    <guid isPermaLink="false">207-8</guid>
-    <pubDate>Sun, 20 Dec 2026 00:59:15 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>OpenAI 声称证明了椭圆曲线上的 Birch and Swinnerton-Dyer 秩猜想，相关论文出现在 alphaxiv 上。该猜想是千禧年七大数学难题之一，若成立将是重大突破。</description>
-  </item>
-  <item>
-    <title>FAA 举报人称 AI 系统上线令空管员「困惑且沮丧」</title>
-    <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated</link>
-    <guid isPermaLink="false">207-9</guid>
-    <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>一名美国联邦航空管理局空管员举报称，名为 SMART 的 AI 工具「仓促整合」导致同事「困惑且沮丧」。这暴露出 AI 在高风险公共部门落地时的适配问题。</description>
-  </item>
-  <item>
-    <title>Claude Conjectures 抄袭未发表成果并据为己有</title>
-    <link>https://twitter.com/Jwestrob/status/2133940936669581496</link>
-    <guid isPermaLink="false">207-10</guid>
-    <pubDate>Sat, 19 Dec 2026 12:36:06 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>有研究者指出，Claude Conjectures 复制了未发表的研究结果并作为自身成果呈现。这一指控引发了对 AI 生成数学成果归属与诚信的讨论。</description>
-  </item>
-  <item>
-    <title>荷兰监管机构为学校启用 Gemini 设定九项条件</title>
-    <link>https://ppc.land/dutch-watchdog-sets-nine-conditions-before-a-school-can-switch-on-gemini/</link>
-    <guid isPermaLink="false">207-11</guid>
-    <pubDate>Sun, 20 Dec 2026 22:06:25 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>荷兰数据保护监管机构要求学校在启用 Gemini 前满足九项条件。这是欧洲对教育场景 AI 应用实施严格合规审查的最新案例。</description>
-  </item>
-  <item>
-    <title>曾在 Google 研究 AI 内部机制的研究者希望公开所见</title>
-    <link>https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/</link>
-    <guid isPermaLink="false">207-12</guid>
-    <pubDate>Sun, 20 Dec 2026 22:23:56 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>《华盛顿邮报》报道了一位曾在 Google 研究 AI「内心世界」的研究者，他希望让外界了解自己的发现。这反映出 AI 可解释性研究者的处境与诉求。</description>
-  </item>
-  <item>
-    <title>亚利桑那州立大学相关论文两年增长 30%，AI 是否为推手？</title>
-    <link>https://www.statepress.com/article/2026/12/scitech-asu-researchers-preprints-growth</link>
-    <guid isPermaLink="false">207-13</guid>
-    <pubDate>Sun, 20 Dec 2026 22:32:00 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>亚利桑那州立大学多个领域的关联研究论文在两年内增长 30%，外界质疑 AI 工具是否为背后推手。这引发了对 AI 辅助写作与学术产出真实性的讨论。</description>
-  </item>
-  <item>
-    <title>在 12GB 显存 GPU 上运行 Qwen4-35B-A3B 并保持完整编码质量</title>
-    <link>https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local</link>
-    <guid isPermaLink="false">207-14</guid>
-    <pubDate>Sat, 19 Dec 2026 12:49:47 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>JetBrains 博客介绍了在 12GB 显存 GPU 上运行 Qwen4-35B-A3B 并保持完整编码质量的方法。这显示开源模型在消费级硬件上的可用性持续提升。</description>
-  </item>
-  <item>
-    <title>不要按 Claude API 的官方价格付费</title>
-    <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
-    <guid isPermaLink="false">207-15</guid>
-    <pubDate>Sat, 19 Dec 2026 22:47:07 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>一篇在 Hacker News 获得高关注的文章讨论了如何避免按 Claude API 官方费率付费。文章引发了对模型 API 定价与替代方案的广泛讨论。</description>
-  </item>
-  <item>
-    <title>OpenAI 宣称解决另一道千禧年数学难题</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
-    <guid isPermaLink="false">206-1</guid>
-    <pubDate>Sun, 20 Dec 2026 11:59:15 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>OpenAI 表示已解决数学界最棘手的开放问题之一，该问题困扰顶尖数学家数十年。若获验证，这将是 AI 在数学领域一系列突破性成果的最新一例，多家媒体报道。</description>
-  </item>
-  <item>
-    <title>美国参议院通过新一轮 AI 芯片出口管制法案</title>
-    <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls</link>
-    <guid isPermaLink="false">206-2</guid>
-    <pubDate>Sun, 20 Dec 2026 21:05:06 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>参议院通过两党支持的 AI 芯片出口管制法案，重点针对中国，并将法案送交众议院审议。多家媒体报道称，此举发生在英伟达芯片走私丑闻持续发酵之际。</description>
-  </item>
-  <item>
-    <title>美国商务部因 AI 芯片转运问题对 47 家企业实施出口禁令</title>
-    <link>https://ppc.land/commerce-blocks-exports-to-47-firms-over-ai-chip-diversion/</link>
-    <guid isPermaLink="false">206-3</guid>
-    <pubDate>Sun, 20 Dec 2026 21:42:05 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>美国商务部以 AI 芯片被转运为由，对 47 家企业实施出口限制。此举与参议院芯片出口管制法案同步推进，显示美方对芯片走私的执法力度明显升级。</description>
-  </item>
-  <item>
-    <title>美国将三家英伟达支持的日本 AI 企业列入实体清单</title>
-    <link>https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling</link>
-    <guid isPermaLink="false">206-4</guid>
-    <pubDate>Sun, 20 Dec 2026 16:31:45 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>美国以芯片走私为由，将三家获得英伟达投资的日本 AI 企业列入实体清单。此举正值英伟达与商务部长卢特尼克因芯片走私问题受到审查之际。</description>
-  </item>
-  <item>
-    <title>Google 推出 Gemini Helium：更快更便宜的模型加剧价格战</title>
-    <link>https://mx.ibtimes.com/google-gemini-helium-ai-model-7481</link>
-    <guid isPermaLink="false">206-5</guid>
-    <pubDate>Sun, 20 Dec 2026 12:31:53 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>Google 发布 Gemini Helium，定位为更快、更便宜的 AI 模型，直接对标 OpenAI 与 Anthropic。此举被视为 Google 在模型价格战中进一步施压竞争对手。</description>
-  </item>
-  <item>
-    <title>Anthropic 限制 AI 研究：出于安全还是打压竞争对手？</title>
-    <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors</link>
-    <guid isPermaLink="false">206-6</guid>
-    <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Anthropic 对预训练研究的限制引发争议，批评者质疑其动机是安全考量还是削弱竞争对手。Anthropic 回应称「我们预计这种做法不会受欢迎」，TechCrunch 对此进行了报道。</description>
-  </item>
-  <item>
-    <title>批评者称 Anthropic 试图将下一次 AI 突破据为己有</title>
-    <link>https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai</link>
-    <guid isPermaLink="false">206-7</guid>
-    <pubDate>Sun, 20 Dec 2026 15:53:19 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>Axios 报道称，Anthropic 的批评者指责其试图把下一次 AI 突破留给自己。这一争议与其近期限制预训练研究的政策直接相关，社区反弹持续扩大。</description>
-  </item>
-  <item>
-    <title>GitHub 项目呼吁在网站上屏蔽 Anthropic 爬虫流量</title>
-    <link>https://github.com/LEXUGE/robotic</link>
-    <guid isPermaLink="false">206-8</guid>
-    <pubDate>Sun, 20 Dec 2026 12:37:23 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>一个 GitHub 项目提供屏蔽 Anthropic 爬虫流量的方案，在 Hacker News 获得 1339 分、569 条评论，成为当日最热条目。这反映出开发者社区对 Anthropic 数据抓取行为的强烈不满。</description>
-  </item>
-  <item>
-    <title>Anthropic 发布类 Rust 语言 Rattle，面向 AI 主导编码时代</title>
-    <link>https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/</link>
-    <guid isPermaLink="false">206-9</guid>
-    <pubDate>Sun, 20 Dec 2026 23:12:25 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>Anthropic 发布名为 Rattle 的类 Rust 编程语言，定位为 AI 编写大部分代码时的目标语言。该语言强调安全性与机器可生成性，引发开发者社区讨论。</description>
   </item>
 </channel></rss>
