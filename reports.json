@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:01:00.361332",
+ "generated_at": "2026-12-21T08:01:46.654344",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 209,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-21",
+   "created_at": "2026-12-21T00:01:45.621624+00:00",
+   "item_count": 18,
+   "llm_ok": true,
+   "url": "reports/2026-12-21/news_daily_cn-080145.html"
+  },
   {
    "id": 208,
    "task": "news_daily_cn",
@@ -1821,6 +1830,222 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "华为盘古重写三大核心算子，昇腾平台最高加速 3.5 倍并全部开源",
+   "url": "https://www.qbitai.com/2026/12/518186.html",
+   "source": "量子位",
+   "summary": "华为盘古团队重写了三个核心算子，在昇腾平台上实现最高 3.5 倍加速，并已将成果全部开源。其思路从「算得更少」转向「硬件代价最小」，针对昇腾架构做底层优化。这是国产算力软件栈在算子层补齐短板的关键动作，有助于降低国产芯片的迁移与调优成本。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-20T13:10:09+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "美国参议院通过 AI 芯片出口管制法案，提交众议院审议",
+   "url": "https://www.unite.ai/zh-cn/senate-passes-ai-chip-export-control-package-sending-it-to-house/",
+   "source": "Google News 中文",
+   "summary": "美国参议院通过一项针对先进 AI 芯片出口的严厉管制方案，下一步将提交众议院审议。多家媒体报道称，该法案旨在进一步收紧中国获取先进算力芯片的渠道。若最终落地，将直接影响国内大模型训练与推理的算力供给节奏。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 5,
+   "published": "2026-12-20T18:14:03+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "第二届地平线技术生态大会：发布征程 7P、BPU 黎曼与整车智能体操作系统",
+   "url": "https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html",
+   "source": "雷锋网",
+   "summary": "地平线在深圳举办第二届技术生态大会，创始人余凯提出物理 AI 大幕拉开，并展示面向 L4 的超级计算平台征程 7P、物理 AI 原生计算架构 BPU 黎曼、HSD 下一代基座模型以及整车智能体操作系统咖咖虾 KKClaw。大会覆盖智能汽车与具身智能，千余位产业决策者参会。地平线明确要成为物理 AI 领域的全球计算平台。",
+   "why": null,
+   "category": "智能驾驶与具身智能",
+   "heat": 5,
+   "published": "2026-12-20T06:53:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "北京人形发布「共生计划」，5 年 30 亿元扶持具身智能生态",
+   "url": "https://www.stdaily.com/web/gdxw/2026-12/20/content_633295.html",
+   "source": "Google News 中文",
+   "summary": "北京人形机器人创新中心发布「共生计划」，计划 5 年内投入 30 亿元扶持具身智能生态。该计划面向产业链上下游的开发者与合作伙伴，意在加速人形机器人从样机走向量产。这是国内具身智能领域规模较大的生态扶持动作之一。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-20T13:31:22+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "北京人形中试验证平台实现「机器人造机器人」，完成 7 项核心工艺",
+   "url": "https://www.ithome.com/1/044/835.htm",
+   "source": "IT之家",
+   "summary": "北京人形机器人创新中心 CTO 唐剑介绍，其中试验证平台已在国内率先落地「机器人智造机器人」产线，完成头部轴承压装、芯片安装、航插头装配等 7 项核心工艺的自主精密作业。该平台占地 9700 平方米，具备年产能 5000 台套能力，平均 1 小时可完成一台整机组装。方案强调跨任务泛化与自进化，可适配不同装配需求。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-20T14:24:29+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "Anthropic 限制下一代 Opus 用于大模型预训练研究，业界公开反对",
+   "url": "https://www.qbitai.com/2026/12/518018.html",
+   "source": "量子位",
+   "summary": "Anthropic 宣布扩大 AI 研究安全限制，从下一代 Claude Opus 模型起禁止外部用户将其用于大语言模型预训练相关研究，但自家模型不受此限。英伟达官方账号发文称「试图限制研究让我们感到困惑」，马斯克、杨立昆、Hugging Face CEO 等也公开反对。多家媒体报道了这一争议。",
+   "why": null,
+   "category": "AI 治理与安全",
+   "heat": 4,
+   "published": "2026-12-20T07:02:36+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "北京市首个人工智能安全产业园在朝阳开园，360 担任链主企业",
+   "url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
+   "source": "雷锋网",
+   "summary": "北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园在电子城国际电子总部开园，定位为人工智能安全产业创新策源地与特色集聚区。360 集团作为链主企业提供技术支持，电子城高科负责空间运营。北京市已将「人工智能安全治理能力建设」列入「十五五」重大工程包。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 4,
+   "published": "2026-12-20T11:12:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "蔚来李斌：芯片价格涨了好几倍，还得感谢供应商愿意供货",
+   "url": "https://www.ithome.com/1/044/829.htm",
+   "source": "IT之家",
+   "summary": "蔚来创始人李斌在 NIO DAY 后表示，芯片价格已上涨数倍，车企仍需感谢供应商愿意供货。他指出电池、芯片等与智能电动汽车相关的强势供应链盈利突出，而转型较慢的传统供应商承压明显。蔚来称有信心实现全年 Non-GAAP 盈利。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-20T13:34:28+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制",
+   "url": "https://www.qbitai.com/2026/12/518015.html",
+   "source": "量子位",
+   "summary": "优必选发布 Thinker-RSI，把递归自我改进机制引入人形机器人的全身控制，构建机器人持续学习与自我进化的新范式。该工作从世界预测走向自主进化，试图解决人形机器人在真实环境中泛化能力不足的问题。这是国内人形机器人厂商在算法范式上的一次主动探索。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-20T07:04:25+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "开源模型调用量反超闭源，大模型竞争重心转向实际应用",
+   "url": "https://www.csdn.net/detail/weixin_29035405/304186",
+   "source": "Google News 中文",
+   "summary": "有统计显示开源模型的调用量已反超闭源模型，大模型竞争重心正从参数与榜单转向实际应用落地。这一变化意味着企业选型更看重成本与可定制性，而非单一模型能力上限。对国内开源模型厂商而言，这是扩大生态份额的窗口期。",
+   "why": null,
+   "category": "大模型与开源",
+   "heat": 4,
+   "published": "2026-12-20T11:27:34+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "面壁智能姚远：端侧 AI 已至「撞线前夜」，模型与硬件协同边界被重新定义",
+   "url": "https://www.qbitai.com/2026/12/518200.html",
+   "source": "量子位",
+   "summary": "面壁智能姚远在 MEET2027 上提出端侧 AI 已到「撞线前夜」，模型与硬件的协同边界正在被重新定义。其观点指向端侧模型在参数规模、推理效率与硬件适配上的新一轮平衡。端侧 AI 被视为大模型落地手机、PC 与车载场景的关键路径。",
+   "why": null,
+   "category": "端侧 AI",
+   "heat": 3,
+   "published": "2026-12-20T13:21:15+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "紫东太初分享 AI4S 新实践：多模态大模型如何重塑科学研究",
+   "url": "https://www.qbitai.com/2026/12/518027.html",
+   "source": "量子位",
+   "summary": "紫东太初团队在 MEET2027 上介绍多模态大模型在科学研究中的应用实践，提出科学大模型正在突破人类感知极限。内容覆盖 AI4S 在科研流程中的具体落地方式。这是国内科学大模型方向少有的系统性实践分享。",
+   "why": null,
+   "category": "大模型与科研",
+   "heat": 3,
+   "published": "2026-12-20T09:23:58+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "DeepSeek 缓存为何保留 72 小时？梁文锋称「打工人也要过周末」",
+   "url": "https://www.tmtpost.com/8246901.html",
+   "source": "钛媒体",
+   "summary": "DeepSeek 缓存保留 72 小时的设计引发讨论，梁文锋回应称「打工人也要过周末」，并借此谈到幻方量化的工程与成本思路。该细节反映 DeepSeek 在推理成本控制上的取舍逻辑。对开发者而言，缓存策略直接影响调用成本与体验。",
+   "why": null,
+   "category": "大模型与开源",
+   "heat": 3,
+   "published": "2026-12-20T08:46:15+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "赛力斯推出面向家庭的物理 AI 助手，从 4S 店场景延伸至客厅",
+   "url": "https://www.qbitai.com/2026/12/518025.html",
+   "source": "量子位",
+   "summary": "赛力斯发布一款定位家庭场景的物理 AI 助手，试图把汽车渠道积累的能力延伸到客厅。产品主打「真能过日子」，针对家用机器人买完吃灰的痛点做场景设计。这是车企向具身智能消费级产品跨界的一次尝试。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 3,
+   "published": "2026-12-20T09:19:59+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "智元联合创始人熊彦当选开放原子人形机器人开源社区工委会主席",
+   "url": "https://m.sohu.com/a/1117471620_100171209?scm",
+   "source": "Google News 中文",
+   "summary": "智元机器人联合创始人熊彦当选开放原子人形机器人开源社区工作委员会主席。该社区依托开放原子开源基金会，推动人形机器人软硬件开源协作。国内人形机器人开源生态的组织化程度进一步提升。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 3,
+   "published": "2026-12-20T15:32:17+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "美光单季净利 472 亿美元，HBM 盈利却不及普通内存",
+   "url": "https://www.tmtpost.com/8246915.html",
+   "source": "钛媒体",
+   "summary": "美光单季净利润达 472 亿美元，但 HBM 的盈利表现反而不及普通内存，原因是产能优先分配给了 AI 大厂。这一反差说明 AI 存储的定价与产能分配仍由头部客户主导。对国内存储与算力产业链而言，HBM 供需格局值得持续跟踪。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-20T05:37:26+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "WorkBuddy、千问办公、豆包工作横向对比：五位重度用户的真实体验",
+   "url": "https://www.tmtpost.com/8246734.html",
+   "source": "钛媒体",
+   "summary": "钛媒体邀请五位重度用户对 WorkBuddy、千问办公、豆包工作三款 AI 办公产品做横向体验对比。内容聚焦谁更懂打工人日常任务，而非参数对比。这类一线用户观察对判断 AI 办公产品的真实落地程度有参考价值。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-20T09:00:32+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+   "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ",
+   "source": "InfoQ 中文",
+   "summary": "AICon 2026 北京站结束，近 90 位嘉宾围绕 AI Agent 的规模化落地与工程边界展开讨论。议题集中在 Agent 从演示走向生产环境时遇到的可靠性、成本与工程治理问题。这反映国内技术社区对 Agent 的关注已从概念转向工程实践。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-20T15:33:42+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,

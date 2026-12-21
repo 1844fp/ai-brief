@@ -3,7 +3,151 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Mon, 21 Dec 2026 08:01:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 08:01:46 +0000</lastBuildDate>
+  <item>
+    <title>华为盘古重写三大核心算子，昇腾平台最高加速 3.5 倍并全部开源</title>
+    <link>https://www.qbitai.com/2026/12/518186.html</link>
+    <guid isPermaLink="false">209-1</guid>
+    <pubDate>Sun, 20 Dec 2026 13:10:09 +0000</pubDate>
+    <source>量子位</source>
+    <description>华为盘古团队重写了三个核心算子，在昇腾平台上实现最高 3.5 倍加速，并已将成果全部开源。其思路从「算得更少」转向「硬件代价最小」，针对昇腾架构做底层优化。这是国产算力软件栈在算子层补齐短板的关键动作，有助于降低国产芯片的迁移与调优成本。</description>
+  </item>
+  <item>
+    <title>美国参议院通过 AI 芯片出口管制法案，提交众议院审议</title>
+    <link>https://www.unite.ai/zh-cn/senate-passes-ai-chip-export-control-package-sending-it-to-house/</link>
+    <guid isPermaLink="false">209-2</guid>
+    <pubDate>Sun, 20 Dec 2026 18:14:03 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>美国参议院通过一项针对先进 AI 芯片出口的严厉管制方案，下一步将提交众议院审议。多家媒体报道称，该法案旨在进一步收紧中国获取先进算力芯片的渠道。若最终落地，将直接影响国内大模型训练与推理的算力供给节奏。</description>
+  </item>
+  <item>
+    <title>第二届地平线技术生态大会：发布征程 7P、BPU 黎曼与整车智能体操作系统</title>
+    <link>https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html</link>
+    <guid isPermaLink="false">209-3</guid>
+    <pubDate>Sun, 20 Dec 2026 06:53:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>地平线在深圳举办第二届技术生态大会，创始人余凯提出物理 AI 大幕拉开，并展示面向 L4 的超级计算平台征程 7P、物理 AI 原生计算架构 BPU 黎曼、HSD 下一代基座模型以及整车智能体操作系统咖咖虾 KKClaw。大会覆盖智能汽车与具身智能，千余位产业决策者参会。地平线明确要成为物理 AI 领域的全球计算平台。</description>
+  </item>
+  <item>
+    <title>北京人形发布「共生计划」，5 年 30 亿元扶持具身智能生态</title>
+    <link>https://www.stdaily.com/web/gdxw/2026-12/20/content_633295.html</link>
+    <guid isPermaLink="false">209-4</guid>
+    <pubDate>Sun, 20 Dec 2026 13:31:22 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>北京人形机器人创新中心发布「共生计划」，计划 5 年内投入 30 亿元扶持具身智能生态。该计划面向产业链上下游的开发者与合作伙伴，意在加速人形机器人从样机走向量产。这是国内具身智能领域规模较大的生态扶持动作之一。</description>
+  </item>
+  <item>
+    <title>北京人形中试验证平台实现「机器人造机器人」，完成 7 项核心工艺</title>
+    <link>https://www.ithome.com/1/044/835.htm</link>
+    <guid isPermaLink="false">209-5</guid>
+    <pubDate>Sun, 20 Dec 2026 14:24:29 +0000</pubDate>
+    <source>IT之家</source>
+    <description>北京人形机器人创新中心 CTO 唐剑介绍，其中试验证平台已在国内率先落地「机器人智造机器人」产线，完成头部轴承压装、芯片安装、航插头装配等 7 项核心工艺的自主精密作业。该平台占地 9700 平方米，具备年产能 5000 台套能力，平均 1 小时可完成一台整机组装。方案强调跨任务泛化与自进化，可适配不同装配需求。</description>
+  </item>
+  <item>
+    <title>Anthropic 限制下一代 Opus 用于大模型预训练研究，业界公开反对</title>
+    <link>https://www.qbitai.com/2026/12/518018.html</link>
+    <guid isPermaLink="false">209-6</guid>
+    <pubDate>Sun, 20 Dec 2026 07:02:36 +0000</pubDate>
+    <source>量子位</source>
+    <description>Anthropic 宣布扩大 AI 研究安全限制，从下一代 Claude Opus 模型起禁止外部用户将其用于大语言模型预训练相关研究，但自家模型不受此限。英伟达官方账号发文称「试图限制研究让我们感到困惑」，马斯克、杨立昆、Hugging Face CEO 等也公开反对。多家媒体报道了这一争议。</description>
+  </item>
+  <item>
+    <title>北京市首个人工智能安全产业园在朝阳开园，360 担任链主企业</title>
+    <link>https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html</link>
+    <guid isPermaLink="false">209-7</guid>
+    <pubDate>Sun, 20 Dec 2026 11:12:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园在电子城国际电子总部开园，定位为人工智能安全产业创新策源地与特色集聚区。360 集团作为链主企业提供技术支持，电子城高科负责空间运营。北京市已将「人工智能安全治理能力建设」列入「十五五」重大工程包。</description>
+  </item>
+  <item>
+    <title>蔚来李斌：芯片价格涨了好几倍，还得感谢供应商愿意供货</title>
+    <link>https://www.ithome.com/1/044/829.htm</link>
+    <guid isPermaLink="false">209-8</guid>
+    <pubDate>Sun, 20 Dec 2026 13:34:28 +0000</pubDate>
+    <source>IT之家</source>
+    <description>蔚来创始人李斌在 NIO DAY 后表示，芯片价格已上涨数倍，车企仍需感谢供应商愿意供货。他指出电池、芯片等与智能电动汽车相关的强势供应链盈利突出，而转型较慢的传统供应商承压明显。蔚来称有信心实现全年 Non-GAAP 盈利。</description>
+  </item>
+  <item>
+    <title>优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制</title>
+    <link>https://www.qbitai.com/2026/12/518015.html</link>
+    <guid isPermaLink="false">209-9</guid>
+    <pubDate>Sun, 20 Dec 2026 07:04:25 +0000</pubDate>
+    <source>量子位</source>
+    <description>优必选发布 Thinker-RSI，把递归自我改进机制引入人形机器人的全身控制，构建机器人持续学习与自我进化的新范式。该工作从世界预测走向自主进化，试图解决人形机器人在真实环境中泛化能力不足的问题。这是国内人形机器人厂商在算法范式上的一次主动探索。</description>
+  </item>
+  <item>
+    <title>开源模型调用量反超闭源，大模型竞争重心转向实际应用</title>
+    <link>https://www.csdn.net/detail/weixin_29035405/304186</link>
+    <guid isPermaLink="false">209-10</guid>
+    <pubDate>Sun, 20 Dec 2026 11:27:34 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>有统计显示开源模型的调用量已反超闭源模型，大模型竞争重心正从参数与榜单转向实际应用落地。这一变化意味着企业选型更看重成本与可定制性，而非单一模型能力上限。对国内开源模型厂商而言，这是扩大生态份额的窗口期。</description>
+  </item>
+  <item>
+    <title>面壁智能姚远：端侧 AI 已至「撞线前夜」，模型与硬件协同边界被重新定义</title>
+    <link>https://www.qbitai.com/2026/12/518200.html</link>
+    <guid isPermaLink="false">209-11</guid>
+    <pubDate>Sun, 20 Dec 2026 13:21:15 +0000</pubDate>
+    <source>量子位</source>
+    <description>面壁智能姚远在 MEET2027 上提出端侧 AI 已到「撞线前夜」，模型与硬件的协同边界正在被重新定义。其观点指向端侧模型在参数规模、推理效率与硬件适配上的新一轮平衡。端侧 AI 被视为大模型落地手机、PC 与车载场景的关键路径。</description>
+  </item>
+  <item>
+    <title>紫东太初分享 AI4S 新实践：多模态大模型如何重塑科学研究</title>
+    <link>https://www.qbitai.com/2026/12/518027.html</link>
+    <guid isPermaLink="false">209-12</guid>
+    <pubDate>Sun, 20 Dec 2026 09:23:58 +0000</pubDate>
+    <source>量子位</source>
+    <description>紫东太初团队在 MEET2027 上介绍多模态大模型在科学研究中的应用实践，提出科学大模型正在突破人类感知极限。内容覆盖 AI4S 在科研流程中的具体落地方式。这是国内科学大模型方向少有的系统性实践分享。</description>
+  </item>
+  <item>
+    <title>DeepSeek 缓存为何保留 72 小时？梁文锋称「打工人也要过周末」</title>
+    <link>https://www.tmtpost.com/8246901.html</link>
+    <guid isPermaLink="false">209-13</guid>
+    <pubDate>Sun, 20 Dec 2026 08:46:15 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>DeepSeek 缓存保留 72 小时的设计引发讨论，梁文锋回应称「打工人也要过周末」，并借此谈到幻方量化的工程与成本思路。该细节反映 DeepSeek 在推理成本控制上的取舍逻辑。对开发者而言，缓存策略直接影响调用成本与体验。</description>
+  </item>
+  <item>
+    <title>赛力斯推出面向家庭的物理 AI 助手，从 4S 店场景延伸至客厅</title>
+    <link>https://www.qbitai.com/2026/12/518025.html</link>
+    <guid isPermaLink="false">209-14</guid>
+    <pubDate>Sun, 20 Dec 2026 09:19:59 +0000</pubDate>
+    <source>量子位</source>
+    <description>赛力斯发布一款定位家庭场景的物理 AI 助手，试图把汽车渠道积累的能力延伸到客厅。产品主打「真能过日子」，针对家用机器人买完吃灰的痛点做场景设计。这是车企向具身智能消费级产品跨界的一次尝试。</description>
+  </item>
+  <item>
+    <title>智元联合创始人熊彦当选开放原子人形机器人开源社区工委会主席</title>
+    <link>https://m.sohu.com/a/1117471620_100171209?scm</link>
+    <guid isPermaLink="false">209-15</guid>
+    <pubDate>Sun, 20 Dec 2026 15:32:17 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>智元机器人联合创始人熊彦当选开放原子人形机器人开源社区工作委员会主席。该社区依托开放原子开源基金会，推动人形机器人软硬件开源协作。国内人形机器人开源生态的组织化程度进一步提升。</description>
+  </item>
+  <item>
+    <title>美光单季净利 472 亿美元，HBM 盈利却不及普通内存</title>
+    <link>https://www.tmtpost.com/8246915.html</link>
+    <guid isPermaLink="false">209-16</guid>
+    <pubDate>Sun, 20 Dec 2026 05:37:26 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>美光单季净利润达 472 亿美元，但 HBM 的盈利表现反而不及普通内存，原因是产能优先分配给了 AI 大厂。这一反差说明 AI 存储的定价与产能分配仍由头部客户主导。对国内存储与算力产业链而言，HBM 供需格局值得持续跟踪。</description>
+  </item>
+  <item>
+    <title>WorkBuddy、千问办公、豆包工作横向对比：五位重度用户的真实体验</title>
+    <link>https://www.tmtpost.com/8246734.html</link>
+    <guid isPermaLink="false">209-17</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:32 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>钛媒体邀请五位重度用户对 WorkBuddy、千问办公、豆包工作三款 AI 办公产品做横向体验对比。内容聚焦谁更懂打工人日常任务，而非参数对比。这类一线用户观察对判断 AI 办公产品的真实落地程度有参考价值。</description>
+  </item>
+  <item>
+    <title>AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界</title>
+    <link>https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ</link>
+    <guid isPermaLink="false">209-18</guid>
+    <pubDate>Sun, 20 Dec 2026 15:33:42 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>AICon 2026 北京站结束，近 90 位嘉宾围绕 AI Agent 的规模化落地与工程边界展开讨论。议题集中在 Agent 从演示走向生产环境时遇到的可靠性、成本与工程治理问题。这反映国内技术社区对 Agent 的关注已从概念转向工程实践。</description>
+  </item>
   <item>
     <title>华为盘古重写三大核心算子，昇腾最高加速 3.5 倍并全部开源</title>
     <link>https://www.qbitai.com/2026/12/518186.html</link>
@@ -339,149 +483,5 @@
     <pubDate>Sun, 20 Dec 2026 23:12:25 +0000</pubDate>
     <source>Google News 英文</source>
     <description>Anthropic 发布名为 Rattle 的类 Rust 编程语言，定位为 AI 编写大部分代码时的目标语言。该语言强调安全性与机器可生成性，引发开发者社区讨论。</description>
-  </item>
-  <item>
-    <title>实测 OpenAI 桌面智能体 Skydive：在 iPhone 上几乎跟不上它的速度</title>
-    <link>https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up</link>
-    <guid isPermaLink="false">206-10</guid>
-    <pubDate>Sun, 20 Dec 2026 10:30:00 +0000</pubDate>
-    <source>Wired AI</source>
-    <description>Wired 记者在 iPhone 上实测 OpenAI 桌面智能体 Skydive，它玩 Candy Crush、回复 TikTok 私信，还就一双 Doc Martens 靴子讨价还价，最终省下 20 美元。记者形容其速度快得令人不安。</description>
-  </item>
-  <item>
-    <title>AI 安全研究者 Neel Nanda 因安全担忧离开 Google DeepMind</title>
-    <link>https://americanbazaaronline.com/2026/12/20/neel-nanda-google-deepmind-resigns-ai-safety-495025/</link>
-    <guid isPermaLink="false">206-11</guid>
-    <pubDate>Sun, 20 Dec 2026 23:02:11 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>印度裔研究员 Neel Nanda 因 AI 安全担忧离开 Google DeepMind，并警告 AI 发展速度过快，以「AI 切尔诺贝利」形容潜在风险。该消息由《印度时报》报道。</description>
-  </item>
-  <item>
-    <title>日本 AI 工作组呼吁对高性能 AI 提供方设定强制性安全义务</title>
-    <link>https://tokyobrief.com/articles/japan-ai-working-group-binding-safety-duties-public-comment</link>
-    <guid isPermaLink="false">206-12</guid>
-    <pubDate>Sun, 20 Dec 2026 16:12:25 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>日本 AI 工作组建议对高性能 AI 提供方施加具有约束力的安全义务。该提案若落地，将成为日本 AI 监管从指导性转向强制性的重要一步。</description>
-  </item>
-  <item>
-    <title>研究者获取到所有人 Gemini 聊天标题的实时数据流</title>
-    <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
-    <guid isPermaLink="false">206-13</guid>
-    <pubDate>Sun, 20 Dec 2026 19:52:05 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>一名研究者披露其获取到所有用户 Gemini 聊天标题的实时数据流，并在博客中公开了漏洞细节。该事件在 Hacker News 获得 270 分，引发对 AI 产品隐私设计的质疑。</description>
-  </item>
-  <item>
-    <title>Meta 发布 Muse Video 2 视频生成模型</title>
-    <link>https://dev.meta.ai/models/muse-video</link>
-    <guid isPermaLink="false">206-14</guid>
-    <pubDate>Sat, 19 Dec 2026 01:23:13 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Meta 推出 Muse Video 2 视频生成模型，在 Hacker News 获得 117 分、91 条评论。该模型是 Meta 在视频生成赛道的最新动作，与 OpenAI、Google 的同类产品形成竞争。</description>
-  </item>
-  <item>
-    <title>FAA 举报人称 AI 系统上线让空管人员困惑沮丧</title>
-    <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated</link>
-    <guid isPermaLink="false">206-15</guid>
-    <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>一名美国联邦航空管理局空管人员举报称，名为 SMART 的 AI 工具「仓促整合」导致同事「困惑且沮丧」。该举报引发对 AI 在高风险关键基础设施中部署节奏的质疑。</description>
-  </item>
-  <item>
-    <title>年轻人担忧 AI 抢走工作，越来越多证据表明他们是对的</title>
-    <link>https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19</link>
-    <guid isPermaLink="false">206-16</guid>
-    <pubDate>Sat, 19 Dec 2026 20:04:52 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>路透社报道称，年轻人普遍担忧 AI 取代其工作，而越来越多的证据支持这一担忧。该报道在 Hacker News 获得 75 分，反映就业焦虑正在成为社会议题。</description>
-  </item>
-  <item>
-    <title>DeepSeek 开源高性能分布式文件系统 3FS</title>
-    <link>https://github.com/deepseek-ai/3fs</link>
-    <guid isPermaLink="false">206-17</guid>
-    <pubDate>Sun, 20 Dec 2026 18:22:56 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>DeepSeek 在 GitHub 开源高性能分布式文件系统 3FS，在 Hacker News 获得 229 分。该系统面向大规模 AI 训练场景，是 DeepSeek 基础设施栈的公开部分。</description>
-  </item>
-  <item>
-    <title>Manifold 开源 Chicane，用于防御 AI 驱动的网络攻击</title>
-    <link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
-    <guid isPermaLink="false">206-18</guid>
-    <pubDate>Sat, 19 Dec 2026 17:41:33 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>安全公司 Manifold 开源名为 Chicane 的 Web 诱饵工具，用于防御 AI 驱动的攻击。该工具在 Hacker News 获得 90 分，属于 AI 安全攻防领域的新进展。</description>
-  </item>
-  <item>
-    <title>地平线发布征程 7P 与 HSD 下一代基座模型，物理 AI 加速落地</title>
-    <link>https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html</link>
-    <guid isPermaLink="false">205-1</guid>
-    <pubDate>Sat, 19 Dec 2026 06:45:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>地平线在 2026 技术生态大会上发布面向 L4 级自动驾驶的超级计算平台征程 7P、HSD 下一代基座模型，以及面向具身智能的 HoloWorld 开源模型框架，星空 6P 与咖咖虾已量产上车。公司同时提出下一代智驾冲击千公里一次接管的目标。这标志着国产智驾芯片厂商正从车载计算向物理 AI 通用底座延伸。</description>
-  </item>
-  <item>
-    <title>地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管</title>
-    <link>https://www.ifanr.com/1702630</link>
-    <guid isPermaLink="false">205-2</guid>
-    <pubDate>Fri, 18 Dec 2026 13:57:09 +0000</pubDate>
-    <source>爱范儿</source>
-    <description>地平线发布新一代旗舰智驾芯片征程 7P，并披露下一代 HSD 方案将目标定为千公里一次接管。公司明确表示并不只想做汽车智驾，正把能力向更广的物理 AI 场景延伸。多家媒体报道了同一场技术生态大会。</description>
-  </item>
-  <item>
-    <title>燧原科技登陆 A 股，科创板补强 DSA 架构算力拼图</title>
-    <link>https://www.cls.cn/detail/2480563</link>
-    <guid isPermaLink="false">205-3</guid>
-    <pubDate>Sat, 19 Dec 2026 17:46:27 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>燧原科技正式登陆 A 股科创板，以 DSA 架构补强国产算力版图。报道称其所在的万亿市值产业集群已全面成型。国产 AI 芯片厂商的资本化进程正在提速。</description>
-  </item>
-  <item>
-    <title>Anthropic 限制下一代 Claude 参与大模型预训练研究</title>
-    <link>https://m.sohu.com/a/1117243779_122014422?scm</link>
-    <guid isPermaLink="false">205-4</guid>
-    <pubDate>Sat, 19 Dec 2026 23:35:44 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>多家媒体报道，Anthropic 将限制下一代 Opus 模型参与大模型预训练研究，引发行业争议。Hugging Face CEO 公开称这一决定“非常糟糕”。该举措触及 AI 模型自我改进与安全边界的敏感议题。</description>
-  </item>
-  <item>
-    <title>Anthropic 限制 Claude 参与大模型研究，Hugging Face CEO 称决定“非常糟糕”</title>
-    <link>https://tech.ifeng.com/c/8z09xOfADat</link>
-    <guid isPermaLink="false">205-5</guid>
-    <pubDate>Sat, 19 Dec 2026 23:30:47 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>Anthropic 限制 Claude 参与大模型研究的决定遭到 Hugging Face CEO 公开批评，称其“非常糟糕”。这一限制与下一代 Opus 模型的预训练研究相关。开源社区与闭源厂商在模型自我改进问题上的分歧进一步公开化。</description>
-  </item>
-  <item>
-    <title>报道称英伟达 AI 芯片经中国被伊朗转做军用</title>
-    <link>https://cnnews.chosun.com/client/news/viw.asp?nNewsNumb</link>
-    <guid isPermaLink="false">205-6</guid>
-    <pubDate>Sat, 19 Dec 2026 17:23:25 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>有报道称英伟达 AI 芯片经中国渠道被转口至伊朗并用于军事用途。与此同时，中国台湾方面表示将调查被美国列入贸易黑名单的企业涉嫌走私 AI 芯片一事。芯片出口管制与转口贸易的合规风险再度升温。</description>
-  </item>
-  <item>
-    <title>中国台湾将调查被美国列入贸易黑名单企业涉嫌走私 AI 芯片</title>
-    <link>https://cn.investing.com/news/economy-news/article-3721649</link>
-    <guid isPermaLink="false">205-7</guid>
-    <pubDate>Sat, 19 Dec 2026 10:59:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>中国台湾方面宣布将调查被美国列入贸易黑名单的企业涉嫌走私 AI 芯片一事。该调查与近期英伟达芯片经中国转口的报道相互呼应。AI 芯片供应链的合规审查正在收紧。</description>
-  </item>
-  <item>
-    <title>中国高校开放国际学术资源访问通道，覆盖谷歌学术等 90 多个站点</title>
-    <link>https://www.solidot.org/story?sid=86213</link>
-    <guid isPermaLink="false">205-8</guid>
-    <pubDate>Sat, 19 Dec 2026 17:09:46 +0000</pubDate>
-    <source>Solidot</source>
-    <description>东南大学等高校在上级网信部门指导下开放“国际学术资源访问通道”，可访问谷歌学术、Gmail、维基百科等 90 多个科研学术站点。该服务由 CERNET 推出，需校园网实名认证并使用专用浏览器，公开资料显示近千所高校已接入。这为国内科研人员获取国际学术与开源资源提供了合规路径。</description>
-  </item>
-  <item>
-    <title>MiniMax 发布金融 AI 评测基准，40 位专家联手共创</title>
-    <link>https://www.qbitai.com/2026/12/517972.html</link>
-    <guid isPermaLink="false">205-9</guid>
-    <pubDate>Fri, 18 Dec 2026 13:33:17 +0000</pubDate>
-    <source>量子位</source>
-    <description>MiniMax 发布面向金融领域的 AI 评测基准，由 40 位专家联手共创。该基准旨在为金融场景下的大模型能力提供更贴近业务的衡量标准。国产厂商在垂直行业评测话语权上的布局正在加强。</description>
   </item>
 </channel></rss>
