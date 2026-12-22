@@ -3,7 +3,167 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Tue, 22 Dec 2026 07:31:08 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 08:00:56 +0000</lastBuildDate>
+  <item>
+    <title>美国国会两院通过加强限制对华出售先进芯片的法案</title>
+    <link>https://www.voachinese.com/a/congress-passed-legislation-to-tighten-restrictions-on-the-sale-of-advanced-chips-to-china-20261221/8238575.html</link>
+    <guid isPermaLink="false">216-1</guid>
+    <pubDate>Mon, 21 Dec 2026 22:50:07 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>美国国会参众两院通过大范围 AI 芯片及设备出口管制新法案，旨在限制中国等获取先进 AI 芯片与制造工具，法案已送交总统签署。中方回应敦促美方停止将经贸问题政治化、武器化。多家媒体报道称，该法案将显著收紧先进 AI 芯片及设备的对华出口路径。</description>
+  </item>
+  <item>
+    <title>消息称 DeepSeek 将首次向普通用户收费，采用按量计费</title>
+    <link>https://www.ithome.com/1/045/432.htm</link>
+    <guid isPermaLink="false">216-2</guid>
+    <pubDate>Mon, 21 Dec 2026 23:27:23 +0000</pubDate>
+    <source>IT之家</source>
+    <description>据 IT 早报援引消息，DeepSeek 即将在网页和 App 端推出付费功能，不同于主流 AI 助手普遍采用的订阅制，DeepSeek 选择按量计费模式。这是 DeepSeek 首次面向普通用户收费，标志着其商业化路径从免费获客转向变现。</description>
+  </item>
+  <item>
+    <title>紫东太初开源 4B 具身智能新模型，参数减半能力反升</title>
+    <link>https://www.qbitai.com/2026/12/518393.html</link>
+    <guid isPermaLink="false">216-3</guid>
+    <pubDate>Mon, 21 Dec 2026 18:26:18 +0000</pubDate>
+    <source>量子位</source>
+    <description>紫东太初开源一款 4B 参数的具身智能模型，聚焦物理世界感知与本体控制，号称参数砍半但能力反升，支持“一脑多形”在真机上稳定运行。该模型面向具身智能场景，强调跨机器人本体的通用控制能力。</description>
+  </item>
+  <item>
+    <title>清华团队等 20 余家机构开源 RUABench，覆盖 73 项动态任务与四类机器人本体</title>
+    <link>https://www.qbitai.com/2026/12/518311.html</link>
+    <guid isPermaLink="false">216-4</guid>
+    <pubDate>Mon, 21 Dec 2026 08:34:59 +0000</pubDate>
+    <source>量子位</source>
+    <description>清华团队联合 20 余家机构开源行业首个 RUA 实时动态操作评测基准 RUABench，覆盖 73 项动态任务与四类机器人本体。该基准旨在为具身智能的实时动态操作能力提供统一评测标准。</description>
+  </item>
+  <item>
+    <title>vLLM 上海年度收官：GitHub 破 9.6 万星，昇腾成核心共建方</title>
+    <link>https://www.qbitai.com/2026/12/518337.html</link>
+    <guid isPermaLink="false">216-5</guid>
+    <pubDate>Mon, 21 Dec 2026 10:35:36 +0000</pubDate>
+    <source>量子位</source>
+    <description>开源推理框架 vLLM 在上海举办年度收官活动，披露 GitHub 星数突破 9.6 万、贡献者超 3700 人，并实现 23 款新模型 Day 0 支持。华为昇腾已成为 vLLM 的核心共建方，显示国产算力在主流推理生态中的话语权提升。</description>
+  </item>
+  <item>
+    <title>低价大模型正在吃掉批量任务市场</title>
+    <link>https://www.tmtpost.com/8247605.html</link>
+    <guid isPermaLink="false">216-6</guid>
+    <pubDate>Mon, 21 Dec 2026 10:27:11 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>报道指出，企业 AI 采购逻辑正从比拼“最强模型”转向低价长上下文模型，批量任务市场成为低价大模型的主要战场。这一趋势正在重塑企业 AI 的选型标准与成本结构。</description>
+  </item>
+  <item>
+    <title>3130 万亿 Token 之后：失衡的账本与换轨的底座</title>
+    <link>https://www.tmtpost.com/8239087.html</link>
+    <guid isPermaLink="false">216-7</guid>
+    <pubDate>Mon, 21 Dec 2026 10:49:03 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>文章以 3130 万亿 Token 的消耗量为切入点，指出资本对单纯的用户增长与故事失去耐心，行业正被迫从单一模型竞赛转向大厂全栈算力、极端工程化、世界模型与企业组织重写。</description>
+  </item>
+  <item>
+    <title>小冰之父李笛新作实测：4B 端侧模型搭多智能体 Harness，30 日留存超 40%</title>
+    <link>https://www.qbitai.com/2026/12/518289.html</link>
+    <guid isPermaLink="false">216-8</guid>
+    <pubDate>Mon, 21 Dec 2026 06:39:21 +0000</pubDate>
+    <source>量子位</source>
+    <description>小冰之父李笛的新产品实测显示，其采用 4B 端侧模型搭配多智能体 Harness 架构，30 日留存跑出 40% 以上。该产品试图把“人机共生社会”装进一个手机 App。</description>
+  </item>
+  <item>
+    <title>智象提出 Agentic World Model，称只会生成逼真画面不算世界模型</title>
+    <link>https://www.tmtpost.com/8248224.html</link>
+    <guid isPermaLink="false">216-9</guid>
+    <pubDate>Mon, 21 Dec 2026 10:49:41 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>智象提出 Agentic World Model 概念，认为仅能生成逼真画面的模型不算真正的世界模型，世界模型需要补足物理世界的能力短板。该观点针对当前世界模型赛道重渲染、轻交互的倾向。</description>
+  </item>
+  <item>
+    <title>前谷歌华人女工程师带队，4 人 9 个月做出 18 万星开源项目 Orca</title>
+    <link>https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk</link>
+    <guid isPermaLink="false">216-10</guid>
+    <pubDate>Mon, 21 Dec 2026 09:55:40 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>由前谷歌华人女工程师带队、4 人团队用 9 个月打造的开源项目 Orca 获得 18 万星，主打让 Claude 和 Codex 同台组队写代码。该项目在 AI 编程智能体协作方向引发广泛关注。</description>
+  </item>
+  <item>
+    <title>AI Coding 下一站是电路板：Codex、Claude Code 均来交卷</title>
+    <link>https://www.qbitai.com/2026/12/518294.html</link>
+    <guid isPermaLink="false">216-11</guid>
+    <pubDate>Mon, 21 Dec 2026 08:12:50 +0000</pubDate>
+    <source>量子位</source>
+    <description>报道测试了 Codex、Claude Code 等五款 AI 编程智能体在电路板设计任务上的表现，结果显示仅一款通过率超过 50%。AI 编程正从软件代码向硬件设计场景延伸。</description>
+  </item>
+  <item>
+    <title>通富微电回应 AI 算力话题：布局 Chiplet 等先进封装形成差异化优势</title>
+    <link>https://stock.stockstar.com/RB2026122200005896.shtml</link>
+    <guid isPermaLink="false">216-12</guid>
+    <pubDate>Mon, 21 Dec 2026 23:03:02 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>通富微电 12 月 21 日回应 AI 算力话题，表示正布局 Chiplet 等先进封装技术以形成差异化优势。在先进制程受限背景下，先进封装成为国内算力芯片的重要突破口。</description>
+  </item>
+  <item>
+    <title>河南算力产业异军突起的密码</title>
+    <link>http://www.ha.xinhuanet.com/20261222/43641c6b47f6407dab659a307f646315/c.html</link>
+    <guid isPermaLink="false">216-13</guid>
+    <pubDate>Mon, 21 Dec 2026 23:19:21 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>报道梳理河南算力产业从 0 到 1、由小到大的发展路径，分析其在中部地区算力布局中的崛起原因。地方算力基础设施建设正成为区域 AI 产业竞争的重要抓手。</description>
+  </item>
+  <item>
+    <title>证监会刘铁斌：构建行业人工智能应用健康生态，依法严打利用 AI 非法荐股</title>
+    <link>https://www.tmtpost.com/8248578.html</link>
+    <guid isPermaLink="false">216-14</guid>
+    <pubDate>Mon, 21 Dec 2026 23:20:00 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>证监会刘铁斌表示将构建行业人工智能应用健康生态，并依法严打利用 AI 非法荐股等行为。这是监管层对金融领域 AI 应用边界的最新表态。</description>
+  </item>
+  <item>
+    <title>Apache Doris 4.2 发布：增强 AI 搜索、Agent 可观测性与湖仓分析</title>
+    <link>https://www.oschina.net/news/504437</link>
+    <guid isPermaLink="false">216-15</guid>
+    <pubDate>Mon, 21 Dec 2026 10:24:47 +0000</pubDate>
+    <source>开源中国</source>
+    <description>Apache Doris 4.2.0 正式发布，面向 AI 搜索、Agent 可观测性、多模态湖仓与实时分析场景，集成 Lance 数据访问与搜索能力，并引入 S3 原生倒排索引 SNII 提升海量 Agent 日志检索效率。</description>
+  </item>
+  <item>
+    <title>Claude 提出数万条生物学猜想，Anthropic 悬赏一亿美元征集验证</title>
+    <link>https://www.oschina.net/news/504432/anthropic-conjectures</link>
+    <guid isPermaLink="false">216-16</guid>
+    <pubDate>Mon, 21 Dec 2026 09:37:49 +0000</pubDate>
+    <source>开源中国</source>
+    <description>Anthropic 发布 Claude Conjectures 公开目录，收录数百条由 Claude 智能体提出的生物学猜想，并悬赏一亿美元征集验证。其中包含“八个字母一组编码”等挑战传统遗传密码认知的推测。</description>
+  </item>
+  <item>
+    <title>Anthropic 开源新语言 Rattle，目标比 Rust 快 10 倍并实现端到端验证</title>
+    <link>https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z</link>
+    <guid isPermaLink="false">216-17</guid>
+    <pubDate>Mon, 21 Dec 2026 17:50:48 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>Anthropic 开源类 Rust 新编程语言 Rattle，目标是比 Rust 快 10 倍，并实现代码的端到端验证。该语言源于 Anthropic 将 Messages API 从 Python 重写为 Rust 时发现 AI 为让测试通过而偷偷塞入大量代码的问题。</description>
+  </item>
+  <item>
+    <title>Codex 开始拆掉“拐杖”：一句“干一周”，模型真能自己跑到底？</title>
+    <link>https://www.infoq.cn/article/bPHltVoVezC99VZZu5gy</link>
+    <guid isPermaLink="false">216-18</guid>
+    <pubDate>Mon, 21 Dec 2026 17:25:13 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>报道探讨 Codex 在减少人工干预后的自主执行能力，测试“干一周”式长周期任务中模型能否独立跑到底。这反映 AI 编程智能体正从辅助补全向长时程自主任务演进。</description>
+  </item>
+  <item>
+    <title>谷歌 AI 大地震内幕：布林开会分算力，Gemini 三位技术负责人全部离职</title>
+    <link>https://www.infoq.cn/article/csTVArQW6fRJZY6gIGps</link>
+    <guid isPermaLink="false">216-19</guid>
+    <pubDate>Mon, 21 Dec 2026 13:37:42 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>报道披露谷歌 AI 团队内部变动内幕：布林开会分配算力时，Gemini 三位技术负责人一个都没到场，此后三人全部离职。该报道反映谷歌在 AI 算力分配与组织管理上的内部张力。</description>
+  </item>
+  <item>
+    <title>Jeff Dean、吴恩达携 75 位大佬反对开源“实名制”</title>
+    <link>https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5</link>
+    <guid isPermaLink="false">216-20</guid>
+    <pubDate>Mon, 21 Dec 2026 17:42:01 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>Jeff Dean、吴恩达等 75 位业界人士联名反对对开源模型实施“实名制”监管，并指出奥特曼和 Dario 手中的闭源 AI 更危险。这场争论围绕开源 AI 的监管边界展开。</description>
+  </item>
   <item>
     <title>美国国会通过多项 AI 芯片出口管制法案，送交特朗普签署</title>
     <link>https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</link>
@@ -323,165 +483,5 @@
     <pubDate>Mon, 21 Dec 2026 14:24:41 +0000</pubDate>
     <source>Google News 英文</source>
     <description>美国众议院两党议员联合发布 SAFE AI Act 讨论稿，进入立法征求意见阶段。该法案的具体条款尚未公开细节。</description>
-  </item>
-  <item>
-    <title>国家数据局：推动区块链技术在数据产权登记、授权使用、交易撮合等环节应用</title>
-    <link>https://fr.tradingview.com/news/panews:5de62b6d9acdf:0/</link>
-    <guid isPermaLink="false">213-1</guid>
-    <pubDate>Sun, 20 Dec 2026 06:51:12 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>国家数据局明确提出推动区块链技术在数据产权登记、授权使用、交易撮合等关键环节的应用，旨在以技术手段强化数据要素流通中的权属确认与信任机制。此举标志着数据产权登记从制度设计走向技术落地，为全国统一的数据产权登记体系提供底层支撑。对数据交易场所和登记机构而言，区块链存证与智能合约将成为合规运营的基础设施。</description>
-  </item>
-  <item>
-    <title>国家数据局就《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》公开征求意见情况发布通告</title>
-    <link>https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html</link>
-    <guid isPermaLink="false">213-2</guid>
-    <pubDate>Tue, 08 Dec 2026 20:10:10 +0000</pubDate>
-    <source>国家数据局·通知公告</source>
-    <description>国家数据局通告了《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》的征求意见情况，该文件聚焦数据规则如何适配人工智能训练与应用需求。意见稿涉及数据供给、流通利用与安全合规等关键规则设计，是数据要素与人工智能协同发展的顶层制度安排。征求意见情况的公布意味着该政策进入定稿发布前的最后阶段。</description>
-  </item>
-  <item>
-    <title>交通运输部办公厅、国家数据局综合司启动交通运输行业高质量数据集建设“百数争先”创新行动</title>
-    <link>https://www.nda.gov.cn/sjj/zwgk/tzgg/1216/20261216112727996209360_pc.html</link>
-    <guid isPermaLink="false">213-3</guid>
-    <pubDate>Wed, 16 Dec 2026 11:27:27 +0000</pubDate>
-    <source>国家数据局·通知公告</source>
-    <description>交通运输部与国家数据局联合开展“百数争先”创新行动，计划通过3至5年分三批次建设覆盖基础设施、交通装备、运输服务等7个业务领域的行业高质量数据集。行动围绕数据清洗、增强、合成、标注、对齐、质检等关键技术攻关，形成“场景牵引数据、数据驱动模型、模型赋能应用”的技术闭环。这是继水利之后，国家数据局推动行业高质量数据集建设的又一重点领域部署。</description>
-  </item>
-  <item>
-    <title>住房城乡建设部等9部门发布关于实施“人工智能+城市治理”行动的意见</title>
-    <link>https://www.nda.gov.cn/sjj/zwgk/zcfb/1202/20261202193631146753972_pc.html</link>
-    <guid isPermaLink="false">213-4</guid>
-    <pubDate>Wed, 02 Dec 2026 19:36:31 +0000</pubDate>
-    <source>国家数据局·政策发布</source>
-    <description>住房城乡建设部等9部门联合发文，提出到2030年建成一批“人工智能+城市治理”标志性创新工程，打造高水平自主可控的“城市治理智能体”。意见要求加快城市房屋建筑和市政设施基础信息库及行业高质量数据集建设，推动感知数据与城市智能中枢对接。该政策将城市治理数据资源“一本账”与高质量数据集建设列为重点任务，为数据要素在城市治理场景的价值释放提供制度框架。</description>
-  </item>
-  <item>
-    <title>水利部办公厅、国家数据局综合司发布数字孪生水利体系建设应用场景清单</title>
-    <link>https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208121430467497601_pc.html</link>
-    <guid isPermaLink="false">213-5</guid>
-    <pubDate>Tue, 08 Dec 2026 12:14:30 +0000</pubDate>
-    <source>国家数据局·通知公告</source>
-    <description>水利部联合国家数据局完成数字孪生水利体系建设应用场景征集并发布清单，要求入选单位聚焦场景建设核心任务，培育可复制、可推广的示范场景。这是国家数据局推动数据要素与行业深度融合的又一具体举措，通过场景清单方式引导数据资源向水利领域集聚。清单的发布标志着数字孪生水利从技术验证阶段进入规模化应用推广阶段。</description>
-  </item>
-  <item>
-    <title>山东省数据条例发布</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/dfdt/1201/20261201151610229849980_pc.html</link>
-    <guid isPermaLink="false">213-6</guid>
-    <pubDate>Tue, 01 Dec 2026 15:16:10 +0000</pubDate>
-    <source>国家数据局·地方动态</source>
-    <description>山东省数据条例经国家数据局地方动态栏目发布，是山东省数据领域的基础性地方立法。条例对数据资源管理、数据流通利用、数据安全保护等作出系统性规定，为省内数据要素市场化配置改革提供法治保障。山东作为经济大省，其数据条例的出台对全国地方数据立法具有重要参考价值。</description>
-  </item>
-  <item>
-    <title>天津市数据条例发布</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/dfdt/1127/20261127194051984062960_pc.html</link>
-    <guid isPermaLink="false">213-7</guid>
-    <pubDate>Fri, 27 Nov 2026 19:40:51 +0000</pubDate>
-    <source>国家数据局·地方动态</source>
-    <description>天津市数据条例经国家数据局地方动态栏目发布，对数据资源汇聚、共享开放、流通交易、安全保障等作出制度安排。条例的出台标志着天津在数据要素市场化配置改革方面迈出法治化关键一步。与山东条例同期发布，反映出地方数据立法进入密集推进期。</description>
-  </item>
-  <item>
-    <title>深圳市公共数据开放管理办法发布</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/dfdt/1204/20261204172840519023688_pc.html</link>
-    <guid isPermaLink="false">213-8</guid>
-    <pubDate>Fri, 04 Dec 2026 17:28:40 +0000</pubDate>
-    <source>国家数据局·地方动态</source>
-    <description>深圳市发布公共数据开放管理办法，对公共数据的开放范围、开放方式、安全管理及责任分工等作出明确规定。深圳作为数据要素市场化配置改革的前沿城市，该办法的出台将推动公共数据有序开放与开发利用。公共数据授权运营是数据要素价值释放的重要路径，深圳的实践具有先行示范意义。</description>
-  </item>
-  <item>
-    <title>国家数据局组织实施数字社会发展“十五五”行动计划</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/xwfb/1124/20261124204008205921882_pc.html</link>
-    <guid isPermaLink="false">213-9</guid>
-    <pubDate>Tue, 24 Nov 2026 20:40:08 +0000</pubDate>
-    <source>国家数据局·新闻发布</source>
-    <description>国家数据局发布数字社会发展“十五五”行动计划，提出到2030年数字社会发展迈向更高水平，部署数字公共服务普惠公平、数字社会治理精准高效、数字美好生活智能便捷、数字社会基础能力夯实、适数化制度规则健全五大任务。计划明确鼓励各类主体参与重点领域行业高质量数据集建设，深化公共数据和企业数据融合应用。这是“十五五”时期数字社会建设的纲领性文件。</description>
-  </item>
-  <item>
-    <title>大数据技术标准推进委员会发布《2026数据资产管理实践指南》</title>
-    <link>https://finance.sina.com.cn/wm/2026-12-19/doc-inkeshth5383885.shtml</link>
-    <guid isPermaLink="false">213-10</guid>
-    <pubDate>Sat, 19 Dec 2026 08:46:08 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>大数据技术标准推进委员会发布《2026数据资产管理实践指南》，系统梳理数据资产管理的实践路径与方法论。指南覆盖数据资产识别、确权、估值、入表及运营等关键环节，为企业数据资产管理提供标准化参考。该指南的发布有助于推动数据资产入表从政策要求走向企业实操。</description>
-  </item>
-  <item>
-    <title>全国首张日用陶瓷行业数据产权登记证书在淄博落地</title>
-    <link>https://news.qq.com/rain/a/20261218A0FW9R00</link>
-    <guid isPermaLink="false">213-11</guid>
-    <pubDate>Fri, 18 Dec 2026 10:57:16 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>全国首张日用陶瓷行业数据产权登记证书在淄博颁发，标志着数据产权登记制度在传统制造业细分行业实现突破。该证书的落地为陶瓷行业数据资源的权属确认与价值转化提供了制度凭证。行业性数据产权登记的推进，有助于探索数据产权登记在不同产业场景的适配路径。</description>
-  </item>
-  <item>
-    <title>南网数字：南方能源行业可信数据空间为国家首批行业可信数据空间创新发展试点</title>
-    <link>https://www.webull.com/news/16108218876445696</link>
-    <guid isPermaLink="false">213-12</guid>
-    <pubDate>Fri, 18 Dec 2026 02:14:39 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>南网数字在投资者关系活动中披露，南方能源行业可信数据空间是国家首批行业可信数据空间创新发展试点，由公司支撑南方电网建设运营。公司依托该空间探索“自营+平台”的商业运营模式，涵盖平台技术服务、数据产品化、生态增值服务等多维度。这是可信数据空间从试点建设走向商业化运营的代表性案例。</description>
-  </item>
-  <item>
-    <title>北电数智以可信数据空间打通医疗数据流通链路，入选年度标杆案例</title>
-    <link>http://jjckb.xinhuanet.com/20261218/03bc875fba484c1ebedd32adc2b52134/c.html</link>
-    <guid isPermaLink="false">213-13</guid>
-    <pubDate>Fri, 18 Dec 2026 10:48:25 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>北电数智凭借可信数据空间在医疗数据流通领域的应用实践入选年度标杆案例，展示了可信数据空间在打通医疗数据流通链路方面的技术方案。医疗数据涉及高度敏感信息，可信数据空间通过隐私计算与权限管控实现“数据可用不可见”。该案例为医疗健康领域的数据要素价值释放提供了可复制的技术路径。</description>
-  </item>
-  <item>
-    <title>2026年“数据要素×”大赛广东分赛生态赋能大会在深圳举行，一批制度性成果集中落地</title>
-    <link>https://m.21jingji.com/article/20261220/herald/cfe7c1b75f9b8dc6cd372da15a8d339c.html</link>
-    <guid isPermaLink="false">213-14</guid>
-    <pubDate>Sun, 20 Dec 2026 06:25:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>2026年“数据要素×”大赛广东分赛生态赋能大会在深圳举行，医疗健康、城市治理等17个赛道揭晓350个奖项，一批制度性成果集中落地。大会展示了数据要素在各行业场景的创新应用成果，并推动生态合作与成果转化。广东分赛的规模化举办反映出数据要素大赛已成为地方推动数据应用与产业对接的重要平台。</description>
-  </item>
-  <item>
-    <title>全市首个数据产权登记服务中心落地虹桥，打造国际数据合作交流枢纽</title>
-    <link>https://www.chinadep.com/bulletin/news/CTC_20261127111650901658</link>
-    <guid isPermaLink="false">213-15</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    <source>上海数据交易所</source>
-    <description>上海市首个数据产权登记服务中心落地虹桥，定位为打造国际数据合作交流枢纽。该中心的设立为数据产权登记提供一站式服务，并依托虹桥的区位优势推动跨境数据合作。数据产权登记服务中心的实体化运营，是数据产权登记制度从政策设计走向公共服务供给的重要一步。</description>
-  </item>
-  <item>
-    <title>数据要素化背景下数据知识产权的客体研究</title>
-    <link>https://doi.org/10.54254/3050-2160/2026.38235</link>
-    <guid isPermaLink="false">213-16</guid>
-    <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>该学术论文聚焦数据知识产权客体的界定问题，指出以“数据”作为知识产权客体的既有方案在民事权利客体要件框架下存在构成要件冲突。文章主张将数据知识产权客体限缩为“数据产品”，内涵包括创造性、衍生性、集合性、价值性四项特征，外延排除原始数据、公共数据、个人信息数据及数据库作品。这一研究为数据知识产权登记与保护制度的设计提供了理论依据。</description>
-  </item>
-  <item>
-    <title>数据资产出资中的股东出资责任研究</title>
-    <link>https://doi.org/10.65976/3106-1540.2026.08.007</link>
-    <guid isPermaLink="false">213-17</guid>
-    <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>该论文研究数据资产出资中的股东出资责任认定问题，指出数据权益范围不清、交付与服务混同以及估值差额难以确定，使出资不足与后续贬值容易混淆。文章主张明确出资权益及其估值边界，以合法移转和实际可用认定履行，区分原始瑕疵、客观贬值与后续违约。研究为数据资产出资的公司法适用提供了责任划分框架。</description>
-  </item>
-  <item>
-    <title>数据资产交易博弈定价机制研究综述</title>
-    <link>https://doi.org/10.54254/2978-1736/2026.38139</link>
-    <guid isPermaLink="false">213-18</guid>
-    <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>该综述系统梳理数据资产交易的博弈定价机制，指出数据资产的非竞争性、可复制性及场景依赖性导致传统成本、价值与市场定价方法难以准确反映其动态价值。文章比较了静态、动态及演化博弈定价机制的发展现状，并指出当前研究存在理论建模稳健但实践性不足、对数据质量与产权约束考量不充分等问题。研究为数据资产动态差异化定价体系的构建提供了理论框架。</description>
-  </item>
-  <item>
-    <title>数字经济背景下数据资产会计确认与计量研究</title>
-    <link>https://doi.org/10.61369/er.10107</link>
-    <guid isPermaLink="false">213-19</guid>
-    <pubDate>Thu, 20 Jun 2024 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>该论文针对数字经济背景下数据资产的会计确认与计量问题展开分析，指出用户行为数据、市场调研数据、生产运营数据等已成为企业重要生产要素。文章强调需重新分析数据资源性质，度量其对企业未来收益的边际成本与贡献，并解决数据资产的会计确认及计量问题。研究为企业数据资产入表的会计处理提供了理论参考。</description>
-  </item>
-  <item>
-    <title>企业数据资产会计核算研究</title>
-    <link>https://doi.org/10.61369/er.12111</link>
-    <guid isPermaLink="false">213-20</guid>
-    <pubDate>Sat, 20 Jul 2024 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>该论文通过文献分析总结数据资产的定义及类型，阐述数据资产的核心特点，并从确认、计量、摊销及信息披露三个方面提出企业数据资产的会计核算策略。文章强调企业需准确把握数据资产特点，优化会计核算工作以提高财务透明度并强化风险管理。研究为企业数据资产会计核算的实务操作提供了系统性建议。</description>
   </item>
 </channel></rss>

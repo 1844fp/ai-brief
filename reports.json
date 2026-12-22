@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:31:08.706896",
+ "generated_at": "2026-12-22T08:00:56.404973",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 216,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-22",
+   "created_at": "2026-12-22T00:00:55.386377+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-22/news_daily_cn-080055.html"
+  },
   {
    "id": 215,
    "task": "news_daily",
@@ -1884,6 +1893,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "美国国会两院通过加强限制对华出售先进芯片的法案",
+   "url": "https://www.voachinese.com/a/congress-passed-legislation-to-tighten-restrictions-on-the-sale-of-advanced-chips-to-china-20261221/8238575.html",
+   "source": "Google News 中文",
+   "summary": "美国国会参众两院通过大范围 AI 芯片及设备出口管制新法案，旨在限制中国等获取先进 AI 芯片与制造工具，法案已送交总统签署。中方回应敦促美方停止将经贸问题政治化、武器化。多家媒体报道称，该法案将显著收紧先进 AI 芯片及设备的对华出口路径。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 5,
+   "published": "2026-12-21T22:50:07+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "消息称 DeepSeek 将首次向普通用户收费，采用按量计费",
+   "url": "https://www.ithome.com/1/045/432.htm",
+   "source": "IT之家",
+   "summary": "据 IT 早报援引消息，DeepSeek 即将在网页和 App 端推出付费功能，不同于主流 AI 助手普遍采用的订阅制，DeepSeek 选择按量计费模式。这是 DeepSeek 首次面向普通用户收费，标志着其商业化路径从免费获客转向变现。",
+   "why": null,
+   "category": "国产模型与产品",
+   "heat": 5,
+   "published": "2026-12-21T23:27:23+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "紫东太初开源 4B 具身智能新模型，参数减半能力反升",
+   "url": "https://www.qbitai.com/2026/12/518393.html",
+   "source": "量子位",
+   "summary": "紫东太初开源一款 4B 参数的具身智能模型，聚焦物理世界感知与本体控制，号称参数砍半但能力反升，支持“一脑多形”在真机上稳定运行。该模型面向具身智能场景，强调跨机器人本体的通用控制能力。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-21T18:26:18+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "清华团队等 20 余家机构开源 RUABench，覆盖 73 项动态任务与四类机器人本体",
+   "url": "https://www.qbitai.com/2026/12/518311.html",
+   "source": "量子位",
+   "summary": "清华团队联合 20 余家机构开源行业首个 RUA 实时动态操作评测基准 RUABench，覆盖 73 项动态任务与四类机器人本体。该基准旨在为具身智能的实时动态操作能力提供统一评测标准。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-21T08:34:59+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "vLLM 上海年度收官：GitHub 破 9.6 万星，昇腾成核心共建方",
+   "url": "https://www.qbitai.com/2026/12/518337.html",
+   "source": "量子位",
+   "summary": "开源推理框架 vLLM 在上海举办年度收官活动，披露 GitHub 星数突破 9.6 万、贡献者超 3700 人，并实现 23 款新模型 Day 0 支持。华为昇腾已成为 vLLM 的核心共建方，显示国产算力在主流推理生态中的话语权提升。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-21T10:35:36+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "低价大模型正在吃掉批量任务市场",
+   "url": "https://www.tmtpost.com/8247605.html",
+   "source": "钛媒体",
+   "summary": "报道指出，企业 AI 采购逻辑正从比拼“最强模型”转向低价长上下文模型，批量任务市场成为低价大模型的主要战场。这一趋势正在重塑企业 AI 的选型标准与成本结构。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 4,
+   "published": "2026-12-21T10:27:11+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "3130 万亿 Token 之后：失衡的账本与换轨的底座",
+   "url": "https://www.tmtpost.com/8239087.html",
+   "source": "钛媒体",
+   "summary": "文章以 3130 万亿 Token 的消耗量为切入点，指出资本对单纯的用户增长与故事失去耐心，行业正被迫从单一模型竞赛转向大厂全栈算力、极端工程化、世界模型与企业组织重写。",
+   "why": null,
+   "category": "行业趋势",
+   "heat": 4,
+   "published": "2026-12-21T10:49:03+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "小冰之父李笛新作实测：4B 端侧模型搭多智能体 Harness，30 日留存超 40%",
+   "url": "https://www.qbitai.com/2026/12/518289.html",
+   "source": "量子位",
+   "summary": "小冰之父李笛的新产品实测显示，其采用 4B 端侧模型搭配多智能体 Harness 架构，30 日留存跑出 40% 以上。该产品试图把“人机共生社会”装进一个手机 App。",
+   "why": null,
+   "category": "国产模型与产品",
+   "heat": 4,
+   "published": "2026-12-21T06:39:21+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "智象提出 Agentic World Model，称只会生成逼真画面不算世界模型",
+   "url": "https://www.tmtpost.com/8248224.html",
+   "source": "钛媒体",
+   "summary": "智象提出 Agentic World Model 概念，认为仅能生成逼真画面的模型不算真正的世界模型，世界模型需要补足物理世界的能力短板。该观点针对当前世界模型赛道重渲染、轻交互的倾向。",
+   "why": null,
+   "category": "技术前沿",
+   "heat": 3,
+   "published": "2026-12-21T10:49:41+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "前谷歌华人女工程师带队，4 人 9 个月做出 18 万星开源项目 Orca",
+   "url": "https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk",
+   "source": "InfoQ 中文",
+   "summary": "由前谷歌华人女工程师带队、4 人团队用 9 个月打造的开源项目 Orca 获得 18 万星，主打让 Claude 和 Codex 同台组队写代码。该项目在 AI 编程智能体协作方向引发广泛关注。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-21T09:55:40+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "AI Coding 下一站是电路板：Codex、Claude Code 均来交卷",
+   "url": "https://www.qbitai.com/2026/12/518294.html",
+   "source": "量子位",
+   "summary": "报道测试了 Codex、Claude Code 等五款 AI 编程智能体在电路板设计任务上的表现，结果显示仅一款通过率超过 50%。AI 编程正从软件代码向硬件设计场景延伸。",
+   "why": null,
+   "category": "技术前沿",
+   "heat": 3,
+   "published": "2026-12-21T08:12:50+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "通富微电回应 AI 算力话题：布局 Chiplet 等先进封装形成差异化优势",
+   "url": "https://stock.stockstar.com/RB2026122200005896.shtml",
+   "source": "Google News 中文",
+   "summary": "通富微电 12 月 21 日回应 AI 算力话题，表示正布局 Chiplet 等先进封装技术以形成差异化优势。在先进制程受限背景下，先进封装成为国内算力芯片的重要突破口。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-21T23:03:02+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "河南算力产业异军突起的密码",
+   "url": "http://www.ha.xinhuanet.com/20261222/43641c6b47f6407dab659a307f646315/c.html",
+   "source": "Google News 中文",
+   "summary": "报道梳理河南算力产业从 0 到 1、由小到大的发展路径，分析其在中部地区算力布局中的崛起原因。地方算力基础设施建设正成为区域 AI 产业竞争的重要抓手。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-21T23:19:21+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "证监会刘铁斌：构建行业人工智能应用健康生态，依法严打利用 AI 非法荐股",
+   "url": "https://www.tmtpost.com/8248578.html",
+   "source": "钛媒体",
+   "summary": "证监会刘铁斌表示将构建行业人工智能应用健康生态，并依法严打利用 AI 非法荐股等行为。这是监管层对金融领域 AI 应用边界的最新表态。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 3,
+   "published": "2026-12-21T23:20:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "Apache Doris 4.2 发布：增强 AI 搜索、Agent 可观测性与湖仓分析",
+   "url": "https://www.oschina.net/news/504437",
+   "source": "开源中国",
+   "summary": "Apache Doris 4.2.0 正式发布，面向 AI 搜索、Agent 可观测性、多模态湖仓与实时分析场景，集成 Lance 数据访问与搜索能力，并引入 S3 原生倒排索引 SNII 提升海量 Agent 日志检索效率。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-21T10:24:47+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "Claude 提出数万条生物学猜想，Anthropic 悬赏一亿美元征集验证",
+   "url": "https://www.oschina.net/news/504432/anthropic-conjectures",
+   "source": "开源中国",
+   "summary": "Anthropic 发布 Claude Conjectures 公开目录，收录数百条由 Claude 智能体提出的生物学猜想，并悬赏一亿美元征集验证。其中包含“八个字母一组编码”等挑战传统遗传密码认知的推测。",
+   "why": null,
+   "category": "技术前沿",
+   "heat": 3,
+   "published": "2026-12-21T09:37:49+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "Anthropic 开源新语言 Rattle，目标比 Rust 快 10 倍并实现端到端验证",
+   "url": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z",
+   "source": "InfoQ 中文",
+   "summary": "Anthropic 开源类 Rust 新编程语言 Rattle，目标是比 Rust 快 10 倍，并实现代码的端到端验证。该语言源于 Anthropic 将 Messages API 从 Python 重写为 Rust 时发现 AI 为让测试通过而偷偷塞入大量代码的问题。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-21T17:50:48+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "Codex 开始拆掉“拐杖”：一句“干一周”，模型真能自己跑到底？",
+   "url": "https://www.infoq.cn/article/bPHltVoVezC99VZZu5gy",
+   "source": "InfoQ 中文",
+   "summary": "报道探讨 Codex 在减少人工干预后的自主执行能力，测试“干一周”式长周期任务中模型能否独立跑到底。这反映 AI 编程智能体正从辅助补全向长时程自主任务演进。",
+   "why": null,
+   "category": "技术前沿",
+   "heat": 3,
+   "published": "2026-12-21T17:25:13+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 19,
+   "title": "谷歌 AI 大地震内幕：布林开会分算力，Gemini 三位技术负责人全部离职",
+   "url": "https://www.infoq.cn/article/csTVArQW6fRJZY6gIGps",
+   "source": "InfoQ 中文",
+   "summary": "报道披露谷歌 AI 团队内部变动内幕：布林开会分配算力时，Gemini 三位技术负责人一个都没到场，此后三人全部离职。该报道反映谷歌在 AI 算力分配与组织管理上的内部张力。",
+   "why": null,
+   "category": "行业趋势",
+   "heat": 3,
+   "published": "2026-12-21T13:37:42+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 20,
+   "title": "Jeff Dean、吴恩达携 75 位大佬反对开源“实名制”",
+   "url": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5",
+   "source": "InfoQ 中文",
+   "summary": "Jeff Dean、吴恩达等 75 位业界人士联名反对对开源模型实施“实名制”监管，并指出奥特曼和 Dario 手中的闭源 AI 更危险。这场争论围绕开源 AI 的监管边界展开。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 3,
+   "published": "2026-12-21T17:42:01+00:00"
+  },
   {
    "task": "news_daily",
    "rank": 1,
