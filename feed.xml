@@ -3,7 +3,167 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Wed, 23 Dec 2026 07:31:01 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 07:31:31 +0000</lastBuildDate>
+  <item>
+    <title>英伟达丑闻推动国会收紧芯片出口管制</title>
+    <link>https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</link>
+    <guid isPermaLink="false">219-1</guid>
+    <pubDate>Mon, 21 Dec 2026 23:05:26 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>美国众议院以 331 比 0 的压倒性票数通过包含 AI OVERWATCH Act、MATCH Act 等三项芯片出口管制法案的打包议案，已送交总统特朗普签署。此举源于英伟达曝出的重大安全丑闻，在年末最后几周罕见地让两党议员达成一致。多家媒体报道称，新规将显著限制先进 AI 芯片的对华出口。</description>
+  </item>
+  <item>
+    <title>新出口管制令全球 AI 芯片业紧张，市场震荡</title>
+    <link>https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947</link>
+    <guid isPermaLink="false">219-2</guid>
+    <pubDate>Tue, 22 Dec 2026 21:17:29 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>多家媒体报道，美国新一轮芯片出口管制引发全球 AI 芯片行业不安，美股在连续四日上涨后出现回落。投资者担忧新规将冲击英伟达等厂商的对华营收，并波及整个供应链。</description>
+  </item>
+  <item>
+    <title>英特尔据报拿下最高 220 亿美元中国 AI 芯片订单</title>
+    <link>https://www.techtarget.com/news/intel-reportedly-lands-up-to-22b-in-china-ai-chip-commitments/886619/</link>
+    <guid isPermaLink="false">219-3</guid>
+    <pubDate>Tue, 22 Dec 2026 19:56:09 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>路透社独家报道称，在英伟达对华业务受阻之际，英特尔赢得中国客户最高 220 亿美元的 AI 芯片采购承诺。这一数字若属实，将显著改变中国 AI 算力市场的供应商格局。</description>
+  </item>
+  <item>
+    <title>Mistral 发布 Discovery：把前沿 AI 交到科学家手中</title>
+    <link>https://mistral.ai/news/mistral-discovery</link>
+    <guid isPermaLink="false">219-4</guid>
+    <pubDate>Tue, 22 Dec 2026 15:58:09 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Mistral 推出面向科研人员的 Discovery 平台，旨在让科学家直接使用前沿 AI 能力开展研究。该消息在 Hacker News 获得 1206 分、246 条评论，是本期热度最高的产品发布之一。</description>
+  </item>
+  <item>
+    <title>OpenAI 为未发布模型 GPT-Ada 招募测试伙伴</title>
+    <link>https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model</link>
+    <guid isPermaLink="false">219-5</guid>
+    <pubDate>Mon, 21 Dec 2026 18:05:35 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>OpenAI 正在公开征集合作伙伴，对一款尚未发布的强大模型 GPT-Ada 进行测试。此举延续了 OpenAI 在正式发布前通过外部合作方验证模型能力的做法。</description>
+  </item>
+  <item>
+    <title>OpenAI 放宽面向网络安全从业者的模型限制</title>
+    <link>https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros</link>
+    <guid isPermaLink="false">219-6</guid>
+    <pubDate>Mon, 21 Dec 2026 21:35:40 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>面对企业客户的抱怨，OpenAI 发布了一款新的网络安全专用模型，帮助防御方更快修补系统漏洞。这标志着 OpenAI 在安全护栏与专业场景可用性之间做出调整。</description>
+  </item>
+  <item>
+    <title>Anthropic 与 Opus 5.6 的安全护栏阻止用户研究自家家谱</title>
+    <link>https://news.ycombinator.com/item?id=51000903</link>
+    <guid isPermaLink="false">219-7</guid>
+    <pubDate>Tue, 22 Dec 2026 02:25:42 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>有用户在 Hacker News 报告，按原样运行一段家谱研究脚本时，被 Opus 5.6 的安全护栏拦截，提示“Opus 5.6 的安全护栏阻止了上述回复”。该帖获得 833 分、130 条评论，成为 Claude 过度拦截争议的最新案例。</description>
+  </item>
+  <item>
+    <title>Ask HN：你会在工作中停用 Claude 吗？</title>
+    <link>https://news.ycombinator.com/item?id=51010756</link>
+    <guid isPermaLink="false">219-8</guid>
+    <pubDate>Tue, 22 Dec 2026 18:13:58 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Hacker News 上出现高热度讨论（462 分、463 条评论），大量用户因 Claude 的“反开发者行为”取消个人订阅，并讨论是否应在工作中转向其他模型。讨论还提到，若 Anthropic 收入更多来自企业 API 消费，工作场景的切换可能带来更大杠杆。</description>
+  </item>
+  <item>
+    <title>Anthropic 正在加速消耗自己的“信任”资本</title>
+    <link>https://news.ycombinator.com/item?id=51010557</link>
+    <guid isPermaLink="false">219-9</guid>
+    <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>一篇 Hacker News 热帖（246 分、129 条评论）指出，Anthropic 曾被视为 OpenAI 的对立面，凭借 Claude Code 与 Opus 等模型占据优势，但近期的护栏与政策争议正在动摇其“安全可靠”的品牌形象。</description>
+  </item>
+  <item>
+    <title>Earendil 发布开源智能体操作系统 Pi Roam</title>
+    <link>https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system</link>
+    <guid isPermaLink="false">219-10</guid>
+    <pubDate>Mon, 21 Dec 2026 17:00:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>编码工具 Pi 的开发商 Earendil 完成 2500 万美元种子轮融资，并推出开源智能体操作系统 Pi Roam。该产品试图为智能体提供统一的运行环境与调度层。</description>
+  </item>
+  <item>
+    <title>又一名 AI 员工因前沿发展节奏担忧离开谷歌</title>
+    <link>https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns</link>
+    <guid isPermaLink="false">219-11</guid>
+    <pubDate>Mon, 21 Dec 2026 18:13:37 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>谷歌 DeepMind 可解释性研究员 Neel Nanda 因担忧 AI 发展过快而辞职，并呼吁政府干预以放缓前沿 AI 开发，认为现有安全机制可能迅速过时。这是近期又一起因安全节奏问题离职的案例。</description>
+  </item>
+  <item>
+    <title>Character.AI 破产出售中，爱达荷州总检察长争取数据隐私与 AI 安全保护</title>
+    <link>https://www.ag.idaho.gov/newsroom/ag-labrador-secures-major-data-privacy-ai-safety-protections-in-character-ai-bankruptcy-sale/</link>
+    <guid isPermaLink="false">219-12</guid>
+    <pubDate>Tue, 22 Dec 2026 17:15:18 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>爱达荷州总检察长 Labrador 宣布，在 Character.AI 的破产出售交易中争取到了重要的数据隐私与 AI 安全保护条款。这为 AI 陪伴类产品在资产处置中的用户数据保护树立了先例。</description>
+  </item>
+  <item>
+    <title>AI 安全监督机构警告：人类无法完全评估 AI 失准的全部风险</title>
+    <link>https://gizmodo.com/ai-safety-watchdog-warns-humans-cannot-fully-account-for-all-the-risks-of-ai-misalignment-2000855673</link>
+    <guid isPermaLink="false">219-13</guid>
+    <pubDate>Tue, 22 Dec 2026 22:30:37 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>一家 AI 安全监督机构警告称，人类目前无法完全识别和评估 AI 失准（misalignment）带来的所有风险。该表态呼应了业界对前沿模型不可解释性的持续担忧。</description>
+  </item>
+  <item>
+    <title>高级 AI 黑客攻击迫使网上银行与加密货币加倍强化网络安全</title>
+    <link>https://www.dw.com/en/ai-cybersecurity-threats-banks-financial-system/a-80268831</link>
+    <guid isPermaLink="false">219-14</guid>
+    <pubDate>Tue, 22 Dec 2026 19:30:34 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>德国之声报道称，借助高级 AI 实施的网络攻击正在增多，网上银行与加密货币平台被迫加倍投入网络安全防护。AI 攻防能力的不对称正在重塑金融安全格局。</description>
+  </item>
+  <item>
+    <title>我们是否正处于下一场加密战争之中？</title>
+    <link>https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war</link>
+    <guid isPermaLink="false">219-15</guid>
+    <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>多家主要 AI 实验室近期对密码分析能力施加限制，引发美国密码学界不满。许多人认为这是围绕“谁控制加密”的长期斗争的最新一轮。</description>
+  </item>
+  <item>
+    <title>Friend 的 AI 吊坠新增跑腿功能，月费高达 999 美元</title>
+    <link>https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month</link>
+    <guid isPermaLink="false">219-16</guid>
+    <pubDate>Tue, 22 Dec 2026 21:13:30 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>AI 陪伴设备 Friend 的吊坠新增网页浏览与购物能力，同时转向高端订阅模式，月费高达 999 美元。这一定价策略在消费级 AI 硬件中极为罕见。</description>
+  </item>
+  <item>
+    <title>让你的 Muse 与我的 Muse 对话，然后约个日程</title>
+    <link>https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar</link>
+    <guid isPermaLink="false">219-17</guid>
+    <pubDate>Tue, 22 Dec 2026 15:45:15 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Meta 提出社交网络的新愿景：用户的 AI 智能体可以与亲友的智能体互相连接、协商并安排日程。这被视为 Meta 将 AI 智能体嵌入社交关系链的尝试。</description>
+  </item>
+  <item>
+    <title>生物学家为何预感 AI 清算即将到来</title>
+    <link>https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead</link>
+    <guid isPermaLink="false">219-18</guid>
+    <pubDate>Mon, 21 Dec 2026 19:26:41 +0000</pubDate>
+    <source>MIT 科技评论</source>
+    <description>MIT 科技评论报道，Anthropic 上周发布 250 多条科学猜想，涵盖鲨鱼基因到自身免疫疾病等领域，由 Claude 分析基因组数据生成。生物学家对此既兴奋又警惕，认为 AI 生成假设的能力正在逼近需要重新审视科研范式的临界点。</description>
+  </item>
+  <item>
+    <title>上传你的智能体日志，加速开源大模型研究</title>
+    <link>https://commontraces.org/</link>
+    <guid isPermaLink="false">219-19</guid>
+    <pubDate>Mon, 21 Dec 2026 19:52:37 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Common Traces 项目呼吁开发者上传智能体运行日志，以支持开源大模型研究。该帖在 Hacker News 获得 928 分、266 条评论，显示社区对智能体轨迹数据共享的高度兴趣。</description>
+  </item>
+  <item>
+    <title>OpenAI 在加拿大开设办公室</title>
+    <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+    <guid isPermaLink="false">219-20</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <source>OpenAI 官方博客</source>
+    <description>OpenAI 宣布在多伦多开设办公室并本地招聘，同时展示了加拿大企业使用 AI 管理库存与审阅财务文档的案例。这是 OpenAI 扩大北美本地化布局的一步。</description>
+  </item>
   <item>
     <title>美国众议院通过 AI 芯片出口法案，英伟达 CEO 黄仁勋承诺接受监督</title>
     <link>https://www.cbs8.com/video/tech/house-passes-ai-chip-export-bill-as-nvidia-ceo-jensen-huang-promises-oversight/509-512ee0f7-4554-4dda-8a35-0aeca98a9907</link>
@@ -323,165 +483,5 @@
     <pubDate>Mon, 21 Dec 2026 18:22:46 +0000</pubDate>
     <source>Google News 中文</source>
     <description>人工智能监管将被列为民主党新国会的首要议程。美国立法层面对 AI 监管的关注度持续上升。AI 监管立法可能影响全球 AI 产业政策走向。</description>
-  </item>
-  <item>
-    <title>美国国会两院通过加强限制对华出售先进芯片的法案</title>
-    <link>https://www.voachinese.com/a/congress-passed-legislation-to-tighten-restrictions-on-the-sale-of-advanced-chips-to-china-20261221/8238575.html</link>
-    <guid isPermaLink="false">216-1</guid>
-    <pubDate>Mon, 21 Dec 2026 22:50:07 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>美国国会参众两院通过大范围 AI 芯片及设备出口管制新法案，旨在限制中国等获取先进 AI 芯片与制造工具，法案已送交总统签署。中方回应敦促美方停止将经贸问题政治化、武器化。多家媒体报道称，该法案将显著收紧先进 AI 芯片及设备的对华出口路径。</description>
-  </item>
-  <item>
-    <title>消息称 DeepSeek 将首次向普通用户收费，采用按量计费</title>
-    <link>https://www.ithome.com/1/045/432.htm</link>
-    <guid isPermaLink="false">216-2</guid>
-    <pubDate>Mon, 21 Dec 2026 23:27:23 +0000</pubDate>
-    <source>IT之家</source>
-    <description>据 IT 早报援引消息，DeepSeek 即将在网页和 App 端推出付费功能，不同于主流 AI 助手普遍采用的订阅制，DeepSeek 选择按量计费模式。这是 DeepSeek 首次面向普通用户收费，标志着其商业化路径从免费获客转向变现。</description>
-  </item>
-  <item>
-    <title>紫东太初开源 4B 具身智能新模型，参数减半能力反升</title>
-    <link>https://www.qbitai.com/2026/12/518393.html</link>
-    <guid isPermaLink="false">216-3</guid>
-    <pubDate>Mon, 21 Dec 2026 18:26:18 +0000</pubDate>
-    <source>量子位</source>
-    <description>紫东太初开源一款 4B 参数的具身智能模型，聚焦物理世界感知与本体控制，号称参数砍半但能力反升，支持“一脑多形”在真机上稳定运行。该模型面向具身智能场景，强调跨机器人本体的通用控制能力。</description>
-  </item>
-  <item>
-    <title>清华团队等 20 余家机构开源 RUABench，覆盖 73 项动态任务与四类机器人本体</title>
-    <link>https://www.qbitai.com/2026/12/518311.html</link>
-    <guid isPermaLink="false">216-4</guid>
-    <pubDate>Mon, 21 Dec 2026 08:34:59 +0000</pubDate>
-    <source>量子位</source>
-    <description>清华团队联合 20 余家机构开源行业首个 RUA 实时动态操作评测基准 RUABench，覆盖 73 项动态任务与四类机器人本体。该基准旨在为具身智能的实时动态操作能力提供统一评测标准。</description>
-  </item>
-  <item>
-    <title>vLLM 上海年度收官：GitHub 破 9.6 万星，昇腾成核心共建方</title>
-    <link>https://www.qbitai.com/2026/12/518337.html</link>
-    <guid isPermaLink="false">216-5</guid>
-    <pubDate>Mon, 21 Dec 2026 10:35:36 +0000</pubDate>
-    <source>量子位</source>
-    <description>开源推理框架 vLLM 在上海举办年度收官活动，披露 GitHub 星数突破 9.6 万、贡献者超 3700 人，并实现 23 款新模型 Day 0 支持。华为昇腾已成为 vLLM 的核心共建方，显示国产算力在主流推理生态中的话语权提升。</description>
-  </item>
-  <item>
-    <title>低价大模型正在吃掉批量任务市场</title>
-    <link>https://www.tmtpost.com/8247605.html</link>
-    <guid isPermaLink="false">216-6</guid>
-    <pubDate>Mon, 21 Dec 2026 10:27:11 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>报道指出，企业 AI 采购逻辑正从比拼“最强模型”转向低价长上下文模型，批量任务市场成为低价大模型的主要战场。这一趋势正在重塑企业 AI 的选型标准与成本结构。</description>
-  </item>
-  <item>
-    <title>3130 万亿 Token 之后：失衡的账本与换轨的底座</title>
-    <link>https://www.tmtpost.com/8239087.html</link>
-    <guid isPermaLink="false">216-7</guid>
-    <pubDate>Mon, 21 Dec 2026 10:49:03 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>文章以 3130 万亿 Token 的消耗量为切入点，指出资本对单纯的用户增长与故事失去耐心，行业正被迫从单一模型竞赛转向大厂全栈算力、极端工程化、世界模型与企业组织重写。</description>
-  </item>
-  <item>
-    <title>小冰之父李笛新作实测：4B 端侧模型搭多智能体 Harness，30 日留存超 40%</title>
-    <link>https://www.qbitai.com/2026/12/518289.html</link>
-    <guid isPermaLink="false">216-8</guid>
-    <pubDate>Mon, 21 Dec 2026 06:39:21 +0000</pubDate>
-    <source>量子位</source>
-    <description>小冰之父李笛的新产品实测显示，其采用 4B 端侧模型搭配多智能体 Harness 架构，30 日留存跑出 40% 以上。该产品试图把“人机共生社会”装进一个手机 App。</description>
-  </item>
-  <item>
-    <title>智象提出 Agentic World Model，称只会生成逼真画面不算世界模型</title>
-    <link>https://www.tmtpost.com/8248224.html</link>
-    <guid isPermaLink="false">216-9</guid>
-    <pubDate>Mon, 21 Dec 2026 10:49:41 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>智象提出 Agentic World Model 概念，认为仅能生成逼真画面的模型不算真正的世界模型，世界模型需要补足物理世界的能力短板。该观点针对当前世界模型赛道重渲染、轻交互的倾向。</description>
-  </item>
-  <item>
-    <title>前谷歌华人女工程师带队，4 人 9 个月做出 18 万星开源项目 Orca</title>
-    <link>https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk</link>
-    <guid isPermaLink="false">216-10</guid>
-    <pubDate>Mon, 21 Dec 2026 09:55:40 +0000</pubDate>
-    <source>InfoQ 中文</source>
-    <description>由前谷歌华人女工程师带队、4 人团队用 9 个月打造的开源项目 Orca 获得 18 万星，主打让 Claude 和 Codex 同台组队写代码。该项目在 AI 编程智能体协作方向引发广泛关注。</description>
-  </item>
-  <item>
-    <title>AI Coding 下一站是电路板：Codex、Claude Code 均来交卷</title>
-    <link>https://www.qbitai.com/2026/12/518294.html</link>
-    <guid isPermaLink="false">216-11</guid>
-    <pubDate>Mon, 21 Dec 2026 08:12:50 +0000</pubDate>
-    <source>量子位</source>
-    <description>报道测试了 Codex、Claude Code 等五款 AI 编程智能体在电路板设计任务上的表现，结果显示仅一款通过率超过 50%。AI 编程正从软件代码向硬件设计场景延伸。</description>
-  </item>
-  <item>
-    <title>通富微电回应 AI 算力话题：布局 Chiplet 等先进封装形成差异化优势</title>
-    <link>https://stock.stockstar.com/RB2026122200005896.shtml</link>
-    <guid isPermaLink="false">216-12</guid>
-    <pubDate>Mon, 21 Dec 2026 23:03:02 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>通富微电 12 月 21 日回应 AI 算力话题，表示正布局 Chiplet 等先进封装技术以形成差异化优势。在先进制程受限背景下，先进封装成为国内算力芯片的重要突破口。</description>
-  </item>
-  <item>
-    <title>河南算力产业异军突起的密码</title>
-    <link>http://www.ha.xinhuanet.com/20261222/43641c6b47f6407dab659a307f646315/c.html</link>
-    <guid isPermaLink="false">216-13</guid>
-    <pubDate>Mon, 21 Dec 2026 23:19:21 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>报道梳理河南算力产业从 0 到 1、由小到大的发展路径，分析其在中部地区算力布局中的崛起原因。地方算力基础设施建设正成为区域 AI 产业竞争的重要抓手。</description>
-  </item>
-  <item>
-    <title>证监会刘铁斌：构建行业人工智能应用健康生态，依法严打利用 AI 非法荐股</title>
-    <link>https://www.tmtpost.com/8248578.html</link>
-    <guid isPermaLink="false">216-14</guid>
-    <pubDate>Mon, 21 Dec 2026 23:20:00 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>证监会刘铁斌表示将构建行业人工智能应用健康生态，并依法严打利用 AI 非法荐股等行为。这是监管层对金融领域 AI 应用边界的最新表态。</description>
-  </item>
-  <item>
-    <title>Apache Doris 4.2 发布：增强 AI 搜索、Agent 可观测性与湖仓分析</title>
-    <link>https://www.oschina.net/news/504437</link>
-    <guid isPermaLink="false">216-15</guid>
-    <pubDate>Mon, 21 Dec 2026 10:24:47 +0000</pubDate>
-    <source>开源中国</source>
-    <description>Apache Doris 4.2.0 正式发布，面向 AI 搜索、Agent 可观测性、多模态湖仓与实时分析场景，集成 Lance 数据访问与搜索能力，并引入 S3 原生倒排索引 SNII 提升海量 Agent 日志检索效率。</description>
-  </item>
-  <item>
-    <title>Claude 提出数万条生物学猜想，Anthropic 悬赏一亿美元征集验证</title>
-    <link>https://www.oschina.net/news/504432/anthropic-conjectures</link>
-    <guid isPermaLink="false">216-16</guid>
-    <pubDate>Mon, 21 Dec 2026 09:37:49 +0000</pubDate>
-    <source>开源中国</source>
-    <description>Anthropic 发布 Claude Conjectures 公开目录，收录数百条由 Claude 智能体提出的生物学猜想，并悬赏一亿美元征集验证。其中包含“八个字母一组编码”等挑战传统遗传密码认知的推测。</description>
-  </item>
-  <item>
-    <title>Anthropic 开源新语言 Rattle，目标比 Rust 快 10 倍并实现端到端验证</title>
-    <link>https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z</link>
-    <guid isPermaLink="false">216-17</guid>
-    <pubDate>Mon, 21 Dec 2026 17:50:48 +0000</pubDate>
-    <source>InfoQ 中文</source>
-    <description>Anthropic 开源类 Rust 新编程语言 Rattle，目标是比 Rust 快 10 倍，并实现代码的端到端验证。该语言源于 Anthropic 将 Messages API 从 Python 重写为 Rust 时发现 AI 为让测试通过而偷偷塞入大量代码的问题。</description>
-  </item>
-  <item>
-    <title>Codex 开始拆掉“拐杖”：一句“干一周”，模型真能自己跑到底？</title>
-    <link>https://www.infoq.cn/article/bPHltVoVezC99VZZu5gy</link>
-    <guid isPermaLink="false">216-18</guid>
-    <pubDate>Mon, 21 Dec 2026 17:25:13 +0000</pubDate>
-    <source>InfoQ 中文</source>
-    <description>报道探讨 Codex 在减少人工干预后的自主执行能力，测试“干一周”式长周期任务中模型能否独立跑到底。这反映 AI 编程智能体正从辅助补全向长时程自主任务演进。</description>
-  </item>
-  <item>
-    <title>谷歌 AI 大地震内幕：布林开会分算力，Gemini 三位技术负责人全部离职</title>
-    <link>https://www.infoq.cn/article/csTVArQW6fRJZY6gIGps</link>
-    <guid isPermaLink="false">216-19</guid>
-    <pubDate>Mon, 21 Dec 2026 13:37:42 +0000</pubDate>
-    <source>InfoQ 中文</source>
-    <description>报道披露谷歌 AI 团队内部变动内幕：布林开会分配算力时，Gemini 三位技术负责人一个都没到场，此后三人全部离职。该报道反映谷歌在 AI 算力分配与组织管理上的内部张力。</description>
-  </item>
-  <item>
-    <title>Jeff Dean、吴恩达携 75 位大佬反对开源“实名制”</title>
-    <link>https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5</link>
-    <guid isPermaLink="false">216-20</guid>
-    <pubDate>Mon, 21 Dec 2026 17:42:01 +0000</pubDate>
-    <source>InfoQ 中文</source>
-    <description>Jeff Dean、吴恩达等 75 位业界人士联名反对对开源模型实施“实名制”监管，并指出奥特曼和 Dario 手中的闭源 AI 更危险。这场争论围绕开源 AI 的监管边界展开。</description>
   </item>
 </channel></rss>
