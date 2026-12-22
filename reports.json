@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:02:26.452727",
+ "generated_at": "2026-12-23T07:31:01.633056",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 218,
+   "task": "news_daily",
+   "title": "国外 AI 每日要闻 · 2026-12-23",
+   "created_at": "2026-12-22T23:30:59.752355+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-23/news_daily-073059.html"
+  },
   {
    "id": 217,
    "task": "news_daily_cn",
@@ -1902,6 +1911,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily",
+   "rank": 1,
+   "title": "美国众议院通过 AI 芯片出口法案，英伟达 CEO 黄仁勋承诺接受监督",
+   "url": "https://www.cbs8.com/video/tech/house-passes-ai-chip-export-bill-as-nvidia-ceo-jensen-huang-promises-oversight/509-512ee0f7-4554-4dda-8a35-0aeca98a9907",
+   "source": "Google News 英文",
+   "summary": "美国众议院通过一项范围广泛的 AI 芯片出口管制法案，旨在延缓中国先进 AI 发展；英伟达 CEO 黄仁勋表示将配合监督。多家媒体报道称，新规令全球 AI 芯片产业紧张并引发市场波动，美股在连续四日上涨后承压。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 5,
+   "published": "2026-12-22T22:24:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 2,
+   "title": "特朗普对是否签署 AI 芯片出口管制法案态度未明",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "source": "Google News 英文",
+   "summary": "在众议院通过 AI 芯片出口法案后，特朗普未明确表态是否会签署，令法案最终能否生效存在变数。CNBC 报道称，这一不确定性叠加更严格的芯片规则，已令市场情绪转向谨慎。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 5,
+   "published": "2026-12-22T22:15:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 3,
+   "title": "Claude Opus 5.6 默认要求数据留存",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "source": "Hacker News",
+   "summary": "Anthropic 更新 Claude Opus 5.6 的变更日志，显示该模型默认启用数据留存。该政策在 Hacker News 引发 600 余分、265 条评论的热议，并与近期开发者对 Claude 限制措施的不满形成叠加。",
+   "why": null,
+   "category": "产品与政策",
+   "heat": 5,
+   "published": "2026-12-22T17:21:32+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 4,
+   "title": "开发者宣布取消 Anthropic Max 订阅",
+   "url": "https://news.ycombinator.com/item?id=51002983",
+   "source": "Hacker News",
+   "summary": "一名开发者在 Hacker News 发文称，因 Anthropic 近期对数学、研究、生物和安全等领域的限制，决定取消 Max 订阅并不再为其贡献收入。该帖获得 1248 分、348 条评论，成为开发者社区情绪的代表性事件。",
+   "why": null,
+   "category": "行业动态",
+   "heat": 5,
+   "published": "2026-12-22T07:34:38+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 5,
+   "title": "Hacker News 讨论：离开 Claude Code 后你转向了什么",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "source": "Hacker News",
+   "summary": "Hacker News 上一条提问获得 1248 分、509 条评论，询问开发者在离开 Claude Code 后迁移到了哪些工具。讨论显示，尽管编码 AI 已使用一年多，但替代产品的实际生产力提升仍被质疑。",
+   "why": null,
+   "category": "行业动态",
+   "heat": 5,
+   "published": "2026-12-22T07:21:28+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 6,
+   "title": "DeepSeek 低价或促使 Anthropic 影响政府监管",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+   "source": "Hacker News",
+   "summary": "一篇博客文章称，DeepSeek 的低价策略可能正促使 Anthropic 游说政府监管，以缓解竞争压力。该帖在 Hacker News 获得 1180 分、623 条评论，成为当日讨论最激烈的议题之一。",
+   "why": null,
+   "category": "行业格局",
+   "heat": 5,
+   "published": "2026-12-22T02:18:16+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 7,
+   "title": "Google 称 Gemini 已重回前沿",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+   "source": "Hacker News",
+   "summary": "Google 官方博客发文介绍 Gemini 如何通过后训练重回前沿水平，DeepMind 的 Melvin Johnson 参与问答。多家媒体跟进报道，认为这是 Google 在模型竞赛中重新确立位置的重要信号。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 4,
+   "published": "2026-12-22T19:47:35+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 8,
+   "title": "OpenAI 推出面向金融服务的新版 ChatGPT，搭载 GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI 官方博客",
+   "summary": "OpenAI 发布面向金融服务的新版 ChatGPT，基于 GPT-6.3 Astra，强化金融推理、金融搜索、公司筛选工具并扩展金融数据。该产品面向金融专业场景，意在争夺高价值企业客户。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 4,
+   "published": "2026-12-22T19:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 9,
+   "title": "OpenAI 更新安全案例方法",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI 官方博客",
+   "summary": "OpenAI 发文说明其如何使用安全案例决定何时启动或暂停训练运行，并介绍团队如何评估对齐、遏制与监控。该更新披露了前沿实验室在训练前风险评估上的具体流程。",
+   "why": null,
+   "category": "安全与治理",
+   "heat": 4,
+   "published": "2026-12-22T12:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 10,
+   "title": "Google 承认 AI 搜索导致访问网站的“人数大幅减少”",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "source": "The Verge AI",
+   "summary": "Google 在一篇已删除的 Google Cloud 博客中承认，AI 搜索功能正显著减少用户点击来源网站，代表称“远更少的人”会跳转到来源。该文由 Search Engine Roundtable 发现，随后被删除。",
+   "why": null,
+   "category": "行业格局",
+   "heat": 4,
+   "published": "2026-12-22T13:27:18+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 11,
+   "title": "Anthropic 开源补丁报告：好消息与坏消息并存",
+   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
+   "source": "Wired AI",
+   "summary": "Wired 报道 Anthropic 的新开源补丁报告显示，Claude 不仅能发现软件漏洞，还能写出质量不错的修复补丁。但最新数字表明，防守方仍被大量漏洞淹没。",
+   "why": null,
+   "category": "安全与治理",
+   "heat": 4,
+   "published": "2026-12-22T18:00:43+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 12,
+   "title": "数学家要求 OpenAI 公开证明过程",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "source": "The Verge AI",
+   "summary": "The Verge 报道，OpenAI 与 Anthropic 声称解决了若干重大数学问题，却未遵循数学界“展示你的工作”的基本规范，甚至未正式公布发现。数学家对此提出质疑，要求公开证明细节。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 4,
+   "published": "2026-12-22T19:43:10+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 13,
+   "title": "Meta 的 Muse 智能体可以互相对话",
+   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "source": "The Verge AI",
+   "summary": "Meta 宣布 Muse Network，允许个人 Muse 与家人、朋友和同事的 Muse 连接，在后台协调并交换信息以对齐目标。TechCrunch 指出，这是 Meta 对社交网络未来形态的设想。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 4,
+   "published": "2026-12-22T10:41:22+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 14,
+   "title": "印度非营利组织要求监管机构阻止 WhatsApp 上的 Muse，除非允许竞品助手",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+   "source": "TechCrunch AI",
+   "summary": "Meta 的 Muse 在 WhatsApp 上线数日后，印度一家非营利组织向竞争监管机构投诉，要求除非允许竞品 AI 助手接入，否则应阻止 Muse。这是 Muse 面临的首个反垄断挑战。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 4,
+   "published": "2026-12-22T13:33:18+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 15,
+   "title": "Cognition 将 AI 编码智能体 Devin 带到 iPhone 和 iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+   "source": "TechCrunch AI",
+   "summary": "Cognition 宣布 Devin 登陆 iPhone 和 iPad，开发者可移动端委派编码任务、审查拉取请求并合并代码。这标志着编码智能体从桌面工具向随时可用形态扩展。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 3,
+   "published": "2026-12-22T16:41:50+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 16,
+   "title": "Google DeepMind 为 AI 智能体引入实时安全监督",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+   "source": "Google DeepMind 博客",
+   "summary": "Google DeepMind 发布博客，介绍其内置安全监督智能体的早期评估结果，旨在为 AI 智能体提供实时安全监督。该工作聚焦智能体自主行动时的风险控制。",
+   "why": null,
+   "category": "安全与治理",
+   "heat": 3,
+   "published": "2026-12-22T14:02:46+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 17,
+   "title": "LLM 智能体可从零构建并超越商用 EDA 工具",
+   "url": "https://arxiv.org/abs/2612.35488v1",
+   "source": "arXiv 论文",
+   "summary": "一篇 arXiv 论文显示，LLM 智能体可在不依赖现有 EDA 引擎的情况下，从零设计并实现布局布线算法。作者称这是首次证明此类工具能同时超越 OpenROAD 与领先商用流程。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 3,
+   "published": "2026-12-21T18:53:11+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 18,
+   "title": "权重空间中的 LLM 对齐攻防：前沿模型可拆解 RL 加固的安全护栏",
+   "url": "https://arxiv.org/abs/2612.35476v1",
+   "source": "arXiv 论文",
+   "summary": "arXiv 论文提出“权重空间程序员”概念，显示前沿模型可在沙箱内通过代码检查激活并改写权重，无需梯度下降。实验在 Qwen3-4B-SafeRL 上使 HarmBench 有害率上升约 41.9 个百分点，表明 RL 加固的安全护栏可被交互式权重编辑攻破。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 3,
+   "published": "2026-12-21T18:49:51+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 19,
+   "title": "Grammarly 就 AI“专家评审”功能与作者达成和解",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "source": "The Verge AI",
+   "summary": "Grammarly 母公司 Superhuman 同意支付 300 万至 350 万美元，和解一起关于“Expert Review”AI 功能未经许可使用 Verge 员工及其他专家姓名的集体诉讼。记者 Julia Angwin 今年早些时候提起该诉讼，指控其侵犯隐私与形象权。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-22T22:54:35+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 20,
+   "title": "Google 与通用汽车推出支持离线的 Gemini 车载助手",
+   "url": "https://www.androidauthority.com/gm-onstar-ai-assistant-google-gemini-3749444/",
+   "source": "Google News 英文",
+   "summary": "Google 与通用汽车联合发布新的 Gemini 车载助手，并支持离线使用。这是 Gemini 向汽车座舱场景的进一步落地。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 3,
+   "published": "2026-12-22T21:06:00+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
