@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T07:31:31.784949",
+ "generated_at": "2026-12-23T08:01:43.457135",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 220,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-23",
+   "created_at": "2026-12-23T00:01:42.411654+00:00",
+   "item_count": 17,
+   "llm_ok": true,
+   "url": "reports/2026-12-23/news_daily_cn-080142.html"
+  },
   {
    "id": 219,
    "task": "news_daily",
@@ -1920,6 +1929,210 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "月之暗面发布 Kimi K3.2 Flash：百万 Token 上下文，原生支持图像与视频输入",
+   "url": "https://www.oschina.net/news/504444/kimi-k3-2-flash",
+   "source": "开源中国",
+   "summary": "月之暗面推出 Kimi 家族首个 Flash 模型 K3.2 Flash，支持最高 100 万 Token 上下文，原生支持图片和视频输入，并针对国产芯片做了优化适配。官方明确其定位为日常高频任务的低成本模型，在更难任务上 K3.1 Pro 仍更强。多家媒体报道称该模型在代码、推理和 Agent 任务上表现均衡，是国产模型在性价比路线上的重要补位。",
+   "why": null,
+   "category": "国产大模型",
+   "heat": 5,
+   "published": "2026-12-22T03:26:09+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token",
+   "url": "https://www.oschina.net/news/504473",
+   "source": "开源中国",
+   "summary": "据 OpenRouter 数据测算，12 月 14 日至 20 日平台共处理 308 万亿 Token，环比增长 23.2%，其中 DeepSeek V4.1 Flash 1214 首周处理 110 万亿 Token，占平台总量 35.7% 居首，旧版本 V4.1 Flash 1017 以 50.7 万亿 Token 位列其后。DeepSeek 一家占据周榜前三，显示国产开源模型在全球开发者调用中的份额持续扩大。",
+   "why": null,
+   "category": "国产大模型",
+   "heat": 5,
+   "published": "2026-12-22T11:40:19+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
+   "url": "https://www.ithome.com/1/045/995.htm",
+   "source": "IT之家",
+   "summary": "12 月 21 日，无锡梁溪科技城搭载昇腾 950DT 芯片的智能算力集群正式上线，部署 Atlas 650E 服务器，单机 8 颗芯片，已完成 DeepSeek、Kimi 等头部模型适配验证。该公共算力平台打破整机包年租赁模式，以 Token 为计量单位按实际消耗结算。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-22T15:48:21+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "MiniMax 与华大九天、概伦电子、鸿芯微纳、芯和半导体合作研发芯片设计智能体",
+   "url": "https://m.21jingji.com/article/20261222/herald/c9494e231ba505b249bf0d03fde16478.html",
+   "source": "Google News 中文",
+   "summary": "国产大模型企业 MiniMax 宣布与华大九天、概伦电子、鸿芯微纳、芯和半导体四家国产 EDA 企业合作，共同研发芯片设计智能体。合作将大模型能力引入芯片设计流程，瞄准 EDA 工具链的智能化升级。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 4,
+   "published": "2026-12-22T09:26:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "宇树科技王兴兴：AI 越强数据和算力越关键，大规模提升芯片产能是迫切需求",
+   "url": "https://wap.eastmoney.com/a/202611303943172580.html",
+   "source": "Google News 中文",
+   "summary": "宇树科技创始人王兴兴公开表示，AI 能力越强，对数据和算力的依赖越深，大规模提升芯片产能已成为产业发展的迫切需求。该表态来自具身智能头部企业，指向当前算力供给与机器人训练需求之间的缺口。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-22T19:07:41+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "自变量发布 WALL-B 具身通用模型，一套模型支撑三种机器人",
+   "url": "https://www.qbitai.com/2026/12/518834.html",
+   "source": "量子位",
+   "summary": "自变量发布具身通用模型 WALL-B，称同一套模型可驱动三种不同形态的机器人完成复杂任务，体现「模型决定硬件」的思路。同期该公司还发布了通用服务机器人「椰仔」，面向复杂生活场景。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-22T11:40:54+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "具身智能估值承压：200 亿估值企业老股打 6.5 折，融资降温",
+   "url": "https://www.huxiu.com/article/4915978.html",
+   "source": "Google News 中文",
+   "summary": "报道称具身智能赛道估值承压，一家估值 200 亿元的企业老股出现 6.5 折转让，融资环境明显降温。这与近期机器人公司密集发布产品形成反差，显示一级市场对具身智能的定价趋于谨慎。",
+   "why": null,
+   "category": "投融资",
+   "heat": 4,
+   "published": "2026-12-22T21:23:03+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "GPUWorks 开源版 v26.13.0 发布，新增摩尔线程、天数智芯、沐曦等国产算力适配",
+   "url": "https://www.oschina.net/news/504471",
+   "source": "开源中国",
+   "summary": "GPUWorks 开源版 v26.13.0 扩展内置模型目录与国产算力适配，新增支持摩尔线程 MTT S4000、天数智芯 MR-V100、沐曦 MXC550 单卡及 NVIDIA Ampere FP8 量化推理。新版本还支持推理容器 CPU 与内存上限设置、跨渠道在线导入模板，并开放 AI 助手与 MCP 对平台的管理操作。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-22T10:03:05+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "华为 MateBook 鸿蒙电脑升级 HarmonyOS 7.0.0.136，支持侧载并新增本地 AI 模型管理",
+   "url": "https://www.ithome.com/1/045/994.htm",
+   "source": "IT之家",
+   "summary": "华为多款 MateBook 鸿蒙电脑推送 HarmonyOS 7.0.0.136SP7 升级，新增允许安装非应用市场应用的能力，安装前会进行安全检测。更新还加入本地 AI 模型管理，新增 Qwen 3.5 4B、Qwen 3.5 9B 等本地模型。",
+   "why": null,
+   "category": "终端与端侧 AI",
+   "heat": 3,
+   "published": "2026-12-22T15:47:22+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "无问芯穹通过中国信通院 Token 服务安全可信专项评测",
+   "url": "https://www.qbitai.com/2026/12/518764.html",
+   "source": "量子位",
+   "summary": "无问芯穹宣布通过中国信通院 Token 服务安全可信专项评测，获得权威机构认可。该评测针对大模型 Token 服务的安全性与可信性，覆盖服务交付与数据安全等维度。",
+   "why": null,
+   "category": "政策与标准",
+   "heat": 3,
+   "published": "2026-12-22T05:49:31+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "中国首个「Token 自由岛」落地浙江黄龙岛，腾讯首个金融 Personal Agent 将于 12 月底推出",
+   "url": "https://www.tmtpost.com/8249856.html",
+   "source": "钛媒体",
+   "summary": "钛媒体晨报汇总多条国内 AI 动态：中国首个「Token 自由岛」落地浙江黄龙岛，腾讯首个金融 Personal Agent 计划于 12 月底推出，小红书即将上线众筹功能，源杰科技签订约 24.6 亿元大功率激光器芯片订单。其中腾讯金融 Agent 的推出是金融行业 AI 落地的关键节点。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-22T23:20:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "东阳光未来实验室推出灵巧操作标准化数据集，8 台相机裸手采集千万帧 400Hz 数据",
+   "url": "https://www.qbitai.com/2026/12/518786.html",
+   "source": "量子位",
+   "summary": "东阳光未来实验室发布面向灵巧操作的标准化「超清教材」数据集，无需数据手套，通过 8 台相机裸手采集千万帧 400Hz 操作数据。该数据集旨在解决机器人灵巧操作训练数据稀缺的问题。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 3,
+   "published": "2026-12-22T06:31:15+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "地平线与象形机器人合作，基于征程 6 打造通用型低速无人车平台",
+   "url": "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html",
+   "source": "雷锋网",
+   "summary": "在 2026 地平线技术生态大会上，象形机器人与地平线签署战略合作，基于征程 6 系列芯片推进 L4 级低速无人车平台升级。方案以单颗征程 6M 替代传统多芯片架构，降低域控硬件数量、功耗与整车布置压力。",
+   "why": null,
+   "category": "自动驾驶",
+   "heat": 3,
+   "published": "2026-12-22T13:35:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "IDC 发布《智能座舱大模型能力评估，2026》：座舱初步具备 L3 能力",
+   "url": "https://www.idc.com/resource-center/blog/%E5%BA%A7%E8%88%B1ai%E4%BB%8E%E5%90%AC%E5%BE%97%E6%87%82%E8%B5%B0%E5%90%91%E5%8A%9E%E5%BE%97%E6%88%90%EF%BC%9Aidc%E5%8F%91%E5%B8%83%E3%80%8A%E6%99%BA%E8%83%BD/",
+   "source": "Google News 中文",
+   "summary": "IDC 发布智能座舱大模型能力评估报告，指出座舱 AI 正从「听得懂」走向「办得成」，座舱初步具备 L3 能力。报告对 2026 年智能座舱大模型的能力维度进行了系统评估。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-22T08:08:56+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "国产 AI 挖掘互联网 30 年旧账，新一轮漏洞风暴或将来临",
+   "url": "https://www.qbitai.com/2026/12/518752.html",
+   "source": "量子位",
+   "summary": "报道称国产 AI 在漏洞挖掘中一路追溯到 1996 年的历史代码，发现大量长期未被注意的安全问题。AI 驱动的代码审计正在把互联网三十年的技术债集中暴露出来。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 3,
+   "published": "2026-12-22T05:18:11+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "开源组织权限底座 OrgAuth 1.0.0-rc14 发布，为业务系统与 AI Agent 提供统一权限判定",
+   "url": "https://www.oschina.net/news/504456",
+   "source": "开源中国",
+   "summary": "OrgAuth 1.0.0-rc14 发布，定位为开源组织权限底座，为业务系统和 AI Agent 提供共用的权限判定能力。项目针对 Agent 代表谁、能访问哪些数据与工具、被诱导或重试时如何防止越权等问题给出统一方案。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 2,
+   "published": "2026-12-22T07:49:29+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "SeasAGI 0.2.7 发布：本地大模型 API 智能网关，统一管理 18 家服务商渠道",
+   "url": "https://www.oschina.net/news/504447",
+   "source": "开源中国",
+   "summary": "SeasAGI 0.2.7 发布，定位为装在开发者本机的大模型 API 智能网关，开源客户端加开放核心服务端，对外只暴露本地端点，统一收口 18 家服务商的渠道。该工具让 Agent 的工具调用在本地运行，而 Token 供给来自外部。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 2,
+   "published": "2026-12-22T05:34:18+00:00"
+  },
   {
    "task": "news_daily",
    "rank": 1,

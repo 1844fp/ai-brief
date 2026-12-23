@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>国内 AI 每日要闻 · 2026-12-23</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1a1d24;--muted:#6b7280;--line:#e5e7eb;--accent:#2563eb;--warn:#b45309}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:28px 20px 80px}
+header.top{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;border-radius:14px;
+ padding:26px 28px;margin-bottom:22px}
+header.top h1{margin:0 0 6px;font-size:26px;line-height:1.3}
+header.top .sub{opacity:.9;font-size:14px}
+.overview{background:#eef4ff;border-left:4px solid var(--accent);border-radius:8px;
+ padding:16px 18px;margin:0 0 22px;white-space:pre-wrap}
+h2.group{font-size:19px;margin:30px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;
+ padding:18px 20px;margin-bottom:14px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+article h3{margin:0 0 8px;font-size:18px;line-height:1.45}
+article h3 .idx{color:var(--accent);font-weight:700;margin-right:6px}
+.meta{color:var(--muted);font-size:13px;margin-bottom:10px}
+.summary{margin:0 0 10px}
+.why{color:#334155;background:#f8fafc;border-radius:8px;padding:8px 12px;font-size:14px;margin:0 0 10px}
+.why b{color:var(--accent)}
+.link{font-size:14px;word-break:break-all}
+.link a{color:var(--accent);text-decoration:none}
+.link a:hover{text-decoration:underline}
+.orig{color:var(--muted);font-size:12px;margin-top:6px}
+.badge{display:inline-block;background:#fee2e2;color:#b91c1c;border-radius:6px;
+ padding:0 6px;font-size:12px;margin-left:6px}
+footer{color:var(--muted);font-size:13px;margin-top:34px}
+details.health{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-top:26px}
+details.health summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;margin-top:12px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f3f4f6}
+.notes{background:#fffbeb;border-left:4px solid var(--warn);border-radius:8px;padding:12px 16px;margin-top:22px;font-size:14px}
+nav a{color:var(--accent);margin-right:14px;text-decoration:none;font-size:14px}
+</style></head><body><div class="wrap">
+<header class="top">
+  <h1>国内 AI 每日要闻 · 2026-12-23</h1>
+  <div class="sub">统计区间：最近 48 小时国内主流科技媒体与微信公众号 ｜ 生成于 2026-12-23 08:01</div>
+  <div class="sub">生成时间 2026-12-23 08:01（北京时间） ｜
+    抓取 222 条 ｜ 入选 17 条 ｜ 大模型摘要 ｜ 网络：境外源经代理 http://127.0.0.1:7897</div>
+  <nav style="margin-top:10px"><a href="../../index.html">首页</a><a href="../../index.html">← 返回看板首页</a></nav>
+</header>
+<div class="overview">本期国内 AI 要闻集中在国产大模型与算力两条主线：月之暗面发布首个 Flash 模型 Kimi K3.2 Flash，主打百万上下文与国产芯片适配，DeepSeek 新模型在 OpenRouter 周榜包揽前三、首周调用量达 110 万亿 Token，显示国产模型在开源生态中的调用规模已居前列。算力侧，无锡首个昇腾 950DT 集群上线并完成 DeepSeek、Kimi 适配，按 Token 计费的公共算力模式开始落地；MiniMax 与四家国产 EDA 企业合作研发芯片设计智能体，AI 向芯片设计上游渗透。产业层面，具身智能估值承压、京东向追觅注资等事件提示资本对 AI 硬件赛道的态度趋于审慎，而宇树科技王兴兴呼吁扩大芯片产能，反映算力供给仍是产业瓶颈。</div><article>
+<h3><span class="idx">1.</span>月之暗面发布 Kimi K3.2 Flash：百万 Token 上下文，原生支持图像与视频输入<span class="badge">★★★★★</span></h3>
+<div class="meta">开源中国 · 2026-12-22 11:26</div>
+<p class="summary">月之暗面推出 Kimi 家族首个 Flash 模型 K3.2 Flash，支持最高 100 万 Token 上下文，原生支持图片和视频输入，并针对国产芯片做了优化适配。官方明确其定位为日常高频任务的低成本模型，在更难任务上 K3.1 Pro 仍更强。多家媒体报道称该模型在代码、推理和 Agent 任务上表现均衡，是国产模型在性价比路线上的重要补位。</p>
+<p class="why"><b>为什么重要</b>：国产头部模型首次以 Flash 形态切入低成本高频场景，并强调国产芯片适配，直接影响国内推理成本与算力自主化进程。</p>
+<div class="link">原文链接：<a href="https://www.oschina.net/news/504444/kimi-k3-2-flash" target="_blank" rel="noopener">https://www.oschina.net/news/504444/kimi-k3-2-flash</a></div>
+<div class="orig">原标题：Kimi 发布 K3.2 Flash：最高 100 万 tokens 上下文、原生支持图片和视频输入</div>
+</article><article>
+<h3><span class="idx">2.</span>DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token<span class="badge">★★★★★</span></h3>
+<div class="meta">开源中国 · 2026-12-22 19:40</div>
+<p class="summary">据 OpenRouter 数据测算，12 月 14 日至 20 日平台共处理 308 万亿 Token，环比增长 23.2%，其中 DeepSeek V4.1 Flash 1214 首周处理 110 万亿 Token，占平台总量 35.7% 居首，旧版本 V4.1 Flash 1017 以 50.7 万亿 Token 位列其后。DeepSeek 一家占据周榜前三，显示国产开源模型在全球开发者调用中的份额持续扩大。</p>
+<p class="why"><b>为什么重要</b>：调用量是模型真实使用强度的硬指标，DeepSeek 在第三方聚合平台的份额说明国产模型已具备全球级分发能力。</p>
+<div class="link">原文链接：<a href="https://www.oschina.net/news/504473" target="_blank" rel="noopener">https://www.oschina.net/news/504473</a></div>
+</article><article>
+<h3><span class="idx">3.</span>无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证<span class="badge">★★★★★</span></h3>
+<div class="meta">IT之家 · 2026-12-22 23:48</div>
+<p class="summary">12 月 21 日，无锡梁溪科技城搭载昇腾 950DT 芯片的智能算力集群正式上线，部署 Atlas 650E 服务器，单机 8 颗芯片，已完成 DeepSeek、Kimi 等头部模型适配验证。该公共算力平台打破整机包年租赁模式，以 Token 为计量单位按实际消耗结算。</p>
+<p class="why"><b>为什么重要</b>：国产旗舰算力芯片进入地方公共算力平台并按 Token 计费，是算力供给模式与国产芯片生态落地的双重信号。</p>
+<div class="link">原文链接：<a href="https://www.ithome.com/1/045/995.htm" target="_blank" rel="noopener">https://www.ithome.com/1/045/995.htm</a></div>
+</article><article>
+<h3><span class="idx">4.</span>MiniMax 与华大九天、概伦电子、鸿芯微纳、芯和半导体合作研发芯片设计智能体<span class="badge">★★★★</span></h3>
+<div class="meta">Google News 中文 · 2026-12-22 17:26</div>
+<p class="summary">国产大模型企业 MiniMax 宣布与华大九天、概伦电子、鸿芯微纳、芯和半导体四家国产 EDA 企业合作，共同研发芯片设计智能体。合作将大模型能力引入芯片设计流程，瞄准 EDA 工具链的智能化升级。</p>
+<p class="why"><b>为什么重要</b>：大模型厂商与国产 EDA 龙头联合，是 AI 向芯片设计上游渗透的标志性动作，也关系到国产 EDA 的竞争力补强。</p>
+<div class="link">原文链接：<a href="https://m.21jingji.com/article/20261222/herald/c9494e231ba505b249bf0d03fde16478.html" target="_blank" rel="noopener">https://m.21jingji.com/article/20261222/herald/c9494e231ba505b249bf0d03fde16478.html</a></div>
+<div class="orig">原标题：重磅！国产大模型企业MiniMax宣布：与华大九天、概伦电子、鸿芯微纳、芯和半导体四家EDA企业合作，研发芯片设计智能体</div>
+</article><article>
+<h3><span class="idx">5.</span>宇树科技王兴兴：AI 越强数据和算力越关键，大规模提升芯片产能是迫切需求<span class="badge">★★★★</span></h3>
+<div class="meta">Google News 中文 · 2026-12-23 03:07</div>
+<p class="summary">宇树科技创始人王兴兴公开表示，AI 能力越强，对数据和算力的依赖越深，大规模提升芯片产能已成为产业发展的迫切需求。该表态来自具身智能头部企业，指向当前算力供给与机器人训练需求之间的缺口。</p>
+<p class="why"><b>为什么重要</b>：具身智能头部厂商公开呼吁扩产芯片，反映算力瓶颈已从大模型训练蔓延到机器人等实体 AI 场景。</p>
+<div class="link">原文链接：<a href="https://wap.eastmoney.com/a/202611303943172580.html" target="_blank" rel="noopener">https://wap.eastmoney.com/a/202611303943172580.html</a></div>
+<div class="orig">原标题：宇树科技王兴兴：AI越强数据和算力越关键 大规模提升芯片产能是产业发展的迫切需求</div>
+</article><article>
+<h3><span class="idx">6.</span>自变量发布 WALL-B 具身通用模型，一套模型支撑三种机器人<span class="badge">★★★★</span></h3>
+<div class="meta">量子位 · 2026-12-22 19:40</div>
+<p class="summary">自变量发布具身通用模型 WALL-B，称同一套模型可驱动三种不同形态的机器人完成复杂任务，体现「模型决定硬件」的思路。同期该公司还发布了通用服务机器人「椰仔」，面向复杂生活场景。</p>
+<p class="why"><b>为什么重要</b>：通用具身模型跨形态复用是机器人规模化的关键路径，国内团队在该方向上的进展值得跟踪。</p>
+<div class="link">原文链接：<a href="https://www.qbitai.com/2026/12/518834.html" target="_blank" rel="noopener">https://www.qbitai.com/2026/12/518834.html</a></div>
+<div class="orig">原标题：模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人</div>
+</article><article>
+<h3><span class="idx">7.</span>具身智能估值承压：200 亿估值企业老股打 6.5 折，融资降温<span class="badge">★★★★</span></h3>
+<div class="meta">Google News 中文 · 2026-12-23 05:23</div>
+<p class="summary">报道称具身智能赛道估值承压，一家估值 200 亿元的企业老股出现 6.5 折转让，融资环境明显降温。这与近期机器人公司密集发布产品形成反差，显示一级市场对具身智能的定价趋于谨慎。</p>
+<p class="why"><b>为什么重要</b>：具身智能是今年最热的 AI 硬件方向，估值折价与融资降温是判断赛道泡沫与出清节奏的重要信号。</p>
+<div class="link">原文链接：<a href="https://www.huxiu.com/article/4915978.html" target="_blank" rel="noopener">https://www.huxiu.com/article/4915978.html</a></div>
+<div class="orig">原标题：具身智能估值承压，200亿台远景遭遇老股6.5折与融资降温</div>
+</article><article>
+<h3><span class="idx">8.</span>GPUWorks 开源版 v26.13.0 发布，新增摩尔线程、天数智芯、沐曦等国产算力适配<span class="badge">★★★</span></h3>
+<div class="meta">开源中国 · 2026-12-22 18:03</div>
+<p class="summary">GPUWorks 开源版 v26.13.0 扩展内置模型目录与国产算力适配，新增支持摩尔线程 MTT S4000、天数智芯 MR-V100、沐曦 MXC550 单卡及 NVIDIA Ampere FP8 量化推理。新版本还支持推理容器 CPU 与内存上限设置、跨渠道在线导入模板，并开放 AI 助手与 MCP 对平台的管理操作。</p>
+<p class="why"><b>为什么重要</b>：开源推理平台集中适配多家国产 GPU，是国产算力从芯片走向可用工具链的关键一环。</p>
+<div class="link">原文链接：<a href="https://www.oschina.net/news/504471" target="_blank" rel="noopener">https://www.oschina.net/news/504471</a></div>
+<div class="orig">原标题：GPUWorks 开源版 v26.13.0 版本发布！</div>
+</article><article>
+<h3><span class="idx">9.</span>华为 MateBook 鸿蒙电脑升级 HarmonyOS 7.0.0.136，支持侧载并新增本地 AI 模型管理<span class="badge">★★★</span></h3>
+<div class="meta">IT之家 · 2026-12-22 23:47</div>
+<p class="summary">华为多款 MateBook 鸿蒙电脑推送 HarmonyOS 7.0.0.136SP7 升级，新增允许安装非应用市场应用的能力，安装前会进行安全检测。更新还加入本地 AI 模型管理，新增 Qwen 3.5 4B、Qwen 3.5 9B 等本地模型。</p>
+<p class="why"><b>为什么重要</b>：鸿蒙电脑开放侧载并内置本地大模型管理，意味着端侧 AI 与开放生态在国产操作系统上同步推进。</p>
+<div class="link">原文链接：<a href="https://www.ithome.com/1/045/994.htm" target="_blank" rel="noopener">https://www.ithome.com/1/045/994.htm</a></div>
+<div class="orig">原标题：支持侧载！华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.136 升级，允许安装非应用市场 App</div>
+</article><article>
+<h3><span class="idx">10.</span>无问芯穹通过中国信通院 Token 服务安全可信专项评测<span class="badge">★★★</span></h3>
+<div class="meta">量子位 · 2026-12-22 13:49</div>
+<p class="summary">无问芯穹宣布通过中国信通院 Token 服务安全可信专项评测，获得权威机构认可。该评测针对大模型 Token 服务的安全性与可信性，覆盖服务交付与数据安全等维度。</p>
+<p class="why"><b>为什么重要</b>：Token 服务进入标准化评测阶段，说明国内大模型推理服务的合规与可信体系正在建立。</p>
+<div class="link">原文链接：<a href="https://www.qbitai.com/2026/12/518764.html" target="_blank" rel="noopener">https://www.qbitai.com/2026/12/518764.html</a></div>
+<div class="orig">原标题：获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测</div>
+</article><article>
+<h3><span class="idx">11.</span>中国首个「Token 自由岛」落地浙江黄龙岛，腾讯首个金融 Personal Agent 将于 12 月底推出<span class="badge">★★★</span></h3>
+<div class="meta">钛媒体 · 2026-12-23 07:20</div>
+<p class="summary">钛媒体晨报汇总多条国内 AI 动态：中国首个「Token 自由岛」落地浙江黄龙岛，腾讯首个金融 Personal Agent 计划于 12 月底推出，小红书即将上线众筹功能，源杰科技签订约 24.6 亿元大功率激光器芯片订单。其中腾讯金融 Agent 的推出是金融行业 AI 落地的关键节点。</p>
+<p class="why"><b>为什么重要</b>：腾讯金融 Personal Agent 落地意味着大厂 Agent 从通用助手走向垂直金融场景，Token 自由岛则探索算力普惠的新形态。</p>
+<div class="link">原文链接：<a href="https://www.tmtpost.com/8249856.html" target="_blank" rel="noopener">https://www.tmtpost.com/8249856.html</a></div>
+<div class="orig">原标题：【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛</div>
+</article><article>
+<h3><span class="idx">12.</span>东阳光未来实验室推出灵巧操作标准化数据集，8 台相机裸手采集千万帧 400Hz 数据<span class="badge">★★★</span></h3>
+<div class="meta">量子位 · 2026-12-22 14:31</div>
+<p class="summary">东阳光未来实验室发布面向灵巧操作的标准化「超清教材」数据集，无需数据手套，通过 8 台相机裸手采集千万帧 400Hz 操作数据。该数据集旨在解决机器人灵巧操作训练数据稀缺的问题。</p>
+<p class="why"><b>为什么重要</b>：高质量灵巧操作数据是具身智能落地的核心瓶颈，标准化数据集的开放有助于降低行业训练门槛。</p>
+<div class="link">原文链接：<a href="https://www.qbitai.com/2026/12/518786.html" target="_blank" rel="noopener">https://www.qbitai.com/2026/12/518786.html</a></div>
+<div class="orig">原标题：灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”</div>
+</article><article>
+<h3><span class="idx">13.</span>地平线与象形机器人合作，基于征程 6 打造通用型低速无人车平台<span class="badge">★★★</span></h3>
+<div class="meta">雷锋网 · 2026-12-22 21:35</div>
+<p class="summary">在 2026 地平线技术生态大会上，象形机器人与地平线签署战略合作，基于征程 6 系列芯片推进 L4 级低速无人车平台升级。方案以单颗征程 6M 替代传统多芯片架构，降低域控硬件数量、功耗与整车布置压力。</p>
+<p class="why"><b>为什么重要</b>：车规级算力底座与低速 L4 全栈算法结合，是国产芯片在无人配送等场景规模化落地的典型路径。</p>
+<div class="link">原文链接：<a href="https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html" target="_blank" rel="noopener">https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html</a></div>
+<div class="orig">原标题：征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台</div>
+</article><article>
+<h3><span class="idx">14.</span>IDC 发布《智能座舱大模型能力评估，2026》：座舱初步具备 L3 能力<span class="badge">★★★</span></h3>
+<div class="meta">Google News 中文 · 2026-12-22 16:08</div>
+<p class="summary">IDC 发布智能座舱大模型能力评估报告，指出座舱 AI 正从「听得懂」走向「办得成」，座舱初步具备 L3 能力。报告对 2026 年智能座舱大模型的能力维度进行了系统评估。</p>
+<p class="why"><b>为什么重要</b>：第三方机构对座舱大模型的分级评估，为车企与供应商的能力对标提供了参考框架。</p>
+<div class="link">原文链接：<a href="https://www.idc.com/resource-center/blog/%E5%BA%A7%E8%88%B1ai%E4%BB%8E%E5%90%AC%E5%BE%97%E6%87%82%E8%B5%B0%E5%90%91%E5%8A%9E%E5%BE%97%E6%88%90%EF%BC%9Aidc%E5%8F%91%E5%B8%83%E3%80%8A%E6%99%BA%E8%83%BD/" target="_blank" rel="noopener">https://www.idc.com/resource-center/blog/%E5%BA%A7%E8%88%B1ai%E4%BB%8E%E5%90%AC%E5%BE%97%E6%87%82%E8%B5%B0%E5%90%91%E5%8A%9E%E5%BE%97%E6%88%90%EF%BC%9Aidc%E5%8F%91%E5%B8%83%E3%80%8A%E6%99%BA%E8%83%BD/</a></div>
+<div class="orig">原标题：座舱AI从“听得懂”走向“办得成”：IDC发布《智能座舱大模型能力评估，2026》，座舱初步具备L3能力</div>
+</article><article>
+<h3><span class="idx">15.</span>国产 AI 挖掘互联网 30 年旧账，新一轮漏洞风暴或将来临<span class="badge">★★★</span></h3>
+<div class="meta">量子位 · 2026-12-22 13:18</div>
+<p class="summary">报道称国产 AI 在漏洞挖掘中一路追溯到 1996 年的历史代码，发现大量长期未被注意的安全问题。AI 驱动的代码审计正在把互联网三十年的技术债集中暴露出来。</p>
+<p class="why"><b>为什么重要</b>：AI 用于漏洞挖掘已从概念走向实战，可能引发一轮集中披露与修复潮，对软件供应链安全影响深远。</p>
+<div class="link">原文链接：<a href="https://www.qbitai.com/2026/12/518752.html" target="_blank" rel="noopener">https://www.qbitai.com/2026/12/518752.html</a></div>
+<div class="orig">原标题：国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！</div>
+</article><article>
+<h3><span class="idx">16.</span>开源组织权限底座 OrgAuth 1.0.0-rc14 发布，为业务系统与 AI Agent 提供统一权限判定<span class="badge">★★</span></h3>
+<div class="meta">开源中国 · 2026-12-22 15:49</div>
+<p class="summary">OrgAuth 1.0.0-rc14 发布，定位为开源组织权限底座，为业务系统和 AI Agent 提供共用的权限判定能力。项目针对 Agent 代表谁、能访问哪些数据与工具、被诱导或重试时如何防止越权等问题给出统一方案。</p>
+<p class="why"><b>为什么重要</b>：Agent 大规模进入企业后，权限治理是落地前提，开源权限底座填补了这一基础设施空白。</p>
+<div class="link">原文链接：<a href="https://www.oschina.net/news/504456" target="_blank" rel="noopener">https://www.oschina.net/news/504456</a></div>
+<div class="orig">原标题：开源组织权限底座 OrgAuth 1.0.0-rc14 发布，给业务系统和 AI Agent 一套共用的权限判定</div>
+</article><article>
+<h3><span class="idx">17.</span>SeasAGI 0.2.7 发布：本地大模型 API 智能网关，统一管理 18 家服务商渠道<span class="badge">★★</span></h3>
+<div class="meta">开源中国 · 2026-12-22 13:34</div>
+<p class="summary">SeasAGI 0.2.7 发布，定位为装在开发者本机的大模型 API 智能网关，开源客户端加开放核心服务端，对外只暴露本地端点，统一收口 18 家服务商的渠道。该工具让 Agent 的工具调用在本地运行，而 Token 供给来自外部。</p>
+<p class="why"><b>为什么重要</b>：本地网关模式回应了开发者对多模型渠道管理与数据出域的诉求，是 Agent 基础设施的实用补充。</p>
+<div class="link">原文链接：<a href="https://www.oschina.net/news/504447" target="_blank" rel="noopener">https://www.oschina.net/news/504447</a></div>
+<div class="orig">原标题：SeasAGI 0.2.7 发布：网关应该长在你自己的机器上</div>
+</article><div class="notes"><b>运行备注</b><ul><li>已将 4 条 Google News 跳转链接还原为发布方原文地址</li></ul></div>
+<details class="health"><summary>数据源健康（12 个源）</summary>
+<table><tr><th>来源</th><th>类型</th><th>抓取</th><th>保留</th><th>耗时</th><th>状态</th></tr>
+<tr><td>Google News 中文</td><td>gnews</td><td>144</td><td>138</td><td>3.5s</td><td>正常</td></tr><tr><td>IT之家</td><td>rss</td><td>30</td><td>18</td><td>0.7s</td><td>正常</td></tr><tr><td>InfoQ 中文</td><td>rss</td><td>20</td><td>14</td><td>0.7s</td><td>正常</td></tr><tr><td>Solidot</td><td>rss</td><td>0</td><td>0</td><td>51.2s</td><td>失败：抓取失败</td></tr><tr><td>少数派</td><td>rss</td><td>7</td><td>3</td><td>29.6s</td><td>正常</td></tr><tr><td>开源中国</td><td>rss</td><td>25</td><td>16</td><td>0.8s</td><td>正常</td></tr><tr><td>微信公众号</td><td>wechat</td><td>0</td><td>0</td><td>0.9s</td><td>失败：触发搜狗反爬限制</td></tr><tr><td>极客公园</td><td>rss</td><td>0</td><td>0</td><td>0.5s</td><td>失败：抓取失败</td></tr><tr><td>爱范儿</td><td>rss</td><td>17</td><td>10</td><td>0.6s</td><td>正常</td></tr><tr><td>量子位</td><td>rss</td><td>10</td><td>10</td><td>0.5s</td><td>正常</td></tr><tr><td>钛媒体</td><td>rss</td><td>18</td><td>11</td><td>1.5s</td><td>正常</td></tr><tr><td>雷锋网</td><td>rss</td><td>2</td><td>2</td><td>32.3s</td><td>正常</td></tr></table></details>
+<footer>由 AI 情报助手生成 · 2026-12-23 08:01:42</footer>
+</div></body></html>
