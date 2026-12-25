@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:31:05.006391",
+ "generated_at": "2026-12-26T07:31:32.550500",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 233,
+   "task": "news_daily",
+   "title": "国外 AI 每日要闻 · 2026-12-26",
+   "created_at": "2026-12-25T23:31:31.449348+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-26/news_daily-073131.html"
+  },
   {
    "id": 232,
    "task": "news_daily",
@@ -2037,6 +2046,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily",
+   "rank": 1,
+   "title": "OpenAI Codex 拒绝通过 MIDI、乐谱与代码创作原创音乐",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "source": "Hacker News",
+   "summary": "Hacker News 上一条指向 OpenAI Codex 仓库 issue 的帖子获得 515 分、231 条评论，显示 Codex 已拒绝通过 MIDI、记谱和代码生成原创音乐。多家媒体报道称，这一限制同样适用于 Codex 的多种输出形式，开发者社区对此反应强烈。该事件凸显编码智能体在版权与内容政策上的边界正在收紧，也引发对通用工具被附加内容审查的担忧。",
+   "why": null,
+   "category": "产品与政策",
+   "heat": 5,
+   "published": "2026-12-24T20:02:13+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 2,
+   "title": "OpenAI 已禁止在 Codex 中作曲",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "source": "Hacker News",
+   "summary": "Reddit 的 Codex 板块帖子获得 351 分、221 条评论，讨论 OpenAI 禁止在 Codex 中作曲一事。该帖与 GitHub issue 相互印证，说明限制并非个案。社区争论集中在编码助手是否应承担内容政策审查职责。",
+   "why": null,
+   "category": "产品与政策",
+   "heat": 4,
+   "published": "2026-12-24T12:47:51+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 3,
+   "title": "美国芯片管制或为对华 AI 竞赛争取时间",
+   "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+   "source": "Google News 英文",
+   "summary": "《纽约时报》报道称，美国新一轮芯片出口管制可能为对华 AI 竞赛争取时间。报道将管制措施置于两国算力差距与政策博弈的背景下分析。这一判断与同期中国方面的强硬回应形成对照。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 5,
+   "published": "2026-12-25T20:18:49+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 4,
+   "title": "中国警告美国芯片管制将造成供应链「巨大冲击」",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGNOb253V05wTjdCek1DMHVQRzVwQTJ3SmVPZlpoMXA3dWRlcjJTVUxjaTR6NnIyd1FRSHhaWU1ZbE0zVF9VS2FVb1BNcTZxWkpVakpXRWEwTVVjcFBBT18tbWI3R3V5Zm9nTnF4RXFacENMemg1Qi13YXZtcjVPRUE1cTQ?oc=5",
+   "source": "Google News 英文",
+   "summary": "《金融时报》报道，中国就美国芯片管制发出警告，称将给供应链带来「巨大冲击」。这一表态针对美国拟议中的新一轮 AI 芯片限制。中方回应显示管制措施已从技术议题升级为贸易与供应链争端。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 4,
+   "published": "2026-12-25T18:18:55+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 5,
+   "title": "AI 巨头在白宫协议下自行制定安全规则",
+   "url": "https://www.arageek.com/en/ai-giants-write-their-own-safety-rules-under-the-white-house-accord",
+   "source": "Google News 英文",
+   "summary": "有报道称，在白宫主导的协议框架下，主要 AI 公司正在自行撰写安全规则。该安排被解读为以行业自律替代统一监管。批评者担心规则制定权过度集中于企业自身。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 4,
+   "published": "2026-12-25T20:20:51+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 6,
+   "title": "Frontier Model Forum 为 AI 安全协议聘请律所",
+   "url": "https://clashreport.com/world/articles/white-house-asks-ai-forum-to-hire-lawyers-for-safety-accord-report-says-t4wb6s62v7",
+   "source": "Google News 英文",
+   "summary": "据报道，Frontier Model Forum 已为一项 AI 安全协议聘请律师事务所。该论坛由多家前沿模型公司组成，此举被视为推动行业安全承诺制度化的一步。报道未披露协议具体条款。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-25T18:45:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 7,
+   "title": "Anthropic 的 OSS Scanner 两个月促成 21,337 项开源修复",
+   "url": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl",
+   "source": "Google News 英文",
+   "summary": "据 The Next Web 报道，Anthropic 的 OSS Scanner 在两个月内促成了 21,337 项开源修复。该工具用于扫描开源项目中的安全问题并推动修复。这一数字显示 AI 辅助安全审计在开源生态中的规模化潜力。",
+   "why": null,
+   "category": "安全与开源",
+   "heat": 4,
+   "published": "2026-12-25T17:12:51+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 8,
+   "title": "Anthropic 员工证实 Opus 5.6 对规则与护栏过度敏感",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "source": "Hacker News",
+   "summary": "Hacker News 上一条推文链接获得 125 分、80 条评论，Anthropic 员工在其中确认 Opus 5.6 对规则和护栏表现出过度敏感。讨论集中在模型是否因安全训练而过度拒绝正常请求。该话题与 Codex 限制作曲的争议形成呼应。",
+   "why": null,
+   "category": "模型与安全",
+   "heat": 4,
+   "published": "2026-12-25T19:58:31+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 9,
+   "title": "Anthropic 是否使用已选择退出的 Claude 对话轨迹构建强化学习环境？",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "source": "Hacker News",
+   "summary": "Hacker News 上一则提问获得 231 分、161 条评论，质疑 Anthropic 隐私政策中「排除模型训练」的表述是否允许其使用用户选择退出的对话轨迹构建强化学习环境。提问者认为这可能解释 20 美元与 200 美元订阅的补贴定价。该讨论触及用户数据使用边界与隐私承诺的解释空间。",
+   "why": null,
+   "category": "隐私与合规",
+   "heat": 4,
+   "published": "2026-12-25T15:34:21+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 10,
+   "title": "英伟达 2500 亿美元需求报告后值得关注的三只 AI 芯片股",
+   "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
+   "source": "Google News 英文",
+   "summary": "Yahoo Finance 报道称，在一份涉及 2500 亿美元英伟达需求的报告发布后，市场关注三只 AI 芯片股。报道将需求预期与相关公司的业绩弹性联系起来。该数字反映市场对 AI 算力资本开支的乐观预期。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 4,
+   "published": "2026-12-25T20:09:45+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 11,
+   "title": "AI 芯片增长是否要求博通投资者采取行动？",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSV96UUpUbXlGejhkVzNlbnR4STh0MFFuQ1NlWm9Land4akRTQVFYNXdqZ2g1ZTBIbG55bkhBc0IyNUladS1US2hBa1dfRUVTdjZSN3YwYThIMUduSkFDcEYtdk9GUUtybG9SQ1NEUXQzZThHVEtVV2NUXzNWdDVMSEVGbGl2OHFnWXZzX01VNDZjOFpSRmZUbA?oc=5",
+   "source": "Google News 英文",
+   "summary": "Yahoo Finance 发文讨论博通（AVGO）在 AI 芯片增长背景下的投资价值。文章将博通的定制芯片业务与 AI 算力需求联系起来。这反映市场对非英伟达 AI 芯片供应链的关注上升。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 3,
+   "published": "2026-12-25T22:07:49+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 12,
+   "title": "RSIBench：AI 智能体能否改进自身的运行框架？",
+   "url": "https://arxiv.org/abs/2612.41450v1",
+   "source": "arXiv 论文",
+   "summary": "arXiv 论文提出 RSIBench，用于检验 AI 智能体能否改进自身的运行框架（harness），并评估改进是否能泛化到未见任务。论文将递归自我改进拆解为可测量的基准问题。这为讨论智能体自我进化提供了受控评测工具。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 4,
+   "published": "2026-12-24T18:59:37+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 13,
+   "title": "受控对比显示世界动作模型在多数任务上优于视觉-语言-动作模型",
+   "url": "https://arxiv.org/abs/2612.41454v1",
+   "source": "arXiv 论文",
+   "summary": "arXiv 论文在统一骨干与动作专家设计的条件下，对比了视觉-语言-动作模型（VLA）与世界动作模型（WAM）。研究使用 Qwen3-VL-8B 与 Wan2.2-TI2V-5B 两个规模相当的预训练骨干，并配以相同设计的 6.38 亿参数动作专家。结果显示 WAM 在多数任务上表现更好。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 4,
+   "published": "2026-12-24T18:59:52+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 14,
+   "title": "循环权重空间编程：由大模型编写 Transformer 以完成长程算法推理",
+   "url": "https://arxiv.org/abs/2612.41432v1",
+   "source": "arXiv 论文",
+   "summary": "arXiv 论文提出「循环权重空间编程」，让大模型把算法单步写入一个 Transformer 块的权重，再由循环结构按输入长度重复执行。在 Maze-Hard 上，仅含 2 万权重的「写入式」Transformer 解决了 100% 的测试迷宫，而同一架构用梯度下降训练仅解决 0%。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 4,
+   "published": "2026-12-24T18:56:31+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 15,
+   "title": "RUA-R1：跨异构模拟器扩展强化学习以训练机器人操作智能体",
+   "url": "https://arxiv.org/abs/2612.41437v1",
+   "source": "arXiv 论文",
+   "summary": "arXiv 论文提出 RUA-R1，从 Qwen3.8-27B 出发仅通过在线强化学习训练通用机器人操作智能体。该方法在多个外观、动力学与形态各异的模拟器之间扩展训练，以提升泛化能力。研究试图解决单一模拟器训练带来的物理模型同质化问题。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 3,
+   "published": "2026-12-24T18:58:11+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 16,
+   "title": "Ramulus：从最初构想到结题的多智能体持续研究系统",
+   "url": "https://arxiv.org/abs/2612.41435v1",
+   "source": "arXiv 论文",
+   "summary": "arXiv 论文提出 Ramulus，一个面向长期研究的多智能体系统，可将一条研究线索从最初构想到最终结题持续维护。论文指出单个大模型智能体在长会话中判断力会退化，且工作随会话结束而终止。Ramulus 试图让研究线索跨会话延续。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 3,
+   "published": "2026-12-24T18:57:07+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 17,
+   "title": "Rabbit R1 借 OS3 软件重构迎来「重生」",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source": "The Verge AI",
+   "summary": "The Verge 报道，Rabbit 为早期 AI 硬件 R1 推送 OS3 更新，称其为该设备的「重生」。OS3 被定位为「智能体操作系统」，此前已在 macOS、Windows 与 Linux 上线。此次更新意在挽救这款口碑不佳的硬件。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 3,
+   "published": "2026-12-24T18:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 18,
+   "title": "待办应用 Things 现已支持 ChatGPT 与 Claude",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+   "source": "TechCrunch AI",
+   "summary": "TechCrunch 报道，待办事项应用 Things 已接入 ChatGPT 与 Claude。用户可通过 AI 助手创建待办、整理项目并管理日程。这显示主流生产力工具正在把 AI 助手作为操作入口。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 3,
+   "published": "2026-12-24T15:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 19,
+   "title": "Meta 员工早知 AI 回答可能「把流量从出版商引走」",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "source": "The Verge AI",
+   "summary": "The Verge 报道，在 Entrepreneur 杂志与 Meta 的版权诉讼中，一份未涂黑文件直接引用了 Meta 员工讨论其 AI 模型对训练来源网站构成风险的言论。一名员工承认「我们在受益于他们的内容，却没有分享收益」。文件还引用了多名员工的表述。",
+   "why": null,
+   "category": "法律与版权",
+   "heat": 4,
+   "published": "2026-12-24T13:08:03+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 20,
+   "title": "腾讯混元发布 Hy4.1 Flash",
+   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "source": "Hacker News",
+   "summary": "腾讯混元在 GitHub 发布 Hy4.1 Flash，Hacker News 上获得 89 分。该条目为开源模型发布，具体参数与能力细节未在候选描述中展开。这是中国大模型厂商近期在开源侧的又一动作。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 3,
+   "published": "2026-12-25T19:50:33+00:00"
+  },
   {
    "task": "news_daily",
    "rank": 1,
