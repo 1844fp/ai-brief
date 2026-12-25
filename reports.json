@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:01:06.463523",
+ "generated_at": "2026-12-25T08:01:43.192300",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 229,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-25",
+   "created_at": "2026-12-25T00:01:41.746308+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-25/news_daily_cn-080141.html"
+  },
   {
    "id": 228,
    "task": "news_daily_cn",
@@ -2001,6 +2010,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "特朗普称将阅读并签署限制中国获取 AI 芯片的法案",
+   "url": "https://www.dahecube.com/live/915199.html",
+   "source": "Google News 中文",
+   "summary": "多家媒体报道，美国总统特朗普表示将阅读限制中国获取 AI 芯片的法案并予以签署，虽持保留态度但明确“不会否决”。该法案若落地，将进一步收紧先进 AI 芯片对华出口，直接影响国内算力供给与产业链预期。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 5,
+   "published": "2026-12-24T22:26:02+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "特朗普确认不会否决芯片管制法案",
+   "url": "https://wap.eastmoney.com/a/202612253963710696.html",
+   "source": "Google News 中文",
+   "summary": "东方财富等媒体报道，特朗普称虽对限制中国获取 AI 芯片的法案持保留态度，但“不会否决”，将签署生效。这与同日多家媒体的报道相互印证，意味着对华 AI 芯片出口限制大概率落地。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 4,
+   "published": "2026-12-24T22:06:48+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "面壁智能发布原生全双工全模态智能体模型 MiniCPM-o 5.5",
+   "url": "https://www.tmtpost.com/8252328.html",
+   "source": "钛媒体",
+   "summary": "面壁智能正式亮相全球首个原生全双工全模态智能体模型 MiniCPM-o 5.5，主打将 AI 带进生活现场。该模型强调原生全双工交互与全模态能力，面向端侧与实时交互场景，是国产小尺寸模型在智能体方向的重要迭代。",
+   "why": null,
+   "category": "国产模型",
+   "heat": 5,
+   "published": "2026-12-24T14:29:27+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "财跃星辰联合上海交大开源 8B 金融推理大模型 Alpha-R1",
+   "url": "https://www.cls.cn/detail/2479084",
+   "source": "Google News 中文",
+   "summary": "财跃星辰联合上海交通大学开源 Alpha-R1，这是一个 8B 参数的金融推理大模型，面向资产配置等金融场景，强调让资产配置跟上市场节奏。开源 8B 金融推理模型降低了金融机构自建垂直模型的门槛。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 4,
+   "published": "2026-12-24T21:35:54+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "英伟达与华为 AI 芯片订单差距 95 倍，算力效率差距达 285 倍",
+   "url": "https://k.sina.com.cn/article_7879996919_m1d5af35f703302fn8k.html",
+   "source": "Google News 中文",
+   "summary": "新浪网报道称，英伟达与华为 AI 芯片订单差距达 95 倍，算力效率差距达 285 倍。该数据引发对国产 AI 芯片在订单规模与能效上与国际龙头差距的讨论，也凸显算力自主的紧迫性。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-24T16:27:36+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "上海交大团队发布生物信息学大模型，让 AI 自主跑完科研全流程",
+   "url": "https://www.jfdaily.com/news/detail?id",
+   "source": "Google News 中文",
+   "summary": "上海交大团队发布生物信息学大模型，目标是让 AI 自主完成从数据到结论的科研全流程。该模型面向生物信息学任务，强调端到端的科研自动化能力，是 AI for Science 方向的国产进展。",
+   "why": null,
+   "category": "AI for Science",
+   "heat": 4,
+   "published": "2026-12-24T10:38:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "国产 AI 推出硬件仿真加速方案，称较 OpenAI 方案提速 1000 倍",
+   "url": "https://www.ifanr.com/1704177",
+   "source": "爱范儿",
+   "summary": "爱范儿报道，国产 AI 团队推出面向硬件设计的仿真加速方案，称可将 OpenAI 刚遇到的仿真瓶颈提速 1000 倍，并提出物理 AI 的第三个 Scaling 维度。该方案指向物理 AI 与硬件仿真结合的新路径。",
+   "why": null,
+   "category": "物理 AI",
+   "heat": 4,
+   "published": "2026-12-24T04:00:46+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "Farsight 让数据库按需调用大模型，6 万条对话仅处理 192 条",
+   "url": "https://www.oschina.net/doc/860",
+   "source": "开源中国",
+   "summary": "加州大学欧文分校团队在 AirDialogue 数据集上实现去重查询，系统仅处理 192 条记录就得到与全量计算相同的结果，而原始数据有 6 万条对话。其关键在于处理结果类别预先确定，可在类别全部出现后提前停止，从而按需调用大模型。",
+   "why": null,
+   "category": "技术前沿",
+   "heat": 3,
+   "published": "2026-12-24T10:23:04+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "RepoDiet 评测：编程智能体能否判断哪些代码该删",
+   "url": "https://www.oschina.net/doc/855",
+   "source": "开源中国",
+   "summary": "新加坡国立大学与北京大学研究者从 128 个 Python 项目的历史提交中整理出 164 个清理任务，建立 RepoDiet 评测，考察编程智能体在只被告知“删掉过时代码”时的判断能力。结果显示智能体在代码清理任务上仍存在明显局限。",
+   "why": null,
+   "category": "技术前沿",
+   "heat": 3,
+   "published": "2026-12-24T09:01:50+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "AI 眼镜加速放量，芯片、光学与整机龙头迎来业绩兑现考验",
+   "url": "https://k.sina.com.cn/article_6192937794_17120bb4202002xcmo.html?from",
+   "source": "Google News 中文",
+   "summary": "新浪网 A 股 2027 投资策略指出，AI 眼镜进入加速放量阶段，芯片、光学与整机龙头将迎来业绩兑现考验。该报道将 AI 眼镜视为消费电子重要增量方向，关注产业链各环节的订单与盈利落地。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-24T23:10:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "AI 硅光集成芯片龙头今日上市",
+   "url": "https://m.21jingji.com/article/20261225/herald/84d910222f57dc2fda8bdc415703c0c4.html",
+   "source": "Google News 中文",
+   "summary": "21 财经报道，AI 硅光集成芯片龙头于今日上市，被列为“大肉签潜力股”。硅光集成芯片面向 AI 算力互联需求，其上市反映资本市场对 AI 光互连赛道的关注。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-24T23:00:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "瑞松科技拟再募资 7.84 亿元押注机器人",
+   "url": "https://www.tmtpost.com/8251986.html",
+   "source": "钛媒体",
+   "summary": "钛媒体报道，瑞松科技在前次募投未达预期的情况下，拟再募资 7.84 亿元押注机器人业务。该动作反映上市公司在机器人赛道持续加码，但也伴随募投项目效益的质疑。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-24T10:27:52+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "北大国际医生落地：AI 打底、专家接力的一站式看病方案",
+   "url": "https://www.tmtpost.com/8250297.html",
+   "source": "钛媒体",
+   "summary": "钛媒体报道，北大国际医生项目落地，采用专业 AI 打底、专家接力护航的模式，把“看病难”拆解为可落地的服务。该方案强调 AI 与专家协同，面向普通人的一站式就医需求。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-24T14:24:53+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "智能体接手用例编写，工程师回归实车测试",
+   "url": "https://www.qbitai.com/2026/12/519077.html",
+   "source": "量子位",
+   "summary": "量子位报道，智能体开始接手测试用例编写工作，工程师得以回归实车测试环节。该案例展示通用 AI 在工业测试流程中的改造，强调智能体对重复性文档工作的替代。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-24T04:05:53+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "某头部互联网公司一月孵化 50+ 落地级 AI 应用",
+   "url": "https://www.infoq.cn/article/IZ65ce9PmI7pFefRUebh",
+   "source": "InfoQ 中文",
+   "summary": "InfoQ 报道，某头部互联网公司通过内部创新大赛，一个月内孵化出 50 多个落地级 AI 应用。该案例展示企业以赛代练推动 AI 人才培养与落地的组织方式。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-24T11:00:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "所有 IoT 终端都值得被 AI 重做一遍",
+   "url": "https://www.infoq.cn/article/3EWp6pxHAFjII2tE6jNv",
+   "source": "InfoQ 中文",
+   "summary": "InfoQ 文章提出，所有 IoT 终端都值得被 AI 重做一遍，讨论 AI 与物联网终端结合的产品机会。文章从终端智能化角度分析 AI 对 IoT 形态与交互的重塑。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-24T16:04:25+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "影驰发布 AI 智能体主机，三款新品一次亮相",
+   "url": "https://www.3elife.net/Art/trends/202612/24/111454.html",
+   "source": "Google News 中文",
+   "summary": "三易生活报道，影驰发布 AI 智能体主机，并一次亮相三款新品。该产品面向本地 AI 智能体运行场景，反映硬件厂商围绕端侧 AI 推出专用主机的趋势。",
+   "why": null,
+   "category": "AI 硬件",
+   "heat": 3,
+   "published": "2026-12-24T19:16:17+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "深圳企业发布类脑智能体系，瞄准大模型“黑盒”痛点",
+   "url": "https://m.sohu.com/a/1119351744_100053070?scm",
+   "source": "Google News 中文",
+   "summary": "搜狐网报道，深圳一家企业发布类脑智能体系，主打破解大模型“黑盒”痛点。该体系强调可解释性与类脑机制，试图在大模型可解释性方向提供新路径。",
+   "why": null,
+   "category": "技术前沿",
+   "heat": 2,
+   "published": "2026-12-24T10:04:06+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 19,
+   "title": "DooTask v1.13.0 发布：支持 MCP 调用应用能力，新增权限隔离的 AI 员工",
+   "url": "https://www.oschina.net/news/504505",
+   "source": "开源中国",
+   "summary": "开源项目 DooTask 发布 v1.13.0，支持通过 MCP 调用应用能力，并新增权限隔离的 AI 员工与文档对比审阅功能。该项目采用 AGPL-3.0 协议，GitHub 星标 5.6k+，技术栈升级至 Laravel 13 与 Vue 3。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 2,
+   "published": "2026-12-23T14:18:08+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 20,
+   "title": "Rust 终端 AI 编程智能体 phimint v0.18.0 发布",
+   "url": "https://www.oschina.net/news/504527",
+   "source": "开源中国",
+   "summary": "开源项目 phimint 发布 v0.18.0，这是一个用 Rust 编写的终端 AI 编程智能体。新版本将系统提示词分为三档由主模型决定，工具菜单精简为四个，并新增无头模式。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 2,
+   "published": "2026-12-24T10:44:50+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
