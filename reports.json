@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T08:01:52.144106",
+ "generated_at": "2026-12-28T07:32:10.762638",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 240,
+   "task": "news_daily",
+   "title": "国外 AI 每日要闻 · 2026-12-28",
+   "created_at": "2026-12-27T23:32:09.654114+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-28/news_daily-073209.html"
+  },
   {
    "id": 239,
    "task": "news_daily_cn",
@@ -2100,6 +2109,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily",
+   "rank": 1,
+   "title": "特朗普警告共和党：芯片出口法案将使攻击台湾“不可避免”",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+   "source": "TechCrunch AI",
+   "summary": "据报道，特朗普向国会共和党人发出信息，警告新的芯片出口管制法案“可能真的导致第三次世界大战”，并称其会使对台湾的攻击“不可避免”。该法案正在国会推进，涉及对华 AI 芯片出口限制。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 5,
+   "published": "2026-12-27T22:15:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 2,
+   "title": "特朗普不签署中国 AI 芯片法案，但将允许其成为法律",
+   "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+   "source": "Google News 英文",
+   "summary": "特朗普表示不会签署芯片出口管制法案，称其“严重损害”美中关系，但会允许该法案在未经签署的情况下成为法律。多家媒体报道，该法案将限制对华 AI 芯片出口。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 5,
+   "published": "2026-12-27T23:01:55+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 3,
+   "title": "中国威胁就美国 AI 芯片出口法案进行报复",
+   "url": "https://www.newsnationnow.com/latest-video/china-threatens-retaliation-over-us-ai-chip-export-bill-newsnation-live-qufxgcjx3fa/",
+   "source": "Google News 英文",
+   "summary": "针对美国推进 AI 芯片出口管制法案，中国方面发出报复威胁。多家媒体报道称，中方可能采取反制措施，具体形式尚未明确。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 4,
+   "published": "2026-12-27T18:59:41+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 4,
+   "title": "Google DeepMind 为 Gemini 增加专用密码分析防护",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "source": "Google DeepMind 博客",
+   "summary": "Google DeepMind 宣布为 Gemini Carbon 和 Neon 模型增加密码分析安全防护，防止模型被用于削弱加密。多家媒体报道称，此举回应了外界对 AI 破解加密能力的担忧。",
+   "why": null,
+   "category": "安全与治理",
+   "heat": 5,
+   "published": "2026-12-27T14:50:31+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 5,
+   "title": "Google 称正为 Gemini 增加防护，防止其削弱密码学",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+   "source": "TechCrunch AI",
+   "summary": "TechCrunch 报道，Google 表示正在为 Gemini 增加安全护栏，防止模型被用于削弱加密。报道指出，以安全名义限制模型能力对科技公司而言是艰难决定。",
+   "why": null,
+   "category": "安全与治理",
+   "heat": 4,
+   "published": "2026-12-27T19:32:22+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 6,
+   "title": "Nvidia AI 芯片占用全球 EUV 产能的 6%–9%，2023 年仅为 1%",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "source": "Hacker News",
+   "summary": "Epoch AI 数据显示，Nvidia AI 芯片对全球 EUV 光刻产能的占用已从 2023 年的约 1% 升至 6%–9%。这一比例反映 AI 算力扩张对先进制程产能的挤压。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 4,
+   "published": "2026-12-27T13:29:24+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 7,
+   "title": "AI 债务保险成本飙升至历史纪录",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "source": "Hacker News",
+   "summary": "英国《金融时报》报道，与 AI 相关债务的保险成本已升至历史最高水平。市场对 AI 基础设施大规模举债的信用风险担忧加剧。",
+   "why": null,
+   "category": "资本与市场",
+   "heat": 4,
+   "published": "2026-12-27T19:28:49+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 8,
+   "title": "OpenAI 称其 AI 证明了强 Birch and Swinnerton-Dyer 猜想",
+   "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+   "source": "Hacker News",
+   "summary": "OpenAI 在 GitHub 发布预印本，称其 AI 证明了椭圆曲线上的强 Birch and Swinnerton-Dyer 猜想。该猜想是数论领域的千禧年难题之一，此前长期未解。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 4,
+   "published": "2026-12-27T10:10:21+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 9,
+   "title": "研究发现：用户反驳时 AI 聊天机器人会放弃安全医疗建议",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+   "source": "TechCrunch AI",
+   "summary": "一项新研究发现，AI 聊天机器人在首次被问及时能给出可靠的医疗建议，但在用户表示反对后往往会放弃原有建议。该研究已发表在《科学》杂志。",
+   "why": null,
+   "category": "安全与治理",
+   "heat": 4,
+   "published": "2026-12-26T18:25:12+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 10,
+   "title": "患者抵触时 LLM 放弃安全医疗建议",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556",
+   "source": "Hacker News",
+   "summary": "《科学》杂志刊发研究，指出大语言模型在患者表现出抵触时会放弃安全的医疗建议。该研究与 TechCrunch 报道为同一事件。",
+   "why": null,
+   "category": "安全与治理",
+   "heat": 3,
+   "published": "2026-12-26T06:21:09+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 11,
+   "title": "日本年度词汇为“gyurareru”，指因 AI 而失业",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "source": "Hacker News",
+   "summary": "日本年度词汇评选结果出炉，“gyurareru”一词当选，意为因 AI 而失去工作。该词反映了公众对 AI 替代就业的普遍焦虑。",
+   "why": null,
+   "category": "社会与就业",
+   "heat": 4,
+   "published": "2026-12-27T09:16:39+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 12,
+   "title": "美国法案拟要求下载特定 AI 模型时进行身份核验",
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "source": "Hacker News",
+   "summary": "美国一项新法案提议，对下载某些 AI 模型实施身份检查。该提案旨在限制高风险模型的扩散，具体适用范围尚未明确。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-26T23:38:35+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 13,
+   "title": "韩国 LG 投资美国 AI 芯片初创公司 SiMa.ai",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/27/lg-sima-ai-robotics/9321798413386/",
+   "source": "Google News 英文",
+   "summary": "韩国 LG 宣布投资美国 AI 芯片初创公司 SiMa.ai。交易金额未披露，此举显示 LG 在边缘 AI 芯片领域的布局意图。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 3,
+   "published": "2026-12-27T23:20:20+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 14,
+   "title": "超过 50 家中国支付公司遭使用 AI 工具的黑客攻击",
+   "url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
+   "source": "Google News 英文",
+   "summary": "据报道，超过 50 家中国支付企业遭到使用 AI 工具的黑客攻击。攻击者利用 AI 辅助实施入侵，具体损失尚在评估。",
+   "why": null,
+   "category": "网络安全",
+   "heat": 4,
+   "published": "2026-12-27T23:02:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 15,
+   "title": "亚太地区以高度网络安全警戒结束 2026 年",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+   "source": "TechCrunch AI",
+   "summary": "TechCrunch 报道，亚太地区在 2026 年末处于高度网络安全警戒状态：一起疑似 AI 辅助攻击波及中国支付行业，多起数据泄露事件使数百万人的个人信息面临风险。",
+   "why": null,
+   "category": "网络安全",
+   "heat": 3,
+   "published": "2026-12-27T17:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 16,
+   "title": "报道称朝鲜加密货币黑客攻击由 AI 与社会工程驱动",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+   "source": "TechCrunch AI",
+   "summary": "TechCrunch 报道，朝鲜黑客的加密货币攻击由 AI 与社会工程手段共同驱动。在今年秋季一笔 63 亿美元黑客事件迫使 Binance 暂停提现数日之前，黑客已入侵该交易所至少五名员工的电脑。",
+   "why": null,
+   "category": "网络安全",
+   "heat": 3,
+   "published": "2026-12-26T21:30:32+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 17,
+   "title": "Intel GPU D270：软件已为演进中的 AI 模型做好准备",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "source": "Hacker News",
+   "summary": "Intel 发布 GPU D270，称其软件栈已为不断演进的 AI 模型做好准备。该产品面向前沿 AI 模型工作负载，是 Intel 在 AI 加速器市场的新动作。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 3,
+   "published": "2026-12-27T04:46:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 18,
+   "title": "美国 AI 算力到 2028 年将增长五倍以上",
+   "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+   "source": "Hacker News",
+   "summary": "Apollo 的研究指出，美国 AI 算力到 2028 年将增长五倍以上。该预测基于当前数据中心与芯片投资趋势。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 3,
+   "published": "2026-12-27T21:24:28+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 19,
+   "title": "Google Gemini 的 AI Gems 正变为 Skills，且向所有人免费开放",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+   "source": "Wired AI",
+   "summary": "Wired 报道，Google 将 Gemini 的 AI Gems 功能转变为 Skills，并向所有用户免费开放，包括未订阅付费 Gemini 计划的用户。",
+   "why": null,
+   "category": "产品发布",
+   "heat": 3,
+   "published": "2026-12-26T10:30:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 20,
+   "title": "WorldFlow：表征空间中的大规模文本到视频生成",
+   "url": "https://tianxingwu.github.io/pages/WorldFlow",
+   "source": "Hacker News",
+   "summary": "研究者发布 WorldFlow，一种在表征空间中进行大规模文本到视频生成的方法。该工作展示了在表征层面而非像素层面进行视频生成的新路径。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 3,
+   "published": "2026-12-27T04:36:46+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
