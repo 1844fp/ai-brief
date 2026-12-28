@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:01:01.714960",
+ "generated_at": "2026-12-28T08:01:56.046023",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 243,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-28",
+   "created_at": "2026-12-28T00:01:54.956536+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-28/news_daily_cn-080154.html"
+  },
   {
    "id": 242,
    "task": "news_daily_cn",
@@ -2127,6 +2136,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "DeepSeek 等中国 AI 企业加速转向华为芯片，降低对英伟达依赖",
+   "url": "https://www.worldjournal.com/wj/story/121474/9965370?from",
+   "source": "Google News 中文",
+   "summary": "多家媒体报道，在美国芯片出口限制持续收紧的背景下，DeepSeek 等中国 AI 企业正加快采用华为昇腾芯片，以减轻对英伟达的依赖。这一转向反映出国产算力在训练与推理环节的可用性正在提升，也意味着中国大模型厂商的供应链策略正在发生结构性调整。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-27T20:28:39+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "燧原科技登陆 A 股，科创板补强 DSA 架构算力拼图",
+   "url": "https://www.cls.cn/detail/2480563",
+   "source": "Google News 中文",
+   "summary": "燧原科技正式登陆 A 股科创板，成为国产 AI 芯片阵营中又一家上市企业，其 DSA 架构算力产品线得到资本市场加持。报道称科创板算力产业集群已全面成型，万亿市值规模初现。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-27T21:39:46+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "蚂蚁百灵开源 Ling-3.3-flash：参数规模不变，登顶开源 Flash 模型榜",
+   "url": "https://www.qbitai.com/2026/12/519715.html",
+   "source": "量子位",
+   "summary": "蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash，在参数规模不变的前提下智能水平登顶开源 Flash 模型榜。多家媒体报道称，该模型在复杂任务执行上比肩前沿模型，Token 时延降低 50%。",
+   "why": null,
+   "category": "国产模型发布",
+   "heat": 5,
+   "published": "2026-12-26T11:41:30+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "美国芯片出口限制下，中国 AI 企业加快采用华为芯片",
+   "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261227-%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E9%99%90%E5%88%B6%E4%B8%8B-%E4%B8%AD%E5%9B%BDai%E4%BC%81%E4%B8%9A%E5%8A%A0%E5%BF%AB%E9%87%87%E7%94%A8%E5%8D%8E%E4%B8%BA%E8%8A%AF%E7%89%87",
+   "source": "Google News 中文",
+   "summary": "报道指出，美国对华芯片出口限制持续加码，促使中国 AI 企业加快采用华为芯片作为替代方案。这一趋势与 DeepSeek 等厂商的供应链调整相互印证，国产算力生态正在加速成型。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-27T21:26:27+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "美中峰会芯片无交易，中方称将用国产芯片取代英伟达",
+   "url": "https://cnnews.chosun.com/client/news/viw.asp?nNewsNumb",
+   "source": "Google News 中文",
+   "summary": "报道称美中峰会未就芯片问题达成交易，中方表态将使用国产芯片取代英伟达产品。这一表态与近期中国 AI 企业加速采用华为芯片的动向一致，凸显算力自主化的政策决心。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 4,
+   "published": "2026-12-27T19:59:35+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "国产高端算力迎来黄金发展期",
+   "url": "http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261228_3343878.shtml",
+   "source": "Google News 中文",
+   "summary": "报道认为，在政策支持与市场需求双重驱动下，国产高端算力正进入黄金发展期。结合燧原科技上市、华为芯片加速采用等动向，国产算力产业链的规模化落地正在提速。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-27T23:45:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "谷歌为 Gemini 新模型部署防滥用措施，禁止破解密码学方案",
+   "url": "https://www.ithome.com/1/048/278.htm",
+   "source": "IT之家",
+   "summary": "Google DeepMind 宣布已开始为最新 Gemini 模型 Carbon 和 Neon 部署安全防护措施，防止用户利用模型破解广泛使用的密码学方案，并更新《生成式 AI 禁止使用政策》。此前美国国家安全局警告部分领先 AI 企业的未公开技术进展对敏感信息系统构成重大威胁。",
+   "why": null,
+   "category": "AI 安全与治理",
+   "heat": 4,
+   "published": "2026-12-27T23:45:45+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系",
+   "url": "https://www.ithome.com/1/048/262.htm",
+   "source": "IT之家",
+   "summary": "谷歌联合另外 7 家 AI 实验室与互联网企业发布承诺，支持向后量子加密迁移，并更新《生成式 AI 禁用政策》，明确禁止使用其模型削弱广泛部署的加密体系安全性。相关防护机制已在最新一代 Gemini 模型上分批推出。",
+   "why": null,
+   "category": "AI 安全与治理",
+   "heat": 4,
+   "published": "2026-12-27T15:05:29+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "世界人工智能合作组织投入实体化运行",
+   "url": "http://www.legaldaily.com.cn/index/content/2026-12/28/content_9515697.html",
+   "source": "Google News 中文",
+   "summary": "世界人工智能合作组织正式投入实体化运行，标志着这一国际 AI 治理平台从倡议阶段进入实际运作。该组织将承担 AI 国际协调与合作职能，具体机制安排有待进一步披露。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 4,
+   "published": "2026-12-27T22:39:58+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "王兴将 AI 助手「小美」放在美团主 App 之外",
+   "url": "https://www.tmtpost.com/8253864.html",
+   "source": "钛媒体",
+   "summary": "报道分析美团将 AI 助手「小美」独立于主 App 之外的产品策略，认为王兴不希望美团在 AI 浪潮中掉队。这一安排反映出大厂在存量 App 与独立 AI 入口之间的取舍。",
+   "why": null,
+   "category": "大厂 AI 战略",
+   "heat": 4,
+   "published": "2026-12-27T10:52:26+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "AI 搜索的基础设施之争：元宝搜索做到了什么水平",
+   "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft",
+   "source": "InfoQ 中文",
+   "summary": "文章分析腾讯元宝搜索在 AI 搜索基础设施层面的能力与定位，探讨其在检索、排序与生成环节的技术选择。AI 搜索正成为大模型产品竞争的关键入口。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 4,
+   "published": "2026-12-26T15:42:31+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "快手电商导购的复杂业务 Agent 持续进化：Harness Loop 实践",
+   "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk",
+   "source": "InfoQ 中文",
+   "summary": "快手分享电商导购场景下复杂业务 Agent 的持续进化实践，介绍其 Harness Loop 框架如何支撑多轮任务执行与效果迭代。该案例展示了 Agent 在真实交易场景中的工程化路径。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 4,
+   "published": "2026-12-26T10:01:14+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "MCP 服务器默认返回机制放大隐私泄露风险：AI Agent 查订单为何要看完整客户档案",
+   "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx",
+   "source": "InfoQ 中文",
+   "summary": "文章指出，MCP 服务器的默认返回机制会让 AI Agent 在查询订单时获取完整客户档案，从而放大隐私泄露风险。这一设计缺陷在 Agent 接入企业系统时尤为值得警惕。",
+   "why": null,
+   "category": "AI 安全与治理",
+   "heat": 4,
+   "published": "2026-12-27T10:00:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "法国 AI 企业 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+   "url": "https://www.ithome.com/1/048/271.htm",
+   "source": "IT之家",
+   "summary": "Mistral AI 通知客户其云设施遭到网络攻击，未经授权的第三方访问了 Vibe 助手的多个沙盒工作环境，被盗数据可能包括源代码、机密文件、历史对话记录及敏感凭据。受影响沙盒创建于 2026 年 11 月 3 日和 4 日。",
+   "why": null,
+   "category": "AI 安全与治理",
+   "heat": 4,
+   "published": "2026-12-27T23:04:19+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "以更轻量运算取代矩阵乘法，十亿参数级大语言模型能耗大幅降低",
+   "url": "https://www.stdaily.com/web/gdxw/2026-12/28/content_636979.html",
+   "source": "Google News 中文",
+   "summary": "研究提出以更轻量的运算方式取代矩阵乘法，使十亿参数级大语言模型的能耗大幅降低。该思路针对大模型推理的核心算力瓶颈，为降低部署成本提供了新路径。",
+   "why": null,
+   "category": "前沿技术",
+   "heat": 4,
+   "published": "2026-12-27T23:38:14+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "Anthropic 限制外部预训练研究，蚂蚁、原点星辉等中国公司接连反制",
+   "url": "https://www.tmtpost.com/8254620.html",
+   "source": "钛媒体",
+   "summary": "钛媒体晨报报道，Anthropic 限制外部预训练研究，蚂蚁、原点星辉等中国公司接连采取反制措施。同期信息还包括北京印发「十五五」金融业发展规划、高盛称今年存储芯片价格已暴涨 300% 等。",
+   "why": null,
+   "category": "大厂 AI 战略",
+   "heat": 4,
+   "published": "2026-12-27T23:20:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "算力基建大变局，AI 竞赛迎来新拐点",
+   "url": "https://www.tmtpost.com/8254386.html",
+   "source": "钛媒体",
+   "summary": "文章分析算力基础设施建设格局的变化，探讨谁将成为 AI 竞赛新拐点下的最大受益者。结合国产芯片替代与存储涨价等背景，算力供给结构正在重塑。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-27T10:40:26+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "繁荣的 HBM 市场难救存储毛利率",
+   "url": "https://www.tmtpost.com/8254393.html",
+   "source": "钛媒体",
+   "summary": "文章指出，尽管 HBM 市场需求旺盛，存储芯片厂商的毛利率仍面临压力，盈利前景存在不确定性。AI 算力需求拉动的存储景气度与厂商盈利改善之间尚未形成稳定传导。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-27T10:52:17+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 19,
+   "title": "大模型 API 定价策略深度解析：以 DeepSeek-V4 系列为例",
+   "url": "https://intl.cloud.baidu.com/zh/article/8926649",
+   "source": "Google News 中文",
+   "summary": "文章以 DeepSeek-V4 系列为例，解析大模型 API 的定价策略与成本结构。API 价格战持续背景下，定价机制成为模型厂商争夺开发者生态的关键手段。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-27T21:49:23+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 20,
+   "title": "openJiuwen 让 RSI 告别盲目试错：轨迹可归因、会思考",
+   "url": "https://www.qbitai.com/2026/12/519664.html",
+   "source": "量子位",
+   "summary": "openJiuwen 项目提出让递归自我改进（RSI）告别盲目试错的方法，使智能体轨迹能够归因并具备思考能力。该工作聚焦 Agent 能力演进的精准归因问题。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-26T06:31:51+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
