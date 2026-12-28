@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 每周 AI 高星项目 · 2026-12-28</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1a1d24;--muted:#6b7280;--line:#e5e7eb;--accent:#2563eb;--warn:#b45309}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:28px 20px 80px}
+header.top{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;border-radius:14px;
+ padding:26px 28px;margin-bottom:22px}
+header.top h1{margin:0 0 6px;font-size:26px;line-height:1.3}
+header.top .sub{opacity:.9;font-size:14px}
+.overview{background:#eef4ff;border-left:4px solid var(--accent);border-radius:8px;
+ padding:16px 18px;margin:0 0 22px;white-space:pre-wrap}
+h2.group{font-size:19px;margin:30px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;
+ padding:18px 20px;margin-bottom:14px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+article h3{margin:0 0 8px;font-size:18px;line-height:1.45}
+article h3 .idx{color:var(--accent);font-weight:700;margin-right:6px}
+.meta{color:var(--muted);font-size:13px;margin-bottom:10px}
+.summary{margin:0 0 10px}
+.why{color:#334155;background:#f8fafc;border-radius:8px;padding:8px 12px;font-size:14px;margin:0 0 10px}
+.why b{color:var(--accent)}
+.link{font-size:14px;word-break:break-all}
+.link a{color:var(--accent);text-decoration:none}
+.link a:hover{text-decoration:underline}
+.orig{color:var(--muted);font-size:12px;margin-top:6px}
+.badge{display:inline-block;background:#fee2e2;color:#b91c1c;border-radius:6px;
+ padding:0 6px;font-size:12px;margin-left:6px}
+footer{color:var(--muted);font-size:13px;margin-top:34px}
+details.health{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-top:26px}
+details.health summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;margin-top:12px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f3f4f6}
+.notes{background:#fffbeb;border-left:4px solid var(--warn);border-radius:8px;padding:12px 16px;margin-top:22px;font-size:14px}
+nav a{color:var(--accent);margin-right:14px;text-decoration:none;font-size:14px}
+</style></head><body><div class="wrap">
+<header class="top">
+  <h1>GitHub 每周 AI 高星项目 · 2026-12-28</h1>
+  <div class="sub">统计区间：最近 7 天新创建/活跃的 AI 相关仓库，按 Star 排序取前十 ｜ 生成于 2026-12-28 09:00</div>
+  <div class="sub">生成时间 2026-12-28 09:00（北京时间） ｜
+    抓取 172 条 ｜ 入选 10 条 ｜ 大模型摘要 ｜ 网络：境外源经代理 http://127.0.0.1:7897</div>
+  <nav style="margin-top:10px"><a href="../../index.html">首页</a><a href="../../index.html">← 返回看板首页</a></nav>
+</header>
+<div class="overview">本周 GitHub AI 高星项目呈现明显的「智能体基础设施化」趋势：多智能体编排、终端编码代理与跨设备控制台成为最热赛道，Alma 以近 7000 星领跑，OpenFactory、Magic Scraper 等项目紧随其后。推理侧，面向 Apple Silicon 的 Rust + Metal 引擎 inferrax 展示了在约 23 GiB 内存中运行 95B MoE 模型的可行性，端侧推理仍是高价值方向。数据与评测工具方面，MCP 生态（Folkbench MCP、MCP Hub）和模型合并工具 Uni-merge 填补了工程化空白。需要提醒的是，本周榜单中混入大量以「Windows 安装包」为包装的仿冒仓库与营销类条目，选型时应以官方仓库为准。</div><article>
+<h3><span class="idx">1.</span>Alma：跨平台 AI 智能体控制台与 GUI 客户端<span class="badge">★★★★★</span></h3>
+<div class="meta">⭐ 6.9k · Go · GitHub</div>
+<p class="summary">Alma 是 herdr 的 GUI 客户端与智能体运行框架，把 Claude Code、Codex、pi 等代理统一显示为聊天窗口，并提示哪个代理正在等待人工输入，支持在桌面或手机上直接回复。项目自带多模型供应商接入、技能、MCP、内置浏览器与本地记忆，提供 macOS、Windows、Linux 安装包及 Android APK 与 iPhone 测试版。适合同时调度多个编码代理的开发者，文档与安装包齐备，但许可证与商用条款需自行核对。</p>
+<p class="why"><b>为什么重要</b>：近 7000 星且跨五端分发，是目前把多代理编排做成消费级产品形态的代表项目。</p>
+<div class="link">原文链接：<a href="https://github.com/yetone/alma" target="_blank" rel="noopener">https://github.com/yetone/alma</a></div>
+<div class="orig">原标题：yetone/alma</div>
+</article><article>
+<h3><span class="idx">2.</span>Magic Scraper：面向终端与 AI 助手的本地网页抓取工具<span class="badge">★★★★★</span></h3>
+<div class="meta">⭐ 601 · Python · GitHub</div>
+<p class="summary">Magic Scraper 用 Python 编写，可在终端或作为 MCP 服务器被 AI 助手调用，从网站、API 和文档中抽取 JSON 与 CSV，并支持字段级溯源与中断后续采。项目要求 Python 3.11+，采用 MIT 许可证，提供发布包与文档站点。适合需要把非结构化网页数据接入智能体流水线的数据工程师，生态尚处早期但接口规范清晰。</p>
+<p class="why"><b>为什么重要</b>：把抓取、字段追踪与 MCP 协议结合，直接补上智能体数据供给的短板。</p>
+<div class="link">原文链接：<a href="https://github.com/Abomination81/magic-scraper" target="_blank" rel="noopener">https://github.com/Abomination81/magic-scraper</a></div>
+<div class="orig">原标题：Abomination81/magic-scraper</div>
+</article><article>
+<h3><span class="idx">3.</span>inferrax：面向 Apple Silicon 的 Rust + Metal 推理与服务引擎<span class="badge">★★★★</span></h3>
+<div class="meta">⭐ 957 · Rust · GitHub</div>
+<p class="summary">inferrax 是独立的 Rust + Metal 4.1 大模型推理与 serving 引擎，官方称可在约 23 GiB 内存中运行 95B 参数的 MoE 模型，并兼容 Anthropic 风格 API。项目面向希望在 Mac 本地部署大模型的开发者，绕开了 MLX 等既有栈。仓库创建时间短、文档仍在完善，商用前需评估许可证与稳定性。</p>
+<p class="why"><b>为什么重要</b>：在消费级内存下跑 95B MoE 是端侧推理的硬指标突破，值得跟踪其真实基准。</p>
+<div class="link">原文链接：<a href="https://github.com/erfanzar/inferrax" target="_blank" rel="noopener">https://github.com/erfanzar/inferrax</a></div>
+<div class="orig">原标题：erfanzar/inferrax</div>
+</article><article>
+<h3><span class="idx">4.</span>OpenFactory：多编码代理协作的「AI 工厂」开放标准<span class="badge">★★★★</span></h3>
+<div class="meta">⭐ 540 · JavaScript · GitHub</div>
+<p class="summary">OpenFactory 提出一套运行在用户已付费 AI 套餐之上的开放标准，在单一终端中连接 Claude Code、Codex、Grok 等代理，实现一个代理构建、另一个代理评审、由人做决策的分工流程。项目以 JavaScript 实现，围绕 AGENTS.md 约定组织协作。适合想低成本搭建多代理软件流水线的团队，目前处于标准草案阶段，生态成熟度有限。</p>
+<p class="why"><b>为什么重要</b>：把「多代理评审」抽象为可复用标准，可能影响后续编码代理的协作协议。</p>
+<div class="link">原文链接：<a href="https://github.com/AgentlyLabs/OpenFactory" target="_blank" rel="noopener">https://github.com/AgentlyLabs/OpenFactory</a></div>
+<div class="orig">原标题：AgentlyLabs/OpenFactory</div>
+</article><article>
+<h3><span class="idx">5.</span>Folkbench MCP：AI API 中转站测评与比价的 MCP 服务器<span class="badge">★★★★</span></h3>
+<div class="meta">⭐ 490 · TypeScript · GitHub</div>
+<p class="summary">Folkbench MCP 以 TypeScript 实现，提供 8 个只读 MCP 工具与 3 个 Agent Skills，可在 Claude Code、Codex、Cursor 和 VS Code 中查询中转站的模型排名、可用率、首字延迟与降智检测记录，并按 Token 用量做价格对比。项目采用 Apache-2.0 许可证，要求 Node.js 22.18+。适合需要为编码代理挑选稳定 API 通道的开发者，数据依赖第三方站点，需注意时效性。</p>
+<p class="why"><b>为什么重要</b>：把 API 中转站的质量与成本数据接入代理工作流，切中了国内开发者的真实痛点。</p>
+<div class="link">原文链接：<a href="https://github.com/realMatthewhsu/folkbench-mcp" target="_blank" rel="noopener">https://github.com/realMatthewhsu/folkbench-mcp</a></div>
+<div class="orig">原标题：realMatthewhsu/folkbench-mcp</div>
+</article><article>
+<h3><span class="idx">6.</span>Slopsans：自动标注 AI 陈词滥调的 OpenType 字体<span class="badge">★★★★</span></h3>
+<div class="meta">⭐ 718 · Python · GitHub</div>
+<p class="summary">Slopsans 是一款 OpenType 字体，在输入时自动为「delve」「tapestry」等 AI 高频套话加下划线，可在浏览器中本地试用。项目以 Python 构建，属于轻量但传播性强的创意工具。适合内容编辑、写作平台与提示词工程团队做文本质量提示，功能单一，不适合作为生产依赖。</p>
+<p class="why"><b>为什么重要</b>：以字体形态解决 AI 文本同质化问题，是本周最具话题性的非典型项目。</p>
+<div class="link">原文链接：<a href="https://github.com/context-dot-dev/slopsans" target="_blank" rel="noopener">https://github.com/context-dot-dev/slopsans</a></div>
+<div class="orig">原标题：context-dot-dev/slopsans</div>
+</article><article>
+<h3><span class="idx">7.</span>Uni-merge：免训练的大模型与多模态模型合并工具包<span class="badge">★★★</span></h3>
+<div class="meta">⭐ 48 · Python · GitHub</div>
+<p class="summary">Uni-merge 由 inclusionAI 开源，面向 LLM 与 MLLM 提供免训练模型合并能力，整合了主流基线方法以及 CADS-Flow、CalibFlow 等自研合并算法，并持续更新。项目基于 PyTorch，适合做模型融合实验的研究者与算法工程师。仓库较新、文档与社区规模有限，但算法覆盖度在同类工具中较完整。</p>
+<p class="why"><b>为什么重要</b>：免训练合并是低成本复用开源权重的关键手段，自研算法值得复现验证。</p>
+<div class="link">原文链接：<a href="https://github.com/inclusionAI/Uni-merge" target="_blank" rel="noopener">https://github.com/inclusionAI/Uni-merge</a></div>
+<div class="orig">原标题：inclusionAI/Uni-merge</div>
+</article><article>
+<h3><span class="idx">8.</span>SymHost：个人 AI 操作系统与三栏并发代理工作台<span class="badge">★★★</span></h3>
+<div class="meta">⭐ 271 · Swift · GitHub</div>
+<p class="summary">SymHost 以 Swift 实现，提供桌面与 iOS 端的「AI 小镇」总控界面、三栏并发代理工作台，以及基于本地 SQLite FTS5 的跨模型长期记忆库。项目面向希望统一管理 Claude Code、Codex 等多个代理的个人开发者，强调本地存储与隐私。生态处于早期，主要覆盖苹果平台，商用需确认许可证。</p>
+<p class="why"><b>为什么重要</b>：把长期记忆与多代理并发做成个人操作系统形态，是端侧智能体的新尝试。</p>
+<div class="link">原文链接：<a href="https://github.com/Mukicheung/SymHost" target="_blank" rel="noopener">https://github.com/Mukicheung/SymHost</a></div>
+<div class="orig">原标题：Mukicheung/SymHost</div>
+</article><article>
+<h3><span class="idx">9.</span>AI渗透：面向授权资产的 Web 安全评估工具包<span class="badge">★★★</span></h3>
+<div class="meta">⭐ 1.2k · Python · GitHub</div>
+<p class="summary">该项目是 Python 编写的 Web 安全评估工具包（ShopSec Editable Edition），覆盖被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试与验证重放，并可导出 HTML、JSON、DOCX、SARIF、PDF 多种报告。项目明确限定用于授权资产，适合安全工程师与渗透测试团队。功能完整但需自行评估合规边界与误报率。</p>
+<p class="why"><b>为什么重要</b>：把 AI 辅助渗透流程与标准化报告输出结合，安全场景的工程化程度较高。</p>
+<div class="link">原文链接：<a href="https://github.com/khang99kl/ai-pentest" target="_blank" rel="noopener">https://github.com/khang99kl/ai-pentest</a></div>
+<div class="orig">原标题：khang99kl/ai-pentest</div>
+</article><article>
+<h3><span class="idx">10.</span>MCP Hub：本地 MCP 服务器与工具管理桌面应用<span class="badge">★★★</span></h3>
+<div class="meta">⭐ 440 · Rust · GitHub</div>
+<p class="summary">MCP Hub 是本地桌面应用，用于把 AI 客户端连接到 Model Context Protocol 服务器，并在单一窗口中管理各服务器暴露的工具，支持 Codex、Cursor 等客户端。项目以 Rust 实现，定位为 MCP 客户端管理面板。适合工具链中 MCP 服务器数量增多的开发者，项目较新，文档与生态仍在建设。</p>
+<p class="why"><b>为什么重要</b>：MCP 服务器数量爆发后，统一管理入口成为刚需，该项目填补了这一空白。</p>
+<div class="link">原文链接：<a href="https://github.com/nugroho-jose/mcp-hub" target="_blank" rel="noopener">https://github.com/nugroho-jose/mcp-hub</a></div>
+<div class="orig">原标题：nugroho-jose/mcp-hub</div>
+</article>
+<details class="health"><summary>数据源健康（1 个源）</summary>
+<table><tr><th>来源</th><th>类型</th><th>抓取</th><th>保留</th><th>耗时</th><th>状态</th></tr>
+<tr><td>GitHub</td><td>github</td><td>172</td><td>172</td><td>16.9s</td><td>正常</td></tr></table></details>
+<footer>由 AI 情报助手生成 · 2026-12-28 09:00:42</footer>
+</div></body></html>

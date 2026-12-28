@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:01:56.046023",
+ "generated_at": "2026-12-28T09:00:43.326143",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 244,
+   "task": "github_weekly",
+   "title": "GitHub 每周 AI 高星项目 · 2026-12-28",
+   "created_at": "2026-12-28T01:00:42.297908+00:00",
+   "item_count": 10,
+   "llm_ok": true,
+   "url": "reports/2026-12-28/github_weekly-090042.html"
+  },
   {
    "id": 243,
    "task": "news_daily_cn",
@@ -2136,6 +2145,126 @@
   }
  ],
  "items": [
+  {
+   "task": "github_weekly",
+   "rank": 1,
+   "title": "Alma：跨平台 AI 智能体控制台与 GUI 客户端",
+   "url": "https://github.com/yetone/alma",
+   "source": "GitHub",
+   "summary": "Alma 是 herdr 的 GUI 客户端与智能体运行框架，把 Claude Code、Codex、pi 等代理统一显示为聊天窗口，并提示哪个代理正在等待人工输入，支持在桌面或手机上直接回复。项目自带多模型供应商接入、技能、MCP、内置浏览器与本地记忆，提供 macOS、Windows、Linux 安装包及 Android APK 与 iPhone 测试版。适合同时调度多个编码代理的开发者，文档与安装包齐备，但许可证与商用条款需自行核对。",
+   "why": null,
+   "category": "智能体",
+   "heat": 5,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 2,
+   "title": "Magic Scraper：面向终端与 AI 助手的本地网页抓取工具",
+   "url": "https://github.com/Abomination81/magic-scraper",
+   "source": "GitHub",
+   "summary": "Magic Scraper 用 Python 编写，可在终端或作为 MCP 服务器被 AI 助手调用，从网站、API 和文档中抽取 JSON 与 CSV，并支持字段级溯源与中断后续采。项目要求 Python 3.11+，采用 MIT 许可证，提供发布包与文档站点。适合需要把非结构化网页数据接入智能体流水线的数据工程师，生态尚处早期但接口规范清晰。",
+   "why": null,
+   "category": "数据工具",
+   "heat": 5,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 3,
+   "title": "inferrax：面向 Apple Silicon 的 Rust + Metal 推理与服务引擎",
+   "url": "https://github.com/erfanzar/inferrax",
+   "source": "GitHub",
+   "summary": "inferrax 是独立的 Rust + Metal 4.1 大模型推理与 serving 引擎，官方称可在约 23 GiB 内存中运行 95B 参数的 MoE 模型，并兼容 Anthropic 风格 API。项目面向希望在 Mac 本地部署大模型的开发者，绕开了 MLX 等既有栈。仓库创建时间短、文档仍在完善，商用前需评估许可证与稳定性。",
+   "why": null,
+   "category": "推理加速",
+   "heat": 4,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 4,
+   "title": "OpenFactory：多编码代理协作的「AI 工厂」开放标准",
+   "url": "https://github.com/AgentlyLabs/OpenFactory",
+   "source": "GitHub",
+   "summary": "OpenFactory 提出一套运行在用户已付费 AI 套餐之上的开放标准，在单一终端中连接 Claude Code、Codex、Grok 等代理，实现一个代理构建、另一个代理评审、由人做决策的分工流程。项目以 JavaScript 实现，围绕 AGENTS.md 约定组织协作。适合想低成本搭建多代理软件流水线的团队，目前处于标准草案阶段，生态成熟度有限。",
+   "why": null,
+   "category": "智能体",
+   "heat": 4,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 5,
+   "title": "Folkbench MCP：AI API 中转站测评与比价的 MCP 服务器",
+   "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+   "source": "GitHub",
+   "summary": "Folkbench MCP 以 TypeScript 实现，提供 8 个只读 MCP 工具与 3 个 Agent Skills，可在 Claude Code、Codex、Cursor 和 VS Code 中查询中转站的模型排名、可用率、首字延迟与降智检测记录，并按 Token 用量做价格对比。项目采用 Apache-2.0 许可证，要求 Node.js 22.18+。适合需要为编码代理挑选稳定 API 通道的开发者，数据依赖第三方站点，需注意时效性。",
+   "why": null,
+   "category": "开发工具",
+   "heat": 4,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 6,
+   "title": "Slopsans：自动标注 AI 陈词滥调的 OpenType 字体",
+   "url": "https://github.com/context-dot-dev/slopsans",
+   "source": "GitHub",
+   "summary": "Slopsans 是一款 OpenType 字体，在输入时自动为「delve」「tapestry」等 AI 高频套话加下划线，可在浏览器中本地试用。项目以 Python 构建，属于轻量但传播性强的创意工具。适合内容编辑、写作平台与提示词工程团队做文本质量提示，功能单一，不适合作为生产依赖。",
+   "why": null,
+   "category": "创意工具",
+   "heat": 4,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 7,
+   "title": "Uni-merge：免训练的大模型与多模态模型合并工具包",
+   "url": "https://github.com/inclusionAI/Uni-merge",
+   "source": "GitHub",
+   "summary": "Uni-merge 由 inclusionAI 开源，面向 LLM 与 MLLM 提供免训练模型合并能力，整合了主流基线方法以及 CADS-Flow、CalibFlow 等自研合并算法，并持续更新。项目基于 PyTorch，适合做模型融合实验的研究者与算法工程师。仓库较新、文档与社区规模有限，但算法覆盖度在同类工具中较完整。",
+   "why": null,
+   "category": "训练框架",
+   "heat": 3,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 8,
+   "title": "SymHost：个人 AI 操作系统与三栏并发代理工作台",
+   "url": "https://github.com/Mukicheung/SymHost",
+   "source": "GitHub",
+   "summary": "SymHost 以 Swift 实现，提供桌面与 iOS 端的「AI 小镇」总控界面、三栏并发代理工作台，以及基于本地 SQLite FTS5 的跨模型长期记忆库。项目面向希望统一管理 Claude Code、Codex 等多个代理的个人开发者，强调本地存储与隐私。生态处于早期，主要覆盖苹果平台，商用需确认许可证。",
+   "why": null,
+   "category": "智能体",
+   "heat": 3,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 9,
+   "title": "AI渗透：面向授权资产的 Web 安全评估工具包",
+   "url": "https://github.com/khang99kl/ai-pentest",
+   "source": "GitHub",
+   "summary": "该项目是 Python 编写的 Web 安全评估工具包（ShopSec Editable Edition），覆盖被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试与验证重放，并可导出 HTML、JSON、DOCX、SARIF、PDF 多种报告。项目明确限定用于授权资产，适合安全工程师与渗透测试团队。功能完整但需自行评估合规边界与误报率。",
+   "why": null,
+   "category": "安全",
+   "heat": 3,
+   "published": null
+  },
+  {
+   "task": "github_weekly",
+   "rank": 10,
+   "title": "MCP Hub：本地 MCP 服务器与工具管理桌面应用",
+   "url": "https://github.com/nugroho-jose/mcp-hub",
+   "source": "GitHub",
+   "summary": "MCP Hub 是本地桌面应用，用于把 AI 客户端连接到 Model Context Protocol 服务器，并在单一窗口中管理各服务器暴露的工具，支持 Codex、Cursor 等客户端。项目以 Rust 实现，定位为 MCP 客户端管理面板。适合工具链中 MCP 服务器数量增多的开发者，项目较新，文档与生态仍在建设。",
+   "why": null,
+   "category": "开发工具",
+   "heat": 3,
+   "published": null
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
