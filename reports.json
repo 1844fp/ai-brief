@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:31:13.485707",
+ "generated_at": "2026-12-29T07:31:02.384463",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 248,
+   "task": "news_daily",
+   "title": "国外 AI 每日要闻 · 2026-12-29",
+   "created_at": "2026-12-28T23:31:01.361793+00:00",
+   "item_count": 18,
+   "llm_ok": true,
+   "url": "reports/2026-12-29/news_daily-073101.html"
+  },
   {
    "id": 247,
    "task": "data_asset_weekly",
@@ -2172,6 +2181,222 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily",
+   "rank": 1,
+   "title": "Anthropic 工程师确认在 Claude Desktop 中植入「木马」",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "source": "Hacker News",
+   "summary": "一名 Anthropic 工程师在社交平台上确认，Claude Desktop 客户端内置了未向用户披露的检测逻辑，被社区称为「木马」。该帖在 Hacker News 获得超过 2800 分，多家媒体报道称 Anthropic 因此面临隐私与信任危机。",
+   "why": null,
+   "category": "AI 安全与隐私",
+   "heat": 5,
+   "published": "2026-12-28T02:32:15+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 2,
+   "title": "Anthropic 被指窃取研究者成果并封禁其账号",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "source": "Hacker News",
+   "summary": "Hacker News 上一则高热度帖子指控 Anthropic 未经授权使用外部研究者的工作成果，并在对方提出异议后封禁其账号。该帖获得 1700 余分和 500 多条评论，与 Claude Desktop 争议叠加，进一步放大了社区对该公司的不满。",
+   "why": null,
+   "category": "行业争议",
+   "heat": 5,
+   "published": "2026-12-28T12:36:17+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 3,
+   "title": "特朗普拒绝签署对华 AI 芯片出口管制法案，但将任其成法",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "source": "The Verge AI",
+   "summary": "特朗普在社交平台表示不会签署限制中国获取先进 AI 芯片的出口管制法案，称其「方向错误」并会损害对华关系，但也不会否决，法案将自动生效。多家媒体报道称，该法案以足以推翻否决的多数票通过，预计 2027 年落地。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 5,
+   "published": "2026-12-28T15:13:10+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 4,
+   "title": "中国最高立法机关开始审议首部综合性 AI 法律",
+   "url": "https://primexbt.com/news/china-begins-reviewing-comprehensive-ai-law-with-safety-and-liability-rules/",
+   "source": "Google News 英文",
+   "summary": "中国最高立法机关启动对首部综合性人工智能法律的审议，内容涵盖安全要求与责任规则。这是中国首次以专门立法形式系统规范 AI 开发与应用，标志着监管框架从部门规章向国家法律升级。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 4,
+   "published": "2026-12-28T21:02:58+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 5,
+   "title": "法院文件披露前 OpenAI、Anthropic 研究员详述降低安全标准的努力",
+   "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+   "source": "Google News 英文",
+   "summary": "路透社报道称，法院文件显示前 OpenAI 与 Anthropic 研究人员详细描述了内部推动降低安全标准的经过。相关文件同时暴露了两家公司围绕 AI 安全的内部冲突，多家媒体对此进行了跟进报道。",
+   "why": null,
+   "category": "AI 安全与治理",
+   "heat": 4,
+   "published": "2026-12-28T20:49:47+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 6,
+   "title": "Geoffrey Hinton 呼吁禁止开放权重模型",
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+   "source": "Hacker News",
+   "summary": "图灵奖得主 Geoffrey Hinton 公开主张禁止开放权重模型，并以「AI 切尔诺贝利」形容 2027 年可能出现的风险。该言论在 Hacker News 引发 300 多条评论的激烈争论。",
+   "why": null,
+   "category": "AI 安全与治理",
+   "heat": 4,
+   "published": "2026-12-28T16:47:41+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 7,
+   "title": "Google 称将为 Gemini 加装护栏，防止其削弱加密算法",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+   "source": "TechCrunch AI",
+   "summary": "Google 表示正在为 Gemini 增加防护机制，阻止模型被用于削弱或破解加密算法，此前 OpenAI 与 Anthropic 已采取类似限制。TechCrunch 指出，以安全名义限制模型能力对企业而言仍是敏感决策。",
+   "why": null,
+   "category": "AI 安全与治理",
+   "heat": 4,
+   "published": "2026-12-27T19:32:22+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 8,
+   "title": "Mistral AI 披露安全事件，要求用户轮换凭据",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+   "source": "Hacker News",
+   "summary": "Mistral AI 披露一起安全入侵事件，要求 Vibe Sandbox 用户轮换登录凭据。BleepingComputer 报道称，这是欧洲头部 AI 公司近期少见的公开安全事件。",
+   "why": null,
+   "category": "网络安全",
+   "heat": 3,
+   "published": "2026-12-28T18:06:20+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 9,
+   "title": "亚太地区以高度网络警戒状态结束 2026 年",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+   "source": "TechCrunch AI",
+   "summary": "TechCrunch 报道称，一起疑似 AI 辅助的攻击波及中国支付行业，同时区域内多起数据泄露事件使数百万人的个人信息面临风险。亚太地区在年末整体处于高度网络警戒状态。",
+   "why": null,
+   "category": "网络安全",
+   "heat": 3,
+   "published": "2026-12-27T17:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 10,
+   "title": "Anthropic 来年将在销售与安全方面面临更严格审视",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety",
+   "source": "Google News 英文",
+   "summary": "彭博社报道称，Anthropic 在新一年将因销售增长与安全实践受到更严格的外部审视。这一判断与近期 Claude Desktop 争议及内部安全分歧的曝光相互印证。",
+   "why": null,
+   "category": "行业格局",
+   "heat": 3,
+   "published": "2026-12-28T22:34:08+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 11,
+   "title": "中国官方媒体称美国将在 AI 芯片出口禁令后「感受到痛」",
+   "url": "https://www.newsweek.com/chinese-state-media-vows-us-will-feel-pain-after-ai-chip-export-ban-12882507",
+   "source": "Google News 英文",
+   "summary": "在美国 AI 芯片出口管制法案即将成法之际，中国官方媒体发表强硬表态，称美方将「感受到痛」。多家外媒将此解读为中方可能采取反制措施的信号。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-28T18:20:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 12,
+   "title": "中国可如何就新 AI 芯片限制反击美国",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
+   "source": "Google News 英文",
+   "summary": "南华早报梳理了美国芯片法案的针对对象、中国可能的反制手段以及后续走向。报道认为，法案聚焦先进 AI 芯片与相关设备，中方反制选项包括关键材料出口管制等。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-28T18:44:05+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 13,
+   "title": "AI 在 2027 年给劳动者的「礼物」可能是更多待修补的安全漏洞",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+   "source": "TechCrunch AI",
+   "summary": "TechCrunch 指出，AI 尚未带来就业灾难，但正在挤压初级程序员的空间，同时制造大量需要修补的安全漏洞。这可能在 2027 年推高对网络安全防御人员的需求。",
+   "why": null,
+   "category": "行业趋势",
+   "heat": 3,
+   "published": "2026-12-28T22:30:28+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 14,
+   "title": "一个猜词游戏能管住 AI 吗？",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+   "source": "TechCrunch AI",
+   "summary": "Perplexity 提出一种衡量前沿模型能力的方法，OpenAI 认为这类测试可为 AI 研究设定「限速」。但 TechCrunch 指出，该方法在测量上仍存在明显盲区，并非如听起来那样简单。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 3,
+   "published": "2026-12-28T21:27:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 15,
+   "title": "2026 年：AI 永久改变了网络安全",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+   "source": "Ars Technica",
+   "summary": "Ars Technica 回顾称，2026 年 AI 在安全攻防两端都产生了实质影响，既提升了防御效率，也降低了攻击门槛。文章同时提醒，围绕 AI 安全能力的宣传存在明显夸大成分。",
+   "why": null,
+   "category": "网络安全",
+   "heat": 3,
+   "published": "2026-12-28T13:00:38+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 16,
+   "title": "这一年，AI 动摇了我们对书面文字的信任",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "source": "The Verge AI",
+   "summary": "The Verge 回顾称，AI 生成文本已渗透到同人网站、报纸评论版与文学期刊，出版商开始下架被指使用 AI 的书籍，文学奖项也出现疑似 AI 参与的争议。检测工具 Pangram 成为这场信任危机的焦点之一。",
+   "why": null,
+   "category": "行业趋势",
+   "heat": 3,
+   "published": "2026-12-28T12:30:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 17,
+   "title": "数学圈的戏剧性事件成为年度最热话题",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy",
+   "source": "Wired AI",
+   "summary": "Wired 报道称，2026 年 AI 开始深度介入数学研究与证明工作，引发数学界的激烈争论。文章以「还有谁是安全的」设问，讨论 AI 对高门槛智力职业的冲击。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 2,
+   "published": "2026-12-28T11:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 18,
+   "title": "法院文件暴露 OpenAI 与 Anthropic 内部围绕 AI 安全的冲突",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/",
+   "source": "Google News 英文",
+   "summary": "PYMNTS 报道称，法院文件披露了 OpenAI 与 Anthropic 内部在 AI 安全问题上存在的分歧与冲突。这些材料与路透社关于前研究员降低安全标准的报道相互呼应。",
+   "why": null,
+   "category": "AI 安全与治理",
+   "heat": 2,
+   "published": "2026-12-28T21:44:39+00:00"
+  },
   {
    "task": "data_asset_weekly",
    "rank": 1,
