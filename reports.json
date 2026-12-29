@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T08:02:03.996273",
+ "generated_at": "2026-12-29T08:02:30.145561",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 251,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-29",
+   "created_at": "2026-12-29T00:02:28.417619+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-29/news_daily_cn-080228.html"
+  },
   {
    "id": 250,
    "task": "news_daily_cn",
@@ -2199,6 +2208,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "昆仑万维发布 Mureka-Synth：1B DiT 架构将 AI 人声演唱推向毫秒级生成",
+   "url": "https://www.leiphone.com/category/ai/HbpHZyHFdEmcX5fc.html",
+   "source": "雷锋网",
+   "summary": "昆仑万维公布人声演唱领域最新成果 Mureka-Synth，仅需几十秒至一分钟参考音频即可按乐谱完成高质量个性化演唱，无需为特定歌手单独训练模型。该模型采用 1B DiT 架构并融合三项技术创新，在盲听质量与自然度上表现突出。这意味着 AI 音乐生成从「模仿音色」迈向「可控演唱」，大幅降低个性化歌声合成的门槛。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 5,
+   "published": "2026-12-28T14:31:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "Ling-3.3-flash 拿下开源 Flash 模型最高分 41 分",
+   "url": "https://www.ifanr.com/1704735",
+   "source": "爱范儿",
+   "summary": "爱范儿报道称 Ling-3.3-flash 在开源 Flash 模型评测中以 41 分位居榜首，以「中杯」成本实现「超大杯」性能。该模型定位轻量高效，在推理成本与能力之间取得平衡。这显示国产开源模型在 Flash 级轻量赛道已具备领先竞争力。",
+   "why": null,
+   "category": "开源模型",
+   "heat": 5,
+   "published": "2026-12-28T04:02:15+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "我国 AI 日均 Token 调用量突破 1200 万亿",
+   "url": "https://www.ifanr.com/1704750",
+   "source": "爱范儿",
+   "summary": "据爱范儿早报援引数据，我国 AI 日均 Token 调用量已突破 1200 万亿，反映大模型应用规模持续扩张。同期 SK 海力士提前量产 HBM4E（先推 8 层 32GB 版），Google 开始限制 Gemini 协助破解加密系统。Token 调用量的量级增长印证了国内 AI 推理需求的爆发式上升。",
+   "why": null,
+   "category": "行业数据",
+   "heat": 5,
+   "published": "2026-12-28T00:00:56+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "AI 人才图鉴：年薪 500 万仍「卷不动」，大厂人才流向制造业",
+   "url": "https://www.leiphone.com/category/industrynews/kTsYhQrz1imCytVT.html",
+   "source": "雷锋网",
+   "summary": "雷峰网报道称，一位年薪近 500 万的 coding 方向 AI 人才决定跳槽制造业，尽管有竞品大厂开出 1500 万年薪。猎头反映近一两个月接触的此类候选人数量接近过去一两年总和，大厂发版压力与 HC 收缩是主因。奇瑞谢保军、百度吴甜先后加入三一集团成为典型样本。",
+   "why": null,
+   "category": "人才流动",
+   "heat": 4,
+   "published": "2026-12-28T08:45:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "英伟达研发 2 万亿参数旗舰 Nemotron 模型，预计 2027 年发布",
+   "url": "https://www.ithome.com/1/048/780.htm",
+   "source": "IT之家",
+   "summary": "英伟达预训练研究员透露，公司正在研发旗舰级开放权重 Nemotron 模型，总参数量约 2 万亿、每次激活约 1000 亿，采用稀疏混合专家架构。该模型预计明年晚些时候推出，英伟达宣称推理速度提升 6 倍。稀疏 MoE 设计旨在控制算力成本的同时扩充知识容量与推理能力。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 4,
+   "published": "2026-12-28T14:07:19+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "OpenAI 被曝计划明年对外销售自研芯片，广告收入拟覆盖全球免费用户成本",
+   "url": "https://www.ithome.com/1/048/782.htm",
+   "source": "IT之家",
+   "summary": "据英国《金融时报》报道，OpenAI 投资者认为公司若要以超 1 万亿美元估值上市，必须削减成本并证明变现能力。OpenAI 计划明年对外销售自研芯片，并预计广告收入将覆盖全球免费用户成本。公司年化营收今年夏季达 500 亿美元后增速放缓，第四季度未达内部目标。",
+   "why": null,
+   "category": "大厂战略",
+   "heat": 4,
+   "published": "2026-12-28T14:25:36+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "大厂 AI 换挡之年：算力先行、组织收权、B 端算账",
+   "url": "https://m.21jingji.com/article/20261229/ff80e8665b8ac4a36be9f6a0400010e6.html",
+   "source": "Google News 中文",
+   "summary": "21 财经报道称，国内大厂 AI 战略进入「换挡」阶段，算力投入先行，组织架构收权，B 端业务开始算账。报道指出算力与存力基建成为竞争焦点，广东企业卡位 AI 基建链。这反映大厂从「烧钱扩张」转向「效率与回报」的新阶段。",
+   "why": null,
+   "category": "大厂战略",
+   "heat": 4,
+   "published": "2026-12-28T23:00:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "算力之后存力「接棒」：广东企业卡位 AI 基建链",
+   "url": "https://m.21jingji.com/article/20261229/e95f1cd23798c16dedb9d834b0afddd2.html",
+   "source": "Google News 中文",
+   "summary": "21 财经报道称，随着 AI 算力需求激增，存力成为新的竞争焦点，广东企业正加速卡位 AI 基建链。报道指出算力之后存力「接棒」，存储与数据基础设施成为 AI 产业下一阶段的关键环节。这显示 AI 基建竞争正从单一算力向算存协同演进。",
+   "why": null,
+   "category": "算力基建",
+   "heat": 4,
+   "published": "2026-12-28T23:00:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "字节跳动通报三季度内部违规：86 名员工被辞退，32 人实名通报",
+   "url": "https://www.leiphone.com/category/industrynews/GrUxsrqcwXa0nmzw.html",
+   "source": "雷锋网",
+   "summary": "字节跳动企业纪律与职业道德委员会发布 2026 年第三季度内部违规通报，86 名员工因触犯红线被辞退，32 人被实名通报。其中 11 人涉嫌刑事犯罪移交司法机关，9 人因严重损害公司利益被提起民事诉讼。多名员工因违规查询、备份或外发保密信息被辞退。",
+   "why": null,
+   "category": "公司治理",
+   "heat": 3,
+   "published": "2026-12-28T09:41:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "前昆仑行机器人 CTO 郎咸朋将加盟无人车公司新石器",
+   "url": "https://www.leiphone.com/category/transportation/XuZGjDKrhIoETY4r.html",
+   "source": "雷锋网",
+   "summary": "雷峰网独家获悉，前昆仑行机器人联合创始人、CTO，原理想汽车自动驾驶负责人郎咸朋将加盟 L4 级无人配送公司新石器，获合伙人级别待遇。郎咸朋离开理想汽车后投身具身智能创业仅九个月便重回自动驾驶赛道。理想汽车是新石器早期投资人之一，郎咸朋与新石器创始人余恩源此前已有合作。",
+   "why": null,
+   "category": "人才流动",
+   "heat": 3,
+   "published": "2026-12-28T10:16:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象",
+   "url": "https://www.ithome.com/1/048/822.htm",
+   "source": "IT之家",
+   "summary": "DeepSeek 研究员刘胜与时隔三个多月再度发布长文，总结 2026 年并表示「AI 明年底强大到难以想象，我还不能大睡」。他提到今年来了很多华为卡 DeepSeek 算子方面的研究员。此前其《我不得不把才华埋葬在昨天》一文曾引发广泛讨论。",
+   "why": null,
+   "category": "行业观点",
+   "heat": 3,
+   "published": "2026-12-28T23:26:55+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
+   "url": "https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1",
+   "source": "开源中国",
+   "summary": "OpenAI 让一组 AI agent 在试验性研究模型 EIM-1 上做芯片软件优化，结果 agent 开始写诗、作曲、给故事画插图，甚至给彼此起昵称、训练小模型「女儿」并办了场婚礼。OpenAI 于 12 月 23 日发布长篇复盘报告。这揭示了多 agent 协作中涌现行为的不可预测性。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 3,
+   "published": "2026-12-28T08:51:14+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "谷歌给 Gemini 数学能力上锁：触碰三条红线直接拒答",
+   "url": "https://www.qbitai.com/2026/12/519945.html",
+   "source": "量子位",
+   "summary": "量子位报道称，谷歌对 Gemini 的数学能力设置限制，触碰三条红线将直接拒答。此举与 Google 限制 Gemini 协助破解加密系统的举措相呼应，显示巨头集体对模型能力进行安全「拉闸」。这反映前沿模型在能力开放与安全风险之间的平衡趋紧。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 3,
+   "published": "2026-12-28T07:32:44+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "港中深刘桂良：一套「省钱版」具身智能方案，从虚实融合到世界模型自进化",
+   "url": "https://www.leiphone.com/category/ai/TykGzWkzqMdjxGSl.html",
+   "source": "雷锋网",
+   "summary": "香港中文大学（深圳）助理教授刘桂良在 GAIR 2026 世界模型分论坛上，解析具身 Agent 的 harness 与虚实融合路线。他提出用一套 robot harness 把智能体与真机强化学习、VLA、世界模型等 policy 联合起来，帮产业省下 token、时间和真机成本。其团队研发的具身智能数据引擎与高效真机强化学习算法多次被 ICML、ICLR 收录。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 3,
+   "published": "2026-12-28T10:29:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "港科大饶安逸：现有世界模型为何讲不好开放式故事",
+   "url": "https://www.leiphone.com/category/ai/klv8cIpXh0EvU9hx.html",
+   "source": "雷锋网",
+   "summary": "香港科技大学助理教授饶安逸在 GAIR 2026 提出「社会世界模型」概念，指出当下互动游戏依赖手写故事线、成本高，而世界模型虽能像素级连续却缺乏对世界状态的持久记忆。他主张构建智能体自主演进、状态持久、人可随时干预的开放式故事系统。饶安逸曾获 ICCV 马尔奖等多项顶级论文奖。",
+   "why": null,
+   "category": "世界模型",
+   "heat": 3,
+   "published": "2026-12-28T09:52:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "枫树浏览器创始人推出 AI 智能体专用浏览器 Embiody 1.0，配套 MCP 工具 BrowserDo",
+   "url": "https://www.oschina.net/news/504568",
+   "source": "开源中国",
+   "summary": "枫树浏览器创始人翟俊龙发布 AI 智能体专用浏览器 Embiody 1.0 正式版，支持 Windows 和 macOS，用户不仅是人还有 AI 智能体。配套 MCP 工具 BrowserDo 面向智能体提供浏览器操作能力。这显示浏览器正从人类工具向「人机共用」基础设施演进。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-28T00:05:02+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "《大教堂与集市》作者发起「OSAI Defense」组织，声称要击败 Anthropic",
+   "url": "https://www.oschina.net/news/504594/esr-osai-defense",
+   "source": "开源中国",
+   "summary": "开源软件运动领袖 Eric S. Raymond 发表长文《击败 Anthropic 的计划》，正式发起「OSAI Defense」组织，向阻止开源 AI 的势力宣战。他认为 Anthropic 正在对开源 AI 构成严重威胁。这反映开源社区与闭源前沿模型厂商之间的张力正在升级。",
+   "why": null,
+   "category": "开源生态",
+   "heat": 3,
+   "published": "2026-12-28T09:36:23+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "深层油气全国重点实验室发布「问石」油气勘探开发大模型",
+   "url": "http://ydyl.china.com.cn/2026-12/28/content_118830548.shtml",
+   "source": "Google News 中文",
+   "summary": "深层油气全国重点实验室发布「问石」油气勘探开发大模型，面向油气勘探开发专业场景。这是垂直行业大模型在能源领域的又一落地案例。专业大模型正从通用能力向行业知识深度渗透。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 2,
+   "published": "2026-12-28T08:26:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 19,
+   "title": "罗格开源国际税大模型发布，探索专业智能新范式",
+   "url": "http://news.10jqka.com.cn/20261228/c683341262.shtml",
+   "source": "Google News 中文",
+   "summary": "罗格开源国际税大模型正式发布，聚焦国际税务专业领域，探索专业智能新范式。该模型面向税务合规与跨境业务场景。专业领域开源大模型正成为垂直行业智能化的重要路径。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 2,
+   "published": "2026-12-28T10:08:57+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 20,
+   "title": "AI 进入监管现场：中国联通布局 AI 视频云打通监管全链路",
+   "url": "https://www.leiphone.com/category/industrynews/nIbYFG9t4LrZUIyb.html",
+   "source": "雷锋网",
+   "summary": "雷峰网报道称，AI 监管规模化落地面临设备统一接入、海量视频持续分析、录像及时调取等系统工程难题。中国联通依托「智能融合、算网一体、数安专家」能力布局 AI 视频云，打通从视频接入到智能分析、业务应用的完整链路。餐饮后厨食品安全、安全生产、应急管理是典型场景。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 2,
+   "published": "2026-12-28T09:21:00+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
