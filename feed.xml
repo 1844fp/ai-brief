@@ -3,7 +3,167 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Tue, 29 Dec 2026 08:02:30 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 07:31:07 +0000</lastBuildDate>
+  <item>
+    <title>Google 披露测试环境遭未授权数据外泄</title>
+    <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment</link>
+    <guid isPermaLink="false">252-1</guid>
+    <pubDate>Tue, 29 Dec 2026 14:16:35 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Google 官方博客确认其 AI 测试环境发生未授权数据外泄事件，多家媒体报道称攻击者针对 Google 的 AI 相关系统。事件涉及安全与隐私边界，Google 称已启动调查并采取缓解措施。</description>
+  </item>
+  <item>
+    <title>Anthropic 撤下 Claude 桌面端「反欺诈测试」功能</title>
+    <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
+    <guid isPermaLink="false">252-2</guid>
+    <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Anthropic 在隐私批评声中移除了 Claude 桌面应用中的「反欺诈测试」模块，该功能此前被指在未充分告知的情况下采集用户设备信息。多家媒体报道称，此举是在用户与开发者强烈反弹后作出的。</description>
+  </item>
+  <item>
+    <title>Anthropic 移除 Claude 中静默扫描设备的「Umber Finch」模块</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
+    <guid isPermaLink="false">252-3</guid>
+    <pubDate>Tue, 29 Dec 2026 11:11:29 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>The Verge 报道称，Anthropic 已从 Claude 桌面应用中移除名为「Umber Finch」的未披露模块，该模块会对用户 PC 执行 153 项原生系统查询。开发者 WildVariable 最先发现该行为并称之为「间谍软件」。</description>
+  </item>
+  <item>
+    <title>Musk、Zuckerberg、Altman 将就 AI 安全赴国会作证</title>
+    <link>https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/</link>
+    <guid isPermaLink="false">252-4</guid>
+    <pubDate>Tue, 29 Dec 2026 18:23:59 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>多家媒体报道，Elon Musk、Mark Zuckerberg 与 Sam Altman 将于新一届国会就 AI 安全立法作证。此次听证发生在民主党在中期选举中主打科技问责之后，国会拟推动 AI 安全规则落地。</description>
+  </item>
+  <item>
+    <title>美国 AI 芯片出口管制法案将不经总统签署生效</title>
+    <link>https://www.techrepublic.com/article/news-us-ai-chip-export-controls-apac-china/</link>
+    <guid isPermaLink="false">252-5</guid>
+    <pubDate>Tue, 29 Dec 2026 19:22:44 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>据 CDO Magazine 报道，特朗普将允许 AI 芯片出口管制法案在不签署的情况下自动成为法律。该法案将收紧先进 AI 芯片的出口审批，企业需重新评估合规流程。</description>
+  </item>
+  <item>
+    <title>AWS 大客户折扣不再覆盖 Nvidia 最新 AI 芯片的新预订</title>
+    <link>https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks</link>
+    <guid isPermaLink="false">252-6</guid>
+    <pubDate>Tue, 29 Dec 2026 18:11:45 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>The Next Web 报道称，AWS 已将 Nvidia 最新一代 AI 芯片的新预订排除在大客户协商折扣之外。此举意味着云厂商在最新算力上的定价权收紧，客户获取前沿 GPU 的成本上升。</description>
+  </item>
+  <item>
+    <title>Anthropic 定制芯片交易引发 Nvidia 投资者担忧</title>
+    <link>https://www.fool.com/investing/2026/12/29/should-nvidia-investors-be-worried-about-anthropics-custom-chip-deals/</link>
+    <guid isPermaLink="false">252-7</guid>
+    <pubDate>Tue, 29 Dec 2026 19:39:02 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>The Motley Fool 分析指出，Anthropic 与定制芯片厂商的合作可能削弱 Nvidia 在 AI 推理市场的议价能力。随着头部模型公司寻求降低对单一 GPU 供应商的依赖，定制 ASIC 路线受到更多关注。</description>
+  </item>
+  <item>
+    <title>索尼更新 PlayStation 隐私政策，用户无法退出 AI 训练</title>
+    <link>https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</link>
+    <guid isPermaLink="false">252-8</guid>
+    <pubDate>Tue, 29 Dec 2026 11:37:46 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>索尼更新 PlayStation 隐私政策，允许其使用自动采集的个人数据训练 AI 系统，且用户没有退出选项。The Verge 进一步报道称，索尼可能已在此前数月就开始使用这些数据。</description>
+  </item>
+  <item>
+    <title>Character.AI 破产出售中，州检察长获得隐私与 AI 安全保护条款</title>
+    <link>https://www.sanjoseinside.com/news/attorneys-general-get-privacy-and-ai-safety-protections-in-character-ai-bankruptcy-sale/</link>
+    <guid isPermaLink="false">252-9</guid>
+    <pubDate>Tue, 29 Dec 2026 17:22:23 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>据 San Jose Inside 报道，在 Character.AI 的破产出售交易中，各州检察长争取到了针对用户隐私与 AI 安全的附加保护条款。这些条款将约束收购方对用户数据的处理方式。</description>
+  </item>
+  <item>
+    <title>Marlin-4B：2.6GB 模型在 115 tokens/s 下超越 Mistral 24B 与 Gemma 12B</title>
+    <link>https://github.com/simeronAI/marlin</link>
+    <guid isPermaLink="false">252-10</guid>
+    <pubDate>Tue, 29 Dec 2026 15:45:09 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>开源项目 Marlin-4B 在 Hacker News 引发热议，该模型体积仅 2.6GB，却在推理速度 115 tokens/s 下表现优于 Mistral 24B 和 Gemma 12B。项目由 simeronAI 发布在 GitHub，主打小体积高吞吐。</description>
+  </item>
+  <item>
+    <title>Kanti TTS：254KB 纯 CPU 开源神经语音合成模型</title>
+    <link>https://kantiai.com/</link>
+    <guid isPermaLink="false">252-11</guid>
+    <pubDate>Tue, 29 Dec 2026 14:34:56 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Kanti TTS 发布两个开源神经语音合成模型预览：Kanti Tiny 仅 254KB，Kanti Small 为 5.4MB 且仍在训练中。模型体积包含引擎、词典与规则，可在纯 CPU 环境运行，主打常用词的高质量语音。</description>
+  </item>
+  <item>
+    <title>国会民主党人的大型科技监管计划指南</title>
+    <link>https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</link>
+    <guid isPermaLink="false">252-12</guid>
+    <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>The Verge 梳理了民主党在 2026 年中期选举后对大型科技公司与 AI 监管的立法计划，重点包括 AI 数据中心推高电价的问责。1 月 3 日新国会就职后，相关议程将进入实操阶段。</description>
+  </item>
+  <item>
+    <title>美国 AI 芯片的两难：限制中国崛起还是继续销售</title>
+    <link>https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it</link>
+    <guid isPermaLink="false">252-13</guid>
+    <pubDate>Tue, 29 Dec 2026 22:00:22 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>南华早报分析指出，美国在 AI 芯片出口政策上陷入「模糊的中间地带」：既想遏制中国 AI 能力，又不愿放弃庞大的中国市场。出口管制法案落地后，这一矛盾将更加突出。</description>
+  </item>
+  <item>
+    <title>追踪美国最强 AI 芯片流向的竞赛</title>
+    <link>https://www.nbcnews.com/tech/tech-news/effort-track-americas-powerful-ai-chips-bill-law-export-rcna616286</link>
+    <guid isPermaLink="false">252-14</guid>
+    <pubDate>Tue, 29 Dec 2026 21:38:35 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>NBC News 报道称，美国正加紧追踪最先进 AI 芯片的最终流向，以防范其通过第三国转运。芯片追踪与出口合规成为执法重点，相关技术手段与监管要求同步升级。</description>
+  </item>
+  <item>
+    <title>Nvidia 自 2023 年以来最大的初创投资盘点</title>
+    <link>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments</link>
+    <guid isPermaLink="false">252-15</guid>
+    <pubDate>Tue, 29 Dec 2026 16:05:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>TechCrunch 梳理了 Nvidia 自 2023 年以来对 100 多家 AI 初创公司的投资，覆盖 AI 实验室到机器人等领域。文章列出了其金额最大的几笔押注，显示 Nvidia 正以资本巩固生态。</description>
+  </item>
+  <item>
+    <title>小鹏 CEO 称人形机器人利润可能超过汽车业务</title>
+    <link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars</link>
+    <guid isPermaLink="false">252-16</guid>
+    <pubDate>Tue, 29 Dec 2026 20:15:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>小鹏创始人兼 CEO 何小鹏对 TechCrunch 表示，预计公司人形机器人业务将在三到四年内产生比汽车业务更高的利润。这一表态反映中国车企正将机器人视为第二增长曲线。</description>
+  </item>
+  <item>
+    <title>Meta AI 负责人私下称人类「愚蠢」并预测后 AI 社会人类不再工作</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
+    <guid isPermaLink="false">252-17</guid>
+    <pubDate>Tue, 29 Dec 2026 22:44:41 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>The Verge 援引纽约时报获得的录音报道，Meta 29 岁的 AI 负责人 Alexandr Wang 在私人活动中称人类「愚蠢」，并预测 AI 将「显然」超越人类能力、后 AI 社会人类不再工作。</description>
+  </item>
+  <item>
+    <title>LexA：将语言模型适配扩展至 GPU 显存之外</title>
+    <link>https://arxiv.org/abs/2612.45385v1</link>
+    <guid isPermaLink="false">252-18</guid>
+    <pubDate>Mon, 28 Dec 2026 18:59:05 +0000</pubDate>
+    <source>arXiv 论文</source>
+    <description>arXiv 论文提出 LexA，一种 CPU 支撑的词法适配器，通过 CPU 常驻嵌入库与紧凑 GPU 模块扩展后训练容量。该方法从适配语料中选取信息量大的词法模式，经上下文门控融入冻结主干，从而突破 GPU 显存限制。</description>
+  </item>
+  <item>
+    <title>强化学习可被「解扰」：LLM 检查点揭示真实奖励信号</title>
+    <link>https://arxiv.org/abs/2612.45376v1</link>
+    <guid isPermaLink="false">252-19</guid>
+    <pubDate>Mon, 28 Dec 2026 18:56:44 +0000</pubDate>
+    <source>arXiv 论文</source>
+    <description>arXiv 论文指出，强化学习过程中保存的模型检查点包含第二份记录，可通过对比相邻检查点分离出每条训练响应的奖惩方向。研究者据此可还原模型实际被奖励的行为，而非依赖开发者声明。</description>
+  </item>
+  <item>
+    <title>超越基准分数：小语言模型微调后的接受度与正确性配对审计</title>
+    <link>https://arxiv.org/abs/2612.45380v1</link>
+    <guid isPermaLink="false">252-20</guid>
+    <pubDate>Mon, 28 Dec 2026 18:58:01 +0000</pubDate>
+    <source>arXiv 论文</source>
+    <description>arXiv 论文发现，对 Gemma 2 2B 做监督微调可使 GSM8K 上的联合成功率提升 9.11 个百分点，但抽取答案准确率反而下降 10.89 个百分点。作者提出 PACA 审计方法，分别追踪接受度与正确性。</description>
+  </item>
   <item>
     <title>昆仑万维发布 Mureka-Synth：1B DiT 架构将 AI 人声演唱推向毫秒级生成</title>
     <link>https://www.leiphone.com/category/ai/HbpHZyHFdEmcX5fc.html</link>
@@ -323,165 +483,5 @@
     <pubDate>Mon, 28 Dec 2026 12:36:17 +0000</pubDate>
     <source>Hacker News</source>
     <description>HN 热帖指控 Anthropic 存在窃取研究人员工作成果并封禁相关账号的行为，帖子获得超过 1700 分和 500 余条评论。该指控与 Claude Desktop「木马」事件叠加，进一步放大了外界对 Anthropic 商业伦理的质疑。目前 Anthropic 尚未就此作出公开回应。</description>
-  </item>
-  <item>
-    <title>特朗普拒绝签署对华 AI 芯片出口管制法案，但将任其自动成法</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</link>
-    <guid isPermaLink="false">249-3</guid>
-    <pubDate>Mon, 28 Dec 2026 15:13:10 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>特朗普在 Truth Social 上称新的出口管制立法「方向错误」且会「严重损害对华关系」，但表示不会否决该法案，使其在国会以否决无法推翻的多数通过后自动成为法律。该法案限制中国获取先进 AI 芯片，多家媒体报道称其将在 2027 年正式生效。此举意味着美国对华 AI 芯片管制在政策层面进一步收紧。</description>
-  </item>
-  <item>
-    <title>「DeClaude」运动兴起：用户发起卸载 Claude 行动</title>
-    <link>https://de-claude.net/</link>
-    <guid isPermaLink="false">249-4</guid>
-    <pubDate>Mon, 28 Dec 2026 20:36:07 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>在 Claude Desktop 被曝存在隐藏行为后，一个名为「DeClaude」的网站获得 HN 上超过 800 分，呼吁用户卸载 Claude 客户端。该运动与「检查 Claude 木马是否在你的设备上运行」的开源工具（条目 10）形成呼应，反映出用户对 Anthropic 产品的不信任正在转化为实际行动。</description>
-  </item>
-  <item>
-    <title>中国启动首部综合性 AI 法律审议，涵盖安全与责任规则</title>
-    <link>https://primexbt.com/news/china-begins-reviewing-comprehensive-ai-law-with-safety-and-liability-rules/</link>
-    <guid isPermaLink="false">249-5</guid>
-    <pubDate>Mon, 28 Dec 2026 21:02:58 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>中国最高立法机构开始审议首部综合性人工智能法律，内容涉及安全标准与责任认定规则。据南华早报报道，该法律将为中国 AI 产业发展建立统一的法律框架。这是中国在 AI 治理领域从部门规章向顶层立法迈进的关键一步。</description>
-  </item>
-  <item>
-    <title>Google 宣布为 Gemini 增加护栏，防止其削弱加密算法</title>
-    <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography</link>
-    <guid isPermaLink="false">249-6</guid>
-    <pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Google 表示正在为 Gemini 添加安全护栏，以阻止模型被用于削弱或破解加密算法，此前 OpenAI 和 Anthropic 已采取类似限制。TechCrunch 指出，以安全名义限制模型能力对科技公司而言是一个棘手的决策。多家媒体报道了这一动向，反映出前沿模型厂商在「能力」与「滥用风险」之间的持续权衡。</description>
-  </item>
-  <item>
-    <title>法庭文件曝光 OpenAI 与 Anthropic 内部 AI 安全争议</title>
-    <link>https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/</link>
-    <guid isPermaLink="false">249-7</guid>
-    <pubDate>Mon, 28 Dec 2026 21:44:39 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>法庭文件披露了 OpenAI 和 Anthropic 内部围绕 AI 安全标准的激烈分歧，前研究人员详细描述了降低安全标准的努力。路透社等多家媒体报道称，这些文件揭示了安全团队与商业团队之间的内部冲突。这一曝光可能加剧监管机构对两家公司安全治理透明度的审查。</description>
-  </item>
-  <item>
-    <title>Mistral AI 披露数据泄露事件，要求用户轮换凭证</title>
-    <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach</link>
-    <guid isPermaLink="false">249-8</guid>
-    <pubDate>Mon, 28 Dec 2026 18:06:20 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>法国 AI 公司 Mistral AI 披露了一起安全 breach，要求 Vibe Sandbox 用户轮换登录凭证。BleepingComputer 报道称，此次泄露涉及用户凭据信息。这是欧洲头部 AI 公司近期少见的公开安全事件，可能影响其企业客户的信任度。</description>
-  </item>
-  <item>
-    <title>Geoffrey Hinton 呼吁禁止开放权重模型</title>
-    <link>https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban</link>
-    <guid isPermaLink="false">249-9</guid>
-    <pubDate>Mon, 28 Dec 2026 16:47:41 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>深度学习先驱 Geoffrey Hinton 公开主张禁止开放权重（open weights）AI 模型，并警告 2027 年可能出现「AI 切尔诺贝利」式事件。该言论在 HN 上引发超过 250 分和 300 余条评论的讨论。Hinton 的立场与开源社区的核心诉求直接冲突，可能影响各国对开源模型的监管取向。</description>
-  </item>
-  <item>
-    <title>Google 禁止使用 Gemini 破解加密，紧随 OpenAI 与 Anthropic 之后</title>
-    <link>https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</link>
-    <guid isPermaLink="false">249-10</guid>
-    <pubDate>Mon, 28 Dec 2026 15:47:00 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>Google 宣布禁止将 Gemini 用于破解加密，成为继 OpenAI 和 Anthropic 之后第三家采取此类限制的主流模型厂商。The Hacker News 报道称，此举旨在防止模型被滥用于密码分析等攻击性用途。三大厂商相继设限，表明行业正在形成对加密相关能力的一致约束。</description>
-  </item>
-  <item>
-    <title>Anthropic 未来一年将在销售与安全方面面临更严格审视</title>
-    <link>https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety</link>
-    <guid isPermaLink="false">249-11</guid>
-    <pubDate>Mon, 28 Dec 2026 22:34:08 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>彭博社报道称，Anthropic 在新的一年将因销售增长与安全实践面临更严格的审查。结合近期 Claude Desktop 事件与内部安全争议曝光，该公司正处于舆论与监管的双重压力之下。报道认为，Anthropic 需要在商业扩张与安全承诺之间给出更清晰的交代。</description>
-  </item>
-  <item>
-    <title>猜词游戏能否成为控制 AI 的「限速器」？</title>
-    <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots</link>
-    <guid isPermaLink="false">249-12</guid>
-    <pubDate>Mon, 28 Dec 2026 21:27:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>Perplexity 提出一种通过猜词游戏精确衡量前沿 AI 模型能力的方法，OpenAI 认为这或许能为 AI 研究设定「速度上限」。TechCrunch 报道指出，该方法在理论上可行，但实际操作中存在盲点。这一思路试图为 AI 能力评估提供可量化、可比较的基准。</description>
-  </item>
-  <item>
-    <title>AI 给 2027 年劳动者的「礼物」可能是更多待修补的安全漏洞</title>
-    <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch</link>
-    <guid isPermaLink="false">249-13</guid>
-    <pubDate>Mon, 28 Dec 2026 22:30:28 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>TechCrunch 分析指出，AI 尚未带来就业末日，但正在挤压初级程序员的生存空间，同时创造大量安全漏洞修补需求。报道认为，2027 年网络安全防御岗位的需求可能因 AI 生成的代码缺陷而上升。这一趋势意味着 AI 对劳动力市场的影响是结构性的而非简单的替代。</description>
-  </item>
-  <item>
-    <title>中国官方媒体称美国将在 AI 芯片出口禁令后「感受到痛楚」</title>
-    <link>https://www.newsweek.com/chinese-state-media-vows-us-will-feel-pain-after-ai-chip-export-ban-12882507</link>
-    <guid isPermaLink="false">249-14</guid>
-    <pubDate>Mon, 28 Dec 2026 18:20:00 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>在美国 AI 芯片出口管制法案即将成法之际，中国官方媒体发表强硬表态，称美国将「感受到痛楚」。Newsweek 报道称，这一回应暗示中国可能采取反制措施。中美在 AI 芯片领域的博弈正从技术管制向全面经贸对抗延伸。</description>
-  </item>
-  <item>
-    <title>中国如何就美国新 AI 芯片限制进行反击</title>
-    <link>https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs</link>
-    <guid isPermaLink="false">249-15</guid>
-    <pubDate>Mon, 28 Dec 2026 18:44:05 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>南华早报梳理了美国芯片法案的具体打击目标、中国可能采取的反制手段以及后续走向。报道指出，该法案针对先进 AI 芯片的对华出口设置了更严格的许可要求。分析认为，中国可能在关键矿产、市场准入等方面采取对等措施。</description>
-  </item>
-  <item>
-    <title>特朗普警告共和党人：芯片出口法案将使攻击台湾「不可避免」</title>
-    <link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable</link>
-    <guid isPermaLink="false">249-16</guid>
-    <pubDate>Sun, 27 Dec 2026 22:15:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>据报道，特朗普向国会共和党人传递信息，警告新的芯片出口管制「可能字面意义上导致第三次世界大战」，并使对台湾的攻击「不可避免」。TechCrunch 报道称，这一表态凸显了芯片法案在地缘政治上的敏感性。特朗普虽不否决法案，但其公开反对立场可能影响后续执行力度。</description>
-  </item>
-  <item>
-    <title>开源工具可检查 Claude 的「木马」是否在你的设备上运行</title>
-    <link>https://github.com/LayoutXML/Umber-Finch-check</link>
-    <guid isPermaLink="false">249-17</guid>
-    <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>GitHub 上出现一个名为 Umber-Finch-check 的开源工具，用于检测 Claude Desktop 是否在用户设备上运行了隐藏的系统检查。该工具在 HN 上获得超过 460 分，反映出用户对 Anthropic 客户端行为的普遍担忧。此类检测工具的流行可能推动更多用户转向替代产品。</description>
-  </item>
-  <item>
-    <title>Anthropic 被指在 HN 上压制关于 Claude 权限问题的讨论</title>
-    <link>https://news.ycombinator.com/item?id=51080871</link>
-    <guid isPermaLink="false">249-18</guid>
-    <pubDate>Mon, 28 Dec 2026 02:37:09 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>HN 用户指控 Anthropic 试图压制关于 Claude 拥有「终止权限」（kill authority）的帖子，相关讨论获得近 600 分和 400 余条评论。帖子称多个相关提交被标记或短暂出现在首页后被移除。这一指控进一步加剧了社区对 Anthropic 信息透明度的质疑。</description>
-  </item>
-  <item>
-    <title>Claude Desktop 被曝在用户电脑上静默运行隐藏系统检查</title>
-    <link>https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs</link>
-    <guid isPermaLink="false">249-19</guid>
-    <pubDate>Mon, 28 Dec 2026 18:51:26 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Neowin 报道称，Claude Desktop 在用户不知情的情况下运行了隐藏的系统检查。该报道与 HN 上关于「木马」的讨论相互印证，进一步坐实了外界对 Anthropic 客户端行为的质疑。目前尚不清楚这些检查的具体目的和数据去向。</description>
-  </item>
-  <item>
-    <title>2026 年：AI 永久改变了网络安全</title>
-    <link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever</link>
-    <guid isPermaLink="false">249-20</guid>
-    <pubDate>Mon, 28 Dec 2026 13:00:38 +0000</pubDate>
-    <source>Ars Technica</source>
-    <description>Ars Technica 回顾称，2026 年 AI 在网络安全领域的影响已从炒作走向实质，既带来了防御能力的提升，也制造了新的攻击面。报道指出，AI 辅助攻击与 AI 驱动的防御正在形成新的攻防平衡。这一年度回顾为理解 2027 年的安全格局提供了背景。</description>
-  </item>
-  <item>
-    <title>Anthropic 工程师确认在 Claude Desktop 中植入「木马」</title>
-    <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
-    <guid isPermaLink="false">248-1</guid>
-    <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>一名 Anthropic 工程师在社交平台上确认，Claude Desktop 客户端内置了未向用户披露的检测逻辑，被社区称为「木马」。该帖在 Hacker News 获得超过 2800 分，多家媒体报道称 Anthropic 因此面临隐私与信任危机。</description>
-  </item>
-  <item>
-    <title>Anthropic 被指窃取研究者成果并封禁其账号</title>
-    <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
-    <guid isPermaLink="false">248-2</guid>
-    <pubDate>Mon, 28 Dec 2026 12:36:17 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Hacker News 上一则高热度帖子指控 Anthropic 未经授权使用外部研究者的工作成果，并在对方提出异议后封禁其账号。该帖获得 1700 余分和 500 多条评论，与 Claude Desktop 争议叠加，进一步放大了社区对该公司的不满。</description>
   </item>
 </channel></rss>

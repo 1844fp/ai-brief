@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T08:02:30.145561",
+ "generated_at": "2026-12-30T07:31:07.692904",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 252,
+   "task": "news_daily",
+   "title": "国外 AI 每日要闻 · 2026-12-30",
+   "created_at": "2026-12-29T23:31:06.570285+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-30/news_daily-073106.html"
+  },
   {
    "id": 251,
    "task": "news_daily_cn",
@@ -2208,6 +2217,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily",
+   "rank": 1,
+   "title": "Google 披露测试环境遭未授权数据外泄",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+   "source": "Hacker News",
+   "summary": "Google 官方博客确认其 AI 测试环境发生未授权数据外泄事件，多家媒体报道称攻击者针对 Google 的 AI 相关系统。事件涉及安全与隐私边界，Google 称已启动调查并采取缓解措施。",
+   "why": null,
+   "category": "安全与隐私",
+   "heat": 5,
+   "published": "2026-12-29T14:16:35+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 2,
+   "title": "Anthropic 撤下 Claude 桌面端「反欺诈测试」功能",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "source": "Hacker News",
+   "summary": "Anthropic 在隐私批评声中移除了 Claude 桌面应用中的「反欺诈测试」模块，该功能此前被指在未充分告知的情况下采集用户设备信息。多家媒体报道称，此举是在用户与开发者强烈反弹后作出的。",
+   "why": null,
+   "category": "产品与隐私",
+   "heat": 5,
+   "published": "2026-12-29T01:18:53+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 3,
+   "title": "Anthropic 移除 Claude 中静默扫描设备的「Umber Finch」模块",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "The Verge AI",
+   "summary": "The Verge 报道称，Anthropic 已从 Claude 桌面应用中移除名为「Umber Finch」的未披露模块，该模块会对用户 PC 执行 153 项原生系统查询。开发者 WildVariable 最先发现该行为并称之为「间谍软件」。",
+   "why": null,
+   "category": "产品与隐私",
+   "heat": 4,
+   "published": "2026-12-29T11:11:29+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 4,
+   "title": "Musk、Zuckerberg、Altman 将就 AI 安全赴国会作证",
+   "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+   "source": "Google News 英文",
+   "summary": "多家媒体报道，Elon Musk、Mark Zuckerberg 与 Sam Altman 将于新一届国会就 AI 安全立法作证。此次听证发生在民主党在中期选举中主打科技问责之后，国会拟推动 AI 安全规则落地。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 5,
+   "published": "2026-12-29T18:23:59+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 5,
+   "title": "美国 AI 芯片出口管制法案将不经总统签署生效",
+   "url": "https://www.techrepublic.com/article/news-us-ai-chip-export-controls-apac-china/",
+   "source": "Google News 英文",
+   "summary": "据 CDO Magazine 报道，特朗普将允许 AI 芯片出口管制法案在不签署的情况下自动成为法律。该法案将收紧先进 AI 芯片的出口审批，企业需重新评估合规流程。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 4,
+   "published": "2026-12-29T19:22:44+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 6,
+   "title": "AWS 大客户折扣不再覆盖 Nvidia 最新 AI 芯片的新预订",
+   "url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks",
+   "source": "Google News 英文",
+   "summary": "The Next Web 报道称，AWS 已将 Nvidia 最新一代 AI 芯片的新预订排除在大客户协商折扣之外。此举意味着云厂商在最新算力上的定价权收紧，客户获取前沿 GPU 的成本上升。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 4,
+   "published": "2026-12-29T18:11:45+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 7,
+   "title": "Anthropic 定制芯片交易引发 Nvidia 投资者担忧",
+   "url": "https://www.fool.com/investing/2026/12/29/should-nvidia-investors-be-worried-about-anthropics-custom-chip-deals/",
+   "source": "Google News 英文",
+   "summary": "The Motley Fool 分析指出，Anthropic 与定制芯片厂商的合作可能削弱 Nvidia 在 AI 推理市场的议价能力。随着头部模型公司寻求降低对单一 GPU 供应商的依赖，定制 ASIC 路线受到更多关注。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 4,
+   "published": "2026-12-29T19:39:02+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 8,
+   "title": "索尼更新 PlayStation 隐私政策，用户无法退出 AI 训练",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "source": "Hacker News",
+   "summary": "索尼更新 PlayStation 隐私政策，允许其使用自动采集的个人数据训练 AI 系统，且用户没有退出选项。The Verge 进一步报道称，索尼可能已在此前数月就开始使用这些数据。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 4,
+   "published": "2026-12-29T11:37:46+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 9,
+   "title": "Character.AI 破产出售中，州检察长获得隐私与 AI 安全保护条款",
+   "url": "https://www.sanjoseinside.com/news/attorneys-general-get-privacy-and-ai-safety-protections-in-character-ai-bankruptcy-sale/",
+   "source": "Google News 英文",
+   "summary": "据 San Jose Inside 报道，在 Character.AI 的破产出售交易中，各州检察长争取到了针对用户隐私与 AI 安全的附加保护条款。这些条款将约束收购方对用户数据的处理方式。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-29T17:22:23+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 10,
+   "title": "Marlin-4B：2.6GB 模型在 115 tokens/s 下超越 Mistral 24B 与 Gemma 12B",
+   "url": "https://github.com/simeronAI/marlin",
+   "source": "Hacker News",
+   "summary": "开源项目 Marlin-4B 在 Hacker News 引发热议，该模型体积仅 2.6GB，却在推理速度 115 tokens/s 下表现优于 Mistral 24B 和 Gemma 12B。项目由 simeronAI 发布在 GitHub，主打小体积高吞吐。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 4,
+   "published": "2026-12-29T15:45:09+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 11,
+   "title": "Kanti TTS：254KB 纯 CPU 开源神经语音合成模型",
+   "url": "https://kantiai.com/",
+   "source": "Hacker News",
+   "summary": "Kanti TTS 发布两个开源神经语音合成模型预览：Kanti Tiny 仅 254KB，Kanti Small 为 5.4MB 且仍在训练中。模型体积包含引擎、词典与规则，可在纯 CPU 环境运行，主打常用词的高质量语音。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 3,
+   "published": "2026-12-29T14:34:56+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 12,
+   "title": "国会民主党人的大型科技监管计划指南",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge AI",
+   "summary": "The Verge 梳理了民主党在 2026 年中期选举后对大型科技公司与 AI 监管的立法计划，重点包括 AI 数据中心推高电价的问责。1 月 3 日新国会就职后，相关议程将进入实操阶段。",
+   "why": null,
+   "category": "监管与政策",
+   "heat": 3,
+   "published": "2026-12-29T13:00:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 13,
+   "title": "美国 AI 芯片的两难：限制中国崛起还是继续销售",
+   "url": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
+   "source": "Google News 英文",
+   "summary": "南华早报分析指出，美国在 AI 芯片出口政策上陷入「模糊的中间地带」：既想遏制中国 AI 能力，又不愿放弃庞大的中国市场。出口管制法案落地后，这一矛盾将更加突出。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 3,
+   "published": "2026-12-29T22:00:22+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 14,
+   "title": "追踪美国最强 AI 芯片流向的竞赛",
+   "url": "https://www.nbcnews.com/tech/tech-news/effort-track-americas-powerful-ai-chips-bill-law-export-rcna616286",
+   "source": "Google News 英文",
+   "summary": "NBC News 报道称，美国正加紧追踪最先进 AI 芯片的最终流向，以防范其通过第三国转运。芯片追踪与出口合规成为执法重点，相关技术手段与监管要求同步升级。",
+   "why": null,
+   "category": "算力与芯片",
+   "heat": 3,
+   "published": "2026-12-29T21:38:35+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 15,
+   "title": "Nvidia 自 2023 年以来最大的初创投资盘点",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+   "source": "TechCrunch AI",
+   "summary": "TechCrunch 梳理了 Nvidia 自 2023 年以来对 100 多家 AI 初创公司的投资，覆盖 AI 实验室到机器人等领域。文章列出了其金额最大的几笔押注，显示 Nvidia 正以资本巩固生态。",
+   "why": null,
+   "category": "行业格局",
+   "heat": 3,
+   "published": "2026-12-29T16:05:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 16,
+   "title": "小鹏 CEO 称人形机器人利润可能超过汽车业务",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+   "source": "TechCrunch AI",
+   "summary": "小鹏创始人兼 CEO 何小鹏对 TechCrunch 表示，预计公司人形机器人业务将在三到四年内产生比汽车业务更高的利润。这一表态反映中国车企正将机器人视为第二增长曲线。",
+   "why": null,
+   "category": "行业格局",
+   "heat": 3,
+   "published": "2026-12-29T20:15:00+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 17,
+   "title": "Meta AI 负责人私下称人类「愚蠢」并预测后 AI 社会人类不再工作",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge AI",
+   "summary": "The Verge 援引纽约时报获得的录音报道，Meta 29 岁的 AI 负责人 Alexandr Wang 在私人活动中称人类「愚蠢」，并预测 AI 将「显然」超越人类能力、后 AI 社会人类不再工作。",
+   "why": null,
+   "category": "行业观点",
+   "heat": 3,
+   "published": "2026-12-29T22:44:41+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 18,
+   "title": "LexA：将语言模型适配扩展至 GPU 显存之外",
+   "url": "https://arxiv.org/abs/2612.45385v1",
+   "source": "arXiv 论文",
+   "summary": "arXiv 论文提出 LexA，一种 CPU 支撑的词法适配器，通过 CPU 常驻嵌入库与紧凑 GPU 模块扩展后训练容量。该方法从适配语料中选取信息量大的词法模式，经上下文门控融入冻结主干，从而突破 GPU 显存限制。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 2,
+   "published": "2026-12-28T18:59:05+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 19,
+   "title": "强化学习可被「解扰」：LLM 检查点揭示真实奖励信号",
+   "url": "https://arxiv.org/abs/2612.45376v1",
+   "source": "arXiv 论文",
+   "summary": "arXiv 论文指出，强化学习过程中保存的模型检查点包含第二份记录，可通过对比相邻检查点分离出每条训练响应的奖惩方向。研究者据此可还原模型实际被奖励的行为，而非依赖开发者声明。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 2,
+   "published": "2026-12-28T18:56:44+00:00"
+  },
+  {
+   "task": "news_daily",
+   "rank": 20,
+   "title": "超越基准分数：小语言模型微调后的接受度与正确性配对审计",
+   "url": "https://arxiv.org/abs/2612.45380v1",
+   "source": "arXiv 论文",
+   "summary": "arXiv 论文发现，对 Gemma 2 2B 做监督微调可使 GSM8K 上的联合成功率提升 9.11 个百分点，但抽取答案准确率反而下降 10.89 个百分点。作者提出 PACA 审计方法，分别追踪接受度与正确性。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 2,
+   "published": "2026-12-28T18:58:01+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
