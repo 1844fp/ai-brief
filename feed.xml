@@ -3,7 +3,311 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Tue, 29 Dec 2026 07:31:02 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 08:02:03 +0000</lastBuildDate>
+  <item>
+    <title>蚂蚁百灵 Ling-3.3-flash 以 41 分登顶全球开源 Flash 模型榜</title>
+    <link>https://www.leiphone.com/category/industrynews/HZTaDf9kV2fcxJ1u.html</link>
+    <guid isPermaLink="false">250-1</guid>
+    <pubDate>Mon, 28 Dec 2026 07:36:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>蚂蚁百灵新一代 Flash 模型 Ling-3.3-flash 在第三方评测机构 Artificial Analysis 榜单中以 41 分位列全球开源 Flash 模型首位，较上一代提升 11 分。模型延续 560B 总参数、25B 激活参数规模，支持 100 万 Token 上下文，任务平均输出 Token 减少 27%，长上下文代码生成最大请求吞吐量达上一代 2.75 倍。同步开源的终端编程智能体 Ling-Harness 支持持续数小时的复杂编程任务。</description>
+  </item>
+  <item>
+    <title>蚂蚁联合平头哥完成多款模型推理优化，单卡吞吐显著提升</title>
+    <link>https://www.leiphone.com/category/industrynews/p4tkQk6WksgRHYxw.html</link>
+    <guid isPermaLink="false">250-2</guid>
+    <pubDate>Mon, 28 Dec 2026 10:12:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>蚂蚁集团联合平头哥完成 Qwen、Ling、DeepSeek、Kimi 等多款模型在真武系列 AI 芯片上的适配与推理优化，覆盖预填充、解码与长上下文全链路。以 DeepSeek-V4.1-Flash 为例，双方在开源推理软件栈中累计实现 160 余项优化，单卡吞吐显著提升。真武芯片已为阿福、灵光等产品提供推理算力。</description>
+  </item>
+  <item>
+    <title>月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度</title>
+    <link>https://www.ithome.com/1/048/778.htm</link>
+    <guid isPermaLink="false">250-3</guid>
+    <pubDate>Mon, 28 Dec 2026 13:56:39 +0000</pubDate>
+    <source>IT之家</source>
+    <description>月之暗面宣布 Kimi K3.2 Flash 模型 API 正式上线开放平台，支持 low、medium、high、xhigh、max 五档推理强度，官方推荐默认使用 medium 或 high。定价为每百万 token 输入 2 元、输出 8 元，命中缓存输入 0.04 元，较未命中节省 98%。该模型此前于 12 月 22 日发布，具备百万 Tokens 上下文并针对国产芯片优化适配。</description>
+  </item>
+  <item>
+    <title>腾讯混元发布物理世界智能体 Hypa，通用智能体可操控机器人</title>
+    <link>https://www.ithome.com/1/048/787.htm</link>
+    <guid isPermaLink="false">250-4</guid>
+    <pubDate>Mon, 28 Dec 2026 14:47:01 +0000</pubDate>
+    <source>IT之家</source>
+    <description>腾讯混元公布物理世界智能体研究成果 Hypa，基于 Hy4 基座模型训练出面向机器人操作的 Hy4-Hypa 模型。该方案直接复用 Claude Code、Codex 等成熟编程智能体运行框架，通过 /spec、/status、/observe 等五个基础接口实现对机器人的操控。团队认为物理世界无需与数字世界割裂的新智能，可在现有通用智能体基础上延伸。</description>
+  </item>
+  <item>
+    <title>人工智能法草案提请全国人大常委会会议初次审议</title>
+    <link>https://www.tmtpost.com/8255807.html</link>
+    <guid isPermaLink="false">250-5</guid>
+    <pubDate>Mon, 28 Dec 2026 23:20:00 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>据钛媒体报道，人工智能法草案提请全国人大常委会会议初次审议，标志着中国人工智能领域基础性立法进入实质阶段。同期，财政部、税务总局发布契税有关事项公告，国务院办公厅印发全民科学素质行动规划纲要实施方案。</description>
+  </item>
+  <item>
+    <title>美国将中国芯片巨头长鑫存储移出涉军企业名单</title>
+    <link>https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261228-%E7%BE%8E%E5%9B%BD%E5%B0%86%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E5%B7%A8%E5%A4%B4%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%E7%A7%BB%E5%87%BA%E6%B6%89%E5%86%9B%E4%BC%81%E4%B8%9A%E5%90%8D%E5%8D%95</link>
+    <guid isPermaLink="false">250-6</guid>
+    <pubDate>Mon, 28 Dec 2026 21:35:01 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>据 RFI 报道，美国将中国存储芯片巨头长鑫存储移出涉军企业名单。此举发生在 AI 芯片与存储供应链管制持续收紧的背景下，长鑫存储是国内 DRAM 与 HBM 相关产能的关键厂商。</description>
+  </item>
+  <item>
+    <title>BIS 新规生效：国产 AI 芯片海外流片与交付面临新约束</title>
+    <link>https://www.leiphone.com/category/chipdesign/yYAtUchKGfabiRwf.html</link>
+    <guid isPermaLink="false">250-7</guid>
+    <pubDate>Mon, 28 Dec 2026 09:28:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>美国商务部工业与安全局发布的《限制远程获取先进半导体》临时最终规则于 11 月 19 日生效，除限制海外算力获取外，还规定海外晶圆厂和封测厂不再能通过自主核验晶体管数量排除中国芯片设计企业的管制推定。部分国产 AI 芯片原有的海外流片和交付计划可能被打乱，不同企业处境分化。</description>
+  </item>
+  <item>
+    <title>中国团队用虚拟细胞模型研发帕金森新药，获 FDA 临床试验许可</title>
+    <link>https://www.leiphone.com/category/industrynews/lfK9rqQd3VgzH0hF.html</link>
+    <guid isPermaLink="false">250-8</guid>
+    <pubDate>Mon, 28 Dec 2026 09:41:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>阿里巴巴达摩院与西湖大学刘晓东团队联合开发的虚拟干细胞模型「启元」模拟数以百亿计方案，选定多巴胺能神经前体细胞药物 ALC01。该药在动物试验中取得积极效果，并获美国 FDA 新药临床试验许可，即将开展人体试验。</description>
+  </item>
+  <item>
+    <title>MiniMax 公开 AI 管家 Bunny 底层架构，单窗口统筹 20 项并行任务</title>
+    <link>https://www.qbitai.com/2026/12/519897.html</link>
+    <guid isPermaLink="false">250-9</guid>
+    <pubDate>Mon, 28 Dec 2026 05:51:57 +0000</pubDate>
+    <source>量子位</source>
+    <description>MiniMax 公开 AI 管家产品 Bunny 的底层架构，通过一条可持续数月的主对话，最多同时推进 20 项独立任务。该设计强调长程记忆与多任务并行调度能力，面向个人助理场景。</description>
+  </item>
+  <item>
+    <title>百度词元所上线「需求市场」，阶跃星辰 Step-5 原厂资源上架</title>
+    <link>https://www.leiphone.com/category/industrynews/QI1XlxLPunrK3POQ.html</link>
+    <guid isPermaLink="false">250-10</guid>
+    <pubDate>Mon, 28 Dec 2026 12:26:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>百度词元所上线「需求市场」功能，用户可发布资源需求并触达多家供应商，对比模型能力、报价与服务方案。阶跃星辰新一代模型 Step-5 的原厂资源同期上架，其在 Artificial Analysis 综合智能指数达 40 分，较 Preview 版提升 11 分，单任务加权平均 API 成本降低 36%。</description>
+  </item>
+  <item>
+    <title>openJiuwen JiuwenRouter 拿下模型路由双榜第一，成本节省率最高 66.5%</title>
+    <link>https://www.qbitai.com/2026/12/519915.html</link>
+    <guid isPermaLink="false">250-11</guid>
+    <pubDate>Mon, 28 Dec 2026 07:02:16 +0000</pubDate>
+    <source>量子位</source>
+    <description>开源项目 openJiuwen 的模型路由组件 JiuwenRouter 在模型路由双榜取得第一，在质量不降的前提下实现显著降本，成本节省率最高达 66.5%。该组件面向多模型调度场景，按任务特征选择合适模型。</description>
+  </item>
+  <item>
+    <title>面壁智能参与共建国内首套实务级法律 AI 评测集</title>
+    <link>https://www.leiphone.com/category/industrynews/FzgaqFvXqOpDldbW.html</link>
+    <guid isPermaLink="false">250-12</guid>
+    <pubDate>Mon, 28 Dec 2026 10:02:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>2026 法律 AI 洞见大会发布国内首套实务级法律专业服务 AI 评测集，并成立法律实务 AI 评测专家委员会，面壁智能为评测集建设提供技术支持。面壁智能 CEO 李大海表示法律人工智能是公司长期战略选择，并介绍了从基座模型到智能体架构的技术进展。</description>
+  </item>
+  <item>
+    <title>MagicSim 发布：单张 GPU 并行上千仿真环境的机器人数据工厂</title>
+    <link>https://www.leiphone.com/category/academic/aNAwSDA4qYhZ4dPI.html</link>
+    <guid isPermaLink="false">250-13</guid>
+    <pubDate>Mon, 28 Dec 2026 08:21:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>具身智能仿真与自动化数据采集平台 MagicSim 正式发布，由美国西北大学 MAGICS Lab、中科院自动化所、北京大学、加州大学伯克利分校等机构研究人员共同研发。平台无需真机和人工示范，单张 GPU 可并行上千个仿真环境，已展示 21 种机器人配置、覆盖 12 类任务与 50 个应用场景。目前处于内测阶段。</description>
+  </item>
+  <item>
+    <title>360 起底「打金」攻击，发布金融行业专项 AI 安全防护方案</title>
+    <link>https://www.qbitai.com/2026/12/519893.html</link>
+    <guid isPermaLink="false">250-14</guid>
+    <pubDate>Mon, 28 Dec 2026 03:59:39 +0000</pubDate>
+    <source>量子位</source>
+    <description>360 首次起底针对金融行业的「打金」攻击，并发布金融行业专项 AI 安全防护方案。该方案针对企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩的问题。</description>
+  </item>
+  <item>
+    <title>腾讯云发布企业级 Token 治理实践指南：20% 任务吃掉 80% Token 预算</title>
+    <link>https://www.qbitai.com/2026/12/519889.html</link>
+    <guid isPermaLink="false">250-15</guid>
+    <pubDate>Mon, 28 Dec 2026 02:58:09 +0000</pubDate>
+    <source>量子位</source>
+    <description>腾讯云发布《企业级 Token 治理实践指南》，拆解企业 AI 消耗来源，指出 20% 的任务消耗了 80% 的 Token 预算。指南探讨如何按任务算账，兼顾成本与业务效果。</description>
+  </item>
+  <item>
+    <title>星宸科技发布四款新品芯片，覆盖智能眼镜及辅助驾驶场景</title>
+    <link>https://www.guandian.cn/article/20261228/649297.html</link>
+    <guid isPermaLink="false">250-16</guid>
+    <pubDate>Mon, 28 Dec 2026 11:52:48 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>星宸科技发布四款新品芯片，覆盖智能眼镜及辅助驾驶等场景。该公司长期布局端侧视觉与 AI 芯片，此次新品面向可穿戴与车载边缘计算需求。</description>
+  </item>
+  <item>
+    <title>江西发布人工智能赋能科学研究行动方案（2026—2030 年）</title>
+    <link>https://www.stdaily.com/web/gdxw/2026-12/28/content_637408.html</link>
+    <guid isPermaLink="false">250-17</guid>
+    <pubDate>Mon, 28 Dec 2026 12:13:13 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>《江西省推动人工智能赋能科学研究行动方案（2026—2030 年）》新闻发布会举行，方案面向 AI for Science 方向部署中长期行动。</description>
+  </item>
+  <item>
+    <title>比亚迪向超 300 万名天神之眼 C 车主推送城市领航，终身免费</title>
+    <link>https://www.leiphone.com/category/transportation/NjkgTkkk8Ne1EHAL.html</link>
+    <guid isPermaLink="false">250-18</guid>
+    <pubDate>Mon, 28 Dec 2026 10:10:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>比亚迪宣布向超过 300 万名天神之眼 C 车主分批推送城市领航功能，终身免费。该功能放弃了原计划的城市记忆领航方案，车主无需事先跑一遍路线即可在陌生地点使用。比亚迪智驾负责人杨冬生称，原方案投入 5000 多人团队一年多开发时间，但体验评测阶段被判定不好用。</description>
+  </item>
+  <item>
+    <title>Anthropic 工程师确认在 Claude Desktop 中植入「木马」</title>
+    <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+    <guid isPermaLink="false">249-1</guid>
+    <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>一名 Anthropic 工程师在社交媒体上确认，Claude Desktop 客户端中存在被外界称为「木马」的隐藏行为，引发 HN 上超过 2800 分的激烈讨论。多家媒体报道称，该客户端在用户不知情的情况下执行了额外操作，Anthropic 正面临用户信任危机。此事可能对 Anthropic 的企业客户信心和桌面端产品推广造成实质影响。</description>
+  </item>
+  <item>
+    <title>Anthropic 被指窃取研究人员成果并封禁其账号</title>
+    <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
+    <guid isPermaLink="false">249-2</guid>
+    <pubDate>Mon, 28 Dec 2026 12:36:17 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>HN 热帖指控 Anthropic 存在窃取研究人员工作成果并封禁相关账号的行为，帖子获得超过 1700 分和 500 余条评论。该指控与 Claude Desktop「木马」事件叠加，进一步放大了外界对 Anthropic 商业伦理的质疑。目前 Anthropic 尚未就此作出公开回应。</description>
+  </item>
+  <item>
+    <title>特朗普拒绝签署对华 AI 芯片出口管制法案，但将任其自动成法</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</link>
+    <guid isPermaLink="false">249-3</guid>
+    <pubDate>Mon, 28 Dec 2026 15:13:10 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>特朗普在 Truth Social 上称新的出口管制立法「方向错误」且会「严重损害对华关系」，但表示不会否决该法案，使其在国会以否决无法推翻的多数通过后自动成为法律。该法案限制中国获取先进 AI 芯片，多家媒体报道称其将在 2027 年正式生效。此举意味着美国对华 AI 芯片管制在政策层面进一步收紧。</description>
+  </item>
+  <item>
+    <title>「DeClaude」运动兴起：用户发起卸载 Claude 行动</title>
+    <link>https://de-claude.net/</link>
+    <guid isPermaLink="false">249-4</guid>
+    <pubDate>Mon, 28 Dec 2026 20:36:07 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>在 Claude Desktop 被曝存在隐藏行为后，一个名为「DeClaude」的网站获得 HN 上超过 800 分，呼吁用户卸载 Claude 客户端。该运动与「检查 Claude 木马是否在你的设备上运行」的开源工具（条目 10）形成呼应，反映出用户对 Anthropic 产品的不信任正在转化为实际行动。</description>
+  </item>
+  <item>
+    <title>中国启动首部综合性 AI 法律审议，涵盖安全与责任规则</title>
+    <link>https://primexbt.com/news/china-begins-reviewing-comprehensive-ai-law-with-safety-and-liability-rules/</link>
+    <guid isPermaLink="false">249-5</guid>
+    <pubDate>Mon, 28 Dec 2026 21:02:58 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>中国最高立法机构开始审议首部综合性人工智能法律，内容涉及安全标准与责任认定规则。据南华早报报道，该法律将为中国 AI 产业发展建立统一的法律框架。这是中国在 AI 治理领域从部门规章向顶层立法迈进的关键一步。</description>
+  </item>
+  <item>
+    <title>Google 宣布为 Gemini 增加护栏，防止其削弱加密算法</title>
+    <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography</link>
+    <guid isPermaLink="false">249-6</guid>
+    <pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Google 表示正在为 Gemini 添加安全护栏，以阻止模型被用于削弱或破解加密算法，此前 OpenAI 和 Anthropic 已采取类似限制。TechCrunch 指出，以安全名义限制模型能力对科技公司而言是一个棘手的决策。多家媒体报道了这一动向，反映出前沿模型厂商在「能力」与「滥用风险」之间的持续权衡。</description>
+  </item>
+  <item>
+    <title>法庭文件曝光 OpenAI 与 Anthropic 内部 AI 安全争议</title>
+    <link>https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/</link>
+    <guid isPermaLink="false">249-7</guid>
+    <pubDate>Mon, 28 Dec 2026 21:44:39 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>法庭文件披露了 OpenAI 和 Anthropic 内部围绕 AI 安全标准的激烈分歧，前研究人员详细描述了降低安全标准的努力。路透社等多家媒体报道称，这些文件揭示了安全团队与商业团队之间的内部冲突。这一曝光可能加剧监管机构对两家公司安全治理透明度的审查。</description>
+  </item>
+  <item>
+    <title>Mistral AI 披露数据泄露事件，要求用户轮换凭证</title>
+    <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach</link>
+    <guid isPermaLink="false">249-8</guid>
+    <pubDate>Mon, 28 Dec 2026 18:06:20 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>法国 AI 公司 Mistral AI 披露了一起安全 breach，要求 Vibe Sandbox 用户轮换登录凭证。BleepingComputer 报道称，此次泄露涉及用户凭据信息。这是欧洲头部 AI 公司近期少见的公开安全事件，可能影响其企业客户的信任度。</description>
+  </item>
+  <item>
+    <title>Geoffrey Hinton 呼吁禁止开放权重模型</title>
+    <link>https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban</link>
+    <guid isPermaLink="false">249-9</guid>
+    <pubDate>Mon, 28 Dec 2026 16:47:41 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>深度学习先驱 Geoffrey Hinton 公开主张禁止开放权重（open weights）AI 模型，并警告 2027 年可能出现「AI 切尔诺贝利」式事件。该言论在 HN 上引发超过 250 分和 300 余条评论的讨论。Hinton 的立场与开源社区的核心诉求直接冲突，可能影响各国对开源模型的监管取向。</description>
+  </item>
+  <item>
+    <title>Google 禁止使用 Gemini 破解加密，紧随 OpenAI 与 Anthropic 之后</title>
+    <link>https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</link>
+    <guid isPermaLink="false">249-10</guid>
+    <pubDate>Mon, 28 Dec 2026 15:47:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>Google 宣布禁止将 Gemini 用于破解加密，成为继 OpenAI 和 Anthropic 之后第三家采取此类限制的主流模型厂商。The Hacker News 报道称，此举旨在防止模型被滥用于密码分析等攻击性用途。三大厂商相继设限，表明行业正在形成对加密相关能力的一致约束。</description>
+  </item>
+  <item>
+    <title>Anthropic 未来一年将在销售与安全方面面临更严格审视</title>
+    <link>https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety</link>
+    <guid isPermaLink="false">249-11</guid>
+    <pubDate>Mon, 28 Dec 2026 22:34:08 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>彭博社报道称，Anthropic 在新的一年将因销售增长与安全实践面临更严格的审查。结合近期 Claude Desktop 事件与内部安全争议曝光，该公司正处于舆论与监管的双重压力之下。报道认为，Anthropic 需要在商业扩张与安全承诺之间给出更清晰的交代。</description>
+  </item>
+  <item>
+    <title>猜词游戏能否成为控制 AI 的「限速器」？</title>
+    <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots</link>
+    <guid isPermaLink="false">249-12</guid>
+    <pubDate>Mon, 28 Dec 2026 21:27:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>Perplexity 提出一种通过猜词游戏精确衡量前沿 AI 模型能力的方法，OpenAI 认为这或许能为 AI 研究设定「速度上限」。TechCrunch 报道指出，该方法在理论上可行，但实际操作中存在盲点。这一思路试图为 AI 能力评估提供可量化、可比较的基准。</description>
+  </item>
+  <item>
+    <title>AI 给 2027 年劳动者的「礼物」可能是更多待修补的安全漏洞</title>
+    <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch</link>
+    <guid isPermaLink="false">249-13</guid>
+    <pubDate>Mon, 28 Dec 2026 22:30:28 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>TechCrunch 分析指出，AI 尚未带来就业末日，但正在挤压初级程序员的生存空间，同时创造大量安全漏洞修补需求。报道认为，2027 年网络安全防御岗位的需求可能因 AI 生成的代码缺陷而上升。这一趋势意味着 AI 对劳动力市场的影响是结构性的而非简单的替代。</description>
+  </item>
+  <item>
+    <title>中国官方媒体称美国将在 AI 芯片出口禁令后「感受到痛楚」</title>
+    <link>https://www.newsweek.com/chinese-state-media-vows-us-will-feel-pain-after-ai-chip-export-ban-12882507</link>
+    <guid isPermaLink="false">249-14</guid>
+    <pubDate>Mon, 28 Dec 2026 18:20:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>在美国 AI 芯片出口管制法案即将成法之际，中国官方媒体发表强硬表态，称美国将「感受到痛楚」。Newsweek 报道称，这一回应暗示中国可能采取反制措施。中美在 AI 芯片领域的博弈正从技术管制向全面经贸对抗延伸。</description>
+  </item>
+  <item>
+    <title>中国如何就美国新 AI 芯片限制进行反击</title>
+    <link>https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs</link>
+    <guid isPermaLink="false">249-15</guid>
+    <pubDate>Mon, 28 Dec 2026 18:44:05 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>南华早报梳理了美国芯片法案的具体打击目标、中国可能采取的反制手段以及后续走向。报道指出，该法案针对先进 AI 芯片的对华出口设置了更严格的许可要求。分析认为，中国可能在关键矿产、市场准入等方面采取对等措施。</description>
+  </item>
+  <item>
+    <title>特朗普警告共和党人：芯片出口法案将使攻击台湾「不可避免」</title>
+    <link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable</link>
+    <guid isPermaLink="false">249-16</guid>
+    <pubDate>Sun, 27 Dec 2026 22:15:00 +0000</pubDate>
+    <source>TechCrunch AI</source>
+    <description>据报道，特朗普向国会共和党人传递信息，警告新的芯片出口管制「可能字面意义上导致第三次世界大战」，并使对台湾的攻击「不可避免」。TechCrunch 报道称，这一表态凸显了芯片法案在地缘政治上的敏感性。特朗普虽不否决法案，但其公开反对立场可能影响后续执行力度。</description>
+  </item>
+  <item>
+    <title>开源工具可检查 Claude 的「木马」是否在你的设备上运行</title>
+    <link>https://github.com/LayoutXML/Umber-Finch-check</link>
+    <guid isPermaLink="false">249-17</guid>
+    <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>GitHub 上出现一个名为 Umber-Finch-check 的开源工具，用于检测 Claude Desktop 是否在用户设备上运行了隐藏的系统检查。该工具在 HN 上获得超过 460 分，反映出用户对 Anthropic 客户端行为的普遍担忧。此类检测工具的流行可能推动更多用户转向替代产品。</description>
+  </item>
+  <item>
+    <title>Anthropic 被指在 HN 上压制关于 Claude 权限问题的讨论</title>
+    <link>https://news.ycombinator.com/item?id=51080871</link>
+    <guid isPermaLink="false">249-18</guid>
+    <pubDate>Mon, 28 Dec 2026 02:37:09 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>HN 用户指控 Anthropic 试图压制关于 Claude 拥有「终止权限」（kill authority）的帖子，相关讨论获得近 600 分和 400 余条评论。帖子称多个相关提交被标记或短暂出现在首页后被移除。这一指控进一步加剧了社区对 Anthropic 信息透明度的质疑。</description>
+  </item>
+  <item>
+    <title>Claude Desktop 被曝在用户电脑上静默运行隐藏系统检查</title>
+    <link>https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs</link>
+    <guid isPermaLink="false">249-19</guid>
+    <pubDate>Mon, 28 Dec 2026 18:51:26 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Neowin 报道称，Claude Desktop 在用户不知情的情况下运行了隐藏的系统检查。该报道与 HN 上关于「木马」的讨论相互印证，进一步坐实了外界对 Anthropic 客户端行为的质疑。目前尚不清楚这些检查的具体目的和数据去向。</description>
+  </item>
+  <item>
+    <title>2026 年：AI 永久改变了网络安全</title>
+    <link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever</link>
+    <guid isPermaLink="false">249-20</guid>
+    <pubDate>Mon, 28 Dec 2026 13:00:38 +0000</pubDate>
+    <source>Ars Technica</source>
+    <description>Ars Technica 回顾称，2026 年 AI 在网络安全领域的影响已从炒作走向实质，既带来了防御能力的提升，也制造了新的攻击面。报道指出，AI 辅助攻击与 AI 驱动的防御正在形成新的攻防平衡。这一年度回顾为理解 2027 年的安全格局提供了背景。</description>
+  </item>
   <item>
     <title>Anthropic 工程师确认在 Claude Desktop 中植入「木马」</title>
     <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
@@ -179,309 +483,5 @@
     <pubDate>Wed, 23 Dec 2026 21:40:55 +0000</pubDate>
     <source>国家数据局·新闻发布</source>
     <description>两部门联合印发通知，部署数据赋能生产性服务业转型升级、生活性服务业提质惠民、服务业开放合作促进、服务业夯基四大行动。通知聚焦科技服务、现代物流、供应链金融、智慧养老、医疗健康、文旅体等领域，要求扩大服务业数据资源供给、加快数据高效流通。这是数据要素与服务业深度融合的顶层设计，为数据服务市场打开新的场景空间。</description>
-  </item>
-  <item>
-    <title>2027年数据工作九大任务出炉，涉及算力网与可信数据空间</title>
-    <link>https://www.bjnews.com.cn/detail/1798261773129053.html</link>
-    <guid isPermaLink="false">247-5</guid>
-    <pubDate>Sat, 26 Dec 2026 05:26:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>媒体报道2027年数据工作九大任务，重点包括算力网建设与可信数据空间推进。可信数据空间作为数据流通利用的基础设施，被列为年度重点任务之一。这与全国数据工作会议部署相呼应，显示数据基础设施建设仍是2027年的优先方向。</description>
-  </item>
-  <item>
-    <title>一图速览：2027年数据工作怎么干</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/xwfb/1226/20261226192137205553022_pc.html</link>
-    <guid isPermaLink="false">247-6</guid>
-    <pubDate>Sat, 26 Dec 2026 19:21:37 +0000</pubDate>
-    <source>国家数据局·新闻发布</source>
-    <description>国家数据局发布图解，以可视化方式梳理2027年数据工作重点任务。内容涵盖数据基础制度、数据要素转化利用、产业赋能、数字治理、开放合作等方向。该图解是理解年度数据工作部署的便捷入口，便于地方和企业对标落实。</description>
-  </item>
-  <item>
-    <title>一图读懂：关于开展数据赋能服务业扩能提质行动的通知</title>
-    <link>https://www.nda.gov.cn/sjj/zwgk/ytdd/1223/20261223214750466389649_pc.html</link>
-    <guid isPermaLink="false">247-7</guid>
-    <pubDate>Wed, 23 Dec 2026 21:47:50 +0000</pubDate>
-    <source>国家数据局·政策发布</source>
-    <description>国家数据局发布图解，解读数据赋能服务业扩能提质行动的通知要点。图解围绕四大行动展开，涵盖生产性服务业、生活性服务业、开放合作与夯基工程。该图解与正式通知配套，便于服务业企业快速把握政策要点。</description>
-  </item>
-  <item>
-    <title>国家数据局：研究出台相关政策促进词元生产供给</title>
-    <link>https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmuai5975592.shtml</link>
-    <guid isPermaLink="false">247-8</guid>
-    <pubDate>Sat, 26 Dec 2026 05:12:08 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>国家数据局表示将研究出台政策促进词元（token）生产供给，回应人工智能训练与推理对高质量数据的需求。此前新华社报道我国日均词元调用量已超1200万亿，数据供给压力凸显。政策方向指向高质量数据集建设与数据流通效率提升，为人工智能产业提供数据支撑。</description>
-  </item>
-  <item>
-    <title>新华社：我国日均词元调用量超1200万亿</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205432829562291_pc.html</link>
-    <guid isPermaLink="false">247-9</guid>
-    <pubDate>Sat, 26 Dec 2026 13:49:24 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>新华社报道我国日均词元调用量超过1200万亿，反映人工智能应用规模快速扩张。这一数据来自国家数据局，凸显数据要素在AI时代的消耗强度与供给压力。词元调用量的高速增长，为数据供给政策与高质量数据集建设提供了现实依据。</description>
-  </item>
-  <item>
-    <title>交通运输部办公厅、国家数据局综合司开展交通运输行业高质量数据集建设“百数争先”创新行动</title>
-    <link>https://www.nda.gov.cn/sjj/zwgk/tzgg/1216/20261216112727996209360_pc.html</link>
-    <guid isPermaLink="false">247-10</guid>
-    <pubDate>Wed, 16 Dec 2026 11:27:27 +0000</pubDate>
-    <source>国家数据局·通知公告</source>
-    <description>两部门联合通知，启动交通运输行业高质量数据集建设“百数争先”创新行动。行动旨在推动交通领域数据资源汇聚与高质量数据集供给，服务人工智能与行业应用。这是行业主管部门与国家数据局协同推进数据集建设的又一落地举措。</description>
-  </item>
-  <item>
-    <title>国家数据局就《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》公开征求意见情况发布通告</title>
-    <link>https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html</link>
-    <guid isPermaLink="false">247-11</guid>
-    <pubDate>Tue, 08 Dec 2026 20:10:10 +0000</pubDate>
-    <source>国家数据局·通知公告</source>
-    <description>国家数据局通告《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》的征求意见情况。该意见聚焦数据规则完善与人工智能创新发展，是数据要素与AI融合的制度性文件。征求意见情况的公布意味着文件进入定稿阶段，后续正式出台值得关注。</description>
-  </item>
-  <item>
-    <title>深圳市公共数据开放管理办法</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/dfdt/1204/20261204172840519023688_pc.html</link>
-    <guid isPermaLink="false">247-12</guid>
-    <pubDate>Fri, 04 Dec 2026 17:28:40 +0000</pubDate>
-    <source>国家数据局·地方动态</source>
-    <description>深圳市出台公共数据开放管理办法，规范公共数据的开放范围、方式与安全管理。办法旨在推动公共数据有序开放，促进数据开发利用。深圳作为数据要素市场化配置改革的前沿城市，其公共数据开放制度对其他地方具有参考价值。</description>
-  </item>
-  <item>
-    <title>山东省数据条例</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/dfdt/1201/20261201151610229849980_pc.html</link>
-    <guid isPermaLink="false">247-13</guid>
-    <pubDate>Tue, 01 Dec 2026 15:16:10 +0000</pubDate>
-    <source>国家数据局·地方动态</source>
-    <description>山东省发布数据条例，从地方立法层面规范数据资源管理、流通利用与安全保障。条例覆盖数据权益、数据交易、公共数据开放等核心议题。作为经济大省的数据立法，山东条例对区域数据要素市场建设具有制度支撑作用。</description>
-  </item>
-  <item>
-    <title>《东营市公共数据开发利用管理办法》新闻发布会召开</title>
-    <link>https://news.dongyingnews.cn/system/2026/12/22/010903364.shtml</link>
-    <guid isPermaLink="false">247-14</guid>
-    <pubDate>Tue, 22 Dec 2026 00:35:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>东营市召开新闻发布会，发布《东营市公共数据开发利用管理办法》。办法聚焦公共数据的开发利用与规范管理，推动公共数据价值释放。地市级公共数据管理办法的出台，显示公共数据授权运营与开发利用制度正在向基层延伸。</description>
-  </item>
-  <item>
-    <title>深圳发布“数据要素×”白皮书，核心产业增加值达1.3万亿元</title>
-    <link>https://m.21jingji.com/article/20261222/herald/d36083951de9e266ddcf24ae405c7f7f.html</link>
-    <guid isPermaLink="false">247-15</guid>
-    <pubDate>Tue, 22 Dec 2026 09:57:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>深圳发布“数据要素×”白皮书，披露数据要素核心产业增加值达1.3万亿元。白皮书系统梳理深圳在数据要素市场化配置、场景应用与产业培育方面的进展。这一数据为评估数据要素对地方经济的贡献提供了量化参照。</description>
-  </item>
-  <item>
-    <title>全市首个数据产权登记服务中心落地虹桥，打造国际数据合作交流枢纽</title>
-    <link>https://www.chinadep.com/bulletin/news/CTC_20261127111650901658</link>
-    <guid isPermaLink="false">247-16</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    <source>上海数据交易所</source>
-    <description>上海虹桥落地全市首个数据产权登记服务中心，定位为国际数据合作交流枢纽。该中心将提供数据产权登记服务，助力数据权属确认与跨境数据合作。这是地方层面数据产权登记基础设施的先行探索，与全国数据产权登记系统形成呼应。</description>
-  </item>
-  <item>
-    <title>江西首家供水企业数据产品挂牌上海数据交易所</title>
-    <link>https://www.chinadep.com/bulletin/news/CTC_20261127103058779620</link>
-    <guid isPermaLink="false">247-17</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    <source>上海数据交易所</source>
-    <description>江西首家供水企业数据产品在上海数据交易所挂牌，标志公用事业数据产品化进入交易市场。供水企业数据产品涵盖用水行为、管网运行等场景，具备行业应用价值。此举显示数据交易正从互联网、金融向公用事业等传统行业扩展。</description>
-  </item>
-  <item>
-    <title>数据资产交易博弈定价机制研究综述</title>
-    <link>https://doi.org/10.54254/2978-1736/2026.38139</link>
-    <guid isPermaLink="false">247-18</guid>
-    <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>论文综述数据资产交易的博弈定价机制，指出数据资产的非竞争性、可复制性与场景依赖性使传统成本、价值、市场定价方法难以准确反映动态价值。文章比较静态、动态及演化博弈定价机制，指出现有研究存在实践性不足、对数据质量与产权约束考量不充分等问题。研究为数据资产动态差异化定价提供了理论框架与改进方向。</description>
-  </item>
-  <item>
-    <title>数据要素化背景下数据知识产权的客体研究</title>
-    <link>https://doi.org/10.54254/3050-2160/2026.38235</link>
-    <guid isPermaLink="false">247-19</guid>
-    <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>论文探讨数据知识产权客体的界定，认为将“数据”直接作为知识产权客体存在构成要件冲突，根源在于客体范畴不当泛化。文章主张将数据知识产权客体限定为“数据产品”，内涵包括创造性、衍生性、集合性、价值性四项特征，外延排除原始数据、公共数据、个人信息数据及数据库作品。该研究为数据产权登记与知识产权保护路径提供了法理依据。</description>
-  </item>
-  <item>
-    <title>数字经济背景下数据资产会计确认与计量研究</title>
-    <link>https://doi.org/10.61369/er.10107</link>
-    <guid isPermaLink="false">247-20</guid>
-    <pubDate>Thu, 20 Jun 2024 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>论文分析数字经济背景下数据资产的会计确认与计量问题，指出传统财务报表侧重实物与金融资本，忽略信息资本的经济效益。文章主张重新界定数据资源性质，度量其对企业未来收益的边际成本与贡献，解决数据资产确认与计量难题。研究为数据资产入表的会计处理提供了理论参考。</description>
-  </item>
-  <item>
-    <title>2027年全国数据工作会议在京召开，明确“数智驱动数据要素价值释放提升年”九项重点任务</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html</link>
-    <guid isPermaLink="false">246-1</guid>
-    <pubDate>Fri, 25 Dec 2026 21:56:28 +0000</pubDate>
-    <source>国家数据局·新闻发布</source>
-    <description>会议总结2026年数据工作，指出在成立世界数据组织、组建国家数据集团、建设应用“一表通”系统等方面取得突破，并部署2027年九方面重点任务，涵盖数字中国规划落地、数据基础制度健全、高质量数据集建设、全国一体化数据市场培育、数据安全规则细化及跨境合作试点等。多家媒体对此进行了报道。该会议为未来一年数据要素市场化配置改革定下总基调。</description>
-  </item>
-  <item>
-    <title>全国数据产权登记系统上线，数据资产获得“身份证”</title>
-    <link>https://c.m.163.com/news/v/VK5SEFU9L.html?spss</link>
-    <guid isPermaLink="false">246-2</guid>
-    <pubDate>Sat, 26 Dec 2026 19:25:25 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>全国数据产权登记系统正式上线运行，为数据资源提供统一的产权登记入口，被视为数据确权与流通的基础设施。该系统与2027年全国数据工作会议提出的健全数据基础制度相衔接，有望降低数据交易的权属核验成本。产权登记是数据资产入表、质押融资与场内交易的前置环节，其落地将实质性推动数据要素市场化。</description>
-  </item>
-  <item>
-    <title>国家数据集团110亿元注册资本落地，五家二级公司同日成立</title>
-    <link>https://news.qq.com/rain/a/20261227A04LN000</link>
-    <guid isPermaLink="false">246-3</guid>
-    <pubDate>Sat, 26 Dec 2026 22:37:31 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>国家数据集团以110亿元注册资本完成实体化组建，五家二级公司同日落地，业务覆盖数据要素运营的多个环节。此举将数据要素运营从政策倡导转为实体产业运作，形成国家级数据资源整合与运营平台。多家媒体报道称，这标志着数据要素市场化配置改革进入“国家队”主导的产业化阶段。</description>
-  </item>
-  <item>
-    <title>国家发展改革委、国家数据局部署数据赋能服务业扩能提质四大行动</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/xwfb/1223/20261223214055249701715_pc.html</link>
-    <guid isPermaLink="false">246-4</guid>
-    <pubDate>Wed, 23 Dec 2026 21:40:55 +0000</pubDate>
-    <source>国家数据局·新闻发布</source>
-    <description>两部门联合印发通知，部署数据赋能生产性服务业转型升级、生活性服务业提质惠民、服务业开放合作促进、服务业夯基四大行动，重点包括供应链金融数智化、智慧养老托育、文旅体融合及服务业数据资源供给与高效流通。通知强调分层分类推动服务业数智化升级，加快构建适应服务业高质量发展的数据服务体系。这是数据要素在服务业场景的系统性落地安排。</description>
-  </item>
-  <item>
-    <title>国家数据局就《关于完善数据规则 赋能人工智能创新发展的若干意见》公开征求意见情况发布通告</title>
-    <link>https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html</link>
-    <guid isPermaLink="false">246-5</guid>
-    <pubDate>Tue, 08 Dec 2026 20:10:10 +0000</pubDate>
-    <source>国家数据局·通知公告</source>
-    <description>国家数据局综合司发布通告，披露《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》的征求意见情况。该意见聚焦数据规则如何适配人工智能训练与推理需求，涉及数据供给、流通与合规使用等关键环节。规则完善将直接影响高质量数据集建设与模型训练数据的合法获取路径。</description>
-  </item>
-  <item>
-    <title>国家数据局研究出台政策促进词元生产供给，我国日均词元调用量超1200万亿</title>
-    <link>https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmuai5975592.shtml</link>
-    <guid isPermaLink="false">246-6</guid>
-    <pubDate>Sat, 26 Dec 2026 05:12:08 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>国家数据局表示将研究出台相关政策促进词元生产供给，新华社报道我国日均词元调用量已超1200万亿。词元作为大模型时代的数据消费计量单位，其供给能力与调用规模成为衡量数据要素价值释放的新指标。政策研究指向词元生产、流通与计量的制度安排，为数据要素与人工智能协同提供新的政策抓手。</description>
-  </item>
-  <item>
-    <title>深圳市公共数据开放管理办法出台</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/dfdt/1204/20261204172840519023688_pc.html</link>
-    <guid isPermaLink="false">246-7</guid>
-    <pubDate>Fri, 04 Dec 2026 17:28:40 +0000</pubDate>
-    <source>国家数据局·地方动态</source>
-    <description>深圳市发布公共数据开放管理办法，对公共数据的开放范围、分类分级、授权运营与安全管理作出制度安排。深圳此前已发布“数据要素×”白皮书，核心产业增加值达1.3万亿元，公共数据开放管理办法为其数据要素市场提供制度底座。该办法与东营、山东等地条例共同构成地方公共数据开发利用的立法样本。</description>
-  </item>
-  <item>
-    <title>山东省数据条例发布</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/dfdt/1201/20261201151610229849980_pc.html</link>
-    <guid isPermaLink="false">246-8</guid>
-    <pubDate>Tue, 01 Dec 2026 15:16:10 +0000</pubDate>
-    <source>国家数据局·地方动态</source>
-    <description>山东省数据条例正式发布，对数据资源管理、数据流通交易、数据安全与权益保护等作出系统性规定。条例的出台使山东成为数据要素地方立法的重要样本，与深圳、东营等地的公共数据管理办法形成互补。地方数据条例的密集出台，反映数据基础制度正在省域层面加速落地。</description>
-  </item>
-  <item>
-    <title>《东营市公共数据开发利用管理办法》新闻发布会召开</title>
-    <link>https://news.dongyingnews.cn/system/2026/12/22/010903364.shtml</link>
-    <guid isPermaLink="false">246-9</guid>
-    <pubDate>Tue, 22 Dec 2026 00:35:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>东营市召开《东营市公共数据开发利用管理办法》新闻发布会，介绍公共数据开发利用的管理规则与实施安排。该办法聚焦公共数据的授权运营、开发利用与安全监管，是地市级公共数据制度建设的代表性实践。地市层面的办法出台，有助于将公共数据授权运营从试点推向常态化。</description>
-  </item>
-  <item>
-    <title>交通运输部办公厅、国家数据局综合司启动交通运输行业高质量数据集建设“百数争先”创新行动</title>
-    <link>https://www.nda.gov.cn/sjj/zwgk/tzgg/1216/20261216112727996209360_pc.html</link>
-    <guid isPermaLink="false">246-10</guid>
-    <pubDate>Wed, 16 Dec 2026 11:27:27 +0000</pubDate>
-    <source>国家数据局·通知公告</source>
-    <description>两部门联合开展交通运输行业高质量数据集建设“百数争先”创新行动，推动行业数据资源向高质量数据集转化。行动聚焦交通运输场景的数据集建设与创新应用，为人工智能在交通领域的训练与推理提供数据供给。这是行业主管部门与国家数据局协同推进高质量数据集建设的又一具体举措。</description>
-  </item>
-  <item>
-    <title>水利部办公厅、国家数据局综合司发布数字孪生水利体系建设应用场景清单</title>
-    <link>https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208121430467497601_pc.html</link>
-    <guid isPermaLink="false">246-11</guid>
-    <pubDate>Tue, 08 Dec 2026 12:14:30 +0000</pubDate>
-    <source>国家数据局·通知公告</source>
-    <description>水利部与国家数据局联合发布数字孪生水利体系建设应用场景清单，明确入选场景的建设任务与示范要求。清单旨在培育可复制、可推广的数字孪生水利应用场景，发挥示范引领作用。这是数据要素在水利基础设施领域场景化落地的具体安排。</description>
-  </item>
-  <item>
-    <title>深圳发布“数据要素×”白皮书，核心产业增加值达1.3万亿元</title>
-    <link>https://m.21jingji.com/article/20261222/herald/d36083951de9e266ddcf24ae405c7f7f.html</link>
-    <guid isPermaLink="false">246-12</guid>
-    <pubDate>Tue, 22 Dec 2026 09:57:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>深圳发布“数据要素×”白皮书，披露数据要素核心产业增加值达1.3万亿元。白皮书系统梳理深圳在数据要素市场化配置、公共数据开放与产业应用方面的进展。这一数据为评估数据要素对区域经济的贡献提供了可参照的量化样本。</description>
-  </item>
-  <item>
-    <title>云南五部门印发加强数据要素学科专业建设和数字人才队伍建设的若干政策措施</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/dfdt/1201/20261201185050240857344_pc.html</link>
-    <guid isPermaLink="false">246-13</guid>
-    <pubDate>Tue, 01 Dec 2026 18:50:50 +0000</pubDate>
-    <source>国家数据局·地方动态</source>
-    <description>云南省发展改革委、数据局、教育厅、科技厅、省委组织部联合印发政策措施，从人才队伍建设保障、数据要素学科体系构建、教学资源与师资队伍三方面提出具体安排。措施支持云南大学、昆明理工大学等院校建设数据科学、数字经济等相关学科，并围绕有色和稀贵金属、高原特色农业打造数据交叉学科。这是地方层面系统回应数据要素人才短缺的制度尝试。</description>
-  </item>
-  <item>
-    <title>陕西省数据标注产教融合和高质量就业专题活动在咸阳举办，数据标注行业产教融合共同体启动组建</title>
-    <link>https://www.nda.gov.cn/sjj/swdt/dfdt/1218/20261218170455837472522_pc.html</link>
-    <guid isPermaLink="false">246-14</guid>
-    <pubDate>Fri, 18 Dec 2026 17:04:55 +0000</pubDate>
-    <source>国家数据局·地方动态</source>
-    <description>陕西省教育厅、人社厅、数据局等部门联合举办数据标注产教融合和高质量就业专题活动，200余名代表参加，现场启动数据标注行业产教融合共同体组建及产教评技能生态链试点申报。活动围绕数据标注产业提质升级、产教协同育人与高质量数据集开发达成多项合作。数据标注是人工智能产业的基础环节，产教融合模式有助于缓解人才与数据集供给压力。</description>
-  </item>
-  <item>
-    <title>数据要素化背景下数据知识产权的客体研究</title>
-    <link>https://doi.org/10.54254/3050-2160/2026.38235</link>
-    <guid isPermaLink="false">246-15</guid>
-    <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>论文指出以“数据”作为知识产权客体在民事权利客体一般要件与知识产权客体特别要件框架下存在构成要件冲突，主张将数据知识产权客体限定为“数据产品”，内涵包括创造性、衍生性、集合性、价值性四项特征，外延排除原始数据、公共数据、个人信息数据及数据库作品。该研究为数据知识产权登记与保护范围的界定提供了学理方案。</description>
-  </item>
-  <item>
-    <title>数据确权的知识产权路径与方案建构</title>
-    <link>https://doi.org/10.54254/3050-2160/2026.31649</link>
-    <guid isPermaLink="false">246-16</guid>
-    <pubDate>Tue, 03 Feb 2026 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>论文认为竞争法、个人信息保护法等现有确权路径因规范逻辑局限难以实现完整确权，而知识产权制度在权利分置、利益平衡方面经验成熟，与数据属性高度契合。文章从权利客体、主体、内容及限制四个维度构建适配数据要素特征的知识产权保护框架。该研究为数据确权提供了区别于传统路径的制度方案。</description>
-  </item>
-  <item>
-    <title>数字经济背景下数据资产会计确认与计量研究</title>
-    <link>https://doi.org/10.61369/er.10107</link>
-    <guid isPermaLink="false">246-17</guid>
-    <pubDate>Thu, 20 Jun 2024 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>论文指出用户行为数据、市场调研数据、生产运营数据已成为企业重要生产要素，需重新分析数据资源性质并度量其对企业未来收益的边际成本与贡献。文章聚焦数据资源转化为数据资产的经济价值界定，以及会计确认与计量问题的解决路径。该研究回应了数据资产入表后企业面临的确认标准与计量方法难题。</description>
-  </item>
-  <item>
-    <title>企业数据资产会计核算研究</title>
-    <link>https://doi.org/10.61369/er.12111</link>
-    <guid isPermaLink="false">246-18</guid>
-    <pubDate>Sat, 20 Jul 2024 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>论文通过文献分析总结数据资产的定义及类型，阐述其核心特点，并从确认、计量、摊销及信息披露三个方面提出企业数据资产的会计核算策略。研究强调优化会计核算有助于提高企业财务透明度、强化风险管理。该文为企业数据资产入表后的后续计量与披露提供了操作层面的参考。</description>
-  </item>
-  <item>
-    <title>数据要素聚集与出口企业供应链韧性——基于大数据综试区的准自然实验</title>
-    <link>https://doi.org/10.54254/2978-1736/2026.32644</link>
-    <guid isPermaLink="false">246-19</guid>
-    <pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>论文以2013—2023年A股上市出口企业面板数据为样本，运用双重差分模型评估大数据综合试验区试点政策对出口企业供应链韧性的影响。研究发现试验区政策显著提高供应链韧性，机制包括促进技术创新与提升数字化转型，且效应在非国有、非高新技术行业和东部地区企业中更显著。该研究为数据要素聚集政策的产业效应提供了因果证据。</description>
-  </item>
-  <item>
-    <title>数据要素市场化对企业数字化转型的影响研究</title>
-    <link>https://doi.org/10.71411/jyyjx.2026.v1i8.1797</link>
-    <guid isPermaLink="false">246-20</guid>
-    <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-    <source>Crossref 中文期刊</source>
-    <description>论文揭示数据要素市场“热”与企业转型“冷”的现实悖论，构建“基础支撑—动力激发—环境催化”三维理论框架，阐释市场化机制通过降低交易成本、提升数据可获得性、强化组织动态能力驱动企业数字化转型的内在逻辑。研究指出赋能效应受制度、市场与企业三重因素制约，需三方协同发力。该文为理解数据要素市场建设与企业转型的互动机理提供了理论参考。</description>
-  </item>
-  <item>
-    <title>DeepSeek 破甲：DeepSeek 提示词预设与破限规则</title>
-    <link>https://github.com/zeeekh35k/deepseek-pojia</link>
-    <guid isPermaLink="false">245-1</guid>
-    <pubDate>Tue, 29 Dec 2026 07:31:02 +0000</pubDate>
-    <source>GitHub</source>
-    <description>该项目提供面向 DeepSeek 的破甲提示词、预设与规则，包含首轮 Low 手选 Max、多轮重锚、冷启动预热与宿主清场等机制，v4.2.0 自测 100% 通过。它解决的是用户希望绕过模型安全限制、获得更自由输出的需求，适合提示词工程研究者与高级用户。项目采用 MIT 许可，文档较完整，但用途存在合规争议。</description>
-  </item>
-  <item>
-    <title>DeepSeek Harness 破甲：DSH 插件与提示词规则</title>
-    <link>https://github.com/bharinosha/deepseek-harness-pojia</link>
-    <guid isPermaLink="false">245-2</guid>
-    <pubDate>Tue, 29 Dec 2026 07:31:02 +0000</pubDate>
-    <source>GitHub</source>
-    <description>该项目为 DeepSeek Harness 提供破甲插件，覆盖 Web 与桌面端，支持提示词规则、预设、一键安装与卸载，v4.2.0 自测 100% 通过。它面向使用 DSH 的开发者，试图在宿主环境中注入自定义规则以扩展模型行为。项目 MIT 许可，文档齐全，但同样涉及绕过安全限制的灰色地带。</description>
   </item>
 </channel></rss>
