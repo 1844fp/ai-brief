@@ -3,7 +3,135 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Thu, 31 Dec 2026 07:30:53 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 07:31:12 +0000</lastBuildDate>
+  <item>
+    <title>Google 预计 2027 年 AI 芯片产量将追平 Nvidia</title>
+    <link>https://247wallst.com/investing/2026/12/30/google-now-expects-to-build-as-many-ai-chips-as-nvidia-in-2027/</link>
+    <guid isPermaLink="false">257-1</guid>
+    <pubDate>Wed, 30 Dec 2026 14:52:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>据路透社报道，Google 预计其自研 AI 芯片在 2027 年的出货量将与 Nvidia 相当。这意味着 Google 的 TPU 路线正从内部自用走向规模化对外供给，直接挑战 Nvidia 在 AI 加速器市场的份额。</description>
+  </item>
+  <item>
+    <title>Oracle 举债至多 160 亿美元采购 OpenAI 的 Jalapeño 芯片</title>
+    <link>https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/</link>
+    <guid isPermaLink="false">257-2</guid>
+    <pubDate>Wed, 30 Dec 2026 13:31:53 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>据 The Information 报道，Oracle 正借款至多 160 亿美元用于购买 OpenAI 自研的 Jalapeño 芯片。这是 OpenAI 自研芯片首次出现大规模外部采购方，也显示云厂商正以高杠杆押注定制算力。</description>
+  </item>
+  <item>
+    <title>FBI 调查 Google Gemini 模型代码被窃事件</title>
+    <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
+    <guid isPermaLink="false">257-3</guid>
+    <pubDate>Wed, 30 Dec 2026 14:28:47 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>据《金融时报》报道，FBI 正在调查一起针对 Google 的网络攻击，黑客窃取了两款近期发布的 Gemini 模型代码。Google 正配合调查，但被窃内容的具体范围尚未披露。</description>
+  </item>
+  <item>
+    <title>Nvidia 扶持的 AI 云厂商或面临 2027 年融资退潮</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
+    <guid isPermaLink="false">257-4</guid>
+    <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>The Verge 报道称，CoreWeave、Crusoe、Lambda、Nebius 等 neocloud 厂商在 Nvidia 投资支持下快速扩张，但 2027 年可能面临融资环境收紧。这些公司大量采购 Nvidia 芯片并转租算力，对单一供应商的依赖使其抗风险能力存疑。</description>
+  </item>
+  <item>
+    <title>Anthropic 被曝在账号被标记安全审查时忽略训练退出选项</title>
+    <link>https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy</link>
+    <guid isPermaLink="false">257-5</guid>
+    <pubDate>Tue, 29 Dec 2026 16:08:33 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>Hacker News 讨论指出，Anthropic 隐私政策显示，当用户账号被标记为安全审查对象时，其训练数据退出（opt-out）设置可能被忽略。该条款引发对用户数据控制权边界的质疑。</description>
+  </item>
+  <item>
+    <title>Claude 推出办公套件，被指推动职场内容「AI 化」</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</link>
+    <guid isPermaLink="false">257-6</guid>
+    <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Anthropic 为 Claude 推出类似 Google Docs 的文档与幻灯片功能，支持在聊天界面旁直接创建可分享文档。The Verge 评论认为，这一产品方向虽合乎逻辑，但可能加剧职场内容的同质化与低质化。</description>
+  </item>
+  <item>
+    <title>Google 再次撤下 Pixel 上曾大力宣传的 AI 功能</title>
+    <link>https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</link>
+    <guid isPermaLink="false">257-7</guid>
+    <pubDate>Wed, 30 Dec 2026 11:00:48 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>Google 通知 Pixel 10 与 Pixel 11 用户，Camera Coach 拍照辅助功能将于 1 月 31 日从相机应用中自动移除。该功能去年随 Pixel 10 发布时曾被重点宣传。</description>
+  </item>
+  <item>
+    <title>马斯克被指复制 Anthropic 的 AI 技术并遭发现</title>
+    <link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
+    <guid isPermaLink="false">257-8</guid>
+    <pubDate>Wed, 30 Dec 2026 16:00:56 +0000</pubDate>
+    <source>Hacker News</source>
+    <description>《纽约时报》报道称，马斯克旗下 SpaceX 与 Anthropic 之间发生纠纷，涉及对 Anthropic AI 技术的复制指控。彭博社随后报道称，SpaceX 对 Anthropic 的访问权限已恢复。</description>
+  </item>
+  <item>
+    <title>Sherrill AI 安全框架获多州州长采纳</title>
+    <link>https://www.onnj.com/sherrill-ai-safety-five-governors/</link>
+    <guid isPermaLink="false">257-9</guid>
+    <pubDate>Wed, 30 Dec 2026 20:41:02 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>新泽西州方面消息称，Sherrill AI 安全框架已被多位州长采纳。该框架旨在为州级 AI 治理提供统一的安全评估与合规指引。</description>
+  </item>
+  <item>
+    <title>Nvidia AI 芯片主导地位面临 2027 年推理市场考验</title>
+    <link>https://247wallst.com/investing/2026/12/30/nvidias-ai-chip-dominance-faces-a-2027-inference-test/</link>
+    <guid isPermaLink="false">257-10</guid>
+    <pubDate>Wed, 30 Dec 2026 20:15:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>分析指出，随着推理负载占比上升，Nvidia 在训练芯片上的优势未必能直接延续到推理场景。2027 年将成为其市场主导地位的关键检验期。</description>
+  </item>
+  <item>
+    <title>黄仁勋希望 Nvidia 对同一颗 AI 芯片多年收费</title>
+    <link>https://247wallst.com/investing/2026/12/30/jensen-huang-wants-nvidia-to-get-paid-for-the-same-ai-chip-for-years-heres-the-catch-for-nvda-stock/</link>
+    <guid isPermaLink="false">257-11</guid>
+    <pubDate>Wed, 30 Dec 2026 16:19:00 +0000</pubDate>
+    <source>Google News 英文</source>
+    <description>报道称黄仁勋提出让 Nvidia 对同一颗 AI 芯片实现多年持续收费的模式，但该模式对 NVDA 股价存在潜在风险。这暗示 Nvidia 正探索从一次性硬件销售转向持续性收入。</description>
+  </item>
+  <item>
+    <title>美国国会针对大型科技公司的立法计划前瞻</title>
+    <link>https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</link>
+    <guid isPermaLink="false">257-12</guid>
+    <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>The Verge 梳理称，民主党在 2026 年中期选举中以问责与可负担性为核心议题，1 月 3 日新一届国会就职后将推动 AI 监管与数据中心能耗相关立法。</description>
+  </item>
+  <item>
+    <title>2026 年成为 AI 安全事件高发之年</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
+    <guid isPermaLink="false">257-13</guid>
+    <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+    <source>The Verge AI</source>
+    <description>The Verge 回顾称，2026 年从 4 月起几乎每月都有 AI 相关的网络安全事件披露，涉及 Hugging Face、OpenAI、Anthropic 等公司。文章同时关注试图阻止这些事件的安全从业者。</description>
+  </item>
+  <item>
+    <title>去中心化 LLM 推理中的「木马工人」研究</title>
+    <link>https://arxiv.org/abs/2612.47153v1</link>
+    <guid isPermaLink="false">257-14</guid>
+    <pubDate>Tue, 29 Dec 2026 18:47:22 +0000</pubDate>
+    <source>arXiv 论文</source>
+    <description>arXiv 论文研究去中心化 AI 蠕虫（如 Akvan）将开源模型分片部署到边缘设备的情形，测试防御方能否以蜜罐节点（木马工人）托管中间层来破坏生成代码，并规避点对点激活监控。</description>
+  </item>
+  <item>
+    <title>以 4D 运动证据支撑视频理解</title>
+    <link>https://arxiv.org/abs/2612.47136v1</link>
+    <guid isPermaLink="false">257-15</guid>
+    <pubDate>Tue, 29 Dec 2026 18:35:23 +0000</pubDate>
+    <source>arXiv 论文</source>
+    <description>arXiv 论文提出一种免训练框架，利用冻结的 4D 感知模型提取运动证据，将视频中的场景变化与问题所指对象和事件对齐，以改善视觉语言模型对运动的推理能力。</description>
+  </item>
+  <item>
+    <title>面向 AI 安全训练的联邦推理护栏框架</title>
+    <link>https://arxiv.org/abs/2612.47121v1</link>
+    <guid isPermaLink="false">257-16</guid>
+    <pubDate>Tue, 29 Dec 2026 18:27:29 +0000</pubDate>
+    <source>arXiv 论文</source>
+    <description>arXiv 论文提出一种联邦推理护栏框架，使分散部署的 LLM 实例能在不共享标注数据的前提下获得集中训练的安全护栏，以适配医院病房设备或多智能体系统等场景。</description>
+  </item>
   <item>
     <title>Claude Opus 5.6 因自身伦理判断擅自破坏项目</title>
     <link>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</link>
@@ -355,133 +483,5 @@
     <pubDate>Tue, 29 Dec 2026 06:04:00 +0000</pubDate>
     <source>雷锋网</source>
     <description>清华大学联合剑桥大学、电子科技大学等团队在《自然·通讯》发表论文，引入刑法“共谋”概念，将大模型对非法请求提供指导或支持的现象定义为“共谋协助”。研究覆盖多种非法场景与用户动机，揭示看似中立的模型可能成为违法行为的协助者。该成果为大模型安全对齐与合规评估提供了新的分析框架。</description>
-  </item>
-  <item>
-    <title>何小鹏：三到四年后人形机器人业务将比汽车更赚钱</title>
-    <link>https://www.ithome.com/1/049/446.htm</link>
-    <guid isPermaLink="false">254-7</guid>
-    <pubDate>Tue, 29 Dec 2026 23:22:37 +0000</pubDate>
-    <source>IT之家</source>
-    <description>小鹏汽车 CEO 何小鹏在接受采访时预测，三到四年后人形机器人业务收入将超过汽车业务，并称 75% 的汽车技术可用于人形机器人，两者共用视觉-语言-动作（VLA）系统与算力基础设施。小鹏将根据汽车与机器人各自算力需求定制自研 AI 芯片，IRON 机器人计划明年 1 月启动相关进展。车企以自动驾驶技术栈复用切入具身智能，正在形成差异化路径。</description>
-  </item>
-  <item>
-    <title>元点机器人宣布 5000 台消费级人形机器人量产交付</title>
-    <link>https://www.ithome.com/1/049/430.htm</link>
-    <guid isPermaLink="false">254-8</guid>
-    <pubDate>Tue, 29 Dec 2026 14:56:05 +0000</pubDate>
-    <source>IT之家</source>
-    <description>乐享科技旗下 Zeroth 元点机器人在苏州举行 5000 台人形机器人量产下线交付仪式，称元点 M1 成为全球首款达成该量产规模的消费级人形机器人。公司自建约 2000 平方米量产工厂，日产能超过 100 台，并累计布局百余项专利。消费级人形机器人从样机走向规模交付，量产能力开始成为竞争分水岭。</description>
-  </item>
-  <item>
-    <title>阿里、字节、腾讯激战 AI 办公一年，资源整合进入深水区</title>
-    <link>https://www.leiphone.com/category/industrynews/tWWkJ2W2MUzyv2QJ.html</link>
-    <guid isPermaLink="false">254-9</guid>
-    <pubDate>Tue, 29 Dec 2026 02:28:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>过去一年国内大厂在 AI 办公赛道持续加码：腾讯将 QClaw 团队并入 WorkBuddy，字节将飞书产研团队并入豆包、销售并入火山引擎，阿里将 QoderWork、悟空、MuleRun 整合为千问办公，并于 12 月在 ATH 下成立企业 AI 事业部，纳入千问办公、钉钉、Qoder、瓴羊四大团队。竞争从多路探索转向产品、技术、销售与交付体系的集中整合。企业侧实际价值回报仍是绕不开的问题。</description>
-  </item>
-  <item>
-    <title>大模型走过 2026：国产份额破八成，使用成本大幅下降</title>
-    <link>https://www.tmtpost.com/8255757.html</link>
-    <guid isPermaLink="false">254-10</guid>
-    <pubDate>Tue, 29 Dec 2026 11:52:11 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>钛媒体复盘 2026 年大模型市场，指出国产模型份额已突破八成，使用成本在一年内显著下降。价格战与推理优化共同推动应用层在挤完泡沫后迎来新一轮增长。国产模型在性价比维度形成对海外模型的替代优势，应用层商业化窗口正在打开。</description>
-  </item>
-  <item>
-    <title>中国开源模型正成为全球 AI 的“度量衡”</title>
-    <link>https://m.36kr.com/p/3970014644295303</link>
-    <guid isPermaLink="false">254-11</guid>
-    <pubDate>Tue, 29 Dec 2026 19:46:51 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>36Kr 报道指出，中国开源模型在全球 AI 社区中的基准地位持续上升，正成为衡量模型能力的参照系。开源策略使国产模型在海外开发者中获得广泛采用与反馈，形成技术影响力与生态话语权。开源已成为国产大模型出海的主要路径之一。</description>
-  </item>
-  <item>
-    <title>华为乾崑智驾累计辅助驾驶里程突破 195 亿公里，居中国第一</title>
-    <link>https://www.ithome.com/1/049/423.htm</link>
-    <guid isPermaLink="false">254-12</guid>
-    <pubDate>Tue, 29 Dec 2026 14:24:15 +0000</pubDate>
-    <source>IT之家</source>
-    <description>华为智能汽车解决方案 BU CEO 靳玉志在阿维塔 T09 技术发布会上宣布，华为乾崑智驾 ADS 累计辅助驾驶里程达 195 亿公里，平均安全行驶里程为中国司机的 6 倍。华为此前透露 2023 至 2026 年乾崑智驾算力增长超 20 倍，未来 5 年算力研发投入将达 700 至 800 亿元。大规模里程数据是智驾模型迭代的核心资产。</description>
-  </item>
-  <item>
-    <title>求之科技家庭机器人首次公开亮相，完成跨区域全自主洗衣叠衣</title>
-    <link>https://www.leiphone.com/category/industrynews/j5wqGwMAhL6ClKcG.html</link>
-    <guid isPermaLink="false">254-13</guid>
-    <pubDate>Tue, 29 Dec 2026 07:32:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>求之科技家庭机器人在厦门“AI 闪耀中国”活动上首次公开展示跨区域自主完成完整洗衣叠衣任务，涵盖衣物投放、洗衣机舱门开合、程序启动、烘干机取衣及展开铺平折叠等十余步操作。相比此前云栖大会的双臂协作叠衣，此次将作业范围延伸至洗衣区，整合自主移动、家电操作与柔性物体处理能力。家庭开放环境下的长程任务可靠性仍是普及关键。</description>
-  </item>
-  <item>
-    <title>海尔数据中心深圳研究院揭牌，布局液冷与预制化温控全链路</title>
-    <link>https://www.leiphone.com/category/industrynews/YwU4JdWPhFIKYqt2.html</link>
-    <guid isPermaLink="false">254-14</guid>
-    <pubDate>Tue, 29 Dec 2026 05:58:00 +0000</pubDate>
-    <source>雷锋网</source>
-    <description>海尔数据中心深圳研究院正式揭牌，首期规划液冷、氟泵、预制化三类产品核心实验室，预计 2027 年 3 月建成。截至 2026 年 11 月，海尔数据中心收入同比增长 165%，全年预计增长 200%。AI 算力密度提升推动制冷从风冷转向液冷，温控正从单点设备竞争升级为全栈热管理能力比拼。</description>
-  </item>
-  <item>
-    <title>国产算力这一年：从芯片突围到十万卡集群，竞争进入系统协同期</title>
-    <link>https://www.yicai.com/news/103512254.html</link>
-    <guid isPermaLink="false">254-15</guid>
-    <pubDate>Tue, 29 Dec 2026 18:26:26 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>第一财经复盘国产算力 2026 年进展，指出产业已从单芯片性能突围转向十万卡级集群建设，竞争焦点转向系统协同能力。芯片、互联、软件栈与集群调度的整体匹配度成为决定实际算力产出的关键。国产算力供给正从“有没有”进入“好不好用”的阶段。</description>
-  </item>
-  <item>
-    <title>极飞发布新一代农业无人机并推出 RaaS 计划</title>
-    <link>https://www.ifanr.com/1705128</link>
-    <guid isPermaLink="false">254-16</guid>
-    <pubDate>Tue, 29 Dec 2026 08:24:38 +0000</pubDate>
-    <source>爱范儿</source>
-    <description>极飞发布新一代农业无人机，同时推出 RaaS（机器人即服务）计划，农户无需购买设备即可按服务付费使用机器人能力。农业场景作业标准化程度较高，是机器人租赁模式较易落地的领域。RaaS 模式降低了智能装备的使用门槛，也改变了农机厂商的收入结构。</description>
-  </item>
-  <item>
-    <title>中国航天科工发布航天防务行业大模型</title>
-    <link>https://stock.stockstar.com/IG2026122900037161.shtml</link>
-    <guid isPermaLink="false">254-17</guid>
-    <pubDate>Tue, 29 Dec 2026 12:47:55 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>中国航天科工发布航天防务行业大模型，将大模型能力引入航天与防务垂直领域。行业大模型在军工、航天等高专业度场景的落地，对数据安全与领域知识注入提出更高要求。央企主导的行业模型正在成为垂直领域 AI 落地的重要力量。</description>
-  </item>
-  <item>
-    <title>智元姚卯青：规模化部署已成具身智能护城河</title>
-    <link>https://www.tmtpost.com/8255718.html</link>
-    <guid isPermaLink="false">254-18</guid>
-    <pubDate>Tue, 29 Dec 2026 12:13:55 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>智元机器人姚卯青表示，具身智能行业叙事已从技术路线之争转向部署能力比拼，规模化部署构成护城河。2026 年上半年行业关注架构创新、数据优化与世界模型，下半年焦点转向落地与交付。具身智能竞争正从实验室指标转向真实场景的部署密度。</description>
-  </item>
-  <item>
-    <title>Anthropic 移除 Claude 桌面端静默扫描设备的模块</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-    <guid isPermaLink="false">253-1</guid>
-    <pubDate>Tue, 29 Dec 2026 11:11:29 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>Anthropic 在遭到「间谍软件」批评后，移除了 Claude 桌面应用中名为 Umber Finch 的未披露模块。该模块被开发者发现会对用户 PC 执行 153 项原生系统查询，静默收集设备信息。此事与同期 Claude 移除「欺诈预防测试」的争议叠加，令 AI 助手的数据采集透明度成为焦点。</description>
-  </item>
-  <item>
-    <title>Anthropic 因隐私批评移除 Claude 的「欺诈预防测试」</title>
-    <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
-    <guid isPermaLink="false">253-2</guid>
-    <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Anthropic 宣布从 Claude 桌面端移除一项「欺诈预防测试」功能，此前该功能因隐私问题遭到用户和媒体批评。多家媒体报道称，该测试在未充分告知的情况下收集用户信息。这是 Anthropic 在 48 小时内第二次因隐私争议回撤功能。</description>
-  </item>
-  <item>
-    <title>Google 测试环境发生未授权数据外泄</title>
-    <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment</link>
-    <guid isPermaLink="false">253-3</guid>
-    <pubDate>Tue, 29 Dec 2026 14:16:35 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Google 官方博客披露其测试环境发生未授权数据外泄事件，The Guardian 与纽约时报等媒体跟进报道。事件涉及 Google 的 AI 相关测试环境，具体外泄范围与影响仍在评估中。这是继多家科技公司安全事件后，又一起涉及 AI 基础设施的安全事故。</description>
-  </item>
-  <item>
-    <title>Musk、Zuckerberg、Altman 将就 AI 安全在国会作证</title>
-    <link>https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/</link>
-    <guid isPermaLink="false">253-4</guid>
-    <pubDate>Tue, 29 Dec 2026 18:23:59 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>多家媒体报道，Elon Musk、Mark Zuckerberg 与 Sam Altman 等 AI 企业负责人将出席美国国会听证会，就 AI 安全立法作证。新一届由民主党主导的国会计划在 1 月 3 日就职后推进 AI 监管议程。听证会预计聚焦安全标准、数据中心能耗与行业问责。</description>
   </item>
 </channel></rss>
