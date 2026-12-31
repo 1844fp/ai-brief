@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:01:30.295622",
+ "generated_at": "2026-12-31T08:01:53.395681",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 259,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-31",
+   "created_at": "2026-12-31T00:01:52.391625+00:00",
+   "item_count": 18,
+   "llm_ok": true,
+   "url": "reports/2026-12-31/news_daily_cn-080152.html"
+  },
   {
    "id": 258,
    "task": "news_daily_cn",
@@ -2271,6 +2280,222 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "字节跳动确认已完成国产芯片大规模推理与训练",
+   "url": "https://www.tmtpost.com/8258632.html",
+   "source": "钛媒体",
+   "summary": "豆包发言人表示，字节跳动早已完成基于国产芯片的大规模推理和训练，这是国内大模型厂商在算力自主化上的重要进展。该表态意味着头部厂商对国产 AI 芯片的依赖度正在实质性提升，对国产算力生态具有示范意义。",
+   "why": null,
+   "category": "AI芯片与算力",
+   "heat": 5,
+   "published": "2026-12-30T23:20:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "MiniMax M4 完成自研加速器设计，国产大模型厂商进军芯片",
+   "url": "https://m.21jingji.com/article/20261230/herald/495dd7bf9846e951e9e706adbdb7bf0b.html",
+   "source": "Google News 中文",
+   "summary": "据 21 财经报道，MiniMax 已为 M4 模型完成加速器设计，成为又一家涉足芯片设计的国产大模型公司。模型厂商自研专用加速器有助于降低推理成本、优化软硬件协同，反映出国内 AI 公司向算力底层延伸的趋势。",
+   "why": null,
+   "category": "AI芯片与算力",
+   "heat": 5,
+   "published": "2026-12-30T14:10:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "SpaceX 被曝长期利用 Anthropic 模型训练 Grok，遭封禁后员工被永久切断访问",
+   "url": "https://www.ithome.com/1/050/061.htm",
+   "source": "IT之家",
+   "summary": "《纽约时报》援引知情人士称，SpaceX 工程师过去一年多秘密使用 Anthropic 模型训练 Grok，原计划收集 100 万个编程任务示例（约 5000 亿 Token），实际收集约 10 万个后停止。Anthropic 发现后切断访问，参与 Grok 训练的 SpaceX 员工被永久封禁，多家媒体跟进报道。",
+   "why": null,
+   "category": "行业动态",
+   "heat": 5,
+   "published": "2026-12-30T15:58:41+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "谷歌承认 Gemini 4 Hydrogen 与 Carbon 模型代码被盗",
+   "url": "https://www.solidot.org/story?sid=86291",
+   "source": "Solidot",
+   "summary": "谷歌官方博客称，12 月 24 日至 25 日其托管 Gemini 模型的独立云测试环境遭入侵，攻击者利用员工凭证漏洞拷贝了 Gemini 4 Hydrogen 和 Carbon 的模型代码副本。谷歌表示未发现模型被篡改或客户数据、训练数据泄露，正配合执法部门调查。",
+   "why": null,
+   "category": "AI安全",
+   "heat": 5,
+   "published": "2026-12-29T15:02:49+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "摩尔线程发布 MTT S180 显卡等多款新品，腾讯推出个人 AI 助手小元",
+   "url": "https://sspai.com/post/121914",
+   "source": "少数派",
+   "summary": "少数派早报汇总，摩尔线程发布 MTT S180 显卡等多款新品，进一步扩充国产 GPU 产品线；腾讯同期推出个人 AI 助手「小元」。国产算力硬件与大厂消费级 AI 产品同日推进，显示国内 AI 基础设施与应用两端同步发力。",
+   "why": null,
+   "category": "AI芯片与算力",
+   "heat": 4,
+   "published": "2026-12-29T23:54:14+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "国产大模型「某 3.1 Pro」技术解析与实测验证发布",
+   "url": "https://intl.cloud.baidu.com/zh/article/9374538",
+   "source": "Google News 中文",
+   "summary": "百度智能云发布国产大模型「某 3.1 Pro」的技术解析与实测验证内容，展示该模型在多项任务上的表现。国产大模型持续迭代升级，技术解析与实测对比成为厂商展示能力的重要方式。",
+   "why": null,
+   "category": "大模型",
+   "heat": 4,
+   "published": "2026-12-30T19:50:02+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "国星宇航「星算」计划 04 组九星出厂，太空算力落地提速",
+   "url": "https://news.mydrivers.com/1/1177/1177163.htm",
+   "source": "Google News 中文",
+   "summary": "国星宇航宣布「星算」计划 04 组九颗卫星完成出厂，太空算力部署进入新阶段。将算力节点部署到太空是算力基础设施的前沿探索方向，有助于构建天地一体化算力网络。",
+   "why": null,
+   "category": "AI芯片与算力",
+   "heat": 4,
+   "published": "2026-12-30T22:43:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "江西织密算力网，推动算力像水电一样即取即用",
+   "url": "https://jx.ifeng.com/c/8zHQ7F7mZbg",
+   "source": "Google News 中文",
+   "summary": "江西推进算力网络建设，目标是让算力随需可达、像水电一样即取即用。地方算力网建设加速，反映国内算力资源调度与普惠化正在从政策倡导走向区域落地。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 3,
+   "published": "2026-12-30T22:57:23+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "北京开源芯片产业加速起势",
+   "url": "https://xinwen.bjd.com.cn/content/s6b358368e4b0e42f8f04d1c1.html",
+   "source": "Google News 中文",
+   "summary": "京报网报道，北京开源芯片产业正在加速起势，开源芯片生态建设取得进展。开源芯片被视为降低芯片设计门槛、构建自主生态的重要路径，北京的相关布局值得持续关注。",
+   "why": null,
+   "category": "AI芯片与算力",
+   "heat": 3,
+   "published": "2026-12-30T22:19:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "Easysearch 3.0.0 发布：升级 Lucene 10，增强 AI 搜索与向量检索",
+   "url": "https://www.oschina.net/news/504664/easysearch-3-0-0-release",
+   "source": "开源中国",
+   "summary": "INFINI Easysearch 3.0.0 正式发布，基于 Apache Lucene 10.5.2 构建，新增 OSQ HNSW、OSQ Disk 两种向量量化索引方案，并增强语义搜索、混合搜索与可搜索快照功能。国产搜索数据库在 AI 向量检索能力上持续追赶，为企业级 RAG 与语义检索场景提供更多选择。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-30T10:55:49+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "英伟达开源 Agent 框架 nano-code2video，用代码生成可编辑 3D 场景",
+   "url": "https://www.oschina.net/news/504665/nvidia-nanolize-code2video",
+   "source": "开源中国",
+   "summary": "英伟达 LongAI 团队研究员陈玉康宣布开源 Agent 框架 nano-code2video，可通过代码生成可编辑的 3D 场景，源自研究项目 nanolize。该框架将智能体与代码生成结合用于 3D 内容创作，为视频与场景生成提供新思路。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-30T11:03:55+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "deepin 27 前瞻：将操作系统打造为所有 Agent 的安全底座",
+   "url": "https://www.oschina.net/news/504642",
+   "source": "开源中国",
+   "summary": "开源中国介绍 deepin 27 的设计方向，其 AI 助手「小U同学」从 1.0 的问答、2.0 的文档与应用调用，演进到 3.0 的任务规划与执行。新版本聚焦窗口、文件、剪贴板等上下文可见性与跨模型任务稳定性，试图把操作系统做成 Agent 的安全底座。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-30T01:43:14+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "Orcsy v0.46.2 发布：新增配置场景预设，完善 Runner 执行边界与 Windows 沙箱诊断",
+   "url": "https://www.oschina.net/news/504645",
+   "source": "开源中国",
+   "summary": "开源项目 Orcsy 发布 v0.46.2，这是一个基于 Python 的自托管多 Agent 任务编排系统，可将 Markdown 任务文件或代码平台 Issue 交给由 PM、架构师、前后端、QA 组成的 AI 开发小组在独立 git worktree 中完成开发与审查。新版本新增配置场景预设并完善执行边界与沙箱诊断。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-30T07:56:07+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI",
+   "url": "https://www.oschina.net/news/504635",
+   "source": "开源中国",
+   "summary": "MateOne v0.3.2 发布，可统一纳管 Claude Code、Codex、Gemini、Kimi 等 30 款 AI CLI 工具，并内置替代 IDEA、Navicat、SecureCRT、Postman、K8s 面板的全套研发面板。该工具针对多 AI 编程工具并存带来的环境与登录态管理痛点，提供一体化工作台方案。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-29T14:02:53+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "B站「AI 无限竞技场」年度测评趋势：00 后创作者占比超五成",
+   "url": "https://www.qbitai.com/2026/12/520088.html",
+   "source": "量子位",
+   "summary": "B站「AI 无限竞技场」发布 2026 年 AI 测评趋势观察并升级模型测评榜单，数据显示 00 后创作者占比超过五成，生活兴趣类测评更受青睐。AI 测评内容创作者年轻化，反映 AI 工具正在向更广泛的普通用户群体渗透。",
+   "why": null,
+   "category": "行业动态",
+   "heat": 3,
+   "published": "2026-12-30T06:13:28+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "美芯晟回应人形机器人话题：灵巧手采用磁编码器与驱控一体电机驱动芯片一体化方案",
+   "url": "https://stock.stockstar.com/RB2026123100007661.shtml",
+   "source": "Google News 中文",
+   "summary": "美芯晟 12 月 30 日回应人形机器人相关话题，表示其灵巧手方案采用磁编码器与驱控一体电机驱动芯片配套形成一体化方案。人形机器人核心零部件国产化持续推进，芯片厂商正切入灵巧手等关键环节。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-30T23:05:34+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "超颖电子拟再投 70 亿押注泰国，AI PCB 景气周期下负重扩产",
+   "url": "https://www.tmtpost.com/8258587.html",
+   "source": "钛媒体",
+   "summary": "钛媒体报道，超颖电子拟再豪掷 70 亿元在泰国扩产，押注 AI PCB 景气周期，但公司 2026 年前三季度亏损 1.49 亿元，扩产红利与财务压力并行。AI 服务器需求带动 PCB 产业链扩产，但高投入也带来财务风险。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-30T13:22:24+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "行云科技战略投资 Video Rebirth，合作推理算力及模型服务",
+   "url": "https://wap.eastmoney.com/a/202612303968190820.html",
+   "source": "Google News 中文",
+   "summary": "行云科技宣布战略投资 Video Rebirth，双方将在推理算力及模型服务领域展开合作。算力服务商与视频生成模型公司的合作，反映推理算力需求正随多模态应用增长而上升。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 2,
+   "published": "2026-12-30T11:45:21+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,

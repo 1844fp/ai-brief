@@ -3,7 +3,151 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Thu, 31 Dec 2026 08:01:30 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 08:01:53 +0000</lastBuildDate>
+  <item>
+    <title>字节跳动确认已完成国产芯片大规模推理与训练</title>
+    <link>https://www.tmtpost.com/8258632.html</link>
+    <guid isPermaLink="false">259-1</guid>
+    <pubDate>Wed, 30 Dec 2026 23:20:00 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>豆包发言人表示，字节跳动早已完成基于国产芯片的大规模推理和训练，这是国内大模型厂商在算力自主化上的重要进展。该表态意味着头部厂商对国产 AI 芯片的依赖度正在实质性提升，对国产算力生态具有示范意义。</description>
+  </item>
+  <item>
+    <title>MiniMax M4 完成自研加速器设计，国产大模型厂商进军芯片</title>
+    <link>https://m.21jingji.com/article/20261230/herald/495dd7bf9846e951e9e706adbdb7bf0b.html</link>
+    <guid isPermaLink="false">259-2</guid>
+    <pubDate>Wed, 30 Dec 2026 14:10:00 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>据 21 财经报道，MiniMax 已为 M4 模型完成加速器设计，成为又一家涉足芯片设计的国产大模型公司。模型厂商自研专用加速器有助于降低推理成本、优化软硬件协同，反映出国内 AI 公司向算力底层延伸的趋势。</description>
+  </item>
+  <item>
+    <title>SpaceX 被曝长期利用 Anthropic 模型训练 Grok，遭封禁后员工被永久切断访问</title>
+    <link>https://www.ithome.com/1/050/061.htm</link>
+    <guid isPermaLink="false">259-3</guid>
+    <pubDate>Wed, 30 Dec 2026 15:58:41 +0000</pubDate>
+    <source>IT之家</source>
+    <description>《纽约时报》援引知情人士称，SpaceX 工程师过去一年多秘密使用 Anthropic 模型训练 Grok，原计划收集 100 万个编程任务示例（约 5000 亿 Token），实际收集约 10 万个后停止。Anthropic 发现后切断访问，参与 Grok 训练的 SpaceX 员工被永久封禁，多家媒体跟进报道。</description>
+  </item>
+  <item>
+    <title>谷歌承认 Gemini 4 Hydrogen 与 Carbon 模型代码被盗</title>
+    <link>https://www.solidot.org/story?sid=86291</link>
+    <guid isPermaLink="false">259-4</guid>
+    <pubDate>Tue, 29 Dec 2026 15:02:49 +0000</pubDate>
+    <source>Solidot</source>
+    <description>谷歌官方博客称，12 月 24 日至 25 日其托管 Gemini 模型的独立云测试环境遭入侵，攻击者利用员工凭证漏洞拷贝了 Gemini 4 Hydrogen 和 Carbon 的模型代码副本。谷歌表示未发现模型被篡改或客户数据、训练数据泄露，正配合执法部门调查。</description>
+  </item>
+  <item>
+    <title>摩尔线程发布 MTT S180 显卡等多款新品，腾讯推出个人 AI 助手小元</title>
+    <link>https://sspai.com/post/121914</link>
+    <guid isPermaLink="false">259-5</guid>
+    <pubDate>Tue, 29 Dec 2026 23:54:14 +0000</pubDate>
+    <source>少数派</source>
+    <description>少数派早报汇总，摩尔线程发布 MTT S180 显卡等多款新品，进一步扩充国产 GPU 产品线；腾讯同期推出个人 AI 助手「小元」。国产算力硬件与大厂消费级 AI 产品同日推进，显示国内 AI 基础设施与应用两端同步发力。</description>
+  </item>
+  <item>
+    <title>国产大模型「某 3.1 Pro」技术解析与实测验证发布</title>
+    <link>https://intl.cloud.baidu.com/zh/article/9374538</link>
+    <guid isPermaLink="false">259-6</guid>
+    <pubDate>Wed, 30 Dec 2026 19:50:02 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>百度智能云发布国产大模型「某 3.1 Pro」的技术解析与实测验证内容，展示该模型在多项任务上的表现。国产大模型持续迭代升级，技术解析与实测对比成为厂商展示能力的重要方式。</description>
+  </item>
+  <item>
+    <title>国星宇航「星算」计划 04 组九星出厂，太空算力落地提速</title>
+    <link>https://news.mydrivers.com/1/1177/1177163.htm</link>
+    <guid isPermaLink="false">259-7</guid>
+    <pubDate>Wed, 30 Dec 2026 22:43:00 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>国星宇航宣布「星算」计划 04 组九颗卫星完成出厂，太空算力部署进入新阶段。将算力节点部署到太空是算力基础设施的前沿探索方向，有助于构建天地一体化算力网络。</description>
+  </item>
+  <item>
+    <title>江西织密算力网，推动算力像水电一样即取即用</title>
+    <link>https://jx.ifeng.com/c/8zHQ7F7mZbg</link>
+    <guid isPermaLink="false">259-8</guid>
+    <pubDate>Wed, 30 Dec 2026 22:57:23 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>江西推进算力网络建设，目标是让算力随需可达、像水电一样即取即用。地方算力网建设加速，反映国内算力资源调度与普惠化正在从政策倡导走向区域落地。</description>
+  </item>
+  <item>
+    <title>北京开源芯片产业加速起势</title>
+    <link>https://xinwen.bjd.com.cn/content/s6b358368e4b0e42f8f04d1c1.html</link>
+    <guid isPermaLink="false">259-9</guid>
+    <pubDate>Wed, 30 Dec 2026 22:19:00 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>京报网报道，北京开源芯片产业正在加速起势，开源芯片生态建设取得进展。开源芯片被视为降低芯片设计门槛、构建自主生态的重要路径，北京的相关布局值得持续关注。</description>
+  </item>
+  <item>
+    <title>Easysearch 3.0.0 发布：升级 Lucene 10，增强 AI 搜索与向量检索</title>
+    <link>https://www.oschina.net/news/504664/easysearch-3-0-0-release</link>
+    <guid isPermaLink="false">259-10</guid>
+    <pubDate>Wed, 30 Dec 2026 10:55:49 +0000</pubDate>
+    <source>开源中国</source>
+    <description>INFINI Easysearch 3.0.0 正式发布，基于 Apache Lucene 10.5.2 构建，新增 OSQ HNSW、OSQ Disk 两种向量量化索引方案，并增强语义搜索、混合搜索与可搜索快照功能。国产搜索数据库在 AI 向量检索能力上持续追赶，为企业级 RAG 与语义检索场景提供更多选择。</description>
+  </item>
+  <item>
+    <title>英伟达开源 Agent 框架 nano-code2video，用代码生成可编辑 3D 场景</title>
+    <link>https://www.oschina.net/news/504665/nvidia-nanolize-code2video</link>
+    <guid isPermaLink="false">259-11</guid>
+    <pubDate>Wed, 30 Dec 2026 11:03:55 +0000</pubDate>
+    <source>开源中国</source>
+    <description>英伟达 LongAI 团队研究员陈玉康宣布开源 Agent 框架 nano-code2video，可通过代码生成可编辑的 3D 场景，源自研究项目 nanolize。该框架将智能体与代码生成结合用于 3D 内容创作，为视频与场景生成提供新思路。</description>
+  </item>
+  <item>
+    <title>deepin 27 前瞻：将操作系统打造为所有 Agent 的安全底座</title>
+    <link>https://www.oschina.net/news/504642</link>
+    <guid isPermaLink="false">259-12</guid>
+    <pubDate>Wed, 30 Dec 2026 01:43:14 +0000</pubDate>
+    <source>开源中国</source>
+    <description>开源中国介绍 deepin 27 的设计方向，其 AI 助手「小U同学」从 1.0 的问答、2.0 的文档与应用调用，演进到 3.0 的任务规划与执行。新版本聚焦窗口、文件、剪贴板等上下文可见性与跨模型任务稳定性，试图把操作系统做成 Agent 的安全底座。</description>
+  </item>
+  <item>
+    <title>Orcsy v0.46.2 发布：新增配置场景预设，完善 Runner 执行边界与 Windows 沙箱诊断</title>
+    <link>https://www.oschina.net/news/504645</link>
+    <guid isPermaLink="false">259-13</guid>
+    <pubDate>Wed, 30 Dec 2026 07:56:07 +0000</pubDate>
+    <source>开源中国</source>
+    <description>开源项目 Orcsy 发布 v0.46.2，这是一个基于 Python 的自托管多 Agent 任务编排系统，可将 Markdown 任务文件或代码平台 Issue 交给由 PM、架构师、前后端、QA 组成的 AI 开发小组在独立 git worktree 中完成开发与审查。新版本新增配置场景预设并完善执行边界与沙箱诊断。</description>
+  </item>
+  <item>
+    <title>开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI</title>
+    <link>https://www.oschina.net/news/504635</link>
+    <guid isPermaLink="false">259-14</guid>
+    <pubDate>Tue, 29 Dec 2026 14:02:53 +0000</pubDate>
+    <source>开源中国</source>
+    <description>MateOne v0.3.2 发布，可统一纳管 Claude Code、Codex、Gemini、Kimi 等 30 款 AI CLI 工具，并内置替代 IDEA、Navicat、SecureCRT、Postman、K8s 面板的全套研发面板。该工具针对多 AI 编程工具并存带来的环境与登录态管理痛点，提供一体化工作台方案。</description>
+  </item>
+  <item>
+    <title>B站「AI 无限竞技场」年度测评趋势：00 后创作者占比超五成</title>
+    <link>https://www.qbitai.com/2026/12/520088.html</link>
+    <guid isPermaLink="false">259-15</guid>
+    <pubDate>Wed, 30 Dec 2026 06:13:28 +0000</pubDate>
+    <source>量子位</source>
+    <description>B站「AI 无限竞技场」发布 2026 年 AI 测评趋势观察并升级模型测评榜单，数据显示 00 后创作者占比超过五成，生活兴趣类测评更受青睐。AI 测评内容创作者年轻化，反映 AI 工具正在向更广泛的普通用户群体渗透。</description>
+  </item>
+  <item>
+    <title>美芯晟回应人形机器人话题：灵巧手采用磁编码器与驱控一体电机驱动芯片一体化方案</title>
+    <link>https://stock.stockstar.com/RB2026123100007661.shtml</link>
+    <guid isPermaLink="false">259-16</guid>
+    <pubDate>Wed, 30 Dec 2026 23:05:34 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>美芯晟 12 月 30 日回应人形机器人相关话题，表示其灵巧手方案采用磁编码器与驱控一体电机驱动芯片配套形成一体化方案。人形机器人核心零部件国产化持续推进，芯片厂商正切入灵巧手等关键环节。</description>
+  </item>
+  <item>
+    <title>超颖电子拟再投 70 亿押注泰国，AI PCB 景气周期下负重扩产</title>
+    <link>https://www.tmtpost.com/8258587.html</link>
+    <guid isPermaLink="false">259-17</guid>
+    <pubDate>Wed, 30 Dec 2026 13:22:24 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>钛媒体报道，超颖电子拟再豪掷 70 亿元在泰国扩产，押注 AI PCB 景气周期，但公司 2026 年前三季度亏损 1.49 亿元，扩产红利与财务压力并行。AI 服务器需求带动 PCB 产业链扩产，但高投入也带来财务风险。</description>
+  </item>
+  <item>
+    <title>行云科技战略投资 Video Rebirth，合作推理算力及模型服务</title>
+    <link>https://wap.eastmoney.com/a/202612303968190820.html</link>
+    <guid isPermaLink="false">259-18</guid>
+    <pubDate>Wed, 30 Dec 2026 11:45:21 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>行云科技宣布战略投资 Video Rebirth，双方将在推理算力及模型服务领域展开合作。算力服务商与视频生成模型公司的合作，反映推理算力需求正随多模态应用增长而上升。</description>
+  </item>
   <item>
     <title>摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训</title>
     <link>https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC</link>
@@ -339,149 +483,5 @@
     <pubDate>Wed, 30 Dec 2026 21:40:00 +0000</pubDate>
     <source>Google News 英文</source>
     <description>据 CBS News 报道，一项新法律将自 1 月 1 日起禁止向中国销售先进 AI 芯片。该禁令进一步收紧了对华高端算力出口，将直接影响 Nvidia 等芯片厂商的中国业务与全球供应链布局。</description>
-  </item>
-  <item>
-    <title>华为警告 AI 芯片供应将限制销售，国产内存或覆盖 200 万颗中的 80 万颗</title>
-    <link>https://www.techtimes.com/articles/333178/20261230/huawei-ai-chip-supply-will-limit-sales-chairman-warns-china-memory-may-cover-800000-2-million.htm</link>
-    <guid isPermaLink="false">256-7</guid>
-    <pubDate>Wed, 30 Dec 2026 22:04:06 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>华为董事长警告称，AI 芯片供应不足将限制其销售规模；报道同时指出中国国产内存可能覆盖 200 万颗需求中的 80 万颗。这反映出在出口管制背景下，中国 AI 算力供应链仍存在明显缺口。</description>
-  </item>
-  <item>
-    <title>多州新年出台 AI 新规，聚焦实验室安全、聊天机器人与自动化医疗决策</title>
-    <link>https://broadbandbreakfast.com/new-year-new-ai-rules-states-target-lab-safety-chatbots-and-automated-health-decisions/</link>
-    <guid isPermaLink="false">256-8</guid>
-    <pubDate>Wed, 30 Dec 2026 21:24:11 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>据 Broadband Breakfast 报道，美国多个州将在新年推出 AI 监管新规，重点覆盖 AI 实验室安全、聊天机器人以及自动化医疗决策等场景。州级立法先行，填补了联邦规则尚未落地的空白。</description>
-  </item>
-  <item>
-    <title>为何 Anthropic 是一家糟糕的公司</title>
-    <link>https://osano.ai/words/anthropic-is-evil</link>
-    <guid isPermaLink="false">256-9</guid>
-    <pubDate>Tue, 29 Dec 2026 18:35:08 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>一篇批评 Anthropic 的文章在 Hacker News 获得 775 分与 362 条评论，成为当日最热讨论之一。文章围绕 Anthropic 的商业模式与安全叙事展开质疑，与近期 Claude 系列模型的争议形成呼应。</description>
-  </item>
-  <item>
-    <title>Claude 5.6 是否禁止了家谱研究？</title>
-    <link>https://imgur.com/a/3YQon9a</link>
-    <guid isPermaLink="false">256-10</guid>
-    <pubDate>Wed, 30 Dec 2026 19:13:52 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>有用户在 Hacker News 反映，Claude 5.6 的新「安全防护」阻止了其进行家谱与祖先健康特征研究，引发 88 条评论讨论。该案例是模型安全策略误伤正常研究用途的又一例证。</description>
-  </item>
-  <item>
-    <title>Meta 对外描绘 AI 乐观图景，首席 AI 官私下却另有说法</title>
-    <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture</link>
-    <guid isPermaLink="false">256-11</guid>
-    <pubDate>Wed, 30 Dec 2026 00:02:26 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>TechCrunch 报道称，Meta 首席 AI 官 Alexandr Wang 在私下场合对 AI 进展的描述与公司公开宣传的乐观叙事存在明显落差。报道暗示 Meta 在 AI 能力与商业化进度上对外沟通与内部认知不一致。</description>
-  </item>
-  <item>
-    <title>2026 年：AI 攻破一切的一年</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
-    <guid isPermaLink="false">256-12</guid>
-    <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>The Verge 回顾称，2026 年从 4 月起 AI 网络安全事件几乎每月甚至每周都有新披露，涉及 Hugging Face、OpenAI、Anthropic 等多家机构。文章将这一年定性为 AI 安全灾难频发之年，并关注试图阻止这些事件的人群。</description>
-  </item>
-  <item>
-    <title>WoRV-0：基于模拟演示、具备记忆与推理的原生机器人控制模型</title>
-    <link>https://arxiv.org/abs/2612.47164v1</link>
-    <guid isPermaLink="false">256-13</guid>
-    <pubDate>Tue, 29 Dec 2026 18:51:40 +0000</pubDate>
-    <source>arXiv 论文</source>
-    <description>arXiv 论文提出紧凑型 9B 视觉语言模型 WoRV-0，在模拟环境中训练以记忆、推理并控制机器人。论文指出，在 RoboMME 基准上 GPT-6 Astra 零样本成功率达 92.1%，而三个开源机器人控制模型仅 2.6%–18.5%，WoRV-0 试图缩小这一差距。</description>
-  </item>
-  <item>
-    <title>PixelWorld：通过像素编程实现物理一致的视频生成</title>
-    <link>https://arxiv.org/abs/2612.47147v1</link>
-    <guid isPermaLink="false">256-14</guid>
-    <pubDate>Tue, 29 Dec 2026 18:44:12 +0000</pubDate>
-    <source>arXiv 论文</source>
-    <description>arXiv 论文提出 PixelWorld，利用 LLM 编写代码同时建模场景物理动态并直接输出 RGB 帧，以解决视频生成器物理一致性不足的问题。该方法绕开传统 3D 模拟与扩散渲染解耦带来的几何失真与运动偏移。</description>
-  </item>
-  <item>
-    <title>Toner：利用输入几何改进 Muon 与 AdamW 优化器</title>
-    <link>https://arxiv.org/abs/2612.47176v1</link>
-    <guid isPermaLink="false">256-15</guid>
-    <pubDate>Tue, 29 Dec 2026 18:55:38 +0000</pubDate>
-    <source>arXiv 论文</source>
-    <description>arXiv 论文指出 Transformer 层输入存在强各向异性，而 Muon、AdamW 等预训练优化器未显式考虑这一几何特性。作者提出轻量级预处理规则 Toner，利用每层输入的运行二阶矩在变换坐标中构造更新，再映射回原权重。</description>
-  </item>
-  <item>
-    <title>PlayStation 被曝已用个人数据训练 AI 数月</title>
-    <link>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</link>
-    <guid isPermaLink="false">256-16</guid>
-    <pubDate>Tue, 29 Dec 2026 13:57:14 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>The Verge 报道称，Sony 可能已利用从 PlayStation 账户自动收集的个人数据训练 AI 系统数月，而直到上周才通过隐私政策更新通知用户。更新后的政策允许 Sony 将用户数据用于 AI 训练。</description>
-  </item>
-  <item>
-    <title>Google 再度下架 Pixel 上曾大力宣传的 AI 功能</title>
-    <link>https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</link>
-    <guid isPermaLink="false">256-17</guid>
-    <pubDate>Wed, 30 Dec 2026 11:00:48 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>The Verge 报道，Google 将自 1 月 31 日起从 Pixel 10 与 Pixel 11 的相机应用中移除 Camera Coach 功能。该功能去年随 Pixel 10 首发时曾被重点宣传，此次下架是 Google 近期又一次撤回 AI 功能的案例。</description>
-  </item>
-  <item>
-    <title>AI 智能体正以全新方式摧毁在线隐私</title>
-    <link>https://www.wired.com/story/expired-tired-wired-ai-agents-privacy</link>
-    <guid isPermaLink="false">256-18</guid>
-    <pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
-    <source>Wired AI</source>
-    <description>Wired 报道指出，当用户让 AI 智能体代为处理生活事务时，智能体会接触并聚合大量个人数据，其隐私风险远超传统定向广告。文章认为智能体时代需要新的隐私保护框架。</description>
-  </item>
-  <item>
-    <title>谷歌 AI 芯片产量明年或追平英伟达，Meta 已同意大笔 TPU 算力订单</title>
-    <link>https://www.ithome.com/1/049/442.htm</link>
-    <guid isPermaLink="false">255-1</guid>
-    <pubDate>Tue, 29 Dec 2026 23:03:39 +0000</pubDate>
-    <source>IT之家</source>
-    <description>据路透社报道，谷歌正扩大自研 TPU 对外销售，预计明年在台积电等代工厂的新品产量将与英伟达大致持平；Meta 已同意从谷歌与黑石合资的 Crux AI 租下 2027 年大部分 TPU 算力。多家媒体报道称，越来越多企业开始考虑 AMD 和谷歌的备选方案，对 CUDA 的依赖度下降。</description>
-  </item>
-  <item>
-    <title>谷歌 Gemini 4 测试环境遭入侵，Carbon 与 Hydrogen 部分模型代码被窃取</title>
-    <link>https://www.ithome.com/1/049/424.htm</link>
-    <guid isPermaLink="false">255-2</guid>
-    <pubDate>Tue, 29 Dec 2026 14:29:02 +0000</pubDate>
-    <source>IT之家</source>
-    <description>谷歌披露 12 月 24 日至 25 日遭遇网络入侵，攻击者利用员工凭证漏洞访问托管 Gemini 模型的独立云端测试环境，获取 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本代码副本。谷歌称未发现模型被篡改或客户、训练数据被访问，正配合执法部门调查，FBI 已介入。</description>
-  </item>
-  <item>
-    <title>字节跳动发布 SeedWorld 世界模型，支持 4D 场景构建与多视角生成</title>
-    <link>https://www.ithome.com/1/049/429.htm</link>
-    <guid isPermaLink="false">255-3</guid>
-    <pubDate>Tue, 29 Dec 2026 14:53:54 +0000</pubDate>
-    <source>IT之家</source>
-    <description>字节跳动正式推出 SeedWorld 世界模型，探索可编程世界模型新范式，支持通过文本、图片、视频、草图和三维几何体创建世界，并可串联静态场景形成随时间变化的 4D 世界。官方称该模型在物理预测、视听物理、相机控制、交互导航和长时模拟等多项公开基准测试中取得最佳成绩。</description>
-  </item>
-  <item>
-    <title>蔚来 Banyan 榕 4.0.0 开启推送，世界模型 NWM 3.0 正式上车</title>
-    <link>https://www.ithome.com/1/049/428.htm</link>
-    <guid isPermaLink="false">255-4</guid>
-    <pubDate>Tue, 29 Dec 2026 14:47:58 +0000</pubDate>
-    <source>IT之家</source>
-    <description>蔚来 Banyan 榕 4.0.0 CN 版本开始分批推送，新增及优化功能超 40 项，辅助驾驶架构全面切换至世界模型 NWM 3.0。NWM 3.0 引入 Tubelet 时空联合编码与 4D 时空压缩，端侧注意力计算资源降低 36 倍，底盘控制时延降低 78%，复杂场景人工接管频次降低约 40%。</description>
-  </item>
-  <item>
-    <title>马斯克、奥尔特曼等五大 AI 巨头掌门人明年 2 月赴美国国会就 AI 安全作证</title>
-    <link>https://www.ithome.com/1/049/449.htm</link>
-    <guid isPermaLink="false">255-5</guid>
-    <pubDate>Tue, 29 Dec 2026 23:31:46 +0000</pubDate>
-    <source>IT之家</source>
-    <description>OpenAI、Anthropic、Alphabet、Meta 和 SpaceX 五家企业的 CEO 将于 2027 年 2 月 9 日出席美国众议院能源与商务委员会听证会，就 AI 技术安全问题作证。委员会主席帕隆表示已准备好出台严格且具有法律约束力的安全标准，五人均在未收到传票的情况下同意出席。</description>
-  </item>
-  <item>
-    <title>国产芯片厂商新品对标英伟达，宣称支撑万亿参数模型训练</title>
-    <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE52TTlxaTRXSlFKNGV4SV9kQWtmQjB6V0tsX2FJQ2dGdW9SZENtbng3dXNJekYxRDNObXF2aEJiLU56bVU4VDJmS1d1TFBjdDFoSTlaRmtYRDhZN0lxRnRxbA?oc=5</link>
-    <guid isPermaLink="false">255-6</guid>
-    <pubDate>Tue, 29 Dec 2026 15:15:59 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>国产芯片厂商发布新品，卖点直接对标英伟达，宣称可支撑万亿参数规模的大模型训练。在英伟达供应紧张与出口管制背景下，国产算力芯片正加速向大模型训练场景渗透。</description>
   </item>
 </channel></rss>
