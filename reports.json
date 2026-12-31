@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:31:12.177711",
+ "generated_at": "2026-12-31T08:01:30.295622",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 258,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2026-12-31",
+   "created_at": "2026-12-31T00:01:29.306348+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2026-12-31/news_daily_cn-080129.html"
+  },
   {
    "id": 257,
    "task": "news_daily",
@@ -2262,6 +2271,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+   "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC",
+   "source": "InfoQ 中文",
+   "summary": "摩尔线程发布旗舰 GPU S6000，在 DeepSeek 模型上实现 480 Token/s 的推理性能，并已启动万亿参数科学模型的训练。这是国产 GPU 在训练与推理两端同时取得进展的标志性事件，配合“国芯训国模”倡议，国产算力生态正从适配走向深度协同。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-30T20:30:14+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "智谱等国产大模型企业推进国产芯片适配，近期将有好消息发布",
+   "url": "https://www.ithome.com/1/050/053.htm",
+   "source": "IT之家",
+   "summary": "据央视“玉渊潭天”报道，智谱等国产大模型企业正在推进国产芯片适配并在实际模型开发中取得成效，近期将有好消息发布。行业数据显示国产 AI 芯片市场份额已从约六成升至预计 80% 以上，中国首个全国产十万卡 AI 超集群已落成并接入国家超算互联网。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 5,
+   "published": "2026-12-30T15:05:16+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "阿里发布新一代语音模型 Qwen-Audio-4，语音合成登顶全球第一",
+   "url": "https://www.qbitai.com/2026/12/520085.html",
+   "source": "量子位",
+   "summary": "阿里发布全新一代语音模型 Qwen-Audio-4 系列，其语音合成能力登顶全球第一。这是阿里在 Qwen 多模态体系上的又一次迭代，进一步巩固国产语音模型在国际榜单上的竞争力。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 5,
+   "published": "2026-12-30T06:06:28+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "小米发布 Xiaomi-Robotics-2，面向真实世界的通用机器人基座模型",
+   "url": "https://www.qbitai.com/2026/12/520099.html",
+   "source": "量子位",
+   "summary": "小米发布国内首个“真实场景开箱即用”的通用机器人基座模型 Xiaomi-Robotics-2，面向真实世界环境。该模型定位为机器人基座，强调在真实场景中的直接可用性，而非实验室演示。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 5,
+   "published": "2026-12-30T07:52:09+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "阿里发布图像模型 Qwen-Image-3.5，获 Arena 三大图像榜单国产模型最高分",
+   "url": "https://finance.eastmoney.com/a/202612303968065890.html",
+   "source": "Google News 中文",
+   "summary": "阿里发布图像模型 Qwen-Image-3.5，在 Arena 三大图像榜单上取得国产模型最高分。这是阿里在图像生成领域的又一次迭代，与 Qwen-Audio-4 同日发布，显示其多模态模型矩阵正在密集更新。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 4,
+   "published": "2026-12-30T09:34:05+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "谷歌承认云端测试环境被入侵，两款 Gemini 4 模型代码在圣诞期间被窃",
+   "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+   "source": "开源中国",
+   "summary": "谷歌发布公告称，12 月 24 日和 25 日旗下一个托管 Gemini 模型的独立云端测试环境被入侵，攻击者利用员工身份凭证漏洞取得 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型的代码副本。谷歌表示尚未发现模型被篡改或客户数据、训练数据受影响，FBI 已介入调查。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 5,
+   "published": "2026-12-30T11:22:10+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "Anthropic 也发现并挫败类似入侵企图，暂未发现数据被盗",
+   "url": "https://www.ithome.com/1/050/069.htm",
+   "source": "IT之家",
+   "summary": "继谷歌披露 Gemini 4 模型代码失窃后，路透社援引知情人士称 Anthropic 也发现并挫败了多起类似入侵企图，经排查源代码、客户和员工数据、模型及模型权重均未受影响。目前尚无法确认入侵谷歌和试图入侵 Anthropic 的是否为同一攻击者。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 4,
+   "published": "2026-12-30T23:05:16+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "元点机器人达成全球首个 5000 台消费级人形机器人量产交付",
+   "url": "https://www.qbitai.com/2026/12/520116.html",
+   "source": "量子位",
+   "summary": "乐享科技旗下元点机器人在苏州举行 M1 人形机器人 5000 台量产下线交付仪式，并全球首度开放消费级人形机器人量产工厂。这是消费级人形机器人首次达到 5000 台量级的量产交付。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-30T10:13:28+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "蚂蚁灵波融资 60 亿元，机器人大脑能否成为独立生意",
+   "url": "https://www.tmtpost.com/8257217.html",
+   "source": "钛媒体",
+   "summary": "在具身智能融资整体降温的背景下，蚂蚁灵波完成 60 亿元融资，聚焦机器人大脑方向。报道探讨了机器人大脑作为独立商业模式的可行性，以及其在具身智能产业链中的位置。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-30T10:28:31+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "高德发布具身仿真平台 ABot-Sim 0，真机补拣货成功率超 90%",
+   "url": "https://www.qbitai.com/2026/12/520106.html",
+   "source": "量子位",
+   "summary": "阿里巴巴旗下高德发布具身仿真平台 ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超过 90%。该平台面向具身智能的训练与仿真需求，强调从仿真到真机的迁移效果。",
+   "why": null,
+   "category": "具身智能",
+   "heat": 4,
+   "published": "2026-12-30T08:09:17+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "国产 GPU 高光时刻：纯国产晶圆，10 余款新品齐发，开发者突破 100 万",
+   "url": "https://www.qbitai.com/2026/12/520127.html",
+   "source": "量子位",
+   "summary": "国产 GPU 厂商集中发布 10 余款新品，并展示纯国产晶圆，开发者数量突破 100 万。报道将这一节点称为国产 GPU 的高光时刻，反映国产算力生态在硬件与开发者两端同步扩张。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2026-12-30T11:51:56+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "摩尔线程发布 96GB 显存新游戏显卡，瞄准的仍是 AI",
+   "url": "https://www.ifanr.com/1705261",
+   "source": "爱范儿",
+   "summary": "摩尔线程发布一款配备 96GB 显存的新游戏显卡，但产品定位仍瞄准 AI 场景。大显存配置使其更适合本地大模型推理与训练需求，而非单纯游戏用途。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-29T07:00:11+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "面壁智能 MiniCPM-o 5.5 实测：边看、边听、边说、边干活",
+   "url": "https://www.ifanr.com/1705424",
+   "source": "爱范儿",
+   "summary": "面壁智能发布 MiniCPM-o 5.5，支持实时交互，可同时进行视觉观察、语音输入输出与任务执行。实测显示该模型在端侧实时多模态交互上有明显进展，属于国产实时交互 AI 的新玩法。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 3,
+   "published": "2026-12-30T09:41:53+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "浙大等只改约 1000 个参数，将 Qwen3.5 重复作答率从 86.6% 降至 2.1%",
+   "url": "https://www.oschina.net/doc/879",
+   "source": "开源中国",
+   "summary": "浙江大学、上海科技大学与 MaxLoop AI 等机构的研究者让智能体分析模型行为并编写程序直接修改权重，在 Qwen3.5 系列上进行了 48 次条件匹配的编辑实验，仅改动约 1000 个参数就将重复作答率从 86.6% 降至 2.1%。",
+   "why": null,
+   "category": "AI 研究",
+   "heat": 3,
+   "published": "2026-12-30T07:57:24+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "紫光股份回应 AI 算力话题：全系列单芯片 102.4T 智算交换机引入 CPO/NPO 技术",
+   "url": "https://stock.stockstar.com/RB2026123100007676.shtml",
+   "source": "Google News 中文",
+   "summary": "紫光股份回应 AI 算力话题，称全系列单芯片 102.4T 智算交换机引入 CPO/NPO 等光互连技术。高带宽交换机是 AI 集群网络的关键环节，CPO/NPO 的引入指向更低功耗与更高密度的互连方案。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-30T23:06:23+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "七部门部署融通三年行动，账期与算力成中小企业关键切口",
+   "url": "http://news.10jqka.com.cn/20261231/c683449666.shtml",
+   "source": "Google News 中文",
+   "summary": "七部门部署融通三年行动，将账期与算力作为支持中小企业的关键切口。政策层面同时关注企业现金流与 AI 算力获取能力，指向中小企业数字化转型的现实障碍。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 3,
+   "published": "2026-12-30T23:43:51+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "AI 阅片写报告测试基准在沪发布",
+   "url": "https://k.sina.com.cn/article_5953190046_162d6789e0670404p7.html",
+   "source": "Google News 中文",
+   "summary": "AI 阅片写报告测试基准在上海发布，面向医学影像 AI 的阅片与报告生成能力评估。该基准的推出为医疗 AI 产品的性能比较提供了统一标尺。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-30T18:20:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "周鸿祎：未来网络攻击数量或增十倍以上，支付行业须转向智能体自主作战",
+   "url": "https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka",
+   "source": "InfoQ 中文",
+   "summary": "周鸿祎表示未来网络攻击数量可能增长十倍以上，支付行业须从“人看告警”转向智能体自主作战。这一判断将 AI 智能体定位为安全运营的核心执行者，而非辅助工具。",
+   "why": null,
+   "category": "AI 安全",
+   "heat": 3,
+   "published": "2026-12-30T18:15:58+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 19,
+   "title": "理想汽车旗下马赫心科技获 2 亿元追加投资，将不再为全资附属公司",
+   "url": "https://www.ithome.com/1/050/072.htm",
+   "source": "IT之家",
+   "summary": "理想汽车公告称，杭州经韬以 2 亿元认购旗下芯片及域控制器业务平台马赫心科技的额外新增注册资本，占扩大后注册资本约 1.19%。认购完成后马赫心科技将不再为理想汽车全资附属公司，未行使的 3 亿元认购权已失效。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-30T23:24:53+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 20,
+   "title": "三星电子四季度股价累计下跌 34%，创 26 年来最大单季跌幅",
+   "url": "https://www.ithome.com/1/050/054.htm",
+   "source": "IT之家",
+   "summary": "受市场对 AI 前景担忧加剧影响，三星电子第四季度股价累计下跌 34%，创 26 年来最大单季跌幅，SK 海力士同期下跌 2.9%，创 2008 年以来最大单季跌幅。投资者关注焦点已转向芯片价格走弱与 AI 基础设施建设放缓的风险。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2026-12-30T15:05:47+00:00"
+  },
   {
    "task": "news_daily",
    "rank": 1,
