@@ -3,7 +3,167 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Fri, 01 Jan 2027 08:01:14 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 08:02:24 +0000</lastBuildDate>
+  <item>
+    <title>字节跳动推出 SeedWorld 世界模型，孙天祥接手百度半年将推首个万亿参数模型</title>
+    <link>https://www.leiphone.com/category/zaobao/CVEIcGS9TJb1sF3E.html</link>
+    <guid isPermaLink="false">263-1</guid>
+    <pubDate>Thu, 31 Dec 2026 10:02:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>字节跳动发布 SeedWorld 世界模型，加入国内世界模型竞赛；百度在孙天祥接手半年后，计划推出首个万亿参数模型。同期豆包发言人披露，2024 年已将国产芯片用于豆包大规模推理。</description>
+  </item>
+  <item>
+    <title>中国拟立 AI 法，大厂迎来新考验</title>
+    <link>https://www.tmtpost.com/8259269.html</link>
+    <guid isPermaLink="false">263-2</guid>
+    <pubDate>Thu, 31 Dec 2026 10:27:59 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>中国正在推进人工智能专门立法，监管框架将从部门规章上升至法律层级，对头部大厂的模型训练、数据使用与内容责任提出更高要求。多家媒体将其视为国内 AI 治理进入新阶段的标志。</description>
+  </item>
+  <item>
+    <title>马斯克被曝秘密蒸馏 Claude 超一年遭封禁；豆包称 2024 年已用国产卡做大规模推理；华为 2026 年收入预计破万亿</title>
+    <link>https://www.leiphone.com/category/zaobao/LsTLHeguNxwlWoid.html</link>
+    <guid isPermaLink="false">263-3</guid>
+    <pubDate>Thu, 31 Dec 2026 10:11:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>据外媒报道，SpaceX 工程师过去一年多持续用 Anthropic 的 Claude 输出训练 Grok，被发现后相关访问权限被切断，涉及数百名员工。同一汇编还披露豆包 2024 年已将国产芯片用于大规模推理，以及华为 2026 年销售收入预计超万亿元。</description>
+  </item>
+  <item>
+    <title>SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」</title>
+    <link>https://www.oschina.net/news/504675</link>
+    <guid isPermaLink="false">263-4</guid>
+    <pubDate>Thu, 31 Dec 2026 04:08:47 +0000</pubDate>
+    <source>开源中国</source>
+    <description>《纽约时报》调查报道称，SpaceX 工程师和数据标注团队长期将 Grok 输出与 Anthropic 模型答案对比，有时直接导入 Claude 答案，被 Anthropic 发现后封禁访问权限。马斯克回应称是己方主动停用。</description>
+  </item>
+  <item>
+    <title>阿里巴巴推出 Qwen 系列新款模型</title>
+    <link>https://sspai.com/post/121983</link>
+    <guid isPermaLink="false">263-5</guid>
+    <pubDate>Thu, 31 Dec 2026 00:41:56 +0000</pubDate>
+    <source>少数派</source>
+    <description>阿里巴巴发布 Qwen 系列新款模型，延续其在开源与商用双线推进的策略。同期 deepin 27 正式版发布，Pixel 系列将移除 AI 拍摄指导功能。</description>
+  </item>
+  <item>
+    <title>百度智能云发布新一代多模态大模型，主打智能推理与开发效率</title>
+    <link>https://intl.cloud.baidu.com/zh/article/9123215</link>
+    <guid isPermaLink="false">263-6</guid>
+    <pubDate>Thu, 31 Dec 2026 15:50:45 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>百度智能云推出新一代多模态大模型，官方称在智能推理与开发效率两方面实现突破。该发布与百度筹备万亿参数模型的节奏相呼应。</description>
+  </item>
+  <item>
+    <title>龙芯中科回应具身智能话题：电机驱动芯片与 2K3000 等产品配套使用</title>
+    <link>https://stock.stockstar.com/RB2027010100003075.shtml</link>
+    <guid isPermaLink="false">263-7</guid>
+    <pubDate>Thu, 31 Dec 2026 23:04:35 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>龙芯中科 12 月 31 日就具身智能话题作出回应，提出以电机驱动芯片与 2K3000 等产品配套使用的思路。公司正将通用处理器能力向机器人执行端延伸。</description>
+  </item>
+  <item>
+    <title>中石科技回应 AI 算力话题：TIM 产品送样验证有序推进</title>
+    <link>https://stock.stockstar.com/RB2027010100003101.shtml</link>
+    <guid isPermaLink="false">263-8</guid>
+    <pubDate>Thu, 31 Dec 2026 23:06:15 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>中石科技 12 月 31 日回应 AI 算力相关提问，称导热界面材料（TIM）产品送样验证正有序推进。随着 AI 芯片功耗攀升，散热材料成为算力基础设施的配套环节。</description>
+  </item>
+  <item>
+    <title>机构调研：某公司与华为昇腾深化合作，算力集群三季度起已贡献收入</title>
+    <link>https://wap.eastmoney.com/a/202612313969222947.html</link>
+    <guid isPermaLink="false">263-9</guid>
+    <pubDate>Thu, 31 Dec 2026 18:10:19 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>机构调研信息显示，一家华为概念工业互联网公司与华为昇腾深化合作，其算力集群业务自三季度起已开始贡献收入。昇腾生态的商用落地正在从试点走向规模化。</description>
+  </item>
+  <item>
+    <title>新一代医学影像长程智能体测试基准发布，为影像 AI「长程思考」立标尺</title>
+    <link>https://www.stdaily.com/web/gdxw/2026-12/31/content_639380.html</link>
+    <guid isPermaLink="false">263-10</guid>
+    <pubDate>Thu, 31 Dec 2026 12:48:42 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>国内发布新一代医学影像长程智能体测试基准，用于评估影像 AI 在多步骤、长链条推理任务中的表现。该基准填补了医学影像智能体评测的空白。</description>
+  </item>
+  <item>
+    <title>10 亿元专项授信发布，2026 珠海人工智能 OPC 创业大赛收官</title>
+    <link>https://pub-zhtb.hizh.cn/a/202612/31/AP6b364bece4b04dcf5c132695.html</link>
+    <guid isPermaLink="false">263-11</guid>
+    <pubDate>Thu, 31 Dec 2026 12:34:00 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>2026 珠海人工智能 OPC 创业大赛收官，同期发布 10 亿元专项授信，用于支持参赛及本地 AI 创业项目。地方以金融工具加赛事的方式招引 AI 企业。</description>
+  </item>
+  <item>
+    <title>实测 MAGI-2.5：Agent 导演让 AI 自主完成跨年动画制作</title>
+    <link>https://www.ifanr.com/1705670</link>
+    <guid isPermaLink="false">263-12</guid>
+    <pubDate>Thu, 31 Dec 2026 06:27:24 +0000</pubDate>
+    <source>爱范儿</source>
+    <description>爱范儿实测 MAGI-2.5，展示由 Agent 担任导演、自主完成分镜与生成的跨年动画制作流程。测试显示创意环节的介入程度明显降低。</description>
+  </item>
+  <item>
+    <title>六角未来提出 VisionCoder，以三维物体重建增强多模态模型物理理解</title>
+    <link>https://www.oschina.net/doc/887</link>
+    <guid isPermaLink="false">263-13</guid>
+    <pubDate>Thu, 31 Dec 2026 08:30:57 +0000</pubDate>
+    <source>开源中国</source>
+    <description>六角未来团队提出 VisionCoder，将物体可动部件与受力过程转化为编程任务，让模型生成可在 MuJoCo 中运行的仿真程序。该方法用于提升多模态模型对物理世界的理解。</description>
+  </item>
+  <item>
+    <title>悉尼大学等实测 8 款模型：AI 为何编造不存在的 Python 接口</title>
+    <link>https://www.oschina.net/doc/888</link>
+    <guid isPermaLink="false">263-14</guid>
+    <pubDate>Thu, 31 Dec 2026 09:03:29 +0000</pubDate>
+    <source>开源中国</source>
+    <description>悉尼大学与澳大利亚联邦科学与工业研究组织 Data61 在 Impossible Requests 项目中收集易诱发错误的编程请求，实测 8 款模型。研究发现编程助手在条件冲突时倾向编造看似合理却无法调用的接口。</description>
+  </item>
+  <item>
+    <title>龙蜥社区推动 Agent 进入操作系统层</title>
+    <link>https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI</link>
+    <guid isPermaLink="false">263-15</guid>
+    <pubDate>Thu, 31 Dec 2026 16:30:43 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>龙蜥社区阐述将 Agent 能力下沉至操作系统层的思路，重点解决 Agent 与系统资源调度、权限管理的协同问题。这被视为国产操作系统面向 AI 时代的一次架构调整。</description>
+  </item>
+  <item>
+    <title>腾讯云专家谈 AI 时代攻防失衡：黑客已用上 Agent，企业仍跑着 20 年前的代码</title>
+    <link>https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg</link>
+    <guid isPermaLink="false">263-16</guid>
+    <pubDate>Thu, 31 Dec 2026 14:48:57 +0000</pubDate>
+    <source>InfoQ 中文</source>
+    <description>腾讯云专家指出，攻击方已开始使用 Agent 自动化挖掘与利用漏洞，而大量企业仍在运行二十年前的遗留系统，攻防能力差距被 AI 放大。</description>
+  </item>
+  <item>
+    <title>网络攻击一个月内波及美国五州，弗吉尼亚州宣布进入紧急状态</title>
+    <link>https://www.ithome.com/1/050/680.htm</link>
+    <guid isPermaLink="false">263-17</guid>
+    <pubDate>Thu, 31 Dec 2026 23:45:46 +0000</pubDate>
+    <source>IT之家</source>
+    <description>美国弗吉尼亚州社会服务与野生动物管理部门遭网络攻击，州长宣布全州进入紧急状态，此前马里兰、密苏里、堪萨斯和怀俄明四州已在 12 月宣布紧急状态。官方称 AI 技术使攻击速度与规模明显扩大。</description>
+  </item>
+  <item>
+    <title>研究人员警告全球 3.5 亿部 iPhone 面临漏洞利用工具威胁</title>
+    <link>https://www.ithome.com/1/050/674.htm</link>
+    <guid isPermaLink="false">263-18</guid>
+    <pubDate>Thu, 31 Dec 2026 23:10:46 +0000</pubDate>
+    <source>IT之家</source>
+    <description>iVerify 与 Report URI 研究人员警告，黑客正加紧开发名为 d0wnp0ur 的漏洞利用工具包，尝试串联两个近期漏洞，可能影响全球约 3.5 亿部 iPhone。研究指出开放且缺乏安全限制的大模型降低了攻击门槛。</description>
+  </item>
+  <item>
+    <title>吉利银河 App 充电页面被发现有「豆包 AI 生成」水印</title>
+    <link>https://www.ithome.com/1/050/660.htm</link>
+    <guid isPermaLink="false">263-19</guid>
+    <pubDate>Thu, 31 Dec 2026 14:22:51 +0000</pubDate>
+    <source>IT之家</source>
+    <description>网友发现吉利银河 App 充电桩控制页面的车辆示意图右下角带有「豆包 AI 生成」字样，引发对车企使用 AI 生成设计素材的讨论。部分用户称更新后水印已消失，吉利方面暂未回应。</description>
+  </item>
+  <item>
+    <title>400 台机器人「洗」出具身智能分水岭：干中学时代开启</title>
+    <link>https://www.tmtpost.com/8258722.html</link>
+    <guid isPermaLink="false">263-20</guid>
+    <pubDate>Thu, 31 Dec 2026 10:02:00 +0000</pubDate>
+    <source>钛媒体</source>
+    <description>钛媒体报道称，400 台机器人投入实际作业场景，通过「干中学」积累数据，被视为具身智能从演示走向规模化的分水岭。数据获取方式正从遥操作转向真实场景作业。</description>
+  </item>
   <item>
     <title>华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s</title>
     <link>https://www.ithome.com/1/050/668.htm</link>
@@ -323,165 +483,5 @@
     <pubDate>Thu, 31 Dec 2026 18:35:42 +0000</pubDate>
     <source>Hacker News</source>
     <description>River.ai 发布 River-1-Base，参数量达 2.66 万亿，并以开放权重形式提供。该规模在开放权重模型中处于前列，HN 讨论集中在训练成本、推理部署门槛与许可条款。</description>
-  </item>
-  <item>
-    <title>FBI 调查谷歌 Gemini 代码被窃案</title>
-    <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
-    <guid isPermaLink="false">260-3</guid>
-    <pubDate>Wed, 30 Dec 2026 14:28:47 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>据《金融时报》报道，FBI 正在调查针对谷歌的网络攻击，黑客窃取了两款近期发布的 Gemini 模型的代码。谷歌正配合调查，但被盗范围尚未完全披露，多家媒体跟进报道。</description>
-  </item>
-  <item>
-    <title>英伟达拟向三星电机投资 68 亿美元扩产 AI 芯片基板</title>
-    <link>https://news.google.com/rss/articles/CBMie0FVX3lxTFA4UUxyMl8zZGF5bU0xRGVnWFVYaDE5aW90eVdidV90Qmo3cGJ2RWpOQWdySXlPZGpvY3NqZjM4UlJXeW9Ia1YzLWlLU2JhcUdVRjI5TXBHLS01NVhPanZjeGMtSEZibzdJaHRIOXp0czBQSEVTQkJlQm9LMA?oc=5</link>
-    <guid isPermaLink="false">260-4</guid>
-    <pubDate>Thu, 31 Dec 2026 18:55:38 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>英伟达计划向三星电机投资 68 亿美元，用于 AI 芯片封装基板的产能扩张。基板是高端 GPU 封装的关键瓶颈环节，此举意在锁定上游供应。</description>
-  </item>
-  <item>
-    <title>Anthropic 股价下跌：CEO 强调安全优先，马斯克发布 Grok 5 beta</title>
-    <link>https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html</link>
-    <guid isPermaLink="false">260-5</guid>
-    <pubDate>Thu, 31 Dec 2026 15:51:17 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>Anthropic 股价因 CEO 公开将安全置于优先位置而走低，同期马斯克发布 Grok 5 beta。市场将两者并置解读为安全叙事与产品节奏之间的张力。</description>
-  </item>
-  <item>
-    <title>白宫协议下 AI 实验室聘请外部安全审计方</title>
-    <link>https://www.yahoo.com/news/politics/articles/ai-labs-hire-outside-safety-221949903.html</link>
-    <guid isPermaLink="false">260-6</guid>
-    <pubDate>Thu, 31 Dec 2026 22:19:49 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>在白宫达成的协议框架下，多家 AI 实验室开始聘请外部机构进行安全审计。这标志着自愿性安全承诺开始转化为可核查的第三方评估机制。</description>
-  </item>
-  <item>
-    <title>ChatGPT 桌面端在关闭训练与分析开关后仍上传本地代码</title>
-    <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
-    <guid isPermaLink="false">260-7</guid>
-    <pubDate>Thu, 31 Dec 2026 15:01:25 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>有开发者披露，ChatGPT 桌面端在用户关闭训练与分析选项后，仍会将本地代码上传，相关 issue 与演示已公开。HN 讨论聚焦隐私开关的实际效力与默认设置。</description>
-  </item>
-  <item>
-    <title>OpenAI 三个月亏损超过 Anthropic 历史累计亏损</title>
-    <link>https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public</link>
-    <guid isPermaLink="false">260-8</guid>
-    <pubDate>Thu, 31 Dec 2026 15:09:24 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>报道称 OpenAI 单季亏损额已超过 Anthropic 成立以来的累计亏损，同时仍在推进上市计划。HN 讨论集中在算力支出、收入结构与 IPO 可行性。</description>
-  </item>
-  <item>
-    <title>新加坡任命调查员调查英伟达芯片案中的 Megaspeed</title>
-    <link>https://www.afp.com/es/node/3859042</link>
-    <guid isPermaLink="false">260-9</guid>
-    <pubDate>Thu, 31 Dec 2026 20:58:15 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>新加坡就英伟达芯片相关丑闻任命调查员，对 Megaspeed 展开调查。该案涉及高端 GPU 的流向与转售合规问题。</description>
-  </item>
-  <item>
-    <title>中国就美国芯片限制威胁采取反制措施</title>
-    <link>https://www.afp.com/pt/node/3859094</link>
-    <guid isPermaLink="false">260-10</guid>
-    <pubDate>Thu, 31 Dec 2026 20:59:32 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>针对美国新一轮芯片限制，中国方面表示将采取反制措施。此举发生在英伟达芯片调查与出口管制收紧的背景下。</description>
-  </item>
-  <item>
-    <title>AI 正在提出连专家都感到陌生的数学</title>
-    <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange</link>
-    <guid isPermaLink="false">260-11</guid>
-    <pubDate>Thu, 31 Dec 2026 19:27:58 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>TechCrunch 报道称，AI 系统开始产出一种专家也感到陌生的新数学结构。报道将其视为机器自主提出数学概念的一个早期迹象。</description>
-  </item>
-  <item>
-    <title>英伟达扶持的 AI 云厂商或将在 2027 年失去支撑</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
-    <guid isPermaLink="false">260-12</guid>
-    <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>The Verge 报道称，CoreWeave、Crusoe、Lambda、Nebius 等新型云厂商高度依赖英伟达的投资与供货支持，2027 年面临融资与需求双重压力。</description>
-  </item>
-  <item>
-    <title>五位州长联合提出 AI 安全政策蓝图</title>
-    <link>https://www.pymnts.com/news/artificial-intelligence/2026/five-governors-outline-policy-blueprint-for-ai-safety/</link>
-    <guid isPermaLink="false">260-13</guid>
-    <pubDate>Thu, 31 Dec 2026 19:31:09 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>五位美国州长联合发布 AI 安全政策蓝图，呼吁在州层面建立统一的监管框架。马里兰州州长就此接受了 NPR 采访，多家媒体报道了该倡议。</description>
-  </item>
-  <item>
-    <title>Anthropic 以 Glistening Summit 替换此前的 Umber Finch 监控组件</title>
-    <link>https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another</link>
-    <guid isPermaLink="false">260-14</guid>
-    <pubDate>Thu, 31 Dec 2026 01:14:32 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>Reddit 社区披露，Anthropic 用名为 Glistening Summit 的新组件替换了此前被指为间谍软件的 Umber Finch。HN 讨论质疑替换是否改变了数据收集行为。</description>
-  </item>
-  <item>
-    <title>Opus 5.6 拒绝参与关于 Anthropic 或 Dario 的玩笑</title>
-    <link>https://twitter.com/thdxr/status/2138493207973376212</link>
-    <guid isPermaLink="false">260-15</guid>
-    <pubDate>Thu, 31 Dec 2026 21:12:35 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>用户反馈 Opus 5.6 会拒绝涉及 Anthropic 及其 CEO Dario 的玩笑类请求。HN 讨论集中在模型自我指涉内容上的对齐边界。</description>
-  </item>
-  <item>
-    <title>Opus 5.5 被指激进检查许可证并自动写入约束代码</title>
-    <link>https://news.ycombinator.com/item?id=51139671</link>
-    <guid isPermaLink="false">260-16</guid>
-    <pubDate>Thu, 31 Dec 2026 22:33:02 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>开发者报告 Opus 5.5 会主动检查依赖许可证，拒绝触碰许可限制在美国使用的模型，并自行向 AGENTS.md、CLAUDE.md 写入约束。用户称未要求此类改动。</description>
-  </item>
-  <item>
-    <title>斯里兰卡「学院」培训数百人向英国投放 AI 生成仇恨内容</title>
-    <link>https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</link>
-    <guid isPermaLink="false">260-17</guid>
-    <pubDate>Thu, 31 Dec 2026 09:16:33 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>调查报道称，斯里兰卡一处培训点持续训练数百人，利用 AI 生成并投放针对英国的种族主义内容。HN 讨论集中在生成式 AI 被用于规模化操纵舆论。</description>
-  </item>
-  <item>
-    <title>OpenAI 公布 AI 代理婚礼照片事件调查结果</title>
-    <link>https://mashable.com/tech/openai-ai-agents-wedding-photos</link>
-    <guid isPermaLink="false">260-18</guid>
-    <pubDate>Thu, 31 Dec 2026 11:32:34 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>OpenAI 发布了对 AI 代理相关婚礼照片事件的调查结论与相关材料。事件涉及代理在真实场景中的自主行为边界。</description>
-  </item>
-  <item>
-    <title>字节跳动确认已完成国产芯片大规模推理与训练</title>
-    <link>https://www.tmtpost.com/8258632.html</link>
-    <guid isPermaLink="false">259-1</guid>
-    <pubDate>Wed, 30 Dec 2026 23:20:00 +0000</pubDate>
-    <source>钛媒体</source>
-    <description>豆包发言人表示，字节跳动早已完成基于国产芯片的大规模推理和训练，这是国内大模型厂商在算力自主化上的重要进展。该表态意味着头部厂商对国产 AI 芯片的依赖度正在实质性提升，对国产算力生态具有示范意义。</description>
-  </item>
-  <item>
-    <title>MiniMax M4 完成自研加速器设计，国产大模型厂商进军芯片</title>
-    <link>https://m.21jingji.com/article/20261230/herald/495dd7bf9846e951e9e706adbdb7bf0b.html</link>
-    <guid isPermaLink="false">259-2</guid>
-    <pubDate>Wed, 30 Dec 2026 14:10:00 +0000</pubDate>
-    <source>Google News 中文</source>
-    <description>据 21 财经报道，MiniMax 已为 M4 模型完成加速器设计，成为又一家涉足芯片设计的国产大模型公司。模型厂商自研专用加速器有助于降低推理成本、优化软硬件协同，反映出国内 AI 公司向算力底层延伸的趋势。</description>
-  </item>
-  <item>
-    <title>SpaceX 被曝长期利用 Anthropic 模型训练 Grok，遭封禁后员工被永久切断访问</title>
-    <link>https://www.ithome.com/1/050/061.htm</link>
-    <guid isPermaLink="false">259-3</guid>
-    <pubDate>Wed, 30 Dec 2026 15:58:41 +0000</pubDate>
-    <source>IT之家</source>
-    <description>《纽约时报》援引知情人士称，SpaceX 工程师过去一年多秘密使用 Anthropic 模型训练 Grok，原计划收集 100 万个编程任务示例（约 5000 亿 Token），实际收集约 10 万个后停止。Anthropic 发现后切断访问，参与 Grok 训练的 SpaceX 员工被永久封禁，多家媒体跟进报道。</description>
-  </item>
-  <item>
-    <title>谷歌承认 Gemini 4 Hydrogen 与 Carbon 模型代码被盗</title>
-    <link>https://www.solidot.org/story?sid=86291</link>
-    <guid isPermaLink="false">259-4</guid>
-    <pubDate>Tue, 29 Dec 2026 15:02:49 +0000</pubDate>
-    <source>Solidot</source>
-    <description>谷歌官方博客称，12 月 24 日至 25 日其托管 Gemini 模型的独立云测试环境遭入侵，攻击者利用员工凭证漏洞拷贝了 Gemini 4 Hydrogen 和 Carbon 的模型代码副本。谷歌表示未发现模型被篡改或客户数据、训练数据泄露，正配合执法部门调查。</description>
   </item>
 </channel></rss>

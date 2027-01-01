@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:01:14.429271",
+ "generated_at": "2027-01-01T08:02:24.525139",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 263,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2027-01-01",
+   "created_at": "2027-01-01T00:02:23.529086+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2027-01-01/news_daily_cn-080223.html"
+  },
   {
    "id": 262,
    "task": "news_daily_cn",
@@ -2307,6 +2316,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "字节跳动推出 SeedWorld 世界模型，孙天祥接手百度半年将推首个万亿参数模型",
+   "url": "https://www.leiphone.com/category/zaobao/CVEIcGS9TJb1sF3E.html",
+   "source": "雷锋网",
+   "summary": "字节跳动发布 SeedWorld 世界模型，加入国内世界模型竞赛；百度在孙天祥接手半年后，计划推出首个万亿参数模型。同期豆包发言人披露，2024 年已将国产芯片用于豆包大规模推理。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 5,
+   "published": "2026-12-31T10:02:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "中国拟立 AI 法，大厂迎来新考验",
+   "url": "https://www.tmtpost.com/8259269.html",
+   "source": "钛媒体",
+   "summary": "中国正在推进人工智能专门立法，监管框架将从部门规章上升至法律层级，对头部大厂的模型训练、数据使用与内容责任提出更高要求。多家媒体将其视为国内 AI 治理进入新阶段的标志。",
+   "why": null,
+   "category": "政策监管",
+   "heat": 5,
+   "published": "2026-12-31T10:27:59+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "马斯克被曝秘密蒸馏 Claude 超一年遭封禁；豆包称 2024 年已用国产卡做大规模推理；华为 2026 年收入预计破万亿",
+   "url": "https://www.leiphone.com/category/zaobao/LsTLHeguNxwlWoid.html",
+   "source": "雷锋网",
+   "summary": "据外媒报道，SpaceX 工程师过去一年多持续用 Anthropic 的 Claude 输出训练 Grok，被发现后相关访问权限被切断，涉及数百名员工。同一汇编还披露豆包 2024 年已将国产芯片用于大规模推理，以及华为 2026 年销售收入预计超万亿元。",
+   "why": null,
+   "category": "行业动态",
+   "heat": 5,
+   "published": "2026-12-31T10:11:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」",
+   "url": "https://www.oschina.net/news/504675",
+   "source": "开源中国",
+   "summary": "《纽约时报》调查报道称，SpaceX 工程师和数据标注团队长期将 Grok 输出与 Anthropic 模型答案对比，有时直接导入 Claude 答案，被 Anthropic 发现后封禁访问权限。马斯克回应称是己方主动停用。",
+   "why": null,
+   "category": "行业动态",
+   "heat": 4,
+   "published": "2026-12-31T04:08:47+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "阿里巴巴推出 Qwen 系列新款模型",
+   "url": "https://sspai.com/post/121983",
+   "source": "少数派",
+   "summary": "阿里巴巴发布 Qwen 系列新款模型，延续其在开源与商用双线推进的策略。同期 deepin 27 正式版发布，Pixel 系列将移除 AI 拍摄指导功能。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 4,
+   "published": "2026-12-31T00:41:56+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "百度智能云发布新一代多模态大模型，主打智能推理与开发效率",
+   "url": "https://intl.cloud.baidu.com/zh/article/9123215",
+   "source": "Google News 中文",
+   "summary": "百度智能云推出新一代多模态大模型，官方称在智能推理与开发效率两方面实现突破。该发布与百度筹备万亿参数模型的节奏相呼应。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 4,
+   "published": "2026-12-31T15:50:45+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "龙芯中科回应具身智能话题：电机驱动芯片与 2K3000 等产品配套使用",
+   "url": "https://stock.stockstar.com/RB2027010100003075.shtml",
+   "source": "Google News 中文",
+   "summary": "龙芯中科 12 月 31 日就具身智能话题作出回应，提出以电机驱动芯片与 2K3000 等产品配套使用的思路。公司正将通用处理器能力向机器人执行端延伸。",
+   "why": null,
+   "category": "AI 芯片",
+   "heat": 4,
+   "published": "2026-12-31T23:04:35+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "中石科技回应 AI 算力话题：TIM 产品送样验证有序推进",
+   "url": "https://stock.stockstar.com/RB2027010100003101.shtml",
+   "source": "Google News 中文",
+   "summary": "中石科技 12 月 31 日回应 AI 算力相关提问，称导热界面材料（TIM）产品送样验证正有序推进。随着 AI 芯片功耗攀升，散热材料成为算力基础设施的配套环节。",
+   "why": null,
+   "category": "AI 芯片",
+   "heat": 3,
+   "published": "2026-12-31T23:06:15+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "机构调研：某公司与华为昇腾深化合作，算力集群三季度起已贡献收入",
+   "url": "https://wap.eastmoney.com/a/202612313969222947.html",
+   "source": "Google News 中文",
+   "summary": "机构调研信息显示，一家华为概念工业互联网公司与华为昇腾深化合作，其算力集群业务自三季度起已开始贡献收入。昇腾生态的商用落地正在从试点走向规模化。",
+   "why": null,
+   "category": "AI 芯片",
+   "heat": 3,
+   "published": "2026-12-31T18:10:19+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "新一代医学影像长程智能体测试基准发布，为影像 AI「长程思考」立标尺",
+   "url": "https://www.stdaily.com/web/gdxw/2026-12/31/content_639380.html",
+   "source": "Google News 中文",
+   "summary": "国内发布新一代医学影像长程智能体测试基准，用于评估影像 AI 在多步骤、长链条推理任务中的表现。该基准填补了医学影像智能体评测的空白。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-31T12:48:42+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "10 亿元专项授信发布，2026 珠海人工智能 OPC 创业大赛收官",
+   "url": "https://pub-zhtb.hizh.cn/a/202612/31/AP6b364bece4b04dcf5c132695.html",
+   "source": "Google News 中文",
+   "summary": "2026 珠海人工智能 OPC 创业大赛收官，同期发布 10 亿元专项授信，用于支持参赛及本地 AI 创业项目。地方以金融工具加赛事的方式招引 AI 企业。",
+   "why": null,
+   "category": "政策监管",
+   "heat": 3,
+   "published": "2026-12-31T12:34:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "实测 MAGI-2.5：Agent 导演让 AI 自主完成跨年动画制作",
+   "url": "https://www.ifanr.com/1705670",
+   "source": "爱范儿",
+   "summary": "爱范儿实测 MAGI-2.5，展示由 Agent 担任导演、自主完成分镜与生成的跨年动画制作流程。测试显示创意环节的介入程度明显降低。",
+   "why": null,
+   "category": "产品应用",
+   "heat": 3,
+   "published": "2026-12-31T06:27:24+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "六角未来提出 VisionCoder，以三维物体重建增强多模态模型物理理解",
+   "url": "https://www.oschina.net/doc/887",
+   "source": "开源中国",
+   "summary": "六角未来团队提出 VisionCoder，将物体可动部件与受力过程转化为编程任务，让模型生成可在 MuJoCo 中运行的仿真程序。该方法用于提升多模态模型对物理世界的理解。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 3,
+   "published": "2026-12-31T08:30:57+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "悉尼大学等实测 8 款模型：AI 为何编造不存在的 Python 接口",
+   "url": "https://www.oschina.net/doc/888",
+   "source": "开源中国",
+   "summary": "悉尼大学与澳大利亚联邦科学与工业研究组织 Data61 在 Impossible Requests 项目中收集易诱发错误的编程请求，实测 8 款模型。研究发现编程助手在条件冲突时倾向编造看似合理却无法调用的接口。",
+   "why": null,
+   "category": "前沿研究",
+   "heat": 3,
+   "published": "2026-12-31T09:03:29+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "龙蜥社区推动 Agent 进入操作系统层",
+   "url": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI",
+   "source": "InfoQ 中文",
+   "summary": "龙蜥社区阐述将 Agent 能力下沉至操作系统层的思路，重点解决 Agent 与系统资源调度、权限管理的协同问题。这被视为国产操作系统面向 AI 时代的一次架构调整。",
+   "why": null,
+   "category": "开源项目",
+   "heat": 3,
+   "published": "2026-12-31T16:30:43+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "腾讯云专家谈 AI 时代攻防失衡：黑客已用上 Agent，企业仍跑着 20 年前的代码",
+   "url": "https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg",
+   "source": "InfoQ 中文",
+   "summary": "腾讯云专家指出，攻击方已开始使用 Agent 自动化挖掘与利用漏洞，而大量企业仍在运行二十年前的遗留系统，攻防能力差距被 AI 放大。",
+   "why": null,
+   "category": "安全",
+   "heat": 3,
+   "published": "2026-12-31T14:48:57+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "网络攻击一个月内波及美国五州，弗吉尼亚州宣布进入紧急状态",
+   "url": "https://www.ithome.com/1/050/680.htm",
+   "source": "IT之家",
+   "summary": "美国弗吉尼亚州社会服务与野生动物管理部门遭网络攻击，州长宣布全州进入紧急状态，此前马里兰、密苏里、堪萨斯和怀俄明四州已在 12 月宣布紧急状态。官方称 AI 技术使攻击速度与规模明显扩大。",
+   "why": null,
+   "category": "安全",
+   "heat": 3,
+   "published": "2026-12-31T23:45:46+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "研究人员警告全球 3.5 亿部 iPhone 面临漏洞利用工具威胁",
+   "url": "https://www.ithome.com/1/050/674.htm",
+   "source": "IT之家",
+   "summary": "iVerify 与 Report URI 研究人员警告，黑客正加紧开发名为 d0wnp0ur 的漏洞利用工具包，尝试串联两个近期漏洞，可能影响全球约 3.5 亿部 iPhone。研究指出开放且缺乏安全限制的大模型降低了攻击门槛。",
+   "why": null,
+   "category": "安全",
+   "heat": 3,
+   "published": "2026-12-31T23:10:46+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 19,
+   "title": "吉利银河 App 充电页面被发现有「豆包 AI 生成」水印",
+   "url": "https://www.ithome.com/1/050/660.htm",
+   "source": "IT之家",
+   "summary": "网友发现吉利银河 App 充电桩控制页面的车辆示意图右下角带有「豆包 AI 生成」字样，引发对车企使用 AI 生成设计素材的讨论。部分用户称更新后水印已消失，吉利方面暂未回应。",
+   "why": null,
+   "category": "产品应用",
+   "heat": 2,
+   "published": "2026-12-31T14:22:51+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 20,
+   "title": "400 台机器人「洗」出具身智能分水岭：干中学时代开启",
+   "url": "https://www.tmtpost.com/8258722.html",
+   "source": "钛媒体",
+   "summary": "钛媒体报道称，400 台机器人投入实际作业场景，通过「干中学」积累数据，被视为具身智能从演示走向规模化的分水岭。数据获取方式正从遥操作转向真实场景作业。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 2,
+   "published": "2026-12-31T10:02:00+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
