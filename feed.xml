@@ -3,7 +3,167 @@
   <title>AI 情报助手 · 简报订阅</title>
   <link>https://1844fp.github.io/ai-brief/</link>
   <description>每周 GitHub AI 高星项目 / 每日国内外 AI 要闻 / 每周数据资产周报</description>
-  <lastBuildDate>Sat, 02 Jan 2027 08:01:08 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 08:02:22 +0000</lastBuildDate>
+  <item>
+    <title>中国发布《人工智能法》草案，域外管辖与 AI 安全成焦点</title>
+    <link>https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20270101-%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%B8%83-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95-%E8%8D%89%E6%A1%88-%E5%9F%9F%E5%A4%96%E7%AE%A1%E8%BE%96%E4%B8%8Eai%E5%AE%89%E5%85%A8%E6%88%90%E7%84%A6%E7%82%B9</link>
+    <guid isPermaLink="false">269-1</guid>
+    <pubDate>Fri, 01 Jan 2027 15:17:48 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>中国正式发布《人工智能法》草案，首次系统性地将域外管辖条款纳入立法框架，并对 AI 安全评估、模型责任等作出规定。多家媒体报道称，草案的域外效力设计意味着境外 AI 服务在中国境内产生影响时可能受到约束。这是国内 AI 治理从部门规章走向基础性法律的标志性一步。</description>
+  </item>
+  <item>
+    <title>华为与上汽调整尚界合作模式，产品定义与渠道主导权归上汽</title>
+    <link>https://www.ithome.com/1/050/821.htm</link>
+    <guid isPermaLink="false">269-2</guid>
+    <pubDate>Fri, 01 Jan 2027 13:23:44 +0000</pubDate>
+    <source>IT之家</source>
+    <description>据 36 氪汽车报道，华为与上汽将尚界品牌转向轻量化合作，产品定义、设计、渠道零售与服务体系改由上汽主导，部分车型品牌营销仍由华为深度参与。知情人士称华为内部曾评估芯片与 ADS 降本空间有限，而尚界也在考虑推出对标问界 M8 的高端 SUV。这是继问界之后鸿蒙智行合作模式的又一次调整。</description>
+  </item>
+  <item>
+    <title>开源系统完成新一代大模型多芯片全量部署</title>
+    <link>https://intl.cloud.baidu.com/zh/article/8939077</link>
+    <guid isPermaLink="false">269-3</guid>
+    <pubDate>Fri, 01 Jan 2027 16:34:07 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>某开源系统宣布完成新一代大模型在多款国产芯片上的全量部署，实现跨芯片架构的模型适配与推理运行。该进展意味着国产算力生态在大模型训练与推理环节的兼容性进一步提升。多芯片适配能力是国产 AI 基础设施摆脱单一硬件依赖的关键指标。</description>
+  </item>
+  <item>
+    <title>美国 River AI 发布 2.66 万亿参数开放权重基础模型</title>
+    <link>https://www.solidot.org/story?sid=86315</link>
+    <guid isPermaLink="false">269-4</guid>
+    <pubDate>Fri, 01 Jan 2027 14:27:20 +0000</pubDate>
+    <source>Solidot</source>
+    <description>美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型 River-1-Base，激活参数 528 亿，上下文窗口达 1M token。此前 2 万亿参数以上规模的开放权重模型主要来自中国公司，包括 Kimi-K3.1-Pro、Qwen3.8-2.4T-A95B 等。该公司称目标是打造能与前沿闭源模型媲美的美国本土开放权重模型。</description>
+  </item>
+  <item>
+    <title>SpaceX 被曝蒸馏 Anthropic 模型训练 Grok</title>
+    <link>https://www.solidot.org/story?sid=86303</link>
+    <guid isPermaLink="false">269-5</guid>
+    <pubDate>Thu, 31 Dec 2026 07:14:19 +0000</pubDate>
+    <source>Solidot</source>
+    <description>据 SpaceX 现任和前任员工透露，该公司工程师曾秘密利用 Anthropic 的 Claude 模型训练 Grok 聊天机器人，Anthropic 高层得知后向 SpaceX 领导层投诉并切断访问权限。SpaceX 随后叫停了涉及数百名员工的蒸馏项目，但一年多来双方围绕访问权限反复拉锯。Anthropic 服务条款明确禁止此类蒸馏行为。</description>
+  </item>
+  <item>
+    <title>新一代 AI 大模型发布在即：技术突破与成本优化的双重博弈</title>
+    <link>https://intl.cloud.baidu.com/zh/article/9408567</link>
+    <guid isPermaLink="false">269-6</guid>
+    <pubDate>Fri, 01 Jan 2027 14:26:07 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>多家国内厂商的新一代大模型进入发布窗口期，技术路线集中在参数效率提升与推理成本压缩两个方向。报道指出，行业竞争已从单纯追求参数规模转向单位算力下的性能产出比。成本优化正成为国产大模型商业化落地的核心变量。</description>
+  </item>
+  <item>
+    <title>新一代轻量化大模型技术解析：性能突破与成本优化实践</title>
+    <link>https://intl.cloud.baidu.com/zh/article/8941472</link>
+    <guid isPermaLink="false">269-7</guid>
+    <pubDate>Fri, 01 Jan 2027 18:16:14 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>国内厂商披露新一代轻量化大模型的技术细节，在保持推理性能的同时显著降低部署成本。轻量化路线主要面向端侧与边缘场景，强调在有限算力下的可用性。这反映出国产大模型正从云端旗舰向多场景分层部署演进。</description>
+  </item>
+  <item>
+    <title>新一代大模型技术解析：参数效率、长上下文与开放生态的突破</title>
+    <link>https://intl.cloud.baidu.com/zh/article/9377886</link>
+    <guid isPermaLink="false">269-8</guid>
+    <pubDate>Fri, 01 Jan 2027 14:15:56 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>国内新一代大模型在参数效率、长上下文窗口和开放生态三个维度取得进展，1M token 级上下文能力逐步成为标配。开放权重策略被视为国产模型扩大开发者生态的重要手段。技术解析显示，参数效率的提升正在缩小与闭源前沿模型的差距。</description>
+  </item>
+  <item>
+    <title>中国大模型何时比肩 GPT-6 级技术？算力、效率与生态全面解析</title>
+    <link>https://intl.cloud.baidu.com/zh/article/9398530</link>
+    <guid isPermaLink="false">269-9</guid>
+    <pubDate>Fri, 01 Jan 2027 19:07:07 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>分析文章从算力供给、训练效率和生态建设三个维度评估中国大模型与 GPT-6 级技术的差距。报道认为，算力约束仍是最大瓶颈，但效率优化和开源生态正在部分抵消硬件劣势。生态层面的开发者规模与应用丰富度被视为追赶的关键变量。</description>
+  </item>
+  <item>
+    <title>美国芯片出口管制法生效，中国半导体产业面临外国设备维护难题</title>
+    <link>https://www.voachinese.com/a/new-us-chip-curbs-expose-china-s-reliance-on-foreign-equipment-and-technical-expertise-20270101/8242808.html</link>
+    <guid isPermaLink="false">269-10</guid>
+    <pubDate>Fri, 01 Jan 2027 21:14:17 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>美国芯片出口管制法正式生效，中国半导体企业面临外国设备维护与零部件供应的新限制。报道指出，设备维护难题可能影响现有产线的稼动率与先进制程推进节奏。这是出口管制从设备采购延伸至运维环节的新变化。</description>
+  </item>
+  <item>
+    <title>外部围堵挡不住中国芯片突破</title>
+    <link>http://www.ce.cn/xwzx/gnsz/gdxw/202701/t20270102_3350826.shtml</link>
+    <guid isPermaLink="false">269-11</guid>
+    <pubDate>Fri, 01 Jan 2027 22:17:00 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>报道梳理中国芯片产业在外部出口管制持续加码背景下的技术突破进展，涉及先进制程、存储与设备国产化等环节。文章认为，外部围堵反而加速了国内供应链的自主替代进程。多家国内厂商在关键环节的验证进展被视为突破信号。</description>
+  </item>
+  <item>
+    <title>马来西亚被列入芯片出口管制名单，对美表达不满</title>
+    <link>https://timeline.sohu.com/news/hF8yEauOBk</link>
+    <guid isPermaLink="false">269-12</guid>
+    <pubDate>Fri, 01 Jan 2027 21:30:34 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>马来西亚因被列入美国芯片出口管制名单而向特朗普政府表达强烈不满，认为该决定损害其半导体产业地位。马来西亚是全球半导体封测与制造的重要节点，管制名单的扩大引发东南亚供应链担忧。这一动向显示美国芯片管制正向第三国延伸。</description>
+  </item>
+  <item>
+    <title>SpaceX 约 440 亿美元 GPU 租赁融资面临 2027 年许可窗口考验</title>
+    <link>https://www.huxiu.com/article/4919170.html</link>
+    <guid isPermaLink="false">269-13</guid>
+    <pubDate>Fri, 01 Jan 2027 17:51:58 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>报道称 SpaceX 正推进约 440 亿美元的 GPU 租赁融资，但该交易面临 2027 年许可窗口的监管考验。算力资产证券化正在成为 AI 基础设施融资的新形态。融资能否落地将影响大规模算力集群的建设节奏。</description>
+  </item>
+  <item>
+    <title>美国候任众议长呼吁暂停先进 AI 模型开发，多家 AI 公司 CEO 将出席听证</title>
+    <link>https://wap.eastmoney.com/a/202701023969911787.html</link>
+    <guid isPermaLink="false">269-14</guid>
+    <pubDate>Fri, 01 Jan 2027 22:58:17 +0000</pubDate>
+    <source>Google News 中文</source>
+    <description>美国候任众议长杰弗里斯呼吁在安全得到确认前暂停先进 AI 模型开发，马斯克及 OpenAI、Anthropic 等公司 CEO 将接受国会听证。这一表态将 AI 安全监管推上美国政治议程的前台。听证结果可能影响前沿模型的发布节奏与合规要求。</description>
+  </item>
+  <item>
+    <title>奕境总经理谈 L3 自动驾驶：现售车型能否升级由法规与准入审查回答</title>
+    <link>https://www.ithome.com/1/050/843.htm</link>
+    <guid isPermaLink="false">269-15</guid>
+    <pubDate>Fri, 01 Jan 2027 15:34:59 +0000</pubDate>
+    <source>IT之家</source>
+    <description>奕境汽车品牌总经理曾清林表示坚定支持 L3 国家标准与准入体系建设，认为当前阶段应聚焦提升 L2 辅助驾驶能力与安全性。他指出 L3 标准考核的是研发、验证、运行与安全保障的整套体系能力，而非单一功能。强制性国标 GB 44721—2026 已于 2026 年 7 月发布。</description>
+  </item>
+  <item>
+    <title>辅助驾驶普及背景下如何衡量技术进步：华为乾崑智驾 ADS 年度梳理</title>
+    <link>http://www.geekpark.net/news/376242</link>
+    <guid isPermaLink="false">269-16</guid>
+    <pubDate>Thu, 31 Dec 2026 11:57:09 +0000</pubDate>
+    <source>极客公园</source>
+    <description>极客公园梳理华为乾崑智驾 ADS 一年的技术进展，从世界模型演进、主动安全升级到数百万辆车的真实道路表现。文章提出，当辅助驾驶成为新车基础配置，衡量标准正从功能演示转向日常出行的安全冗余。技术研发端的进展如何转化为用户可感知的安全价值成为核心议题。</description>
+  </item>
+  <item>
+    <title>具身大模型应用场景扩展至多行业作业任务</title>
+    <link>https://www.qbitai.com/2026/12/520408.html</link>
+    <guid isPermaLink="false">269-17</guid>
+    <pubDate>Thu, 31 Dec 2026 08:16:03 +0000</pubDate>
+    <source>量子位</source>
+    <description>报道展示具身大模型在多个行业作业任务中的落地案例，模型能力正从实验室演示走向实际生产场景。应用范围覆盖工业、物流等对操作精度有要求的环节。具身智能的商业化路径正在从单点验证向多场景复制过渡。</description>
+  </item>
+  <item>
+    <title>时空稀疏视觉大模型 XeeAGI 面世</title>
+    <link>https://www.qbitai.com/2026/12/520348.html</link>
+    <guid isPermaLink="false">269-18</guid>
+    <pubDate>Thu, 31 Dec 2026 07:40:32 +0000</pubDate>
+    <source>量子位</source>
+    <description>清华背景团队发布时空稀疏视觉大模型 XeeAGI，采用时空稀疏架构处理视频与三维场景理解任务。该模型试图在视觉大模型的计算效率与时空建模能力之间取得平衡。团队表示仍需更本质的创新来支撑长期竞争力。</description>
+  </item>
+  <item>
+    <title>LeCun 参与创办国际世界模型大会 ICWM，允许一稿多投与 AI 写作审稿</title>
+    <link>https://www.leiphone.com/category/academic/oeUzMNFuzuzTLoVR.html</link>
+    <guid isPermaLink="false">269-19</guid>
+    <pubDate>Thu, 31 Dec 2026 12:23:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>图灵奖得主 Yann LeCun 参与创办的国际世界模型大会（ICWM）进入投稿倒计时，截稿日期为北京时间 1 月 9 日晚 8 点。该会议不收投稿费、中稿学生作者免注册费、不强制统一模板，且允许不限量使用 AI 写作并在审稿环节引入 AI。首届会议将于 2027 年 5 月在纽约举行。</description>
+  </item>
+  <item>
+    <title>LeCun 与网友就大语言模型能力边界展开持续争论</title>
+    <link>https://www.leiphone.com/category/academic/heFhNeU4L8lZNpV8.html</link>
+    <guid isPermaLink="false">269-20</guid>
+    <pubDate>Thu, 31 Dec 2026 08:52:00 +0000</pubDate>
+    <source>雷锋网</source>
+    <description>图灵奖得主 Yann LeCun 在 X 平台与研究者就大语言模型能力边界和通往 AGI 的技术路线展开持续数周的争论，网友制作网站列举 11 个反例。LeCun 亲自发表长文回应多项质疑，马斯克也转发相关帖子。争论焦点集中在 LLM 是否足以通向通用人工智能。</description>
+  </item>
   <item>
     <title>中国联通元景算力接入腾讯 WorkBuddy，词元包 10 元/月起</title>
     <link>https://www.ithome.com/1/050/822.htm</link>
@@ -323,165 +483,5 @@
     <pubDate>Fri, 01 Jan 2027 16:01:51 +0000</pubDate>
     <source>Google News 英文</source>
     <description>SpaceXSI 推出 Grok 5 测试版，据 The Decoder 报道，其能力与 OpenAI、Anthropic 旗舰模型的差距明显收窄。这是 xAI 系模型在经历组织变动后的首次重要版本迭代，测试版先行发布也显示其采取快速迭代策略。若评测表现得到验证，前沿模型市场的三强格局可能重新洗牌。</description>
-  </item>
-  <item>
-    <title>2027 年多州科技新法生效：限制算法信息流、要求前沿模型透明化</title>
-    <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
-    <guid isPermaLink="false">266-6</guid>
-    <pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>The Verge 报道，自 1 月 1 日起，美国多州针对 AI 与社交媒体的新规生效，包括禁止面向儿童的算法推荐信息流、要求前沿 AI 模型公司提高透明度、限制 AI 深度伪造内容等。这些法律同时涉及在线心理健康风险与数据中心带来的能源成本上升问题。州级立法密集落地，意味着 AI 公司需同时应对多套差异化合规要求。</description>
-  </item>
-  <item>
-    <title>美国对华芯片限制法案接近成法，或引发新一轮贸易紧张</title>
-    <link>https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/</link>
-    <guid isPermaLink="false">266-7</guid>
-    <pubDate>Fri, 01 Jan 2027 20:49:00 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>路透社报道，美国针对中国的芯片出口限制措施即将正式成为法律，可能重新点燃中美贸易摩擦。与此同时，特朗普对签署 AI 芯片出口法案态度犹豫，称「再看看」，显示行政与立法层面存在分歧。芯片管制立法化将改变全球 AI 算力供应链的长期预期。</description>
-  </item>
-  <item>
-    <title>Alphabet 推进 TPU 布局重塑 AI 芯片竞争，Oracle 依赖债务扩张算力</title>
-    <link>https://finance.biggo.com/news/f82e1253-6f0e-4054-9f60-fbea3182034c</link>
-    <guid isPermaLink="false">266-8</guid>
-    <pubDate>Fri, 01 Jan 2027 19:35:00 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>报道指出，Alphabet 加大 TPU 推广力度，正在改变 AI 芯片竞争格局，对英伟达的主导地位形成新的压力。与此同时，Oracle 的算力扩张高度依赖债务融资，其资本结构风险受到关注。自研芯片与高杠杆算力建设并行，反映出云厂商在 AI 基础设施上的两种不同路径。</description>
-  </item>
-  <item>
-    <title>微软发布 TRELLIS.3</title>
-    <link>https://microsoft.github.io/TRELLIS.3</link>
-    <guid isPermaLink="false">266-9</guid>
-    <pubDate>Fri, 01 Jan 2027 17:06:58 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>微软在 GitHub 页面发布 TRELLIS.3，该条目在 Hacker News 获得 606 分、201 条评论，是当日热度最高的技术发布之一。TRELLIS 系列此前以三维生成与结构化表示能力著称，新版本的具体能力与开源范围尚待官方说明。该发布显示微软在三维内容生成方向持续投入，与文本、图像生成形成互补。</description>
-  </item>
-  <item>
-    <title>特斯拉 Optimus Gen 3 展示踢足球能力</title>
-    <link>https://www.youtube.com/watch?v=QdqXwaX1sqg</link>
-    <guid isPermaLink="false">266-10</guid>
-    <pubDate>Thu, 31 Dec 2026 19:00:02 +0000</pubDate>
-    <source>Hacker News</source>
-    <description>特斯拉发布视频，展示 Optimus Gen 3 人形机器人踢足球，该条目在 Hacker News 获得 266 分、429 条评论。视频展示了机器人在动态环境中的运动控制与平衡能力，是 Optimus 第三代硬件的首次公开动态演示之一。人形机器人的运动能力进展，被视为其从演示走向实际作业场景的前提条件。</description>
-  </item>
-  <item>
-    <title>中国拟立法追究 AI 安全失责的法律责任，或为中美安全协定带来契机</title>
-    <link>https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact</link>
-    <guid isPermaLink="false">266-11</guid>
-    <pubDate>Fri, 01 Jan 2027 22:41:00 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>中国提出综合性法律草案，拟对 AI 模型失控与安全失责设定法律责任，报道称这可能为中美 AI 安全协定带来希望。草案将 AI 安全失败纳入法律追责框架，属于较为全面的立法尝试。若最终落地，中国将成为少数对 AI 安全失责设定明确法律责任的法域之一。</description>
-  </item>
-  <item>
-    <title>Plaud 确认数据泄露：黑客或已获取用户私人录音与对话</title>
-    <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
-    <guid isPermaLink="false">266-12</guid>
-    <pubDate>Fri, 01 Jan 2027 21:08:31 +0000</pubDate>
-    <source>The Verge AI</source>
-    <description>AI 录音设备厂商 Plaud 宣布发生数据泄露，黑客实际访问了用户数据，可能包含完整录音、转录文本及 AI 摘要。Plaud 是独立 AI 录音笔品类中较受欢迎的品牌之一。该事件提醒，随身 AI 硬件采集的语音数据一旦泄露，敏感程度远高于普通账户信息。</description>
-  </item>
-  <item>
-    <title>AI 正在产出连专家都感到陌生的数学</title>
-    <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange</link>
-    <guid isPermaLink="false">266-13</guid>
-    <pubDate>Thu, 31 Dec 2026 19:27:58 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>TechCrunch 报道，AI 可能正在自主提出新的数学概念，包括一种专家也感到陌生的新型数学结构。报道将其描述为 AI 从解题工具向提出问题的角色转变。若相关成果经同行验证，将是对 AI 科研辅助能力的重要佐证。</description>
-  </item>
-  <item>
-    <title>LaFreeWM：无需动作标签的动作条件 JEPA 世界模型预训练</title>
-    <link>https://arxiv.org/abs/2612.51122v1</link>
-    <guid isPermaLink="false">266-14</guid>
-    <pubDate>Thu, 31 Dec 2026 18:42:34 +0000</pubDate>
-    <source>arXiv 论文</source>
-    <description>论文提出 LaFreeWM，仅需极少量动作标签即可端到端训练编码器与潜在动力学模型，通过逆模型为帧间变化分配离散编码来替代动作标签。在仅使用 1% 回合标签的情况下，该模型可完成 75% 的规划任务。这大幅降低了世界模型对人工标注的依赖，对机器人规划的数据效率有直接意义。</description>
-  </item>
-  <item>
-    <title>PersonalOSWorld：在真实计算机环境中评测持久化个人智能体</title>
-    <link>https://arxiv.org/abs/2612.51073v1</link>
-    <guid isPermaLink="false">266-15</guid>
-    <pubDate>Thu, 31 Dec 2026 18:23:48 +0000</pubDate>
-    <source>arXiv 论文</source>
-    <description>论文提出 PersonalOSWorld 可执行基准，用于评估持久化个人智能体，构建了 46 个持久化个人世界，每个世界预置约一年的跨应用历史，覆盖 12 个以上耦合桌面应用。现有基准多测试无历史的单会话图形界面任务，或将个人生活抽象为文本与模拟接口。该基准填补了长期记忆型个人助理评测的空白。</description>
-  </item>
-  <item>
-    <title>Sapience：面向长上下文推理与持续学习的混合架构</title>
-    <link>https://arxiv.org/abs/2612.51130v1</link>
-    <guid isPermaLink="false">266-16</guid>
-    <pubDate>Thu, 31 Dec 2026 18:45:25 +0000</pubDate>
-    <source>arXiv 论文</source>
-    <description>论文提出 Sapience 混合架构，由可替换的 Transformer 阅读器与持久化、带版本管理的存储协同工作，记录已读内容与事实替换关系，并按需选取事实、提供权重更新材料。其设计基于互补学习系统理论，认为单一 Transformer 难以同时承担快速情景回忆与慢速泛化。该工作为长上下文与持续学习提供了不同于单纯扩大上下文窗口的路径。</description>
-  </item>
-  <item>
-    <title>EHR-State：基于电子健康记录的世界模型建模纵向患者状态</title>
-    <link>https://arxiv.org/abs/2612.51114v1</link>
-    <guid isPermaLink="false">266-17</guid>
-    <pubDate>Thu, 31 Dec 2026 18:39:54 +0000</pubDate>
-    <source>arXiv 论文</source>
-    <description>论文提出 EHR-State，一个参数量超过 10 亿的电子健康记录世界模型，从纵向临床事件序列中学习可迁移的患者状态表示。针对电子健康记录事件序列长、间隔不规则、测量异质的特点，该模型尝试预测未来临床结果。医疗世界模型若成熟，可用于临床决策支持与风险预判。</description>
-  </item>
-  <item>
-    <title>不完美几何条件下的泛化：基于 LLM 的机器人编码智能体实证研究</title>
-    <link>https://arxiv.org/abs/2612.51095v1</link>
-    <guid isPermaLink="false">266-18</guid>
-    <pubDate>Thu, 31 Dec 2026 18:32:10 +0000</pubDate>
-    <source>arXiv 论文</source>
-    <description>论文研究基于 GPT 的机器人编码智能体在传感器误差与视觉输入退化条件下的鲁棒性。与人类通过观察手部位置持续调整抓取不同，许多机器人智能体依赖深度测量与相机标定计算抓取点，在真实环境中易受误差影响。该研究揭示了基准成功率与真实部署可靠性之间的差距。</description>
-  </item>
-  <item>
-    <title>英国首相 Burnham 承诺将 AI 安全列为 2027 年 G20 紧急优先事项</title>
-    <link>https://www.afp.com/de/node/3857875</link>
-    <guid isPermaLink="false">266-19</guid>
-    <pubDate>Fri, 01 Jan 2027 22:12:54 +0000</pubDate>
-    <source>Google News 英文</source>
-    <description>英国首相 Burnham 承诺，将把 AI 安全作为 2027 年 G20 的「紧急优先事项」推进。此举延续英国在 AI 安全治理上的主动姿态，试图通过多边平台推动国际协调。在美中欧各自推进立法的背景下，G20 渠道可能成为协调监管差异的重要场合。</description>
-  </item>
-  <item>
-    <title>AI 坟场：未能兑现承诺的项目与初创公司清单</title>
-    <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it</link>
-    <guid isPermaLink="false">266-20</guid>
-    <pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
-    <source>TechCrunch AI</source>
-    <description>TechCrunch 维护了一份 AI 项目与初创公司的失败清单，涵盖苹果多次延期的 Siri AI 以及 OpenAI 混乱的「超级应用」发布等案例。该清单持续更新，记录关闭或未达预期的 AI 项目。在资本高度集中于少数赢家的背景下，这份清单提供了对行业泡沫与执行风险的对照视角。</description>
-  </item>
-  <item>
-    <title>Google 两款前沿 AI 模型代码被窃：发生了什么、接下来怎么办</title>
-    <link>https://www.youtube.com/watch?v=xNprT8uuWk0</link>
-    <guid isPermaLink="false">265-1</guid>
-    <pubDate>Thu, 31 Dec 2026 01:00:15 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>BBC News 报道 Google 承认黑客在圣诞期间入侵其独立云测试环境，窃取了两款前沿 Gemini 模型的代码副本，公司正与 FBI 联合调查。视频梳理了攻击路径、代码可能被如何利用、责任归属以及对行业的潜在影响。这是本周播放量最高的 AI 新闻视频，适合快速建立事件全貌。</description>
-  </item>
-  <item>
-    <title>AI 正在击穿互联网：攻击如何变成人人可用的工具</title>
-    <link>https://www.youtube.com/watch?v=X5LMlzByXRQ</link>
-    <guid isPermaLink="false">265-2</guid>
-    <pubDate>Mon, 28 Dec 2026 01:00:15 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>CNN 用 ARTEX 等 AI 攻击工具演示了 AI 代理在数秒内接管计算机网络的场景，并对比了 AI 攻击与传统人工攻击的差异。视频还讨论了防御侧如何应对这种低成本、高频次的自动化攻击。对理解 AI 安全攻防格局变化很有帮助。</description>
-  </item>
-  <item>
-    <title>Hinton 谈 AI：我们可以创造出并非进化产物的存在</title>
-    <link>https://www.youtube.com/watch?v=8VaxRMgN2EM</link>
-    <guid isPermaLink="false">265-3</guid>
-    <pubDate>Mon, 28 Dec 2026 01:00:15 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>ABC News 的 George Stephanopoulos 专访“AI 教父”Geoffrey Hinton，讨论 AI 系统与生物进化路径的本质差异及其风险含义。访谈涉及超级智能、人类控制力与监管等核心议题。近 90 万播放，是本周最具分量的思想类访谈。</description>
-  </item>
-  <item>
-    <title>Claude 工程负责人：别再按 2026 年的方式使用 Claude</title>
-    <link>https://www.youtube.com/watch?v=WAgDpy3XecM</link>
-    <guid isPermaLink="false">265-4</guid>
-    <pubDate>Sun, 27 Dec 2026 01:00:19 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>Nate Herk 与 Claude 工程负责人 Felix Rieseberg 的长访谈，讨论当前使用 Claude 的常见误区、Agent 工作流设计与工程实践建议。内容覆盖如何组织上下文、拆分任务以及把 Claude 嵌入真实生产流程。61 万播放，是本周最值得花时间看的工程向访谈。</description>
-  </item>
-  <item>
-    <title>OpenAI 数学模型声称攻克千禧年问题 BSD 猜想</title>
-    <link>https://www.youtube.com/watch?v=Xp4pDtRr6xs</link>
-    <guid isPermaLink="false">265-5</guid>
-    <pubDate>Tue, 29 Dec 2026 01:00:15 +0000</pubDate>
-    <source>YouTube 热门</source>
-    <description>视频称 OpenAI 一个未公开命名的数学模型在证明 Birch and Swinnerton-Dyer 猜想前半部分六天后，又声称给出完整公式，产出八篇新论文、约 2478 页。数学家 Abhishek Saha 认为这是 OpenAI 内部出现类似递归自我改进迹象的最清晰信号。需注意该说法尚待同行验证。</description>
   </item>
 </channel></rss>

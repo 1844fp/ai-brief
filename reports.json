@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:01:08.036902",
+ "generated_at": "2027-01-02T08:02:22.382087",
  "base_url": "https://1844fp.github.io/ai-brief/",
  "tasks": {
   "github_weekly": {
@@ -19,6 +19,15 @@
   }
  },
  "reports": [
+  {
+   "id": 269,
+   "task": "news_daily_cn",
+   "title": "国内 AI 每日要闻 · 2027-01-02",
+   "created_at": "2027-01-02T00:02:21.420261+00:00",
+   "item_count": 20,
+   "llm_ok": true,
+   "url": "reports/2027-01-02/news_daily_cn-080221.html"
+  },
   {
    "id": 268,
    "task": "news_daily_cn",
@@ -2361,6 +2370,246 @@
   }
  ],
  "items": [
+  {
+   "task": "news_daily_cn",
+   "rank": 1,
+   "title": "中国发布《人工智能法》草案，域外管辖与 AI 安全成焦点",
+   "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20270101-%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%B8%83-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95-%E8%8D%89%E6%A1%88-%E5%9F%9F%E5%A4%96%E7%AE%A1%E8%BE%96%E4%B8%8Eai%E5%AE%89%E5%85%A8%E6%88%90%E7%84%A6%E7%82%B9",
+   "source": "Google News 中文",
+   "summary": "中国正式发布《人工智能法》草案，首次系统性地将域外管辖条款纳入立法框架，并对 AI 安全评估、模型责任等作出规定。多家媒体报道称，草案的域外效力设计意味着境外 AI 服务在中国境内产生影响时可能受到约束。这是国内 AI 治理从部门规章走向基础性法律的标志性一步。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 5,
+   "published": "2027-01-01T15:17:48+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 2,
+   "title": "华为与上汽调整尚界合作模式，产品定义与渠道主导权归上汽",
+   "url": "https://www.ithome.com/1/050/821.htm",
+   "source": "IT之家",
+   "summary": "据 36 氪汽车报道，华为与上汽将尚界品牌转向轻量化合作，产品定义、设计、渠道零售与服务体系改由上汽主导，部分车型品牌营销仍由华为深度参与。知情人士称华为内部曾评估芯片与 ADS 降本空间有限，而尚界也在考虑推出对标问界 M8 的高端 SUV。这是继问界之后鸿蒙智行合作模式的又一次调整。",
+   "why": null,
+   "category": "大厂 AI 战略",
+   "heat": 5,
+   "published": "2027-01-01T13:23:44+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 3,
+   "title": "开源系统完成新一代大模型多芯片全量部署",
+   "url": "https://intl.cloud.baidu.com/zh/article/8939077",
+   "source": "Google News 中文",
+   "summary": "某开源系统宣布完成新一代大模型在多款国产芯片上的全量部署，实现跨芯片架构的模型适配与推理运行。该进展意味着国产算力生态在大模型训练与推理环节的兼容性进一步提升。多芯片适配能力是国产 AI 基础设施摆脱单一硬件依赖的关键指标。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2027-01-01T16:34:07+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 4,
+   "title": "美国 River AI 发布 2.66 万亿参数开放权重基础模型",
+   "url": "https://www.solidot.org/story?sid=86315",
+   "source": "Solidot",
+   "summary": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型 River-1-Base，激活参数 528 亿，上下文窗口达 1M token。此前 2 万亿参数以上规模的开放权重模型主要来自中国公司，包括 Kimi-K3.1-Pro、Qwen3.8-2.4T-A95B 等。该公司称目标是打造能与前沿闭源模型媲美的美国本土开放权重模型。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 4,
+   "published": "2027-01-01T14:27:20+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 5,
+   "title": "SpaceX 被曝蒸馏 Anthropic 模型训练 Grok",
+   "url": "https://www.solidot.org/story?sid=86303",
+   "source": "Solidot",
+   "summary": "据 SpaceX 现任和前任员工透露，该公司工程师曾秘密利用 Anthropic 的 Claude 模型训练 Grok 聊天机器人，Anthropic 高层得知后向 SpaceX 领导层投诉并切断访问权限。SpaceX 随后叫停了涉及数百名员工的蒸馏项目，但一年多来双方围绕访问权限反复拉锯。Anthropic 服务条款明确禁止此类蒸馏行为。",
+   "why": null,
+   "category": "行业动态",
+   "heat": 4,
+   "published": "2026-12-31T07:14:19+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 6,
+   "title": "新一代 AI 大模型发布在即：技术突破与成本优化的双重博弈",
+   "url": "https://intl.cloud.baidu.com/zh/article/9408567",
+   "source": "Google News 中文",
+   "summary": "多家国内厂商的新一代大模型进入发布窗口期，技术路线集中在参数效率提升与推理成本压缩两个方向。报道指出，行业竞争已从单纯追求参数规模转向单位算力下的性能产出比。成本优化正成为国产大模型商业化落地的核心变量。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 4,
+   "published": "2027-01-01T14:26:07+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 7,
+   "title": "新一代轻量化大模型技术解析：性能突破与成本优化实践",
+   "url": "https://intl.cloud.baidu.com/zh/article/8941472",
+   "source": "Google News 中文",
+   "summary": "国内厂商披露新一代轻量化大模型的技术细节，在保持推理性能的同时显著降低部署成本。轻量化路线主要面向端侧与边缘场景，强调在有限算力下的可用性。这反映出国产大模型正从云端旗舰向多场景分层部署演进。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 3,
+   "published": "2027-01-01T18:16:14+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 8,
+   "title": "新一代大模型技术解析：参数效率、长上下文与开放生态的突破",
+   "url": "https://intl.cloud.baidu.com/zh/article/9377886",
+   "source": "Google News 中文",
+   "summary": "国内新一代大模型在参数效率、长上下文窗口和开放生态三个维度取得进展，1M token 级上下文能力逐步成为标配。开放权重策略被视为国产模型扩大开发者生态的重要手段。技术解析显示，参数效率的提升正在缩小与闭源前沿模型的差距。",
+   "why": null,
+   "category": "模型发布",
+   "heat": 3,
+   "published": "2027-01-01T14:15:56+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 9,
+   "title": "中国大模型何时比肩 GPT-6 级技术？算力、效率与生态全面解析",
+   "url": "https://intl.cloud.baidu.com/zh/article/9398530",
+   "source": "Google News 中文",
+   "summary": "分析文章从算力供给、训练效率和生态建设三个维度评估中国大模型与 GPT-6 级技术的差距。报道认为，算力约束仍是最大瓶颈，但效率优化和开源生态正在部分抵消硬件劣势。生态层面的开发者规模与应用丰富度被视为追赶的关键变量。",
+   "why": null,
+   "category": "行业分析",
+   "heat": 3,
+   "published": "2027-01-01T19:07:07+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 10,
+   "title": "美国芯片出口管制法生效，中国半导体产业面临外国设备维护难题",
+   "url": "https://www.voachinese.com/a/new-us-chip-curbs-expose-china-s-reliance-on-foreign-equipment-and-technical-expertise-20270101/8242808.html",
+   "source": "Google News 中文",
+   "summary": "美国芯片出口管制法正式生效，中国半导体企业面临外国设备维护与零部件供应的新限制。报道指出，设备维护难题可能影响现有产线的稼动率与先进制程推进节奏。这是出口管制从设备采购延伸至运维环节的新变化。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 4,
+   "published": "2027-01-01T21:14:17+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 11,
+   "title": "外部围堵挡不住中国芯片突破",
+   "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202701/t20270102_3350826.shtml",
+   "source": "Google News 中文",
+   "summary": "报道梳理中国芯片产业在外部出口管制持续加码背景下的技术突破进展，涉及先进制程、存储与设备国产化等环节。文章认为，外部围堵反而加速了国内供应链的自主替代进程。多家国内厂商在关键环节的验证进展被视为突破信号。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2027-01-01T22:17:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 12,
+   "title": "马来西亚被列入芯片出口管制名单，对美表达不满",
+   "url": "https://timeline.sohu.com/news/hF8yEauOBk",
+   "source": "Google News 中文",
+   "summary": "马来西亚因被列入美国芯片出口管制名单而向特朗普政府表达强烈不满，认为该决定损害其半导体产业地位。马来西亚是全球半导体封测与制造的重要节点，管制名单的扩大引发东南亚供应链担忧。这一动向显示美国芯片管制正向第三国延伸。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 3,
+   "published": "2027-01-01T21:30:34+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 13,
+   "title": "SpaceX 约 440 亿美元 GPU 租赁融资面临 2027 年许可窗口考验",
+   "url": "https://www.huxiu.com/article/4919170.html",
+   "source": "Google News 中文",
+   "summary": "报道称 SpaceX 正推进约 440 亿美元的 GPU 租赁融资，但该交易面临 2027 年许可窗口的监管考验。算力资产证券化正在成为 AI 基础设施融资的新形态。融资能否落地将影响大规模算力集群的建设节奏。",
+   "why": null,
+   "category": "AI 芯片与算力",
+   "heat": 3,
+   "published": "2027-01-01T17:51:58+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 14,
+   "title": "美国候任众议长呼吁暂停先进 AI 模型开发，多家 AI 公司 CEO 将出席听证",
+   "url": "https://wap.eastmoney.com/a/202701023969911787.html",
+   "source": "Google News 中文",
+   "summary": "美国候任众议长杰弗里斯呼吁在安全得到确认前暂停先进 AI 模型开发，马斯克及 OpenAI、Anthropic 等公司 CEO 将接受国会听证。这一表态将 AI 安全监管推上美国政治议程的前台。听证结果可能影响前沿模型的发布节奏与合规要求。",
+   "why": null,
+   "category": "政策与监管",
+   "heat": 4,
+   "published": "2027-01-01T22:58:17+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 15,
+   "title": "奕境总经理谈 L3 自动驾驶：现售车型能否升级由法规与准入审查回答",
+   "url": "https://www.ithome.com/1/050/843.htm",
+   "source": "IT之家",
+   "summary": "奕境汽车品牌总经理曾清林表示坚定支持 L3 国家标准与准入体系建设，认为当前阶段应聚焦提升 L2 辅助驾驶能力与安全性。他指出 L3 标准考核的是研发、验证、运行与安全保障的整套体系能力，而非单一功能。强制性国标 GB 44721—2026 已于 2026 年 7 月发布。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2027-01-01T15:34:59+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 16,
+   "title": "辅助驾驶普及背景下如何衡量技术进步：华为乾崑智驾 ADS 年度梳理",
+   "url": "http://www.geekpark.net/news/376242",
+   "source": "极客公园",
+   "summary": "极客公园梳理华为乾崑智驾 ADS 一年的技术进展，从世界模型演进、主动安全升级到数百万辆车的真实道路表现。文章提出，当辅助驾驶成为新车基础配置，衡量标准正从功能演示转向日常出行的安全冗余。技术研发端的进展如何转化为用户可感知的安全价值成为核心议题。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-31T11:57:09+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 17,
+   "title": "具身大模型应用场景扩展至多行业作业任务",
+   "url": "https://www.qbitai.com/2026/12/520408.html",
+   "source": "量子位",
+   "summary": "报道展示具身大模型在多个行业作业任务中的落地案例，模型能力正从实验室演示走向实际生产场景。应用范围覆盖工业、物流等对操作精度有要求的环节。具身智能的商业化路径正在从单点验证向多场景复制过渡。",
+   "why": null,
+   "category": "行业落地",
+   "heat": 3,
+   "published": "2026-12-31T08:16:03+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 18,
+   "title": "时空稀疏视觉大模型 XeeAGI 面世",
+   "url": "https://www.qbitai.com/2026/12/520348.html",
+   "source": "量子位",
+   "summary": "清华背景团队发布时空稀疏视觉大模型 XeeAGI，采用时空稀疏架构处理视频与三维场景理解任务。该模型试图在视觉大模型的计算效率与时空建模能力之间取得平衡。团队表示仍需更本质的创新来支撑长期竞争力。",
+   "why": null,
+   "category": "技术前沿",
+   "heat": 3,
+   "published": "2026-12-31T07:40:32+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 19,
+   "title": "LeCun 参与创办国际世界模型大会 ICWM，允许一稿多投与 AI 写作审稿",
+   "url": "https://www.leiphone.com/category/academic/oeUzMNFuzuzTLoVR.html",
+   "source": "雷锋网",
+   "summary": "图灵奖得主 Yann LeCun 参与创办的国际世界模型大会（ICWM）进入投稿倒计时，截稿日期为北京时间 1 月 9 日晚 8 点。该会议不收投稿费、中稿学生作者免注册费、不强制统一模板，且允许不限量使用 AI 写作并在审稿环节引入 AI。首届会议将于 2027 年 5 月在纽约举行。",
+   "why": null,
+   "category": "技术前沿",
+   "heat": 3,
+   "published": "2026-12-31T12:23:00+00:00"
+  },
+  {
+   "task": "news_daily_cn",
+   "rank": 20,
+   "title": "LeCun 与网友就大语言模型能力边界展开持续争论",
+   "url": "https://www.leiphone.com/category/academic/heFhNeU4L8lZNpV8.html",
+   "source": "雷锋网",
+   "summary": "图灵奖得主 Yann LeCun 在 X 平台与研究者就大语言模型能力边界和通往 AGI 的技术路线展开持续数周的争论，网友制作网站列举 11 个反例。LeCun 亲自发表长文回应多项质疑，马斯克也转发相关帖子。争论焦点集中在 LLM 是否足以通向通用人工智能。",
+   "why": null,
+   "category": "技术前沿",
+   "heat": 3,
+   "published": "2026-12-31T08:52:00+00:00"
+  },
   {
    "task": "news_daily_cn",
    "rank": 1,
